@@ -1,28 +1,29 @@
 {
  "products": [
   {
-   "id": 10979816702236,
-   "title": "La Luke Chardonnay Carneros Sonoma County 2022",
-   "handle": "la-luke-chardonnay-carneros-sonoma-county-2022",
-   "url": "https://lastbottlewines.com/products/la-luke-chardonnay-carneros-sonoma-county-2022",
+   "id": 10846355161372,
+   "title": "V. Vineyards Chardonnay Aurae Kiser Vineyard Sonoma Valley 2022",
+   "handle": "v-vineyards-chardonnay-aurae-kaiser-vineyard-sonoma-valley-2022",
+   "url": "https://lastbottlewines.com/products/v-vineyards-chardonnay-aurae-kaiser-vineyard-sonoma-valley-2022",
    "status": "dailyoffer",
    "available": true,
-   "price": 19.0,
-   "retail": 65.0,
-   "discount": 71,
-   "free_ship": 6,
+   "price": 17.0,
+   "retail": 48.0,
+   "discount": 65,
+   "free_ship": 4,
    "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000616",
-   "variant_id": 54574850638108,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LaLukeChardonnayCarnerosSonomaCounty2022_2000616_LB_BottleShot.jpg?v=1795159629",
-   "published_at": "2026-11-28T10:00:07-08:00",
+   "sku": "1015444",
+   "variant_id": 54134637527324,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/V_CHA22_Aurae_Kiser_1015444_LB_BottleShot.jpg?v=1787591349",
+   "published_at": "2026-11-28T10:19:50-08:00",
    "tags": [
-    "freeship:6",
+    "backup",
+    "freeship:4",
     "status:dailyoffer"
    ],
-   "first_seen": "2026-11-28T18:00:29Z"
+   "first_seen": "2026-11-28T18:30:21Z"
   },
   {
    "id": 11018829201692,
