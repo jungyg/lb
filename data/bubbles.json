@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 15928967299441,
+   "title": "Champagne Paul Bara Special Club Rosé Brut Grand Cru 2019",
+   "handle": "champagne-paul-bara-special-club-rose-brut-grand-cru-2019",
+   "url": "https://lastbubbles.com/products/champagne-paul-bara-special-club-rose-brut-grand-cru-2019",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 109.0,
+   "retail": 176.0,
+   "discount": 38,
+   "free_ship": 2,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1013525",
+   "variant_id": 64259771269489,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ChampagnePaulBaraSpecialClubRoseBrutGrandCru2019_1013525_BottleShot.jpg?v=1795815753",
+   "published_at": "2026-11-28T09:30:58-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-11-28T17:45:21Z"
+  },
+  {
    "id": 9564284748091,
    "title": "Champagne Paul Déthune Blanc de Noirs Les Crayères Extra Brut Grand Cru 2016",
    "handle": "champagne-paul-dethune-blanc-de-noirs-les-crayeres-extra-brut-grand-cru-2016",
