@@ -1,28 +1,52 @@
 {
  "products": [
   {
-   "id": 11027386302748,
-   "title": "Mystery Red Blend Vertical Pack Spring Mountain District Napa Valley 2009, 2010, 2011 (3 pack)",
-   "handle": "mystery-red-blend-vertical-pack-spring-mountain-district-napa-valley-2009-2010-2011-3-pack",
-   "url": "https://lastbottlewines.com/products/mystery-red-blend-vertical-pack-spring-mountain-district-napa-valley-2009-2010-2011-3-pack",
+   "id": 10979816702236,
+   "title": "La Luke Chardonnay Carneros Sonoma County 2022",
+   "handle": "la-luke-chardonnay-carneros-sonoma-county-2022",
+   "url": "https://lastbottlewines.com/products/la-luke-chardonnay-carneros-sonoma-county-2022",
    "status": "dailyoffer",
    "available": true,
-   "price": 109.0,
-   "retail": 555.0,
-   "discount": 80,
-   "free_ship": 1,
-   "vintage": 2011,
+   "price": 19.0,
+   "retail": 65.0,
+   "discount": 71,
+   "free_ship": 6,
+   "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000892",
-   "variant_id": 54779944239388,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Mystery3-Pack_2026.jpg?v=1795648306",
-   "published_at": "2026-11-27T09:56:02-08:00",
+   "sku": "2000616",
+   "variant_id": 54574850638108,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LaLukeChardonnayCarnerosSonomaCounty2022_2000616_LB_BottleShot.jpg?v=1795159629",
+   "published_at": "2026-11-28T10:00:07-08:00",
    "tags": [
-    "freeship:1",
+    "freeship:6",
     "status:dailyoffer"
    ],
-   "first_seen": "2026-11-27T18:00:25Z"
+   "first_seen": "2026-11-28T18:00:29Z"
+  },
+  {
+   "id": 11018829201692,
+   "title": "Convene Chardonnay Russian River Valley 2023",
+   "handle": "convene-chardonnay-russian-river-valley-2023",
+   "url": "https://lastbottlewines.com/products/convene-chardonnay-russian-river-valley-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 24.0,
+   "retail": 48.0,
+   "discount": 50,
+   "free_ship": 4,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000814",
+   "variant_id": 54740572700956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ConveneChardonnayRussianRiverValley2023_2000814_LB_BottleShot.jpg?v=1795566023",
+   "published_at": "2026-11-28T09:56:02-08:00",
+   "tags": [
+    "freeship:4",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-11-28T18:00:29Z"
   },
   {
    "id": 10958667350300,
