@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 15565543080305,
+   "title": "Champagne Taittinger Comtes de Champagne Rosé Brut Grand Cru 2012",
+   "handle": "champagne-taittinger-comtes-de-champagne-rose-brut-grand-cru-2012",
+   "url": "https://lastbubbles.com/products/champagne-taittinger-comtes-de-champagne-rose-brut-grand-cru-2012",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 299.0,
+   "retail": 450.0,
+   "discount": 34,
+   "free_ship": 1,
+   "vintage": 2012,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1012178",
+   "variant_id": 63627730780529,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/SKU_BUB_BottleShot-2_1.jpg?v=1779826609",
+   "published_at": "2026-11-29T09:44:09-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-11-29T17:45:18Z"
+  },
+  {
    "id": 15928967299441,
    "title": "Champagne Paul Bara Special Club Rosé Brut Grand Cru 2019",
    "handle": "champagne-paul-bara-special-club-rose-brut-grand-cru-2019",
