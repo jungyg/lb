@@ -1,30 +1,6 @@
 {
  "products": [
   {
-   "id": 10978498904348,
-   "title": "Poderi Luigi Einaudi Barolo Monvigliero 2019",
-   "handle": "poderi-luigi-einaudi-barolo-monvigliero-2019",
-   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-monvigliero-2019",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "free_ship": 2,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014010",
-   "variant_id": 54571968790812,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PoderiLuigiEinaudiBaroloMonvigliero2019_1014010_LB_BottleShot.jpg?v=1795642691",
-   "published_at": "2026-11-29T10:00:14-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-11-29T18:00:24Z"
-  },
-  {
    "id": 10978498871580,
    "title": "Poderi Luigi Einaudi Barolo Bussia 2018",
    "handle": "poderi-luigi-einaudi-barolo-bussia-2018",
