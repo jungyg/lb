@@ -1,28 +1,28 @@
 {
  "products": [
   {
-   "id": 10978498871580,
-   "title": "Poderi Luigi Einaudi Barolo Bussia 2018",
-   "handle": "poderi-luigi-einaudi-barolo-bussia-2018",
-   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-bussia-2018",
+   "id": 11072738459932,
+   "title": "Innisfree Cabernet Sauvignon Napa Valley 2023",
+   "handle": "innisfree-cabernet-sauvignon-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/innisfree-cabernet-sauvignon-napa-valley-2023",
    "status": "dailyoffer",
    "available": true,
-   "price": 59.0,
-   "retail": 135.0,
-   "discount": 56,
-   "free_ship": 2,
-   "vintage": 2018,
+   "price": 19.0,
+   "retail": 45.0,
+   "discount": 58,
+   "free_ship": 6,
+   "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1014007",
-   "variant_id": 54571968758044,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PoderiLuigiEinaudiBaroloBussia2018_SKU_LB_BottleShot.jpg?v=1795642491",
-   "published_at": "2026-11-29T10:00:12-08:00",
+   "sku": "2001020",
+   "variant_id": 54955347247388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/InnisfreeCabernetSauvignonNapaValley2023_2001020_LB_BottleShot.jpg?v=1795813425",
+   "published_at": "2026-11-30T09:56:03-08:00",
    "tags": [
-    "freeship:2",
+    "freeship:6",
     "status:dailyoffer"
    ],
-   "first_seen": "2026-11-29T18:00:24Z"
+   "first_seen": "2026-11-30T18:00:24Z"
   },
   {
    "id": 10978498937116,
