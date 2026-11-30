@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10897917247772,
+   "title": "Château Lafite-Rothschild Pauillac 2019",
+   "handle": "chateau-lafite-rothschild-pauillac-2019",
+   "url": "https://lastbottlewines.com/products/chateau-lafite-rothschild-pauillac-2019",
+   "status": "pdp",
+   "available": true,
+   "price": 599.0,
+   "retail": 1250.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011296",
+   "variant_id": 54299045232924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChateauLafiteRothschild_1014632_LB_BottleShot_de7e352e-2940-4f96-9770-a6c52d1a2e75.jpg?v=1784001805",
+   "published_at": "2026-11-30T10:33:20-08:00",
+   "tags": [
+    "freeship:1",
+    "status:pdp"
+   ],
+   "first_seen": "2026-11-30T18:45:20Z"
+  },
+  {
    "id": 11072738459932,
    "title": "Innisfree Cabernet Sauvignon Napa Valley 2023",
    "handle": "innisfree-cabernet-sauvignon-napa-valley-2023",
