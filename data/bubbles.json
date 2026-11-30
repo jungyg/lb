@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 16021078344049,
+   "title": "Argyle Rosé Estate Reserve Brut Willamette Valley 2021",
+   "handle": "argyle-rose-estate-reserve-brut-willamette-valley-2021",
+   "url": "https://lastbubbles.com/products/argyle-rose-estate-reserve-brut-willamette-valley-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 22.0,
+   "retail": 52.0,
+   "discount": 58,
+   "free_ship": 4,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1013798",
+   "variant_id": 64641757249905,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ArgyleRoseEstateReserveBrutWillametteValley2021_1013798_BUB_BottleShot.jpg?v=1795817240",
+   "published_at": "2026-11-30T09:38:43-08:00",
+   "tags": [
+    "freeship:4",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-11-30T17:45:18Z"
+  },
+  {
    "id": 15565543080305,
    "title": "Champagne Taittinger Comtes de Champagne Rosé Brut Grand Cru 2012",
    "handle": "champagne-taittinger-comtes-de-champagne-rose-brut-grand-cru-2012",
