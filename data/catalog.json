@@ -297,30 +297,6 @@
    "first_seen": "2026-11-04T19:30:22Z"
   },
   {
-   "id": 10934917824796,
-   "title": "Château Gracia Saint-Émilion Grand Cru 2019",
-   "handle": "chateau-gracia-saint-emilion-grand-cru-2019",
-   "url": "https://lastbottlewines.com/products/chateau-gracia-saint-emilion-grand-cru-2019",
-   "status": "pdp",
-   "available": true,
-   "price": 79.0,
-   "retail": 129.0,
-   "discount": 39,
-   "free_ship": 2,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013726",
-   "variant_id": 54410116792604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChateauGraciaSaint-EmilionGrandCru2019_1013726_LB_BottleShot.jpg?v=1789152324",
-   "published_at": "2026-11-04T11:18:37-08:00",
-   "tags": [
-    "freeship:2",
-    "status:pdp"
-   ],
-   "first_seen": "2026-11-04T19:30:22Z"
-  },
-  {
    "id": 10847014256924,
    "title": "Clos Saint-Jean Vieilles Vignes Châteauneuf-du-Pape 2023",
    "handle": "clos-saint-jean-vieilles-vignes-chateauneuf-du-pape-2023",
