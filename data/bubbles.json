@@ -1431,12 +1431,12 @@
    "title": "Champagne Anthony & Clémence Toullec Les Deux Parcelles Extra Brut Rilly-la-Montagne Premier Cru 2019",
    "handle": "champagne-anthony-clemence-toullec-les-deux-parcelles-extra-brut-rilly-la-montagne-premier-cru-2019",
    "url": "https://lastbubbles.com/products/champagne-anthony-clemence-toullec-les-deux-parcelles-extra-brut-rilly-la-montagne-premier-cru-2019",
-   "status": "pdp",
+   "status": "dailyoffer",
    "available": true,
    "price": 99.0,
    "retail": 150.0,
    "discount": 34,
-   "free_ship": null,
+   "free_ship": 2,
    "vintage": 2019,
    "is_wine": true,
    "vendor": "Last Bubbles",
@@ -1445,7 +1445,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/1012070_BUB_BottleShot.jpg?v=1778024290",
    "published_at": "2026-09-10T13:32:44-07:00",
    "tags": [
+    "freeship:2",
     "shop-collection",
+    "status:dailyoffer",
     "status:pdp"
    ],
    "first_seen": null
