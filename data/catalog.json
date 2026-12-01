@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10988728123676,
+   "title": "Mullan Road Malbec Royal Slope 2022",
+   "handle": "mullan-road-malbec-royal-slope-2022",
+   "url": "https://lastbottlewines.com/products/mullan-road-malbec-royal-slope-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 6,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000628",
+   "variant_id": 54623748292892,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MullanRoadMalbecRoyalSlope2022_2000628_LB_BottleShot-28.jpg?v=1796081893",
+   "published_at": "2026-12-01T10:00:10-08:00",
+   "tags": [
+    "freeship:6",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-01T18:00:30Z"
+  },
+  {
+   "id": 10979820503324,
+   "title": "Brave & Maiden Merlot Limited Santa Ynez Valley 2022",
+   "handle": "brave-maiden-merlot-limited-santa-ynez-valley-2022",
+   "url": "https://lastbottlewines.com/products/brave-maiden-merlot-limited-santa-ynez-valley-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 25.0,
+   "retail": 75.0,
+   "discount": 67,
+   "free_ship": 4,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000190",
+   "variant_id": 54574860173596,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-86.jpg?v=1795572736",
+   "published_at": "2026-12-01T09:56:02-08:00",
+   "tags": [
+    "freeship:4",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-01T18:00:30Z"
+  },
+  {
    "id": 10979884990748,
    "title": "Mystery Zinfandel Napa Valley 2019",
    "handle": "mystery-zinfandel-napa-valley-2019",
@@ -48,30 +96,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-11-30T18:45:20Z"
-  },
-  {
-   "id": 11072738459932,
-   "title": "Innisfree Cabernet Sauvignon Napa Valley 2023",
-   "handle": "innisfree-cabernet-sauvignon-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/innisfree-cabernet-sauvignon-napa-valley-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 19.0,
-   "retail": 45.0,
-   "discount": 58,
-   "free_ship": 6,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001020",
-   "variant_id": 54955347247388,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/InnisfreeCabernetSauvignonNapaValley2023_2001020_LB_BottleShot.jpg?v=1795813425",
-   "published_at": "2026-11-30T09:56:03-08:00",
-   "tags": [
-    "freeship:6",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-11-30T18:00:24Z"
   },
   {
    "id": 10958667350300,
