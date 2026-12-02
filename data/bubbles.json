@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 15876252533105,
+   "title": "Champagne Maxime Blin Le Présent Extra Brut Trigny NV",
+   "handle": "champagne-maxime-blin-le-present-extra-brut-trigny-nv",
+   "url": "https://lastbubbles.com/products/champagne-maxime-blin-le-present-extra-brut-trigny-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 3,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1013396",
+   "variant_id": 64111701229937,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ChampagneMaximeBlinLePresentExtraBrutTrignyNV_1013396_BUB_BottleShot.jpg?v=1796150467",
+   "published_at": "2026-12-02T09:28:24-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-02T17:30:25Z"
+  },
+  {
    "id": 16021078344049,
    "title": "Argyle Rosé Estate Reserve Brut Willamette Valley 2021",
    "handle": "argyle-rose-estate-reserve-brut-willamette-valley-2021",
