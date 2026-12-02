@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 15876252696945,
+   "title": "Champagne Maxime Blin Nos Moments Carte Blanche Extra Brut Trigny NV (Magnum 1.5L)",
+   "handle": "champagne-maxime-blin-nos-moments-carte-blanche-extra-brut-trigny-nv-magnums-1-5l",
+   "url": "https://lastbubbles.com/products/champagne-maxime-blin-nos-moments-carte-blanche-extra-brut-trigny-nv-magnums-1-5l",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 99.0,
+   "retail": 150.0,
+   "discount": 34,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1013399",
+   "variant_id": 64111701492081,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/SKU_BUB_BottleShot-3_ecb1ee4e-c822-4cae-b3a8-cad2039055ef.jpg?v=1793743596",
+   "published_at": "2026-12-02T10:50:10-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-02T19:00:29Z"
+  },
+  {
    "id": 15876252533105,
    "title": "Champagne Maxime Blin Le Présent Extra Brut Trigny NV",
    "handle": "champagne-maxime-blin-le-present-extra-brut-trigny-nv",
