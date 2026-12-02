@@ -298,31 +298,6 @@
    "first_seen": "2026-11-04T19:30:22Z"
   },
   {
-   "id": 10660934844700,
-   "title": "Champagne Gardet Origine 1895 Brut NV",
-   "handle": "champagne-gardet-origine-1895-brut-nv",
-   "url": "https://lastbottlewines.com/products/champagne-gardet-origine-1895-brut-nv",
-   "status": "pdp",
-   "available": true,
-   "price": 42.0,
-   "retail": 80.0,
-   "discount": 48,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010098",
-   "variant_id": 53345845117212,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010098-229184.jpg?v=1769209023",
-   "published_at": "2026-11-04T11:23:35-08:00",
-   "tags": [
-    "backup",
-    "freeship:2",
-    "status:pdp"
-   ],
-   "first_seen": "2026-11-04T19:30:22Z"
-  },
-  {
    "id": 10828863570204,
    "title": "Tenuta L'Impostino Rosso Impostino Montecucco Riserva 2018",
    "handle": "tenuta-limpostino-rosso-impostino-montecucco-riserva-2018",
