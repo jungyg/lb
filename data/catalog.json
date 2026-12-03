@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10664353530140,
+   "title": "Champagne Copin-Cautel A Bonne Ecole Rosé Brut NV",
+   "handle": "champagne-copin-cautel-a-bonne-ecole-rose-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-copin-cautel-a-bonne-ecole-rose-brut-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 49.0,
+   "retail": 85.0,
+   "discount": 42,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008894",
+   "variant_id": 53356913492252,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneCopin-CautelABonneEcoleRoseBrutNV_SKU_1008894_LB_BottleShot-05.jpg?v=1795664675",
+   "published_at": "2026-12-03T10:53:54-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T19:00:27Z"
+  },
+  {
    "id": 10705891787036,
    "title": "Champagne Pierre Gimonnet & Fils Blanc de Blancs Special Club Grands Terroirs de Chardonnay Extra Brut 2016",
    "handle": "champagne-pierre-gimonnet-fils-blanc-de-blancs-special-club-grands-terroirs-de-chardonnay-extra-brut-2016",
@@ -101,7 +125,7 @@
    "title": "Champagne Goulin-Roualet Cuvée d’Or Brut Premier Cru NV",
    "handle": "champagne-goulin-roualet-cuvee-dor-brut-premier-cru-nv",
    "url": "https://lastbottlewines.com/products/champagne-goulin-roualet-cuvee-dor-brut-premier-cru-nv",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 49.0,
    "retail": 100.0,
@@ -115,8 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneGoulin-RoualetCuveedOrBrutPremierCruNV_1000679_LB_BottleShot-20.jpg?v=1795664859",
    "published_at": "2026-12-03T09:56:03-08:00",
    "tags": [
-    "freeship:2",
-    "status:dailyoffer"
+    "freeship:2"
    ],
    "first_seen": "2026-12-03T18:00:28Z"
   },
