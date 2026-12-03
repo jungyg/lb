@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047185580316,
+   "title": "Champagne Paul Déthune Blanc de Noirs Les Crayères Extra Brut Grand Cru 2016",
+   "handle": "champagne-paul-dethune-blanc-de-noirs-les-crayeres-extra-brut-grand-cru-2016",
+   "url": "https://lastbottlewines.com/products/champagne-paul-dethune-blanc-de-noirs-les-crayeres-extra-brut-grand-cru-2016",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 119.0,
+   "retail": 250.0,
+   "discount": 52,
+   "free_ship": 2,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000441",
+   "variant_id": 54862005043484,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulDethuneBlancdeNoirsLesCrayeresExtraBrutGrandCru2016_1000441_LB_BottleShot-19.jpg?v=1795665350",
+   "published_at": "2026-12-03T11:01:33-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T19:15:18Z"
+  },
+  {
    "id": 10664353530140,
    "title": "Champagne Copin-Cautel A Bonne Ecole Rosé Brut NV",
    "handle": "champagne-copin-cautel-a-bonne-ecole-rose-brut-nv",
@@ -93,53 +117,6 @@
    "tags": [
     "freeship:2",
     "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-03T18:00:28Z"
-  },
-  {
-   "id": 10744256626972,
-   "title": "Champagne LeClerc Briant Blanc de Blancs Extra Brut 2018",
-   "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
-   "url": "https://lastbottlewines.com/products/champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 89.0,
-   "retail": 145.0,
-   "discount": 39,
-   "free_ship": 2,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008011",
-   "variant_id": 53796679778588,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneLeClercBriantBlancdeBlancsExtraBrut2018_1008011_LB_BottleShot-04.jpg?v=1795665112",
-   "published_at": "2026-12-03T10:00:13-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-03T18:00:28Z"
-  },
-  {
-   "id": 11047185711388,
-   "title": "Champagne Goulin-Roualet Cuvée d’Or Brut Premier Cru NV",
-   "handle": "champagne-goulin-roualet-cuvee-dor-brut-premier-cru-nv",
-   "url": "https://lastbottlewines.com/products/champagne-goulin-roualet-cuvee-dor-brut-premier-cru-nv",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000679",
-   "variant_id": 54862005174556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneGoulin-RoualetCuveedOrBrutPremierCruNV_1000679_LB_BottleShot-20.jpg?v=1795664859",
-   "published_at": "2026-12-03T09:56:03-08:00",
-   "tags": [
-    "freeship:2"
    ],
    "first_seen": "2026-12-03T18:00:28Z"
   },
