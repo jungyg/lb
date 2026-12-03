@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047185678620,
+   "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV",
+   "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-1",
+   "url": "https://lastbottlewines.com/products/champagne-paul-berthelot-eminence-brut-premier-cru-nv-1",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 36.0,
+   "retail": 70.0,
+   "discount": 49,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000691-002",
+   "variant_id": 54862005141788,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_1000691-002_LB_BottleShot-13.jpg?v=1795665163",
+   "published_at": "2026-12-03T12:06:02-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T20:15:19Z"
+  },
+  {
    "id": 10744256954652,
    "title": "Argyle Blanc de Blancs Spirit Hill Vineyards Eola-Amity Hills Willamette Valley 2020",
    "handle": "argyle-blanc-de-blancs-spirit-hill-vineyards-eola-amity-hills-willamette-valley-2020",
@@ -101,7 +125,7 @@
    "title": "Champagne Carole Haudot Blanc de Blancs Selection Parcellaire La Cul Crut Extra Brut NV",
    "handle": "champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
    "url": "https://lastbottlewines.com/products/champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 64.0,
    "retail": 85.0,
@@ -115,8 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneCaroleHaudotBlancdeBlancsSelectionParcellaireLaCulCrutExtraBrutNV_1007991_LB_BottleShot-15.jpg?v=1795664630",
    "published_at": "2026-12-03T10:00:17-08:00",
    "tags": [
-    "freeship:2",
-    "status:dailyoffer"
+    "freeship:2"
    ],
    "first_seen": "2026-12-03T18:00:28Z"
   },
