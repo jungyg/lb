@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047185907996,
+   "title": "Champagne Billecart-Salmon Cuvee Nicolas-Francois Salmon Brut 2012",
+   "handle": "champagne-billecart-salmon-cuvee-nicolas-francois-salmon-brut-2012",
+   "url": "https://lastbottlewines.com/products/champagne-billecart-salmon-cuvee-nicolas-francois-salmon-brut-2012",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 189.0,
+   "retail": 260.0,
+   "discount": 27,
+   "free_ship": 2,
+   "vintage": 2012,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011536",
+   "variant_id": 54862005371164,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneBillecart-SalmonCuveeNicolas-FrancoisSalmonBrut2012_1011536_LB_BottleShot-10.jpg?v=1795664543",
+   "published_at": "2026-12-03T12:26:43-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T20:30:21Z"
+  },
+  {
    "id": 11047185678620,
    "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV",
    "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-1",
@@ -95,53 +119,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-03T19:00:27Z"
-  },
-  {
-   "id": 10705891787036,
-   "title": "Champagne Pierre Gimonnet & Fils Blanc de Blancs Special Club Grands Terroirs de Chardonnay Extra Brut 2016",
-   "handle": "champagne-pierre-gimonnet-fils-blanc-de-blancs-special-club-grands-terroirs-de-chardonnay-extra-brut-2016",
-   "url": "https://lastbottlewines.com/products/champagne-pierre-gimonnet-fils-blanc-de-blancs-special-club-grands-terroirs-de-chardonnay-extra-brut-2016",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 99.0,
-   "retail": 130.0,
-   "discount": 24,
-   "free_ship": 2,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007229",
-   "variant_id": 53556262633756,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Champagne_Pierre_Gimonnet_Fils_BDB_Special_Club_Grands_Terroirs_de_Chardonnay_Extra_Brut_2016_1007229_LB_BottleShot-23.jpg?v=1795816543",
-   "published_at": "2026-12-03T10:00:19-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-03T18:00:28Z"
-  },
-  {
-   "id": 11047185842460,
-   "title": "Champagne Carole Haudot Blanc de Blancs Selection Parcellaire La Cul Crut Extra Brut NV",
-   "handle": "champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
-   "url": "https://lastbottlewines.com/products/champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
-   "status": "other",
-   "available": true,
-   "price": 64.0,
-   "retail": 85.0,
-   "discount": 25,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007991",
-   "variant_id": 54862005305628,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneCaroleHaudotBlancdeBlancsSelectionParcellaireLaCulCrutExtraBrutNV_1007991_LB_BottleShot-15.jpg?v=1795664630",
-   "published_at": "2026-12-03T10:00:17-08:00",
-   "tags": [
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-03T18:00:28Z"
   },
   {
    "id": 10978025275676,
