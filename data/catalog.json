@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047185219868,
+   "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
+   "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
+   "url": "https://lastbottlewines.com/products/sinnet-extended-tirage-brut-nature-north-coast-2018",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 2,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013990",
+   "variant_id": 54862004683036,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SinnetExtendedTirageBrutNatureNorthCoast2018_1013990_LB_BottleShot-22.jpg?v=1795816814",
+   "published_at": "2026-12-03T14:41:57-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T22:45:20Z"
+  },
+  {
    "id": 11047185482012,
    "title": "Champagne Philippe Clerget Cuvée Prestigieuse Brut NV",
    "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
@@ -95,30 +119,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-03T21:30:26Z"
-  },
-  {
-   "id": 11047185285404,
-   "title": "House of Arras Brut Elite 1601 Tasmania NV",
-   "handle": "house-of-arras-brut-elite-1601-tasmania-nv",
-   "url": "https://lastbottlewines.com/products/house-of-arras-brut-elite-1601-tasmania-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 28.0,
-   "retail": 70.0,
-   "discount": 60,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000518",
-   "variant_id": 54862004748572,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/HouseofArrasBrutElite1601TasmaniaNV_2000518_LB_BottleShot-08.jpg?v=1795816700",
-   "published_at": "2026-12-03T13:14:54-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-03T21:15:19Z"
   },
   {
    "id": 10978025275676,
