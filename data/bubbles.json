@@ -854,7 +854,7 @@
    "handle": "champagne-pol-roger-brut-2018",
    "url": "https://lastbubbles.com/products/champagne-pol-roger-brut-2018",
    "status": "dailyoffer",
-   "available": false,
+   "available": true,
    "price": 99.0,
    "retail": 145.0,
    "discount": 32,
