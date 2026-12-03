@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660931502364,
+   "title": "Champagne André Robert Blanc de Blancs Terre du Mesnil Brut Grand Cru 2017",
+   "handle": "champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
+   "url": "https://lastbottlewines.com/products/champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 99.0,
+   "retail": 140.0,
+   "discount": 29,
+   "free_ship": 2,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000145",
+   "variant_id": 53345841774876,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1000145-839093.jpg?v=1763797938",
+   "published_at": "2026-12-03T13:57:16-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T22:00:25Z"
+  },
+  {
    "id": 11047185875228,
    "title": "Champagne Camille Jacquet Rosé Brut NV",
    "handle": "champagne-camille-jacquet-rose-brut-nv",
@@ -101,7 +125,7 @@
    "title": "Ca'Erto La Diva Bollicina Verona Garganega Frizzante IGT 2023",
    "handle": "ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
    "url": "https://lastbottlewines.com/products/ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 14.0,
    "retail": 25.0,
@@ -115,8 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CaErtoLaDivaBollicinaVeronaGarganegaFrizzanteIGT2023_1006536_LB_BottleShot-11.jpg?v=1795662133",
    "published_at": "2026-12-03T12:48:18-08:00",
    "tags": [
-    "freeship:2",
-    "status:dailyoffer"
+    "freeship:2"
    ],
    "first_seen": "2026-12-03T21:00:27Z"
   },
