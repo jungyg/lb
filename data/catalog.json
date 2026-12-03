@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660932059420,
+   "title": "Sekthaus Raumland Pinot Kirchenstück Sekt Réserve Brut Nature 2014",
+   "handle": "sekthaus-raumland-kirchenstuck-sekt-reserve-brut-nature-2014",
+   "url": "https://lastbottlewines.com/products/sekthaus-raumland-kirchenstuck-sekt-reserve-brut-nature-2014",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 56.0,
+   "retail": 75.0,
+   "discount": 25,
+   "free_ship": 2,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1006944",
+   "variant_id": 53345842331932,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1006944-283228.jpg?v=1763797946",
+   "published_at": "2026-12-03T13:28:20-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T21:30:26Z"
+  },
+  {
    "id": 11047185285404,
    "title": "House of Arras Brut Elite 1601 Tasmania NV",
    "handle": "house-of-arras-brut-elite-1601-tasmania-nv",
@@ -95,30 +119,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-03T20:30:21Z"
-  },
-  {
-   "id": 11047185678620,
-   "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV",
-   "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-1",
-   "url": "https://lastbottlewines.com/products/champagne-paul-berthelot-eminence-brut-premier-cru-nv-1",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 36.0,
-   "retail": 70.0,
-   "discount": 49,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000691-002",
-   "variant_id": 54862005141788,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_1000691-002_LB_BottleShot-13.jpg?v=1795665163",
-   "published_at": "2026-12-03T12:06:02-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-03T20:15:19Z"
   },
   {
    "id": 10978025275676,
