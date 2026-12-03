@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10660934844700,
+   "title": "Champagne Gardet Origine 1895 Brut NV",
+   "handle": "champagne-gardet-origine-1895-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-gardet-origine-1895-brut-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 42.0,
+   "retail": 80.0,
+   "discount": 48,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010098",
+   "variant_id": 53345845117212,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010098-229184.jpg?v=1769209023",
+   "published_at": "2026-12-03T15:34:58-08:00",
+   "tags": [
+    "backup",
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T23:45:18Z"
+  },
+  {
    "id": 11047185449244,
    "title": "Champagne Vincent Testulat Carte d’Or Blanc de Noirs Brut NV",
    "handle": "champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
@@ -95,30 +120,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-03T22:00:25Z"
-  },
-  {
-   "id": 11047185875228,
-   "title": "Champagne Camille Jacquet Rosé Brut NV",
-   "handle": "champagne-camille-jacquet-rose-brut-nv",
-   "url": "https://lastbottlewines.com/products/champagne-camille-jacquet-rose-brut-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 44.0,
-   "retail": 80.0,
-   "discount": 45,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007114-001",
-   "variant_id": 54862005338396,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneCamilleJacquetRoseBrutNV_1007114_LB_BottleShot-16.jpg?v=1795664588",
-   "published_at": "2026-12-03T13:37:21-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-03T21:45:22Z"
   },
   {
    "id": 10978025275676,
