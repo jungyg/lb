@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 16160174178673,
+   "title": "Stocking Stuffers Sparkling 6 pack",
+   "handle": "stocking-stuffers-sparkling-6-pack",
+   "url": "https://lastbubbles.com/products/stocking-stuffers-sparkling-6-pack",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 164.0,
+   "retail": 255.0,
+   "discount": 36,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "2001014",
+   "variant_id": 68659792183665,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/StockingStuffersSparkling6pack_2001014_BUB_GroupShot.jpg?v=1796244244",
+   "published_at": "2026-12-03T09:23:39-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T17:30:24Z"
+  },
+  {
    "id": 15876252696945,
    "title": "Champagne Maxime Blin Nos Moments Carte Blanche Extra Brut Trigny NV (Magnum 1.5L)",
    "handle": "champagne-maxime-blin-nos-moments-carte-blanche-extra-brut-trigny-nv-magnums-1-5l",
