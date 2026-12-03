@@ -1,6 +1,126 @@
 {
  "products": [
   {
+   "id": 10705891787036,
+   "title": "Champagne Pierre Gimonnet & Fils Blanc de Blancs Special Club Grands Terroirs de Chardonnay Extra Brut 2016",
+   "handle": "champagne-pierre-gimonnet-fils-blanc-de-blancs-special-club-grands-terroirs-de-chardonnay-extra-brut-2016",
+   "url": "https://lastbottlewines.com/products/champagne-pierre-gimonnet-fils-blanc-de-blancs-special-club-grands-terroirs-de-chardonnay-extra-brut-2016",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 99.0,
+   "retail": 130.0,
+   "discount": 24,
+   "free_ship": 2,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007229",
+   "variant_id": 53556262633756,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Champagne_Pierre_Gimonnet_Fils_BDB_Special_Club_Grands_Terroirs_de_Chardonnay_Extra_Brut_2016_1007229_LB_BottleShot-23.jpg?v=1795816543",
+   "published_at": "2026-12-03T10:00:19-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T18:00:28Z"
+  },
+  {
+   "id": 11047185842460,
+   "title": "Champagne Carole Haudot Blanc de Blancs Selection Parcellaire La Cul Crut Extra Brut NV",
+   "handle": "champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 64.0,
+   "retail": 85.0,
+   "discount": 25,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007991",
+   "variant_id": 54862005305628,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneCaroleHaudotBlancdeBlancsSelectionParcellaireLaCulCrutExtraBrutNV_1007991_LB_BottleShot-15.jpg?v=1795664630",
+   "published_at": "2026-12-03T10:00:17-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T18:00:28Z"
+  },
+  {
+   "id": 10660932124956,
+   "title": "Sinnet Cuvée Russian River Valley Brut 2021",
+   "handle": "sinnet-cuvee-russian-river-valley-brut-2021",
+   "url": "https://lastbottlewines.com/products/sinnet-cuvee-russian-river-valley-brut-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 19.0,
+   "retail": 45.0,
+   "discount": 58,
+   "free_ship": 2,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008455",
+   "variant_id": 53345842397468,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Sinnet_1008455_LB_BottleShot.jpg?v=1784240869",
+   "published_at": "2026-12-03T10:00:15-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T18:00:28Z"
+  },
+  {
+   "id": 10744256626972,
+   "title": "Champagne LeClerc Briant Blanc de Blancs Extra Brut 2018",
+   "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
+   "url": "https://lastbottlewines.com/products/champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 89.0,
+   "retail": 145.0,
+   "discount": 39,
+   "free_ship": 2,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008011",
+   "variant_id": 53796679778588,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneLeClercBriantBlancdeBlancsExtraBrut2018_1008011_LB_BottleShot-04.jpg?v=1795665112",
+   "published_at": "2026-12-03T10:00:13-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T18:00:28Z"
+  },
+  {
+   "id": 11047185711388,
+   "title": "Champagne Goulin-Roualet Cuvée d’Or Brut Premier Cru NV",
+   "handle": "champagne-goulin-roualet-cuvee-dor-brut-premier-cru-nv",
+   "url": "https://lastbottlewines.com/products/champagne-goulin-roualet-cuvee-dor-brut-premier-cru-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 49.0,
+   "retail": 100.0,
+   "discount": 51,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000679",
+   "variant_id": 54862005174556,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneGoulin-RoualetCuveedOrBrutPremierCruNV_1000679_LB_BottleShot-20.jpg?v=1795664859",
+   "published_at": "2026-12-03T09:56:03-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T18:00:28Z"
+  },
+  {
    "id": 10978025275676,
    "title": "KHK Cabernet Sauvignon Napa Valley 2024",
    "handle": "khk-cabernet-sauvignon-napa-valley-2024",
@@ -23,30 +143,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-12-02T18:10:42Z"
-  },
-  {
-   "id": 10946604204316,
-   "title": "Domaine Besson Chablis 2024",
-   "handle": "domaine-besson-chablis-2024",
-   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-2024",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 23.0,
-   "retail": 45.0,
-   "discount": 49,
-   "free_ship": 6,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013703",
-   "variant_id": 54442318659868,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008994-644254_6fa6de38-f772-45a3-a3c8-5d53c8aeb2fa.jpg?v=1795632464",
-   "published_at": "2026-12-02T09:56:02-08:00",
-   "tags": [
-    "freeship:6",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-02T18:00:41Z"
   },
   {
    "id": 10979884990748,
@@ -277,7 +373,7 @@
    "title": "Thomas Fogarty Chardonnay Santa Cruz Mountains 2023",
    "handle": "thomas-fogarty-chardonnay-santa-cruz-mountains-2023",
    "url": "https://lastbottlewines.com/products/thomas-fogarty-chardonnay-santa-cruz-mountains-2023",
-   "status": "dailyoffer",
+   "status": "pdp",
    "available": true,
    "price": 21.0,
    "retail": 52.0,
@@ -292,7 +388,6 @@
    "published_at": "2026-11-04T11:24:51-08:00",
    "tags": [
     "freeship:6",
-    "status:dailyoffer",
     "status:pdp"
    ],
    "first_seen": "2026-11-04T19:30:22Z"
