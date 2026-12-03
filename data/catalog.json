@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047185482012,
+   "title": "Champagne Philippe Clerget Cuvée Prestigieuse Brut NV",
+   "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 49.0,
+   "retail": 80.0,
+   "discount": 39,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008789",
+   "variant_id": 54862004945180,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePhilippeClergetCuveePrestigieuseBrutNV_1008789_LB_BottleShot-14.jpg?v=1795665402",
+   "published_at": "2026-12-03T14:07:21-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-03T22:15:25Z"
+  },
+  {
    "id": 10660931502364,
    "title": "Champagne André Robert Blanc de Blancs Terre du Mesnil Brut Grand Cru 2017",
    "handle": "champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
@@ -95,53 +119,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-03T21:15:19Z"
-  },
-  {
-   "id": 11047185973532,
-   "title": "Champagne Alexandra Sainz Brut Nature NV",
-   "handle": "champagne-alexandra-sainz-brut-nature-nv-1",
-   "url": "https://lastbottlewines.com/products/champagne-alexandra-sainz-brut-nature-nv-1",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 45.0,
-   "retail": 80.0,
-   "discount": 44,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007776-001",
-   "variant_id": 54862005469468,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneAlexandraSainzBrutNatureNV_1007776-001_LB_BottleShot-09.jpg?v=1795664479",
-   "published_at": "2026-12-03T13:05:44-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-03T21:15:19Z"
-  },
-  {
-   "id": 11047186039068,
-   "title": "Ca'Erto La Diva Bollicina Verona Garganega Frizzante IGT 2023",
-   "handle": "ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
-   "url": "https://lastbottlewines.com/products/ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 25.0,
-   "discount": 44,
-   "free_ship": 2,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1006536",
-   "variant_id": 54862005502236,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CaErtoLaDivaBollicinaVeronaGarganegaFrizzanteIGT2023_1006536_LB_BottleShot-11.jpg?v=1795662133",
-   "published_at": "2026-12-03T12:48:18-08:00",
-   "tags": [
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-03T21:00:27Z"
   },
   {
    "id": 10978025275676,
