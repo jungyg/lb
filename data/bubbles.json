@@ -1542,7 +1542,9 @@
    "variant_id": 62889625649521,
    "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/MonmartheSoleraMeunier_1008908_BUB_BottleShot.jpg?v=1783440854",
    "published_at": "2026-09-10T13:14:14-07:00",
-   "tags": [],
+   "tags": [
+    "status:draftorder"
+   ],
    "first_seen": null
   },
   {

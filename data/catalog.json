@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047185875228,
+   "title": "Champagne Camille Jacquet Rosé Brut NV",
+   "handle": "champagne-camille-jacquet-rose-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-camille-jacquet-rose-brut-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 44.0,
+   "retail": 80.0,
+   "discount": 45,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007114-001",
+   "variant_id": 54862005338396,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneCamilleJacquetRoseBrutNV_1007114_LB_BottleShot-16.jpg?v=1795664588",
+   "published_at": "2026-12-04T09:05:01-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-04T17:15:19Z"
+  },
+  {
    "id": 11047186039068,
    "title": "Ca'Erto La Diva Bollicina Verona Garganega Frizzante IGT 2023",
    "handle": "ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
@@ -95,30 +119,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-04T01:30:27Z"
-  },
-  {
-   "id": 11047185711388,
-   "title": "Champagne Goulin-Roualet Cuvée d’Or Brut Premier Cru NV",
-   "handle": "champagne-goulin-roualet-cuvee-dor-brut-premier-cru-nv",
-   "url": "https://lastbottlewines.com/products/champagne-goulin-roualet-cuvee-dor-brut-premier-cru-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000679",
-   "variant_id": 54862005174556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneGoulin-RoualetCuveedOrBrutPremierCruNV_1000679_LB_BottleShot-20.jpg?v=1795664859",
-   "published_at": "2026-12-03T16:48:31-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-04T01:00:43Z"
   },
   {
    "id": 10978025275676,
