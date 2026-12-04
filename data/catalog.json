@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660932124956,
+   "title": "Sinnet Cuvée Russian River Valley Brut 2021",
+   "handle": "sinnet-cuvee-russian-river-valley-brut-2021",
+   "url": "https://lastbottlewines.com/products/sinnet-cuvee-russian-river-valley-brut-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 19.0,
+   "retail": 45.0,
+   "discount": 58,
+   "free_ship": 2,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008455",
+   "variant_id": 53345842397468,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Sinnet_1008455_LB_BottleShot.jpg?v=1784240869",
+   "published_at": "2026-12-03T17:29:39-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-04T01:30:27Z"
+  },
+  {
    "id": 11047185711388,
    "title": "Champagne Goulin-Roualet Cuvée d’Or Brut Premier Cru NV",
    "handle": "champagne-goulin-roualet-cuvee-dor-brut-premier-cru-nv",
@@ -103,7 +127,7 @@
    "title": "Champagne Vincent Testulat Carte d’Or Blanc de Noirs Brut NV",
    "handle": "champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
    "url": "https://lastbottlewines.com/products/champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 39.0,
    "retail": 50.0,
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneVincentTestulatCartedOrBlancdeNoirsBrutNV_1010003_LB_BottleShot-18.jpg?v=1795665475",
    "published_at": "2026-12-03T14:49:41-08:00",
    "tags": [
-    "freeship:2",
-    "status:dailyoffer"
+    "freeship:2"
    ],
    "first_seen": "2026-12-03T23:00:36Z"
   },
