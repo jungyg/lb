@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10612601356572,
+   "title": "Beau Vigne Heirloom Brut North Coast NV",
+   "handle": "beau-vigne-heirloom-brut-north-coast-nv",
+   "url": "https://lastbottlewines.com/products/beau-vigne-heirloom-brut-north-coast-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 15.0,
+   "retail": 52.0,
+   "discount": 71,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011009-000N",
+   "variant_id": 53006055244060,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/BeauVigneHeirloomBrutNorthCoastNV_1011009-000N_LB_BottleShot.jpg?v=1796238051",
+   "published_at": "2026-12-03T15:59:01-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-04T00:00:27Z"
+  },
+  {
    "id": 10660934844700,
    "title": "Champagne Gardet Origine 1895 Brut NV",
    "handle": "champagne-gardet-origine-1895-brut-nv",
@@ -102,7 +126,7 @@
    "title": "Champagne André Robert Blanc de Blancs Terre du Mesnil Brut Grand Cru 2017",
    "handle": "champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
    "url": "https://lastbottlewines.com/products/champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 99.0,
    "retail": 140.0,
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1000145-839093.jpg?v=1763797938",
    "published_at": "2026-12-03T13:57:16-08:00",
    "tags": [
-    "freeship:2",
-    "status:dailyoffer"
+    "freeship:2"
    ],
    "first_seen": "2026-12-03T22:00:25Z"
   },
