@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047186039068,
+   "title": "Ca'Erto La Diva Bollicina Verona Garganega Frizzante IGT 2023",
+   "handle": "ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
+   "url": "https://lastbottlewines.com/products/ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 14.0,
+   "retail": 25.0,
+   "discount": 44,
+   "free_ship": 2,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1006536",
+   "variant_id": 54862005502236,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CaErtoLaDivaBollicinaVeronaGarganegaFrizzanteIGT2023_1006536_LB_BottleShot-11.jpg?v=1795662133",
+   "published_at": "2026-12-04T07:33:24-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-04T15:45:18Z"
+  },
+  {
    "id": 10664353530140,
    "title": "Champagne Copin-Cautel A Bonne Ecole Rosé Brut NV",
    "handle": "champagne-copin-cautel-a-bonne-ecole-rose-brut-nv",
@@ -95,31 +119,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-04T01:00:43Z"
-  },
-  {
-   "id": 10852419961116,
-   "title": "Champagne M. Marcoult Orée Brut Nature Barbonne-Fayel NV",
-   "handle": "champagne-m-marcoult-oree-brut-nature-barbonne-fayel-nv",
-   "url": "https://lastbottlewines.com/products/champagne-m-marcoult-oree-brut-nature-barbonne-fayel-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013448",
-   "variant_id": 54151715750172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Champagne_M_Marcoult_Oree_Brut_Nature_Barbonne-Fayel_NV_1013448_LB_BottleShot.jpg?v=1787593111",
-   "published_at": "2026-12-03T16:23:45-08:00",
-   "tags": [
-    "backup",
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-04T00:30:32Z"
   },
   {
    "id": 10978025275676,
