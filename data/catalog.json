@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10852419961116,
+   "title": "Champagne M. Marcoult Orée Brut Nature Barbonne-Fayel NV",
+   "handle": "champagne-m-marcoult-oree-brut-nature-barbonne-fayel-nv",
+   "url": "https://lastbottlewines.com/products/champagne-m-marcoult-oree-brut-nature-barbonne-fayel-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013448",
+   "variant_id": 54151715750172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Champagne_M_Marcoult_Oree_Brut_Nature_Barbonne-Fayel_NV_1013448_LB_BottleShot.jpg?v=1787593111",
+   "published_at": "2026-12-03T16:23:45-08:00",
+   "tags": [
+    "backup",
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-04T00:30:32Z"
+  },
+  {
    "id": 10612601356572,
    "title": "Beau Vigne Heirloom Brut North Coast NV",
    "handle": "beau-vigne-heirloom-brut-north-coast-nv",
@@ -96,30 +121,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-03T22:45:20Z"
-  },
-  {
-   "id": 11047185482012,
-   "title": "Champagne Philippe Clerget Cuvée Prestigieuse Brut NV",
-   "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
-   "url": "https://lastbottlewines.com/products/champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 49.0,
-   "retail": 80.0,
-   "discount": 39,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008789",
-   "variant_id": 54862004945180,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePhilippeClergetCuveePrestigieuseBrutNV_1008789_LB_BottleShot-14.jpg?v=1795665402",
-   "published_at": "2026-12-03T14:07:21-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-03T22:15:25Z"
   },
   {
    "id": 10978025275676,
