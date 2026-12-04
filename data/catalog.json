@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047185842460,
+   "title": "Champagne Carole Haudot Blanc de Blancs Selection Parcellaire La Cul Crut Extra Brut NV",
+   "handle": "champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 64.0,
+   "retail": 85.0,
+   "discount": 25,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007991",
+   "variant_id": 54862005305628,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneCaroleHaudotBlancdeBlancsSelectionParcellaireLaCulCrutExtraBrutNV_1007991_LB_BottleShot-15.jpg?v=1795664630",
+   "published_at": "2026-12-03T18:14:27-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-04T02:15:19Z"
+  },
+  {
    "id": 10660932124956,
    "title": "Sinnet Cuvée Russian River Valley Brut 2021",
    "handle": "sinnet-cuvee-russian-river-valley-brut-2021",
@@ -102,7 +126,7 @@
    "title": "Champagne Gardet Origine 1895 Brut NV",
    "handle": "champagne-gardet-origine-1895-brut-nv",
    "url": "https://lastbottlewines.com/products/champagne-gardet-origine-1895-brut-nv",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 42.0,
    "retail": 80.0,
@@ -117,8 +141,7 @@
    "published_at": "2026-12-03T15:34:58-08:00",
    "tags": [
     "backup",
-    "freeship:2",
-    "status:dailyoffer"
+    "freeship:2"
    ],
    "first_seen": "2026-12-03T23:45:18Z"
   },
