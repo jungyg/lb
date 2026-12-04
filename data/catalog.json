@@ -1,6 +1,27 @@
 {
  "products": [
   {
+   "id": 10660933402908,
+   "title": "Gary Farrell Pinot Noir Hallberg Vineyard Russian River Valley 2022",
+   "handle": "gary-farrell-pinot-noir-hallberg-vineyard-russian-river-valley-2022",
+   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-hallberg-vineyard-russian-river-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 65.0,
+   "discount": 60,
+   "free_ship": null,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012429",
+   "variant_id": 53345843675420,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012429-175232.jpg?v=1763797950",
+   "published_at": "2026-12-04T14:59:57-08:00",
+   "tags": [],
+   "first_seen": "2026-12-04T23:00:25Z"
+  },
+  {
    "id": 10980503519516,
    "title": "Grape Culture Cabernet Sauvignon Oak View Vineyard Oakville Napa Valley 2024",
    "handle": "grape-culture-cabernet-sauvignon-oak-view-vineyard-oakville-napa-valley-2024",
