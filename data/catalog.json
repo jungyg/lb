@@ -1,28 +1,52 @@
 {
  "products": [
   {
-   "id": 10980503519516,
-   "title": "Grape Culture Cabernet Sauvignon Oak View Vineyard Oakville Napa Valley 2024",
-   "handle": "grape-culture-cabernet-sauvignon-oak-view-vineyard-oakville-napa-valley-2024",
-   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-oak-view-vineyard-oakville-napa-valley-2024",
+   "id": 10976368951580,
+   "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
+   "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
+   "url": "https://lastbottlewines.com/products/rose-arrow-pinot-noir-red-label-willamette-valley-2024",
    "status": "dailyoffer",
    "available": true,
-   "price": 45.0,
-   "retail": 150.0,
-   "discount": 70,
+   "price": 29.0,
+   "retail": 70.0,
+   "discount": 59,
    "free_ship": 3,
    "vintage": 2024,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000552",
-   "variant_id": 54577297031452,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GrapeCultureCabernetSauvignonOakViewVineyardOakvilleNapaValley2024_2000552_LB_BottleShot.jpg?v=1796316295",
-   "published_at": "2026-12-04T09:56:02-08:00",
+   "sku": "2000482",
+   "variant_id": 54564002726172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/RoseArrow_PNR24_RedLabelWillametteValley2024_2000482_LB_BottleShot.jpg?v=1790031315",
+   "published_at": "2026-12-05T10:00:10-08:00",
    "tags": [
     "freeship:3",
     "status:dailyoffer"
    ],
-   "first_seen": "2026-12-04T18:00:29Z"
+   "first_seen": "2026-12-05T18:00:30Z"
+  },
+  {
+   "id": 10978622210332,
+   "title": "Couloir Pinot Noir Sonoma Coast 2024",
+   "handle": "couloir-pinot-noir-sonoma-coast-2024",
+   "url": "https://lastbottlewines.com/products/couloir-pinot-noir-sonoma-coast-2024",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 22.0,
+   "retail": 88.0,
+   "discount": 75,
+   "free_ship": 4,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000679",
+   "variant_id": 54572275630364,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CouloirPinotNoirSonomaCoast2024_2000679_LB_BottleShot.jpg?v=1795718786",
+   "published_at": "2026-12-05T09:56:02-08:00",
+   "tags": [
+    "freeship:4",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-05T18:00:30Z"
   },
   {
    "id": 10978025275676,
@@ -1075,7 +1099,7 @@
    "title": "Nellcôte Cabernet Sauvignon Rutherford Reserve Napa Valley 2021",
    "handle": "nellcote-cabernet-sauvignon-rutherford-reserve-napa-valley-2021",
    "url": "https://lastbottlewines.com/products/nellcote-cabernet-sauvignon-rutherford-reserve-napa-valley-2021",
-   "status": "dailyoffer",
+   "status": "pdp",
    "available": true,
    "price": 49.0,
    "retail": 150.0,
@@ -1091,7 +1115,6 @@
    "tags": [
     "display:no-seo",
     "freeship:2",
-    "status:dailyoffer",
     "status:pdp",
     "status:pdp_ad"
    ],
