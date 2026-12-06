@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 15928967102833,
+   "title": "Champagne Domaine Nowack Assemblage S.A. Autre Cru Extra Brut NV",
+   "handle": "champagne-domaine-nowack-assemblage-s-a-autre-cru-extra-brut-nv",
+   "url": "https://lastbubbles.com/products/champagne-domaine-nowack-assemblage-s-a-autre-cru-extra-brut-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 3,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1006939-003",
+   "variant_id": 64259770909041,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ChampagneDomaineNowackAssemblageSAAutreCruExtraBrutNV_1006939-003_BUB_BottleShot.jpg?v=1796425994",
+   "published_at": "2026-12-06T09:30:26-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-06T17:45:16Z"
+  },
+  {
    "id": 15980552225137,
    "title": "Navis Crémant de Bordeaux Brut NV",
    "handle": "navis-cremant-de-bordeaux-brut-nv",
