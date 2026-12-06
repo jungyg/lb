@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10962216059164,
+   "title": "Negretti Barolo Riserva 2016",
+   "handle": "negretti-barolo-riserva-2016-1",
+   "url": "https://lastbottlewines.com/products/negretti-barolo-riserva-2016-1",
+   "status": "pdp",
+   "available": true,
+   "price": 59.0,
+   "retail": 140.0,
+   "discount": 58,
+   "free_ship": 2,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014047",
+   "variant_id": 54486491267356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NegrettiBaroloRiserva2016_1014047_LB_BottleShot.jpg?v=1796168695",
+   "published_at": "2026-12-06T08:43:34-08:00",
+   "tags": [
+    "freeship:2",
+    "pdp",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-06T16:45:17Z"
+  },
+  {
    "id": 10976368951580,
    "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
    "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
