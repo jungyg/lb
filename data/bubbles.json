@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 15581223649649,
+   "title": "Perelada Gran Claustro Brut Nature Gran Reserva Cava 2021",
+   "handle": "perelada-gran-claustro-brut-nature-gran-reserva-cava-2021",
+   "url": "https://lastbubbles.com/products/perelada-gran-claustro-brut-nature-gran-reserva-cava-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 24.0,
+   "retail": 35.0,
+   "discount": 31,
+   "free_ship": 6,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1013406",
+   "variant_id": 63680419004785,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/PereladaGranClaustroBrutNatureGranReservaCava2021_1013406_BUB_BottleShot.jpg?v=1796427772",
+   "published_at": "2026-12-07T09:47:27-08:00",
+   "tags": [
+    "freeship:6",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-07T18:00:26Z"
+  },
+  {
    "id": 15251852722545,
    "title": "Champagne Jérôme Blin Meuniers Sur Sable Brut Nature NV",
    "handle": "champagne-jerome-blin-meuniers-sur-sable-brut-nature-nv",

@@ -1,53 +1,28 @@
 {
  "products": [
   {
-   "id": 10978499494172,
-   "title": "Öömrang Estate Sylvaner Estate Puget Sound 2023",
-   "handle": "oomrang-estate-sylvaner-estate-puget-sound-2023",
-   "url": "https://lastbottlewines.com/products/oomrang-estate-sylvaner-estate-puget-sound-2023",
+   "id": 10962871451932,
+   "title": "La Fortuna Rosso di Montalcino 2023",
+   "handle": "la-fortuna-rosso-di-montalcino-2023",
+   "url": "https://lastbottlewines.com/products/la-fortuna-rosso-di-montalcino-2023",
    "status": "dailyoffer",
    "available": true,
-   "price": 15.0,
-   "retail": 65.0,
-   "discount": 77,
-   "free_ship": 4,
+   "price": 22.0,
+   "retail": 40.0,
+   "discount": 45,
+   "free_ship": 3,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000237",
-   "variant_id": 54571969839388,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/OomrangSylvanerEstatePugetSound2023_2000237_LB_BottleShot.jpg?v=1791320723",
-   "published_at": "2026-12-06T10:00:09-08:00",
+   "sku": "1013763",
+   "variant_id": 54490397835548,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/La_Fortuna_Rosso_di_Montalcino_2023_1013763_LB_BottleShot.jpg?v=1796421937",
+   "published_at": "2026-12-07T09:57:34-08:00",
    "tags": [
-    "backup",
-    "freeship:4",
+    "freeship:3",
     "status:dailyoffer"
    ],
-   "first_seen": "2026-12-06T18:00:28Z"
-  },
-  {
-   "id": 10982363201820,
-   "title": "Öömrang Estate Müller-Thurgau Estate Puget Sound 2023",
-   "handle": "oomrang-estate-muller-thurgau-estate-puget-sound-2023",
-   "url": "https://lastbottlewines.com/products/oomrang-estate-muller-thurgau-estate-puget-sound-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 15.0,
-   "retail": 65.0,
-   "discount": 77,
-   "free_ship": 6,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000236",
-   "variant_id": 54597667881244,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Oomrang_Muller-Thurgau_Estate_Puget_Sound_2023_2000236_LB_BottleShot.jpg?v=1796416722",
-   "published_at": "2026-12-06T09:56:02-08:00",
-   "tags": [
-    "freeship:6",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-06T18:00:28Z"
+   "first_seen": "2026-12-07T18:00:26Z"
   },
   {
    "id": 10978025275676,
