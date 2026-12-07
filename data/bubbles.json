@@ -1,27 +1,6 @@
 {
  "products": [
   {
-   "id": 16022683451761,
-   "title": "Sinnet Extended Tirage Brut Nature North Coast 2019",
-   "handle": "sinnet-extended-tirage-brut-nature-north-coast-2019",
-   "url": "https://lastbubbles.com/products/sinnet-extended-tirage-brut-nature-north-coast-2019",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": null,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "2000710",
-   "variant_id": 64651601740145,
-   "image": null,
-   "published_at": "2026-12-07T10:28:41-08:00",
-   "tags": [],
-   "first_seen": "2026-12-07T18:30:29Z"
-  },
-  {
    "id": 15581223649649,
    "title": "Perelada Gran Claustro Brut Nature Gran Reserva Cava 2021",
    "handle": "perelada-gran-claustro-brut-nature-gran-reserva-cava-2021",
