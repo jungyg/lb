@@ -30,7 +30,7 @@
    "handle": "champagne-domaine-nowack-assemblage-s-a-autre-cru-extra-brut-nv",
    "url": "https://lastbubbles.com/products/champagne-domaine-nowack-assemblage-s-a-autre-cru-extra-brut-nv",
    "status": "dailyoffer",
-   "available": true,
+   "available": false,
    "price": 59.0,
    "retail": 100.0,
    "discount": 41,
@@ -44,6 +44,7 @@
    "published_at": "2026-12-06T09:30:26-08:00",
    "tags": [
     "freeship:3",
+    "last-bottle-credit-awarded",
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-06T17:45:16Z"
