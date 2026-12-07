@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10824217985308,
+   "title": "Colombera & Garella Melascone Rosso Piedmont 2023",
+   "handle": "colombera-garella-melascone-rosso-piedmont-2023",
+   "url": "https://lastbottlewines.com/products/colombera-garella-melascone-rosso-piedmont-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 12.0,
+   "retail": 35.0,
+   "discount": 66,
+   "free_ship": 6,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013976",
+   "variant_id": 54066828116252,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Colombera_Garella_Melascone_Rosso_Piedmont_2023_1013976_LB_BottleShot.jpg?v=1792624083",
+   "published_at": "2026-12-07T10:06:46-08:00",
+   "tags": [
+    "freeship:6",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-07T18:15:18Z"
+  },
+  {
+   "id": 10830747271452,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2009",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
+   "status": "pdp",
+   "available": true,
+   "price": 109.0,
+   "retail": 380.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2009,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012923",
+   "variant_id": 54084823580956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Vineyard_Cabernet_Sauvignon_Special_Family_Reserve_Napa_Valley_2009_1012923_LB_BottleShot.jpg?v=1796423764",
+   "published_at": "2026-12-07T10:04:48-08:00",
+   "tags": [
+    "freeship:1",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-07T18:15:18Z"
+  },
+  {
    "id": 10962871451932,
    "title": "La Fortuna Rosso di Montalcino 2023",
    "handle": "la-fortuna-rosso-di-montalcino-2023",
