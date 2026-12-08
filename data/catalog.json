@@ -26,30 +26,6 @@
    "first_seen": "2026-12-08T18:15:22Z"
   },
   {
-   "id": 10979874799900,
-   "title": "Jack Winery Cabernet Sauvignon Howell Mountain Napa Valley 2023",
-   "handle": "jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 69.0,
-   "retail": 225.0,
-   "discount": 69,
-   "free_ship": 3,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000681",
-   "variant_id": 54575060451612,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/JackWineryCabernetSauvignonHowellMountainNapaValley2023_2000681_LB_BottleShot.jpg?v=1796094488",
-   "published_at": "2026-12-08T10:00:20-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-08T18:00:26Z"
-  },
-  {
    "id": 11001967477020,
    "title": "Schweiger Vineyards Cabernet Sauvignon Spring Mountain District Napa Valley 2019",
    "handle": "schweiger-vineyards-cabernet-sauvignon-spring-mountain-district-napa-valley-2019",
@@ -1051,7 +1027,7 @@
    "title": "Tenshen Cabernet Sauvignon Paso Robles 2022",
    "handle": "tenshen-cabernet-sauvignon-paso-robles-2022",
    "url": "https://lastbottlewines.com/products/tenshen-cabernet-sauvignon-paso-robles-2022",
-   "status": "pdp",
+   "status": "dailyoffer",
    "available": true,
    "price": 12.0,
    "retail": 25.0,
@@ -1067,6 +1043,7 @@
    "tags": [
     "freeship:4",
     "product:welcome_flow",
+    "status:dailyoffer",
     "status:pdp"
    ],
    "first_seen": null
