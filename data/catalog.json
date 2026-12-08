@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10846355161372,
+   "title": "V. Vineyards Chardonnay Aurae Kiser Vineyard Sonoma Valley 2022",
+   "handle": "v-vineyards-chardonnay-aurae-kaiser-vineyard-sonoma-valley-2022",
+   "url": "https://lastbottlewines.com/products/v-vineyards-chardonnay-aurae-kaiser-vineyard-sonoma-valley-2022",
+   "status": "pdp",
+   "available": true,
+   "price": 17.0,
+   "retail": 48.0,
+   "discount": 65,
+   "free_ship": 4,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015444",
+   "variant_id": 54134637527324,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/V_CHA22_Aurae_Kiser_1015444_LB_BottleShot.jpg?v=1787591349",
+   "published_at": "2026-12-08T10:05:59-08:00",
+   "tags": [
+    "backup",
+    "freeship:4",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-08T18:15:22Z"
+  },
+  {
    "id": 10979874799900,
    "title": "Jack Winery Cabernet Sauvignon Howell Mountain Napa Valley 2023",
    "handle": "jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
