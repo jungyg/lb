@@ -299,30 +299,6 @@
    "first_seen": "2026-11-13T23:30:22Z"
   },
   {
-   "id": 10751179260188,
-   "title": "Kapcsándy Merlot Roberta's Reserve Yountville Napa Valley 2021",
-   "handle": "kapcsandy-merlot-robertas-reserve-yountville-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/kapcsandy-merlot-robertas-reserve-yountville-napa-valley-2021",
-   "status": "pdp",
-   "available": false,
-   "price": 119.0,
-   "retail": 350.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013484",
-   "variant_id": 53854994989340,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Kapcsandy_Merlot_Robertas_Reserve_Yountville_Napa_Valley_2021_1013484_LB_BottleShot-4_7eb0231e-ef94-400e-b576-c5e195e9a5f3.jpg?v=1794160469",
-   "published_at": "2026-11-09T09:55:44-08:00",
-   "tags": [
-    "freeship:1",
-    "status:pdp"
-   ],
-   "first_seen": "2026-11-09T18:00:31Z"
-  },
-  {
    "id": 10883558277404,
    "title": "Beaulieu Vineyard Cabernet Sauvignon Bonded Winery No. 71 Napa Valley 2023",
    "handle": "beaulieu-vineyard-cabernet-sauvignon-bonded-winery-no-71-napa-valley-2023",
@@ -1018,30 +994,6 @@
     "freeship:6",
     "status:pdp",
     "status:pdp_ad"
-   ],
-   "first_seen": null
-  },
-  {
-   "id": 10807002759452,
-   "title": "Château Durfort-Vivens Le Hameau Margaux 2022",
-   "handle": "chateau-durfort-vivens-le-hameau-margaux-2022",
-   "url": "https://lastbottlewines.com/products/chateau-durfort-vivens-le-hameau-margaux-2022",
-   "status": "pdp",
-   "available": false,
-   "price": 40.0,
-   "retail": 85.0,
-   "discount": 53,
-   "free_ship": 2,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Twins",
-   "sku": "1012861",
-   "variant_id": 54017888452892,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012861_LB_BottleShot.jpg?v=1776355267",
-   "published_at": "2026-08-24T22:55:30-07:00",
-   "tags": [
-    "freeship:2",
-    "status:pdp"
    ],
    "first_seen": null
   },
