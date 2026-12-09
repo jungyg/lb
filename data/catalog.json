@@ -1000,32 +1000,6 @@
    "first_seen": null
   },
   {
-   "id": 10796090884380,
-   "title": "Tenshen Cabernet Sauvignon Paso Robles 2022",
-   "handle": "tenshen-cabernet-sauvignon-paso-robles-2022",
-   "url": "https://lastbottlewines.com/products/tenshen-cabernet-sauvignon-paso-robles-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 12.0,
-   "retail": 25.0,
-   "discount": 52,
-   "free_ship": 4,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Titan Wine Selections",
-   "sku": "1013746",
-   "variant_id": 53989720293660,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013746_LB_BottleShot.jpg?v=1775059531",
-   "published_at": "2026-08-28T01:34:14-07:00",
-   "tags": [
-    "freeship:4",
-    "product:welcome_flow",
-    "status:dailyoffer",
-    "status:pdp"
-   ],
-   "first_seen": null
-  },
-  {
    "id": 10828336300316,
    "title": "RD Winery Cabernet Sauvignon Hundred Knot Napa Valley 2019",
    "handle": "rd-winery-cabernet-sauvignon-hundred-knot-napa-valley-2019",
