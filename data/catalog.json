@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10983838941468,
+   "title": "Domaine Lumineux Pinot Noir Cuvée Dundee Hills 2022",
+   "handle": "domaine-lumineux-pinot-noir-cuvee-domaine-lumineux-vineyard-dundee-hills-willamette-valley-2022",
+   "url": "https://lastbottlewines.com/products/domaine-lumineux-pinot-noir-cuvee-domaine-lumineux-vineyard-dundee-hills-willamette-valley-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000715",
+   "variant_id": 54603189027100,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DomaineLumineuxPinotNoirCuveeDundeeHillsWillametteValley2022_2000715_LB_BottleShot.jpg?v=1795724495",
+   "published_at": "2026-12-09T09:56:04-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-09T18:00:23Z"
+  },
+  {
    "id": 10846355161372,
    "title": "V. Vineyards Chardonnay Aurae Kiser Vineyard Sonoma Valley 2022",
    "handle": "v-vineyards-chardonnay-aurae-kaiser-vineyard-sonoma-valley-2022",
@@ -747,32 +771,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-10-13T06:15:15Z"
-  },
-  {
-   "id": 10941302604060,
-   "title": "Pope Valley Winery Cabernet Sauvignon Napa Valley 2023",
-   "handle": "pope-valley-winery-cabernet-sauvignon-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-cabernet-sauvignon-napa-valley-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 19.0,
-   "retail": 68.0,
-   "discount": 72,
-   "free_ship": 3,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000078",
-   "variant_id": 54424670601500,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000078.jpg?v=1788894851",
-   "published_at": "2026-10-09T13:01:01-07:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-10-09T20:15:15Z"
   },
   {
    "id": 10660921409820,
