@@ -2644,32 +2644,6 @@
    "first_seen": null
   },
   {
-   "id": 10735150301468,
-   "title": "Cool-Pack",
-   "handle": "cool-pack-shipping",
-   "url": "https://lastbottlewines.com/products/cool-pack-shipping",
-   "status": "upsell",
-   "available": true,
-   "price": 10.0,
-   "retail": null,
-   "discount": null,
-   "free_ship": null,
-   "vintage": null,
-   "is_wine": false,
-   "vendor": "Last Bottle Wines",
-   "sku": "ICEPACK",
-   "variant_id": 53725594681628,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IcepackProductImage.png?v=1768431431",
-   "published_at": "2026-01-14T14:59:47-08:00",
-   "tags": [
-    "freeship:skip",
-    "klaviyo_reviews_exclude",
-    "limit-upsell:1",
-    "status:upsell"
-   ],
-   "first_seen": null
-  },
-  {
    "id": 10729289122076,
    "title": "Last Bottle eGift Card",
    "handle": "last-bottle-gift-card",
