@@ -25,31 +25,6 @@
    "first_seen": "2026-12-09T18:00:23Z"
   },
   {
-   "id": 10846355161372,
-   "title": "V. Vineyards Chardonnay Aurae Kiser Vineyard Sonoma Valley 2022",
-   "handle": "v-vineyards-chardonnay-aurae-kaiser-vineyard-sonoma-valley-2022",
-   "url": "https://lastbottlewines.com/products/v-vineyards-chardonnay-aurae-kaiser-vineyard-sonoma-valley-2022",
-   "status": "pdp",
-   "available": false,
-   "price": 17.0,
-   "retail": 48.0,
-   "discount": 65,
-   "free_ship": 4,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015444",
-   "variant_id": 54134637527324,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/V_CHA22_Aurae_Kiser_1015444_LB_BottleShot.jpg?v=1787591349",
-   "published_at": "2026-12-08T10:05:59-08:00",
-   "tags": [
-    "backup",
-    "freeship:4",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-08T18:15:22Z"
-  },
-  {
    "id": 10980516069660,
    "title": "Prince Hill Vineyards Pinot Noir Dundee Hills Willamette Valley 2024",
    "handle": "prince-hill-vineyards-pinot-noir-dundee-hills-willamette-valley-2024",
@@ -68,33 +43,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PrinceHillDundeeHIullsPinotNoir2024.jpg?v=1796682232",
    "published_at": "2026-12-07T14:14:12-08:00",
    "tags": [
-    "collection:growth",
-    "freeship:3",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-12-07T22:15:18Z"
-  },
-  {
-   "id": 10980516135196,
-   "title": "Prince Hill Vineyards Pinot Noir Dundee Hills Willamette Valley 2022",
-   "handle": "prince-hill-vineyards-pinot-noir-dundee-hills-willamette-valley-2022",
-   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-dundee-hills-willamette-valley-2022",
-   "status": "pdp",
-   "available": false,
-   "price": 22.0,
-   "retail": 75.0,
-   "discount": 71,
-   "free_ship": 3,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000694",
-   "variant_id": 54577355784476,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PrinceHillVineyardsPinotNoirDundeeHillsWillametteValley2022_2000694_LB_BottleShot_1.jpg?v=1796406845",
-   "published_at": "2026-12-07T14:12:29-08:00",
-   "tags": [
-    "backup",
     "collection:growth",
     "freeship:3",
     "status:pdp",
@@ -149,30 +97,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-12-02T18:10:42Z"
-  },
-  {
-   "id": 10897917247772,
-   "title": "Château Lafite-Rothschild Pauillac 2019",
-   "handle": "chateau-lafite-rothschild-pauillac-2019",
-   "url": "https://lastbottlewines.com/products/chateau-lafite-rothschild-pauillac-2019",
-   "status": "pdp",
-   "available": false,
-   "price": 599.0,
-   "retail": 1250.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011296",
-   "variant_id": 54299045232924,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChateauLafiteRothschild_1014632_LB_BottleShot_de7e352e-2940-4f96-9770-a6c52d1a2e75.jpg?v=1784001805",
-   "published_at": "2026-11-30T10:33:20-08:00",
-   "tags": [
-    "freeship:1",
-    "status:pdp"
-   ],
-   "first_seen": "2026-11-30T18:45:20Z"
   },
   {
    "id": 10958667350300,
@@ -496,33 +420,6 @@
    "first_seen": "2026-11-02T18:15:20Z"
   },
   {
-   "id": 10846355554588,
-   "title": "Cornerstone Cellars Cabernet Sauvignon Calistoga Napa Valley 2021",
-   "handle": "cornerstone-cellars-cabernet-sauvignon-calistoga-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/cornerstone-cellars-cabernet-sauvignon-calistoga-napa-valley-2021",
-   "status": "pdp",
-   "available": false,
-   "price": 32.0,
-   "retail": 105.0,
-   "discount": 70,
-   "free_ship": 2,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008224",
-   "variant_id": 54134637855004,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008224_LB_BottleShot.jpg?v=1779957360",
-   "published_at": "2026-11-02T09:25:06-08:00",
-   "tags": [
-    "collection:swirl",
-    "freeship:2",
-    "NCD",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-11-02T17:30:20Z"
-  },
-  {
    "id": 10807002628380,
    "title": "Champagne J.M. Goulard Special Club Brut 2018",
    "handle": "champagne-j-m-goulard-special-club-brut-2018",
@@ -675,30 +572,6 @@
    "first_seen": "2026-10-13T20:30:19Z"
   },
   {
-   "id": 11000546296092,
-   "title": "Château Romefort Villa Romefort Les Sables Noir Haut-Médoc 2019",
-   "handle": "chateau-romefort-villa-romefort-les-sables-noir-haut-medoc-2019-1",
-   "url": "https://lastbottlewines.com/products/chateau-romefort-villa-romefort-les-sables-noir-haut-medoc-2019-1",
-   "status": "pdp",
-   "available": false,
-   "price": 16.0,
-   "retail": 40.0,
-   "discount": 60,
-   "free_ship": 6,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008016-009",
-   "variant_id": 54666012492060,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChateauRomefortVillaRomefortHaut-Medoc2019_1008016_BottleShot.jpg?v=1791854031",
-   "published_at": "2026-10-13T09:49:49-07:00",
-   "tags": [
-    "freeship:6",
-    "status:pdp"
-   ],
-   "first_seen": "2026-10-13T17:00:25Z"
-  },
-  {
    "id": 10820831052060,
    "title": "Sleeper Brunello di Montalcino 2020",
    "handle": "sleeper-brunello-di-montalcino-2020",
@@ -746,30 +619,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-10-06T19:00:19Z"
-  },
-  {
-   "id": 10873394725148,
-   "title": "Mongioia Moscato d’Asti 2023",
-   "handle": "mongioia-moscato-d-asti-2023",
-   "url": "https://lastbottlewines.com/products/mongioia-moscato-d-asti-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 13.0,
-   "retail": 30.0,
-   "discount": 57,
-   "free_ship": 6,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015543",
-   "variant_id": 54216161657116,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015543.jpg?v=1788305147",
-   "published_at": "2026-10-01T09:48:24-07:00",
-   "tags": [
-    "freeship:6",
-    "status:pdp"
-   ],
-   "first_seen": "2026-10-01T17:00:21Z"
   },
   {
    "id": 10846355652892,
@@ -945,30 +794,6 @@
     "product:welcome_flow",
     "status:pdp",
     "status:pdp_ad"
-   ],
-   "first_seen": null
-  },
-  {
-   "id": 10828336300316,
-   "title": "RD Winery Cabernet Sauvignon Hundred Knot Napa Valley 2019",
-   "handle": "rd-winery-cabernet-sauvignon-hundred-knot-napa-valley-2019",
-   "url": "https://lastbottlewines.com/products/rd-winery-cabernet-sauvignon-hundred-knot-napa-valley-2019",
-   "status": "pdp",
-   "available": true,
-   "price": 29.0,
-   "retail": 125.0,
-   "discount": 77,
-   "free_ship": 6,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014023",
-   "variant_id": 54078041915676,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/RDWinery_1014023_LB_BottleShot.jpg?v=1780508565",
-   "published_at": "2026-08-26T10:57:37-07:00",
-   "tags": [
-    "freeship:6",
-    "status:pdp"
    ],
    "first_seen": null
   },
