@@ -1,6 +1,150 @@
 {
  "products": [
   {
+   "id": 11054373241116,
+   "title": "Maison Roche de Bellene Chambolle-Musigny 2021",
+   "handle": "maison-roche-de-bellene-chambolle-musigny-2021",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-chambolle-musigny-2021",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 130.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015327",
+   "variant_id": 54898750980380,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-15_345ac241-beb0-4421-8a08-9f87b8cbb6c6.jpg?v=1796676319",
+   "published_at": "2026-12-10T13:01:57-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:03:06Z"
+  },
+  {
+   "id": 10936517132572,
+   "title": "Screaming Eagle Cabernet Sauvignon Oakville Napa Valley 2013",
+   "handle": "screaming-eagle-cabernet-sauvignon-oakville-napa-valley-2013-1",
+   "url": "https://lastbottlewines.com/products/screaming-eagle-cabernet-sauvignon-oakville-napa-valley-2013-1",
+   "status": "other",
+   "available": true,
+   "price": 2699.0,
+   "retail": 4350.0,
+   "discount": 38,
+   "free_ship": 1,
+   "vintage": 2013,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1005841",
+   "variant_id": 54413094912284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8184_0273a96f-5b13-48dd-8911-b461df977102.jpg?v=1787168446",
+   "published_at": "2026-12-10T13:01:55-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:03:06Z"
+  },
+  {
+   "id": 11077861769500,
+   "title": "Château Pape Clément Rouge Pessac-Léognan 2020",
+   "handle": "chateau-pape-clement-rouge-pessac-leognan-2020",
+   "url": "https://lastbottlewines.com/products/chateau-pape-clement-rouge-pessac-leognan-2020",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 145.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000824",
+   "variant_id": 54974999757084,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-39_5e81ba08-13e3-48cd-b297-4eeb71499d29.jpg?v=1796442170",
+   "published_at": "2026-12-10T13:01:35-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:03:06Z"
+  },
+  {
+   "id": 10612536475932,
+   "title": "E. Guigal Ermitage Ex-Voto Rouge 2018",
+   "handle": "e-guigal-ermitage-ex-voto-rouge-2018",
+   "url": "https://lastbottlewines.com/products/e-guigal-ermitage-ex-voto-rouge-2018",
+   "status": "other",
+   "available": true,
+   "price": 238.0,
+   "retail": 350.0,
+   "discount": 32,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "LBR33718",
+   "variant_id": 53005978599708,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-42_090364a1-3d9f-49c9-bbe8-a0ca43d0fd8a.jpg?v=1796701031",
+   "published_at": "2026-12-10T13:01:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:03:06Z"
+  },
+  {
+   "id": 11047020495132,
+   "title": "Mending Wall Cabernet Sauvignon Godward Vineyard Rutherford Napa Valley 2021",
+   "handle": "mending-wall-cabernet-sauvignon-godward-vineyard-rutherford-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/mending-wall-cabernet-sauvignon-godward-vineyard-rutherford-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 99.0,
+   "retail": 160.0,
+   "discount": 38,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007392",
+   "variant_id": 54861613367580,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-08-3.jpg?v=1796684867",
+   "published_at": "2026-12-10T13:00:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:03:06Z"
+  },
+  {
+   "id": 11077862687004,
+   "title": "Domaine de la Romanée-Conti Corton Grand Cru 2019",
+   "handle": "domaine-de-la-romanee-conti-corton-grand-cru-2019",
+   "url": "https://lastbottlewines.com/products/domaine-de-la-romanee-conti-corton-grand-cru-2019",
+   "status": "other",
+   "available": true,
+   "price": 2699.0,
+   "retail": 2900.0,
+   "discount": 7,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000830",
+   "variant_id": 54975001821468,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-06_64664ee8-194f-40a0-b32f-6cb04d5e643a.jpg?v=1796435129",
+   "published_at": "2026-12-10T13:00:28-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:03:06Z"
+  },
+  {
    "id": 10807833461020,
    "title": "The Red Showcase 12-Pack Mystery Case",
    "handle": "the-red-showcase-12-pack-mystery-case",
@@ -20,58 +164,9 @@
    "published_at": "2026-12-10T12:59:08-08:00",
    "tags": [
     "freeship:1",
-    "last-bottle-credit-awarded",
-    "Marathon"
+    "last-bottle-credit-awarded"
    ],
    "first_seen": "2026-12-10T20:59:57Z"
-  },
-  {
-   "id": 11081712238876,
-   "title": "Petrolo Torrione Toscana 2023",
-   "handle": "petrolo-torrione-toscana-2023",
-   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2023",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 45.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001025",
-   "variant_id": 54988332794140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
-   "published_at": "2026-12-10T12:57:18-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:59:57Z"
-  },
-  {
-   "id": 11005809721628,
-   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2023",
-   "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
-   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 18.0,
-   "retail": 48.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000754",
-   "variant_id": 54681687589148,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-7.jpg?v=1795566223",
-   "published_at": "2026-12-10T12:54:44-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:56:52Z"
   },
   {
    "id": 10979816112412,
@@ -92,8 +187,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_d3ef5972-45ec-460e-8d81-26c010a78fc0.jpg?v=1796162454",
    "published_at": "2026-12-10T12:48:32-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T20:50:06Z"
   },
@@ -116,8 +210,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_bde1df86-7459-4004-8731-f09d9cccaf43.jpg?v=1796700338",
    "published_at": "2026-12-10T12:45:00-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T20:47:05Z"
   },
@@ -167,29 +260,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-10T20:38:06Z"
-  },
-  {
-   "id": 10940401713436,
-   "title": "Seabold Mourvèdre Rodnick Farm Vineyard Chalone 2020",
-   "handle": "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
-   "url": "https://lastbottlewines.com/products/seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 40.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000116",
-   "variant_id": 54423195386140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_3.jpg?v=1786732337",
-   "published_at": "2026-12-10T12:32:53-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T20:34:54Z"
   },
   {
    "id": 10980516069660,
