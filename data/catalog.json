@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10720525320476,
+   "title": "Trattore Farms Red Blend Tractor Red Dry Creek Valley 2022",
+   "handle": "trattore-farms-red-blend-tractor-red-dry-creek-valley-2022",
+   "url": "https://lastbottlewines.com/products/trattore-farms-red-blend-tractor-red-dry-creek-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 38.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012209",
+   "variant_id": 53626851164444,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012209-377917.jpg?v=1769209406",
+   "published_at": "2026-12-10T15:18:34-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:19:10Z"
+  },
+  {
+   "id": 11045324095772,
+   "title": "Stags' Leap Winery Petite Sirah Napa Valley 2017",
+   "handle": "stags-leap-winery-petite-sirah-napa-valley-2017",
+   "url": "https://lastbottlewines.com/products/stags-leap-winery-petite-sirah-napa-valley-2017",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000944",
+   "variant_id": 54855851311388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-06_bddfbe47-3aaf-4b09-9f62-521ed47de0ee.jpg?v=1796703289",
+   "published_at": "2026-12-10T15:16:39-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:19:10Z"
+  },
+  {
    "id": 10979816243484,
    "title": "2 Vite Rosso Campania 2021",
    "handle": "2-vite-rosso-campania-2021",
@@ -73,32 +122,6 @@
    "first_seen": "2026-12-10T23:13:10Z"
   },
   {
-   "id": 10731196514588,
-   "title": "Le Mistral Red Blend Joseph's Arroyo Seco 2021",
-   "handle": "le-mistral-red-blend-josephs-arroyo-seco-2021",
-   "url": "https://lastbottlewines.com/products/le-mistral-red-blend-josephs-arroyo-seco-2021",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013415",
-   "variant_id": 53694179705116,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013415_LB_BottleShot.jpg?v=1769636037",
-   "published_at": "2026-12-10T15:07:39-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:10:09Z"
-  },
-  {
    "id": 11047185645852,
    "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
    "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
@@ -117,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
    "published_at": "2026-12-10T15:00:44-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T23:01:08Z"
   },
@@ -140,29 +162,6 @@
    "variant_id": 54623748522268,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
    "published_at": "2026-12-10T15:00:39-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T23:01:08Z"
-  },
-  {
-   "id": 10980516102428,
-   "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
-   "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
-   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-willamette-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 70.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000695",
-   "variant_id": 54577355718940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
-   "published_at": "2026-12-10T15:00:18-08:00",
    "tags": [
     "freeship:1"
    ],
