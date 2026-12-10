@@ -1,6 +1,78 @@
 {
  "products": [
   {
+   "id": 10958674198812,
+   "title": "Domaine Jean-Marc Bernhard Pinot Noir Vogelgarten Alsace 2024",
+   "handle": "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
+   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 80.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015259",
+   "variant_id": 54475794284828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49_dcb890bb-0a88-451f-aeeb-391a7d4eb439.jpg?v=1795724173",
+   "published_at": "2026-12-10T12:02:19-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:04:29Z"
+  },
+  {
+   "id": 10937320210716,
+   "title": "Benovia Grenache Sonoma Mountain 2022",
+   "handle": "benovia-grenache-sonoma-mountain-2022",
+   "url": "https://lastbottlewines.com/products/benovia-grenache-sonoma-mountain-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 45.0,
+   "discount": 58,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000225",
+   "variant_id": 54415112208668,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000225.jpg?v=1791587666",
+   "published_at": "2026-12-10T12:02:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:04:29Z"
+  },
+  {
+   "id": 10940132032796,
+   "title": "Westwood Estate Chardonnay Sangiacomo Roberts Road Vineyard Sonoma Coast 2022",
+   "handle": "westwood-estate-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2022",
+   "url": "https://lastbottlewines.com/products/westwood-estate-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 60.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000176",
+   "variant_id": 54422525575452,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_4337c3d7-1f8e-47e2-9fa8-ba3ed853504a.jpg?v=1786573856",
+   "published_at": "2026-12-10T12:02:15-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:04:29Z"
+  },
+  {
    "id": 10784467026204,
    "title": "Mystery Red Blend Spring Mountain District Napa Valley 2017",
    "handle": "mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2017",
@@ -26,55 +98,6 @@
    "first_seen": "2026-12-10T20:01:34Z"
   },
   {
-   "id": 10941575299356,
-   "title": "Domaine Philippe Livera Les Évocelles Gevrey-Chambertin 2023",
-   "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
-   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 110.0,
-   "discount": 28,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000442",
-   "variant_id": 54426763264284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
-   "published_at": "2026-12-10T11:53:15-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:55:26Z"
-  },
-  {
-   "id": 10940402073884,
-   "title": "Bold Wine Co. Pinot Noir Monterey 2023",
-   "handle": "bold-pinot-noir-monterey-2023",
-   "url": "https://lastbottlewines.com/products/bold-pinot-noir-monterey-2023",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 30.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000107",
-   "variant_id": 54423195779356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Bold_PNR23_Monterey_2000107_LB_BottleShot.jpg?v=1789401276",
-   "published_at": "2026-12-10T11:51:36-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:52:23Z"
-  },
-  {
    "id": 10941301948700,
    "title": "Modus Operandi Cellars Pinot Noir UV-Laguna Vineyard Sonoma Coast 2022",
    "handle": "modus-operandi-cellars-pinot-noir-uv-laguna-vineyard-sonoma-coast-2022",
@@ -98,30 +121,6 @@
    "first_seen": "2026-12-10T19:52:23Z"
   },
   {
-   "id": 11081818308892,
-   "title": "Thomas Fogarty Pinot Noir La Vida Bella Vineyard Santa Cruz Mountains 2022",
-   "handle": "thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
-   "url": "https://lastbottlewines.com/products/thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
-   "status": "other",
-   "available": true,
-   "price": 27.0,
-   "retail": 85.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001072",
-   "variant_id": 54988579635484,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_aebffb93-36d9-4dce-9b88-a8d2996cfa0c.jpg?v=1796699735",
-   "published_at": "2026-12-10T11:39:06-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:40:14Z"
-  },
-  {
    "id": 11054378385692,
    "title": "Marchesi Antinori Tenuta Guado al Tasso Bolgheri Superiore 2021",
    "handle": "marchesi-antinori-tenuta-guado-al-tasso-bolgheri-superiore-2021",
@@ -140,7 +139,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-05_76fe93fe-f0c3-48d7-aac0-ca7dfd01cda2.jpg?v=1796675724",
    "published_at": "2026-12-10T10:47:50-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-10T18:48:56Z"
   },
