@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10979816112412,
+   "title": "Seckinger Chardonnay Pur Pfalz 2021",
+   "handle": "seckinger-chardonnay-pur-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-pur-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 36.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000353",
+   "variant_id": 54574849360156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_d3ef5972-45ec-460e-8d81-26c010a78fc0.jpg?v=1796162454",
+   "published_at": "2026-12-10T12:48:32-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:50:06Z"
+  },
+  {
    "id": 11081712566556,
    "title": "E. Guigal Blanc Lieu-Dit Saint-Joseph 2023",
    "handle": "e-guigal-blanc-lieu-dit-saint-joseph-2023",
@@ -45,8 +69,7 @@
    "tags": [
     "display:no-seo",
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-10T20:41:00Z"
   },
