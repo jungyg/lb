@@ -1,6 +1,78 @@
 {
  "products": [
   {
+   "id": 11077862752540,
+   "title": "Château Haut-Brion Premier Grand Cru Classé Pessac-Léognan 2020",
+   "handle": "chateau-haut-brion-premier-grand-cru-classe-pessac-leognan-2020",
+   "url": "https://lastbottlewines.com/products/chateau-haut-brion-premier-grand-cru-classe-pessac-leognan-2020",
+   "status": "other",
+   "available": true,
+   "price": 439.0,
+   "retail": 800.0,
+   "discount": 45,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014308",
+   "variant_id": 54975002411292,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-40_ee023991-5481-4474-b1cf-99db1e48f351.jpg?v=1796442268",
+   "published_at": "2026-12-10T13:07:45-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:09:06Z"
+  },
+  {
+   "id": 11054373962012,
+   "title": "Cobb Pinot Noir Estate Coastlands Vineyard Sonoma Coast 2021",
+   "handle": "cobb-pinot-noir-estate-coastlands-vineyard-sonoma-coast-2021",
+   "url": "https://lastbottlewines.com/products/cobb-pinot-noir-estate-coastlands-vineyard-sonoma-coast-2021",
+   "status": "other",
+   "available": true,
+   "price": 51.0,
+   "retail": 90.0,
+   "discount": 43,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "AALH7TU1",
+   "variant_id": 54898751930652,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-30_b619c9ac-52a8-4994-876c-b7500f114886.jpg?v=1796694223",
+   "published_at": "2026-12-10T13:06:59-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:09:06Z"
+  },
+  {
+   "id": 11077863407900,
+   "title": "Château Lafleur Pomerol 2010",
+   "handle": "chateau-lafleur-pomerol-2010",
+   "url": "https://lastbottlewines.com/products/chateau-lafleur-pomerol-2010",
+   "status": "other",
+   "available": true,
+   "price": 979.0,
+   "retail": 2000.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2010,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000828",
+   "variant_id": 54975003525404,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-38_9e9097d3-f266-41d8-b8f3-ade6acc68c0b.jpg?v=1796442100",
+   "published_at": "2026-12-10T13:06:24-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:09:06Z"
+  },
+  {
    "id": 10796522635548,
    "title": "Grape Culture Cabernet Sauvignon Beckstoffer GIII Rutherford Napa Valley 2022",
    "handle": "grape-culture-cabernet-sauvignon-beckstoffer-giii-rutherford-napa-valley-2022",
@@ -23,103 +95,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T21:06:11Z"
-  },
-  {
-   "id": 10756717478172,
-   "title": "Penfolds Shiraz St. Henri South Australia 2017",
-   "handle": "penfolds-shiraz-st-henri-south-australia-2017",
-   "url": "https://lastbottlewines.com/products/penfolds-shiraz-st-henri-south-australia-2017",
-   "status": "other",
-   "available": true,
-   "price": 97.0,
-   "retail": 180.0,
-   "discount": 46,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013501",
-   "variant_id": 53880198594844,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013501_LB_BottleShot.jpg?v=1770831441",
-   "published_at": "2026-12-10T13:06:03-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:06:11Z"
-  },
-  {
-   "id": 10660926587164,
-   "title": "Giovanni Manzone Barolo Gramolere Riserva 1995",
-   "handle": "giovanni-manzone-barolo-gramolere-riserva-1995",
-   "url": "https://lastbottlewines.com/products/giovanni-manzone-barolo-gramolere-riserva-1995",
-   "status": "other",
-   "available": true,
-   "price": 219.0,
-   "retail": 300.0,
-   "discount": 27,
-   "free_ship": 1,
-   "vintage": 1995,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1006805",
-   "variant_id": 53345830994204,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1006805-236524.jpg?v=1769374428",
-   "published_at": "2026-12-10T13:05:19-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:06:11Z"
-  },
-  {
-   "id": 11054373241116,
-   "title": "Maison Roche de Bellene Chambolle-Musigny 2021",
-   "handle": "maison-roche-de-bellene-chambolle-musigny-2021",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-chambolle-musigny-2021",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 130.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015327",
-   "variant_id": 54898750980380,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-15_345ac241-beb0-4421-8a08-9f87b8cbb6c6.jpg?v=1796676319",
-   "published_at": "2026-12-10T13:01:57-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:03:06Z"
-  },
-  {
-   "id": 10936517132572,
-   "title": "Screaming Eagle Cabernet Sauvignon Oakville Napa Valley 2013",
-   "handle": "screaming-eagle-cabernet-sauvignon-oakville-napa-valley-2013-1",
-   "url": "https://lastbottlewines.com/products/screaming-eagle-cabernet-sauvignon-oakville-napa-valley-2013-1",
-   "status": "other",
-   "available": true,
-   "price": 2699.0,
-   "retail": 4350.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2013,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1005841",
-   "variant_id": 54413094912284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8184_0273a96f-5b13-48dd-8911-b461df977102.jpg?v=1787168446",
-   "published_at": "2026-12-10T13:01:55-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:03:06Z"
   },
   {
    "id": 10807833461020,
@@ -190,29 +165,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T20:47:05Z"
-  },
-  {
-   "id": 10981330256156,
-   "title": "Broccardo Barolo Bricco San Pietro 2022",
-   "handle": "broccardo-barolo-bricco-san-pietro-2022",
-   "url": "https://lastbottlewines.com/products/broccardo-barolo-bricco-san-pietro-2022",
-   "status": "other",
-   "available": true,
-   "price": 36.0,
-   "retail": 40.0,
-   "discount": 10,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015262",
-   "variant_id": 54581337096476,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_c61ccb3e-4c78-43d0-8288-770d75d1789e.jpg?v=1795661031",
-   "published_at": "2026-12-10T12:35:55-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T20:38:06Z"
   },
   {
    "id": 10980516069660,
@@ -761,6 +713,7 @@
    "published_at": "2026-10-13T13:25:58-07:00",
    "tags": [
     "freeship:1",
+    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
