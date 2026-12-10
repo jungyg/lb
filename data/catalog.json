@@ -1,6 +1,57 @@
 {
  "products": [
   {
+   "id": 10795671486748,
+   "title": "Gary Farrell Pinot Noir Klopp Ranch Vineyard Russian River Valley 2023",
+   "handle": "gary-farrell-pinot-noir-klopp-ranch-vineyard-russian-river-valley-2023",
+   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-klopp-ranch-vineyard-russian-river-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 75.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Gary Farrell",
+   "sku": "1013710",
+   "variant_id": 53987581264156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013710_LB_BottleShot_2.jpg?v=1777649833",
+   "published_at": "2026-12-10T11:12:04-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:13:03Z"
+  },
+  {
+   "id": 10810937901340,
+   "title": "Scott Paul Pinot Noir La Paulée Willamette Valley 2024",
+   "handle": "scott-paul-pinot-noir-la-paulee-willamette-valley-2024",
+   "url": "https://lastbottlewines.com/products/scott-paul-pinot-noir-la-paulee-willamette-valley-2024",
+   "status": "pastoffer",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012039",
+   "variant_id": 54028572229916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012039_LB_BottleShot_4.jpg?v=1776876618",
+   "published_at": "2026-12-10T11:10:43-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon",
+    "status:pastoffer"
+   ],
+   "first_seen": "2026-12-10T19:13:03Z"
+  },
+  {
    "id": 10941575299356,
    "title": "Domaine Philippe Livera Les Évocelles Gevrey-Chambertin 2023",
    "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
@@ -74,54 +125,6 @@
    "first_seen": "2026-12-10T19:00:54Z"
   },
   {
-   "id": 11054378451228,
-   "title": "Maison Roche de Bellene Vieilles Vignes Savigny-lès-Beaune 2020",
-   "handle": "maison-roche-de-bellene-vieilles-vignes-savigny-les-beaune-2020",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-vieilles-vignes-savigny-les-beaune-2020",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 65.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015349",
-   "variant_id": 54898761793820,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_b17c75d4-fb00-4b42-a81a-f6a8c7c40a47.jpg?v=1796675001",
-   "published_at": "2026-12-10T11:00:25-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:00:54Z"
-  },
-  {
-   "id": 11018873209116,
-   "title": "Keller Estate Pinot Noir La Cruz Vineyard Petaluma Gap Sonoma County 2022",
-   "handle": "keller-estate-pinot-noir-la-cruz-vineyard-petaluma-gap-sonoma-county-2022",
-   "url": "https://lastbottlewines.com/products/keller-estate-pinot-noir-la-cruz-vineyard-petaluma-gap-sonoma-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 60.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000776",
-   "variant_id": 54740704624924,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_ee019d70-3869-4fef-9d20-6057faeb142e.jpg?v=1796790527",
-   "published_at": "2026-12-10T11:00:23-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:00:54Z"
-  },
-  {
    "id": 10941301948700,
    "title": "Modus Operandi Cellars Pinot Noir UV-Laguna Vineyard Sonoma Coast 2022",
    "handle": "modus-operandi-cellars-pinot-noir-uv-laguna-vineyard-sonoma-coast-2022",
@@ -166,30 +169,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T18:48:56Z"
-  },
-  {
-   "id": 10784467026204,
-   "title": "Mystery Red Blend Spring Mountain District Napa Valley 2017",
-   "handle": "mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2017",
-   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2017",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 180.0,
-   "discount": 78,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013764",
-   "variant_id": 53955726016796,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011143-681429.jpg?v=1776452727",
-   "published_at": "2026-12-10T10:42:18-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-10T18:42:54Z"
   },
   {
    "id": 10980516069660,
