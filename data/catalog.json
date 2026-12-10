@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10879344869660,
+   "title": "By Farr Pinot Noir Farrside Vineyard Geelong 2022",
+   "handle": "by-farr-pinot-noir-farrside-vineyard-geelong-2022",
+   "url": "https://lastbottlewines.com/products/by-farr-pinot-noir-farrside-vineyard-geelong-2022",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 94.0,
+   "discount": 27,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012295",
+   "variant_id": 54238881775900,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-05_9f5bb5ca-e9fe-46f9-a27a-3d9eef74f362.jpg?v=1796435040",
+   "published_at": "2026-12-10T11:19:12-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:22:04Z"
+  },
+  {
    "id": 11007707808028,
    "title": "Alma Rosa Pinot Noir Rancho La Vina Vineyard Sta. Rita Hills 2021",
    "handle": "alma-rosa-pinot-noir-rancho-la-vina-vineyard-sta-rita-hills-2021",
@@ -118,8 +142,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
    "published_at": "2026-12-10T11:06:36-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T19:06:56Z"
   },
