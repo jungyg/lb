@@ -1,6 +1,80 @@
 {
  "products": [
   {
+   "id": 10950060409116,
+   "title": "Adversity Cellars Red Blend Riley’s Napa Valley 2024",
+   "handle": "adversity-cellars-red-blend-rileys-napa-valley-2024",
+   "url": "https://lastbottlewines.com/products/adversity-cellars-red-blend-rileys-napa-valley-2024",
+   "status": "pdp",
+   "available": true,
+   "price": 99.0,
+   "retail": 225.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000051",
+   "variant_id": 54452850819356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000051.jpg?v=1787504542",
+   "published_at": "2026-12-10T13:54:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-10T21:54:23Z"
+  },
+  {
+   "id": 10660889788700,
+   "title": "Domaine Emmanuel Rouget Vosne-Romanee Cros Parantoux Premier Cru 2013",
+   "handle": "domaine-emmanuel-rouget-vosne-romanee-cros-parantoux-premier-cru-2013",
+   "url": "https://lastbottlewines.com/products/domaine-emmanuel-rouget-vosne-romanee-cros-parantoux-premier-cru-2013",
+   "status": "other",
+   "available": true,
+   "price": 1695.0,
+   "retail": 1700.0,
+   "discount": 0,
+   "free_ship": 1,
+   "vintage": 2013,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "WBP0OGI0",
+   "variant_id": 53345784987932,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/WBP0OGI0-909023.jpg?v=1763797708",
+   "published_at": "2026-12-10T13:52:03-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:54:23Z"
+  },
+  {
+   "id": 10660893131036,
+   "title": "Dugat-Py Mazis-Chambertin Vieilles Vignes Grand Cru 2013",
+   "handle": "dugat-py-mazis-chambertin-vieilles-vignes-grand-cru-2013",
+   "url": "https://lastbottlewines.com/products/dugat-py-mazis-chambertin-vieilles-vignes-grand-cru-2013",
+   "status": "other",
+   "available": true,
+   "price": 649.0,
+   "retail": 1250.0,
+   "discount": 48,
+   "free_ship": 1,
+   "vintage": 2013,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "WBKBH81W",
+   "variant_id": 53345788690716,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/WBKBH81W-583496_fb4894c2-b34b-421f-8212-746cbea057f9.jpg?v=1763797736",
+   "published_at": "2026-12-10T13:51:35-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:54:23Z"
+  },
+  {
    "id": 10660909154588,
    "title": "Domaine Harmand-Geoffroy Mazis-Chambertin Grand Cru 2021",
    "handle": "domaine-harmand-geoffroy-mazis-chambertin-grand-cru-2021",
@@ -98,77 +172,6 @@
    "first_seen": "2026-12-10T21:45:18Z"
   },
   {
-   "id": 11101191635228,
-   "title": "Kapcsándy Cabernet Sauvignon Grand Vin State Lane Vineyard Yountville Napa Valley 2018",
-   "handle": "kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2018-1",
-   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2018-1",
-   "status": "other",
-   "available": true,
-   "price": 259.0,
-   "retail": 600.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1004338",
-   "variant_id": 55040343703836,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-52_1184c646-4681-4667-a6e4-58217f31d5d6.jpg?v=1796443141",
-   "published_at": "2026-12-10T13:44:31-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:45:18Z"
-  },
-  {
-   "id": 11074861760796,
-   "title": "Domaine Gérard Raphet Vieilles Vignes Clos Vougeot Grand Cru 2023",
-   "handle": "domaine-gerard-raphet-vieilles-vignes-clos-vougeot-grand-cru-2023",
-   "url": "https://lastbottlewines.com/products/domaine-gerard-raphet-vieilles-vignes-clos-vougeot-grand-cru-2023",
-   "status": "other",
-   "available": true,
-   "price": 239.0,
-   "retail": 325.0,
-   "discount": 26,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011424",
-   "variant_id": 54961884594460,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-111.jpg?v=1796698144",
-   "published_at": "2026-12-10T13:42:38-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:45:18Z"
-  },
-  {
-   "id": 11081712828700,
-   "title": "E. Guigal La Turque Côte-Rôtie 2021",
-   "handle": "e-guigal-la-turque-cote-rotie-2021",
-   "url": "https://lastbottlewines.com/products/e-guigal-la-turque-cote-rotie-2021",
-   "status": "other",
-   "available": true,
-   "price": 400.0,
-   "retail": 430.0,
-   "discount": 7,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001041",
-   "variant_id": 54988333383964,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40_ab05fdc5-78ae-42ba-b49c-a16fb66e72c7.jpg?v=1796700925",
-   "published_at": "2026-12-10T13:37:38-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T21:39:14Z"
-  },
-  {
    "id": 10807833461020,
    "title": "The Red Showcase 12-Pack Mystery Case",
    "handle": "the-red-showcase-12-pack-mystery-case",
@@ -264,31 +267,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-12-02T18:10:42Z"
-  },
-  {
-   "id": 10958667350300,
-   "title": "Clos Saint-Jean Deus-Ex Machina Châteauneuf-du-Pape 2023",
-   "handle": "clos-saint-jean-deus-ex-machina-chateauneuf-du-pape-2023",
-   "url": "https://lastbottlewines.com/products/clos-saint-jean-deus-ex-machina-chateauneuf-du-pape-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 95.0,
-   "retail": 150.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014056",
-   "variant_id": 54475729436956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-JeanDeus-ExMachinaChateauneuf-du-Pape2023_1014056_LB_BottleShot.jpg?v=1795203900",
-   "published_at": "2026-11-23T09:53:35-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "status:pdp"
-   ],
-   "first_seen": "2026-11-23T18:00:36Z"
   },
   {
    "id": 10979820306716,
