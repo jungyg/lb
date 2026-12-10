@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11077862129948,
+   "title": "Cos d'Estournel Grand Cru Classé Saint-Estèphe 2020",
+   "handle": "cos-d-estournel-grand-cru-classe-saint-estephe-2020",
+   "url": "https://lastbottlewines.com/products/cos-d-estournel-grand-cru-classe-saint-estephe-2020",
+   "status": "other",
+   "available": true,
+   "price": 155.0,
+   "retail": 250.0,
+   "discount": 38,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015027",
+   "variant_id": 54975000379676,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-48_e24163d1-94fd-4ae7-a56c-3d1934daf436.jpg?v=1796442928",
+   "published_at": "2026-12-10T12:04:33-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:07:32Z"
+  },
+  {
    "id": 10958674198812,
    "title": "Domaine Jean-Marc Bernhard Pinot Noir Vogelgarten Alsace 2024",
    "handle": "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
@@ -92,8 +116,7 @@
    "published_at": "2026-12-10T11:59:17-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-10T20:01:34Z"
   },
