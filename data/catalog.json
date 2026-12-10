@@ -65,7 +65,7 @@
    "vendor": "Last Bottle Wines",
    "sku": "1010745",
    "variant_id": 54961885544732,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/20251201-IMG_0919.jpg?v=1796859194",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/flowers_marathon_pnr23-2.jpg?v=1796925956",
    "published_at": "2026-12-10T09:56:01-08:00",
    "tags": [
     "freeship:1",
@@ -120,55 +120,6 @@
     "freeship:4"
    ],
    "first_seen": "2026-12-10T17:51:17Z"
-  },
-  {
-   "id": 10940402172188,
-   "title": "Bold Wine Co. Pinot Noir Monterey 2022",
-   "handle": "bold-pinot-noir-monterey-2022",
-   "url": "https://lastbottlewines.com/products/bold-pinot-noir-monterey-2022",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 30.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000106",
-   "variant_id": 54423195943196,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Bold_PNR22_Monterey_2000106_LB_BottleShot.jpg?v=1789400611",
-   "published_at": "2026-12-10T09:47:44-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:48:12Z"
-  },
-  {
-   "id": 11083689230620,
-   "title": "Erikson & Caradin Cabernet Sauvignon Reserve Napa Valley 2022",
-   "handle": "erikson-caradin-cabernet-sauvignon-reserve-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/erikson-caradin-cabernet-sauvignon-reserve-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 140.0,
-   "discount": 75,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001094",
-   "variant_id": 54996571128092,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_f2943ac9-f36e-49ca-9aac-448bd23df8c4.jpg?v=1796702223",
-   "published_at": "2026-12-10T09:45:21-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:48:12Z"
   },
   {
    "id": 10980516069660,
@@ -1001,6 +952,7 @@
     "display:no-seo",
     "freeship:1",
     "freeship:2",
+    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
