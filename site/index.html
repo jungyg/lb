@@ -301,7 +301,9 @@ function renderStatus() {
 
 function render() {
   renderStatus();
-  state.offers = todaysOffers(state.data.products);
+  state.offers = offersFor(state.data);
+  const special = (state.data.offer && state.data.offer.special) || (!state.data.offer && state.data.current);
+  $("#offer-title").textContent = special ? "Current offer" : "Today’s offer";
   renderOffer([...state.offers]);
   renderList();
 }
@@ -399,6 +401,26 @@ async function fetchSaved() {
   return res.json();
 }
 
+// The store's homepage features the first product of one collection: "marathon" during a
+// Marathon, "homepage" otherwise. fetch.py reads which one (browsers can't read the homepage);
+// the page reads that collection live so a new offer shows within LIVE_EVERY_MS.
+async function fetchCurrent(collection) {
+  if (!/^[a-z0-9-]+$/.test(collection || "")) return null;
+  const res = await fetch(`${SHOP.origin}/collections/${collection}/products.json?limit=1`, { cache: "no-store" });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const first = ((await res.json()).products || [])[0];
+  return first ? normalize(first) : null;
+}
+
+// The featured product: the live collection pick, else the homepage's pick as of the last
+// deploy, else the newest batch tagged status:dailyoffer.
+function offersFor(data) {
+  const { products } = data;
+  const pick = data.current || (data.offer && data.offer.handle && products.find((p) => p.handle === data.offer.handle));
+  if (pick) return new Set([products.find((p) => p.id === pick.id) || pick]);
+  return todaysOffers(products);
+}
+
 // Carry first_seen over from the deployed copy, as fetch.py does between runs.
 function withHistory(products, saved) {
   const history = new Map((saved ? saved.products : []).map((p) => [p.id, p.first_seen]));
@@ -420,16 +442,27 @@ async function load() {
   if (loading) return;
   loading = true;
   try {
-    const [saved, live] = await Promise.allSettled([fetchSaved(), fetchLive()]);
-    if (saved.status === "fulfilled") state.saved = saved.value;
+    let savedErr = null;
+    try { state.saved = await fetchSaved(); } catch (err) { savedErr = err; }
+    // Until a deploy says which collection the homepage uses, guess the Marathon one; if that
+    // turns up nothing, offersFor() falls back to the status:dailyoffer tags.
+    const offer = state.saved ? state.saved.offer || null : null;
+    const [live, current] = await Promise.allSettled([fetchLive(), fetchCurrent(offer ? offer.collection : "marathon")]);
     const liveData = live.status === "fulfilled"
-      ? { updated: new Date().toISOString(), live: true, products: withHistory(live.value, state.saved) }
+      ? {
+          updated: new Date().toISOString(),
+          live: true,
+          offer,
+          current: current.status === "fulfilled" ? current.value : null,
+          products: withHistory(live.value, state.saved),
+        }
       : null;
     // Show whichever copy is newest: normally the live one; the deployed one if the store is unreachable.
     const best = [state.data, state.saved, liveData].filter(Boolean)
       .reduce((a, b) => (Date.parse(b.updated) > Date.parse(a.updated) ? b : a), null);
-    if (!best) throw saved.reason || live.reason;
-    const changed = !state.data || JSON.stringify(best.products) !== JSON.stringify(state.data.products);
+    if (!best) throw savedErr || live.reason;
+    const key = (d) => JSON.stringify([d.products, d.current || null, d.offer || null]);
+    const changed = !state.data || key(best) !== key(state.data);
     state.data = best;
     if (changed) render(); else renderStatus();
   } catch (err) {

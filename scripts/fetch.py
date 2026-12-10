@@ -3,7 +3,7 @@
 
 Writes two files per store:
   data/<catalog>.json   stable fields only; committed, so git history records every change
-  site/<site>.json      same data plus a fetch timestamp; deployed to GitHub Pages
+  site/<site>.json      same data plus a fetch timestamp and the current offer; deployed to GitHub Pages
 """
 from __future__ import annotations
 
@@ -27,6 +27,7 @@ PAGE_SIZE = 250
 MAX_PAGES = 40
 STATUS_ORDER = ["dailyoffer", "pdp", "pastoffer", "upsell", "buyable"]
 VINTAGE = re.compile(r"\b(19[5-9]\d|20[0-4]\d)\b")
+OFFER_STATE = re.compile(r'<script type="application/json" id="OfferState">(.*?)</script>', re.S)
 
 
 def fetch_page(store: str, page: int, attempts: int = 4) -> list[dict]:
@@ -60,6 +61,31 @@ def fetch_all(store: str) -> list[dict]:
             break
         time.sleep(1)
     return products
+
+
+def fetch_offer(store: str) -> dict | None:
+    """Read which product the store's homepage features right now.
+
+    The homepage's OfferState block names it: the first product of `collection`, which is
+    "marathon" during a Marathon and "homepage" otherwise. Browsers can't read the homepage
+    cross-origin, so the page relies on this to know which collection to watch live.
+    Best effort: returns None rather than failing the run.
+    """
+    try:
+        req = urllib.request.Request(store + "/", headers={**HEADERS, "Accept": "text/html"})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            html = resp.read().decode("utf-8", "replace")
+        state = json.loads(OFFER_STATE.search(html).group(1))
+        collection = state.get("collection")
+        return {
+            "handle": state.get("handle"),
+            "collection": collection if re.fullmatch(r"[a-z0-9-]+", collection or "") else None,
+            "special": bool(state.get("specialMode")),
+            "available": state.get("available"),
+        }
+    except Exception as err:  # noqa: BLE001 - any failure just means no offer hint this run
+        print(f"{store}: couldn't read the homepage offer ({err!r})", file=sys.stderr)
+        return None
 
 
 def parse_tags(raw) -> list[str]:
@@ -156,12 +182,14 @@ def update(name: str, store: str, catalog: Path, site_data: Path, now: str) -> b
     catalog.parent.mkdir(parents=True, exist_ok=True)
     catalog.write_text(json.dumps({"products": products}, indent=1, ensure_ascii=False) + "\n")
     site_data.parent.mkdir(parents=True, exist_ok=True)
-    site_data.write_text(json.dumps({"updated": now, "products": products}, ensure_ascii=False))
+    offer = fetch_offer(store)
+    site_data.write_text(json.dumps({"updated": now, "offer": offer, "products": products}, ensure_ascii=False))
 
     counts: dict[str, int] = {}
     for p in products:
         counts[p["status"]] = counts.get(p["status"], 0) + 1
     print(f"{name}: {len(products)} products: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
+    print(f"{name}: current offer {offer}")
     return True
 
 

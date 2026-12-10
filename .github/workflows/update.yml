@@ -32,9 +32,12 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
+    outputs:
+      started: ${{ steps.start.outputs.at }}
     steps:
-      - name: Note the start time
-        run: echo "RUN_START=$(date +%s)" >> "$GITHUB_ENV"
+      - id: start
+        name: Note the start time
+        run: echo "at=$(date +%s)" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v4
 
@@ -78,11 +81,18 @@ jobs:
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
-      # Runs even if a step above failed, so one bad fetch doesn't end the chain.
+  # A separate job without the github-pages environment, so each Pages deployment is marked
+  # finished as soon as it's live instead of staying open through the wait below.
+  # Runs even if the update failed, so one bad fetch doesn't end the chain.
+  next:
+    needs: update
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Queue the next run
-        if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
         env:
           GH_TOKEN: ${{ github.token }}
+          RUN_START: ${{ needs.update.outputs.started }}
         run: |
           if [ "$(date -u +%s)" -ge "$(date -u -d "$CHAIN_UNTIL" +%s)" ]; then
             echo "Past $CHAIN_UNTIL; not queueing another run."
