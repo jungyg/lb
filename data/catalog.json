@@ -1,6 +1,153 @@
 {
  "products": [
   {
+   "id": 11047185645852,
+   "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
+   "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 40.0,
+   "discount": 35,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008931",
+   "variant_id": 54862005109020,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
+   "published_at": "2026-12-10T15:00:44-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:01:08Z"
+  },
+  {
+   "id": 10852419993884,
+   "title": "North Valley Vineyards Pinot Noir Classic Willamette Valley 2022",
+   "handle": "north-valley-vineyards-pinot-noir-classic-willamette-valley-2022",
+   "url": "https://lastbottlewines.com/products/north-valley-vineyards-pinot-noir-classic-willamette-valley-2022",
+   "status": "pdp",
+   "available": true,
+   "price": 15.0,
+   "retail": 35.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015516",
+   "variant_id": 54151715717404,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NorthValleyVineyards_1015516_LB_BottleShot-5.jpg?v=1781110920",
+   "published_at": "2026-12-10T15:00:42-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-10T23:01:08Z"
+  },
+  {
+   "id": 10660933042460,
+   "title": "Beringer Cabernet Sauvignon Reserve Knights Valley Vineyard Knights Valley 2020",
+   "handle": "beringer-cabernet-sauvignon-reserve-knights-valley-vineyard-knights-valley-2020",
+   "url": "https://lastbottlewines.com/products/beringer-cabernet-sauvignon-reserve-knights-valley-vineyard-knights-valley-2020",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 70.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012449",
+   "variant_id": 53345843314972,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-07_6a4c47f0-739c-47b9-a0b7-ed79cd2f525b.jpg?v=1796703355",
+   "published_at": "2026-12-10T15:00:41-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:01:08Z"
+  },
+  {
+   "id": 10988728287516,
+   "title": "Mullan Road Chardonnay Royal Slope 2023",
+   "handle": "mullan-road-chardonnay-royal-slope-2023",
+   "url": "https://lastbottlewines.com/products/mullan-road-chardonnay-royal-slope-2023",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 35.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000625",
+   "variant_id": 54623748522268,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
+   "published_at": "2026-12-10T15:00:39-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:01:08Z"
+  },
+  {
+   "id": 10980516102428,
+   "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
+   "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
+   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-willamette-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 70.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000695",
+   "variant_id": 54577355718940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
+   "published_at": "2026-12-10T15:00:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:01:08Z"
+  },
+  {
+   "id": 10942603067676,
+   "title": "Heymann-Löwenstein Riesling Trockenbeerenauslese Uhlen Laubach Mosel 2019 (Half Bottle 375mL)",
+   "handle": "heymann-lowenstein-riesling-trockenbeerenauslese-uhlen-laubach-mosel-2019-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-trockenbeerenauslese-uhlen-laubach-mosel-2019-half-bottle-375ml",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 295.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000416",
+   "variant_id": 54428589424924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-83_c869c4a0-7ae6-4043-a626-dd4747596706.jpg?v=1796699263",
+   "published_at": "2026-12-10T15:00:12-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:01:08Z"
+  },
+  {
    "id": 9658990493980,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Diamond Mountain District Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-diamond-mountain-district-napa-valley-2021-13174",
@@ -92,58 +239,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-11_7e5042ba-2fe6-4b10-abe4-8f86d4254c54.jpg?v=1796435449",
    "published_at": "2026-12-10T14:49:31-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:52:05Z"
-  },
-  {
-   "id": 10660894998812,
-   "title": "Sleeper Cabernet Sauvignon Vine Cliff Estate Napa Valley 2021",
-   "handle": "sleeper-cabernet-sauvignon-vine-cliff-estate-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/sleeper-cabernet-sauvignon-vine-cliff-estate-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 145.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBSCSV21",
-   "variant_id": 53345790558492,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBSCSV21_LB_BottleShot.jpg?v=1779955461",
-   "published_at": "2026-12-10T14:45:31-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon",
-    "NCD"
-   ],
-   "first_seen": "2026-12-10T22:46:04Z"
-  },
-  {
-   "id": 10980491755804,
-   "title": "Famille Chaudiere Rosé Le Paradou Côtes de Provence 2024",
-   "handle": "famille-chaudiere-rose-le-paradou-cotes-de-provence-2024",
-   "url": "https://lastbottlewines.com/products/famille-chaudiere-rose-le-paradou-cotes-de-provence-2024",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 19.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000044",
-   "variant_id": 54577225040156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000044.jpg?v=1795208230",
-   "published_at": "2026-12-10T14:24:14-08:00",
-   "tags": [
     "freeship:1"
    ],
-   "first_seen": "2026-12-10T22:24:41Z"
+   "first_seen": "2026-12-10T22:52:05Z"
   },
   {
    "id": 10980516069660,
