@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10829303283996,
+   "title": "Emeritus Vineyards Pinot Noir Pinot Hill Vineyard Sonoma Coast 2022",
+   "handle": "emeritus-vineyards-pinot-noir-pinot-hill-vineyard-sonoma-coast-2022",
+   "url": "https://lastbottlewines.com/products/emeritus-vineyards-pinot-noir-pinot-hill-vineyard-sonoma-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 80.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014168",
+   "variant_id": 54081378222364,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/EmeritusPinotHill_SKU_LB_BottleShot.jpg?v=1783098482",
+   "published_at": "2026-12-10T11:23:56-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:25:09Z"
+  },
+  {
    "id": 10879344869660,
    "title": "By Farr Pinot Noir Farrside Vineyard Geelong 2022",
    "handle": "by-farr-pinot-noir-farrside-vineyard-geelong-2022",
@@ -118,7 +143,6 @@
    "tags": [
     "freeship:1",
     "freeship:6",
-    "Marathon",
     "status:pastoffer"
    ],
    "first_seen": "2026-12-10T19:13:03Z"
