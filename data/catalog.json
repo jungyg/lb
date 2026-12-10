@@ -1,6 +1,79 @@
 {
  "products": [
   {
+   "id": 11074861564188,
+   "title": "Raen Pinot Noir Sea Field Fort-Ross Seaview 2024",
+   "handle": "raen-pinot-noir-sea-field-fort-ross-seaview-2024",
+   "url": "https://lastbottlewines.com/products/raen-pinot-noir-sea-field-fort-ross-seaview-2024",
+   "status": "other",
+   "available": true,
+   "price": 90.0,
+   "retail": 105.0,
+   "discount": 14,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013387",
+   "variant_id": 54961884365084,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-15_9971e332-13e4-490e-8d4f-107aba28b749.jpg?v=1796854065",
+   "published_at": "2026-12-10T13:19:32-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:21:11Z"
+  },
+  {
+   "id": 11077863440668,
+   "title": "Dana Estates Cabernet Sauvignon Helms Vineyard Napa Valley 2018",
+   "handle": "dana-estates-cabernet-sauvignon-helms-vineyard-napa-valley-2018",
+   "url": "https://lastbottlewines.com/products/dana-estates-cabernet-sauvignon-helms-vineyard-napa-valley-2018",
+   "status": "other",
+   "available": true,
+   "price": 289.0,
+   "retail": 641.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000825",
+   "variant_id": 54975003754780,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-50.jpg?v=1796443039",
+   "published_at": "2026-12-10T13:18:56-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:21:11Z"
+  },
+  {
+   "id": 10705891787036,
+   "title": "Champagne Pierre Gimonnet & Fils Blanc de Blancs Special Club Grands Terroirs de Chardonnay Extra Brut 2016",
+   "handle": "champagne-pierre-gimonnet-fils-blanc-de-blancs-special-club-grands-terroirs-de-chardonnay-extra-brut-2016",
+   "url": "https://lastbottlewines.com/products/champagne-pierre-gimonnet-fils-blanc-de-blancs-special-club-grands-terroirs-de-chardonnay-extra-brut-2016",
+   "status": "other",
+   "available": true,
+   "price": 99.0,
+   "retail": 130.0,
+   "discount": 24,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007229",
+   "variant_id": 53556262633756,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Champagne_Pierre_Gimonnet_Fils_BDB_Special_Club_Grands_Terroirs_de_Chardonnay_Extra_Brut_2016_1007229_LB_BottleShot-23.jpg?v=1795816543",
+   "published_at": "2026-12-10T13:18:19-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:21:11Z"
+  },
+  {
    "id": 9659005239580,
    "title": "Harbison Estate Cabernet Sauvignon Pony Express Oakville Napa Valley 2018",
    "handle": "harbison-estate-cabernet-sauvignon-pony-express-oakville-napa-valley-2018-13254",
@@ -47,78 +120,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T21:15:13Z"
-  },
-  {
-   "id": 11081713975580,
-   "title": "William Fevre Les Clos Chablis Grand Cru 2022",
-   "handle": "william-fevre-les-clos-chablis-grand-cru-2022",
-   "url": "https://lastbottlewines.com/products/william-fevre-les-clos-chablis-grand-cru-2022",
-   "status": "other",
-   "available": true,
-   "price": 129.0,
-   "retail": 257.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001038",
-   "variant_id": 54988334530844,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15_25e4dc7f-7ed5-4e84-91b1-9b4168d9232d.jpg?v=1796699850",
-   "published_at": "2026-12-10T13:12:35-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:15:13Z"
-  },
-  {
-   "id": 11074862285084,
-   "title": "Nickel & Nickel 'John C. Sullenger Vineyard' Cabernet Sauvignon Oakville 2022",
-   "handle": "nickel-nickel-john-c-sullenger-vineyard-cabernet-sauvignon-oakville-2022",
-   "url": "https://lastbottlewines.com/products/nickel-nickel-john-c-sullenger-vineyard-cabernet-sauvignon-oakville-2022",
-   "status": "other",
-   "available": true,
-   "price": 82.0,
-   "retail": 135.0,
-   "discount": 39,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008051",
-   "variant_id": 54961885118748,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-119.jpg?v=1796698696",
-   "published_at": "2026-12-10T13:12:01-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:12:08Z"
-  },
-  {
-   "id": 11077862818076,
-   "title": "Château Cheval Blanc Saint-Émilion Grand Cru Classe 2020",
-   "handle": "chateau-cheval-blanc-saint-emilion-grand-cru-classe-2020",
-   "url": "https://lastbottlewines.com/products/chateau-cheval-blanc-saint-emilion-grand-cru-classe-2020",
-   "status": "other",
-   "available": true,
-   "price": 549.0,
-   "retail": 775.0,
-   "discount": 29,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010034",
-   "variant_id": 54975002444060,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-08_8f12597a-c806-4413-8fd9-8a01b440312b.jpg?v=1796435275",
-   "published_at": "2026-12-10T13:11:17-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:12:08Z"
   },
   {
    "id": 10660902502684,

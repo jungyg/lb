@@ -1,6 +1,6 @@
 {
  "bottle": {
-  "handle": "chateau-cheval-blanc-saint-emilion-grand-cru-classe-2020",
+  "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
   "sent": {
    "conn-creek-cabernet-sauvignon-veloqx-vineyard-atlas-peak-napa-valley-2018-13146": "2026-12-10T20:22:45Z",
    "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022": "2026-12-10T20:25:48Z",
@@ -18,7 +18,8 @@
    "grape-culture-cabernet-sauvignon-beckstoffer-giii-rutherford-napa-valley-2022": "2026-12-10T21:09:06Z",
    "chateau-haut-brion-premier-grand-cru-classe-pessac-leognan-2020": "2026-12-10T21:12:08Z",
    "castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020": "2026-12-10T21:15:13Z",
-   "chateau-cheval-blanc-saint-emilion-grand-cru-classe-2020": "2026-12-10T21:18:10Z"
+   "chateau-cheval-blanc-saint-emilion-grand-cru-classe-2020": "2026-12-10T21:18:10Z",
+   "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023": "2026-12-10T21:21:11Z"
   }
  },
  "bubbles": {
