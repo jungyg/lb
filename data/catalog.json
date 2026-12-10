@@ -1,6 +1,78 @@
 {
  "products": [
   {
+   "id": 10941575266588,
+   "title": "Champagne Egly-Ouriet Brut Grand Cru 2015",
+   "handle": "champagne-egly-ouriet-brut-grand-cru-2015",
+   "url": "https://lastbottlewines.com/products/champagne-egly-ouriet-brut-grand-cru-2015",
+   "status": "other",
+   "available": true,
+   "price": 449.0,
+   "retail": 570.0,
+   "discount": 21,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000445",
+   "variant_id": 54426763231516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Champagne_Egly-Ouriet_Brut_Grand_Cru_2015_2000445_LB_BottleShot.jpg?v=1791909049",
+   "published_at": "2026-12-10T13:44:52-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:45:18Z"
+  },
+  {
+   "id": 11101191635228,
+   "title": "Kapcsándy Cabernet Sauvignon Grand Vin State Lane Vineyard Yountville Napa Valley 2018",
+   "handle": "kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2018-1",
+   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2018-1",
+   "status": "other",
+   "available": true,
+   "price": 259.0,
+   "retail": 600.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1004338",
+   "variant_id": 55040343703836,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-52_1184c646-4681-4667-a6e4-58217f31d5d6.jpg?v=1796443141",
+   "published_at": "2026-12-10T13:44:31-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:45:18Z"
+  },
+  {
+   "id": 11074861760796,
+   "title": "Domaine Gérard Raphet Vieilles Vignes Clos Vougeot Grand Cru 2023",
+   "handle": "domaine-gerard-raphet-vieilles-vignes-clos-vougeot-grand-cru-2023",
+   "url": "https://lastbottlewines.com/products/domaine-gerard-raphet-vieilles-vignes-clos-vougeot-grand-cru-2023",
+   "status": "other",
+   "available": true,
+   "price": 239.0,
+   "retail": 325.0,
+   "discount": 26,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011424",
+   "variant_id": 54961884594460,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-111.jpg?v=1796698144",
+   "published_at": "2026-12-10T13:42:38-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:45:18Z"
+  },
+  {
    "id": 11081714172188,
    "title": "Tenuta Luce Luce Toscana 2021 (Double Magnum 3L)",
    "handle": "tenuta-luce-luce-toscana-2021-double-magnum-3l",
@@ -25,30 +97,6 @@
    "first_seen": "2026-12-10T21:42:20Z"
   },
   {
-   "id": 10941442949404,
-   "title": "Domaine de Bellene Les Grèves Beaune Premier Cru 2020",
-   "handle": "domaine-de-bellene-les-greves-beaune-premier-cru-2020",
-   "url": "https://lastbottlewines.com/products/domaine-de-bellene-les-greves-beaune-premier-cru-2020",
-   "status": "other",
-   "available": true,
-   "price": 109.0,
-   "retail": 200.0,
-   "discount": 45,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015318",
-   "variant_id": 54425019679004,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-55.jpg?v=1787099569",
-   "published_at": "2026-12-10T13:38:33-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:39:14Z"
-  },
-  {
    "id": 11081712828700,
    "title": "E. Guigal La Turque Côte-Rôtie 2021",
    "handle": "e-guigal-la-turque-cote-rotie-2021",
@@ -67,8 +115,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40_ab05fdc5-78ae-42ba-b49c-a16fb66e72c7.jpg?v=1796700925",
    "published_at": "2026-12-10T13:37:38-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T21:39:14Z"
   },
@@ -117,29 +164,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T21:30:12Z"
-  },
-  {
-   "id": 10660909777180,
-   "title": "Domaine Georges Lignier & Fils Bonnes Mares Grand Cru 2021",
-   "handle": "domaine-georges-lignier-fils-bonnes-mares-grand-cru-2021",
-   "url": "https://lastbottlewines.com/products/domaine-georges-lignier-fils-bonnes-mares-grand-cru-2021",
-   "status": "other",
-   "available": true,
-   "price": 399.0,
-   "retail": 546.65,
-   "discount": 27,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010170",
-   "variant_id": 53345810841884,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010170-133802.jpg?v=1769374335",
-   "published_at": "2026-12-10T13:26:10-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T21:27:12Z"
   },
   {
    "id": 10807833461020,
@@ -213,30 +237,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-12-07T22:15:18Z"
-  },
-  {
-   "id": 10830747271452,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2009",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
-   "status": "pdp",
-   "available": true,
-   "price": 109.0,
-   "retail": 380.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2009,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012923",
-   "variant_id": 54084823580956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Vineyard_Cabernet_Sauvignon_Special_Family_Reserve_Napa_Valley_2009_1012923_LB_BottleShot.jpg?v=1796423764",
-   "published_at": "2026-12-07T10:04:48-08:00",
-   "tags": [
-    "freeship:1",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-07T18:15:18Z"
   },
   {
    "id": 10978025275676,
