@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11056749576476,
+   "title": "Solomon Hills Estate Pinot Noir Santa Maria Valley 2022",
+   "handle": "solomon-hills-estate-pinot-noir-santa-maria-valley-2022",
+   "url": "https://lastbottlewines.com/products/solomon-hills-estate-pinot-noir-santa-maria-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 75.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001004",
+   "variant_id": 54907821031708,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_f376b02e-7264-4f92-a545-e7367e72fe86.jpg?v=1796427223",
+   "published_at": "2026-12-10T11:36:04-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:37:08Z"
+  },
+  {
+   "id": 10941301981468,
+   "title": "Modus Operandi Cellars Pinot Noir Silver Eagle Vineyard Sonoma Coast 2022",
+   "handle": "modus-operandi-cellars-pinot-noir-silver-eagle-vineyard-sonoma-coast-2022",
+   "url": "https://lastbottlewines.com/products/modus-operandi-cellars-pinot-noir-silver-eagle-vineyard-sonoma-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 85.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000027",
+   "variant_id": 54424669225244,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-17_75cfdc0a-7025-47a8-b65c-1686a25477cd.jpg?v=1786680749",
+   "published_at": "2026-12-10T11:35:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:37:08Z"
+  },
+  {
    "id": 10795671191836,
    "title": "Gary Farrell Pinot Noir McDonald Mountain Vineyard Russian River Valley 2023",
    "handle": "gary-farrell-pinot-noir-mcdonald-mountain-vineyard-russian-river-valley-2023",
@@ -76,55 +124,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-12-10T19:31:07Z"
-  },
-  {
-   "id": 11054374060316,
-   "title": "Cobb Pinot Noir Docs Ranch Swan & Calera Clone Selection Sonoma Coast 2021",
-   "handle": "cobb-pinot-noir-docs-ranch-swan-calera-clone-selection-sonoma-coast-2021",
-   "url": "https://lastbottlewines.com/products/cobb-pinot-noir-docs-ranch-swan-calera-clone-selection-sonoma-coast-2021",
-   "status": "other",
-   "available": true,
-   "price": 45.0,
-   "retail": 100.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012995",
-   "variant_id": 54898752454940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-04_26700c1e-30a0-439c-a565-eaaac5863e66.jpg?v=1796434746",
-   "published_at": "2026-12-10T11:27:42-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:28:04Z"
-  },
-  {
-   "id": 10729695543580,
-   "title": "Montagu Pinot Noir Charles Heintz Vineyard Sonoma Coast 2024",
-   "handle": "montagu-pinot-noir-charles-heintz-vineyard-sonoma-coast-2024",
-   "url": "https://lastbottlewines.com/products/montagu-pinot-noir-charles-heintz-vineyard-sonoma-coast-2024",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 85.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011803",
-   "variant_id": 53681759781148,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Montagu_PNR24_CHV_SC_1011803_BottleShot.jpg?v=1768840801",
-   "published_at": "2026-12-10T11:27:41-08:00",
-   "tags": [
-    "freeship:1",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:28:04Z"
   },
   {
    "id": 11054378385692,
