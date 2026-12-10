@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 11047185449244,
+   "title": "Champagne Vincent Testulat Carte d’Or Blanc de Noirs Brut NV",
+   "handle": "champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 50.0,
+   "discount": 22,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010003",
+   "variant_id": 54862004912412,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneVincentTestulatCartedOrBlancdeNoirsBrutNV_1010003_LB_BottleShot-18.jpg?v=1795665475",
+   "published_at": "2026-12-10T12:20:01-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:22:45Z"
+  },
+  {
    "id": 10988740739356,
    "title": "Mullan Road Cabernet Franc Royal Slope 2022",
    "handle": "mullan-road-cabernet-franc-royal-slope-2022",
@@ -96,31 +121,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T20:13:43Z"
-  },
-  {
-   "id": 10846354997532,
-   "title": "No Love Lost Albariño Lodi 2025",
-   "handle": "no-love-lost-albarino-lodi-2025",
-   "url": "https://lastbottlewines.com/products/no-love-lost-albarino-lodi-2025",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 48.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014155",
-   "variant_id": 54134637297948,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014155_LB_BottleShot.jpg?v=1780078578",
-   "published_at": "2026-12-10T12:08:04-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:10:33Z"
   },
   {
    "id": 10958674198812,
