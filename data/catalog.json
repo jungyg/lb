@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11007707808028,
+   "title": "Alma Rosa Pinot Noir Rancho La Vina Vineyard Sta. Rita Hills 2021",
+   "handle": "alma-rosa-pinot-noir-rancho-la-vina-vineyard-sta-rita-hills-2021",
+   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-rancho-la-vina-vineyard-sta-rita-hills-2021",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 85.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000790",
+   "variant_id": 54688829145372,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20_cf7a148d-1f9b-4d15-92c7-760ecb0e9a18.jpg?v=1796780442",
+   "published_at": "2026-12-10T11:16:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:19:03Z"
+  },
+  {
    "id": 11074862514460,
    "title": "Senses Pinot Noir Russian River 2022",
    "handle": "senses-pinot-noir-russian-river-2022",
@@ -100,30 +124,6 @@
    "first_seen": "2026-12-10T19:06:56Z"
   },
   {
-   "id": 10937320112412,
-   "title": "Benovia Pinot Noir La Pommeraie Russian River Valley 2022",
-   "handle": "benovia-pinot-noir-la-pommeraie-russian-river-valley-2022",
-   "url": "https://lastbottlewines.com/products/benovia-pinot-noir-la-pommeraie-russian-river-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 75.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000222",
-   "variant_id": 54415112110364,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-9_2.jpg?v=1786725764",
-   "published_at": "2026-12-10T11:02:28-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:03:54Z"
-  },
-  {
    "id": 10940402073884,
    "title": "Bold Wine Co. Pinot Noir Monterey 2023",
    "handle": "bold-pinot-noir-monterey-2023",
@@ -144,29 +144,6 @@
    "tags": [
     "freeship:1",
     "freeship:6"
-   ],
-   "first_seen": "2026-12-10T19:00:54Z"
-  },
-  {
-   "id": 10941301948700,
-   "title": "Modus Operandi Cellars Pinot Noir UV-Laguna Vineyard Sonoma Coast 2022",
-   "handle": "modus-operandi-cellars-pinot-noir-uv-laguna-vineyard-sonoma-coast-2022",
-   "url": "https://lastbottlewines.com/products/modus-operandi-cellars-pinot-noir-uv-laguna-vineyard-sonoma-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 85.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000026",
-   "variant_id": 54424669192476,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-15_1.jpg?v=1786680919",
-   "published_at": "2026-12-10T11:00:21-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-10T19:00:54Z"
   },
