@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081873752348,
+   "title": "Cordant Red Blend Pandemonium Central Coast 2020",
+   "handle": "cordant-red-blend-pandemonium-central-coast-2020",
+   "url": "https://lastbottlewines.com/products/cordant-red-blend-pandemonium-central-coast-2020",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 42.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000967",
+   "variant_id": 54988731810076,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Pandemonium750.jpg?v=1796925596",
+   "published_at": "2026-12-10T14:04:30-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:06:29Z"
+  },
+  {
    "id": 11047185875228,
    "title": "Champagne Camille Jacquet Rosé Brut NV",
    "handle": "champagne-camille-jacquet-rose-brut-nv",
@@ -166,30 +190,6 @@
    "first_seen": "2026-12-10T21:51:20Z"
   },
   {
-   "id": 10751095243036,
-   "title": "Castello Romitorio Brunello di Montalcino Riserva 2019",
-   "handle": "castello-di-romitorio-brunello-di-montalcino-riserva-2019",
-   "url": "https://lastbottlewines.com/products/castello-di-romitorio-brunello-di-montalcino-riserva-2019",
-   "status": "other",
-   "available": true,
-   "price": 199.0,
-   "retail": 314.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012444",
-   "variant_id": 53854457757980,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012444_LB_BottleShot.jpg?v=1778103102",
-   "published_at": "2026-12-10T13:47:58-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T21:48:19Z"
-  },
-  {
    "id": 10807833461020,
    "title": "The Red Showcase 12-Pack Mystery Case",
    "handle": "the-red-showcase-12-pack-mystery-case",
@@ -233,8 +233,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_d3ef5972-45ec-460e-8d81-26c010a78fc0.jpg?v=1796162454",
    "published_at": "2026-12-10T12:48:32-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T20:50:06Z"
   },
