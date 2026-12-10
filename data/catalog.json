@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10855672578332,
+   "title": "No Love Lost Pinot Noir Russian River Valley 2024",
+   "handle": "no-love-lost-pinot-noir-russian-river-valley-2024",
+   "url": "https://lastbottlewines.com/products/no-love-lost-pinot-noir-russian-river-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 21.0,
+   "retail": 60.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014154",
+   "variant_id": 54158434107676,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/No_Love_Lost_PNR24_1014154_LB_BottleShot.jpg?v=1786812041",
+   "published_at": "2026-12-10T11:45:38-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:46:23Z"
+  },
+  {
+   "id": 10660913053980,
+   "title": "Marnet Pinot Noir McDougall Ranch Sonoma Coast 2023",
+   "handle": "marnet-pinot-noir-mcdougall-ranch-sonoma-coast-2023",
+   "url": "https://lastbottlewines.com/products/marnet-pinot-noir-mcdougall-ranch-sonoma-coast-2023",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 75.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010717",
+   "variant_id": 53345814118684,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010717-512184.jpg?v=1763797837",
+   "published_at": "2026-12-10T11:44:15-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:46:23Z"
+  },
+  {
    "id": 10705890836764,
    "title": "Peake Ranch Pinot Noir Sta. Rita Hills 2022",
    "handle": "peake-ranch-pinot-noir-sta-rita-hills-2022",
@@ -71,56 +120,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T19:37:08Z"
-  },
-  {
-   "id": 10941301981468,
-   "title": "Modus Operandi Cellars Pinot Noir Silver Eagle Vineyard Sonoma Coast 2022",
-   "handle": "modus-operandi-cellars-pinot-noir-silver-eagle-vineyard-sonoma-coast-2022",
-   "url": "https://lastbottlewines.com/products/modus-operandi-cellars-pinot-noir-silver-eagle-vineyard-sonoma-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 85.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000027",
-   "variant_id": 54424669225244,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-17_75cfdc0a-7025-47a8-b65c-1686a25477cd.jpg?v=1786680749",
-   "published_at": "2026-12-10T11:35:13-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:37:08Z"
-  },
-  {
-   "id": 10795671191836,
-   "title": "Gary Farrell Pinot Noir McDonald Mountain Vineyard Russian River Valley 2023",
-   "handle": "gary-farrell-pinot-noir-mcdonald-mountain-vineyard-russian-river-valley-2023",
-   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-mcdonald-mountain-vineyard-russian-river-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 75.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Gary Farrell",
-   "sku": "1013713",
-   "variant_id": 53987580936476,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013713_LB_BottleShot_2.jpg?v=1777650634",
-   "published_at": "2026-12-10T11:33:04-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon",
-    "pdp"
-   ],
-   "first_seen": "2026-12-10T19:34:09Z"
   },
   {
    "id": 10660921409820,
