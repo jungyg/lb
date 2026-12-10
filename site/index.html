@@ -182,7 +182,16 @@ function ago(iso) {
   return hr < 48 ? plural(hr, "hour") + " ago" : plural(Math.round(hr / 24), "day") + " ago";
 }
 const fold = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-const safeUrl = (p) => (p.url && p.url.startsWith(STORE) ? p.url : null);
+// Marathon wines' product pages show the store's 404 page: they can only be seen and bought on
+// the homepage, and only while featured. So the featured offer links to the homepage, and other
+// Marathon wines get no link.
+const marathonOnly = (p) => (p.tags || []).some((t) => /marathon/i.test(t));
+function safeUrl(p) {
+  const featuredOnHome = state.offers.has(p) && (marathonOnly(p) || (state.data.offer && state.data.offer.special));
+  if (featuredOnHome) return SHOP.origin + "/";
+  if (marathonOnly(p)) return null;
+  return p.url && p.url.startsWith(STORE) ? p.url : null;
+}
 const thumb = (src, w) => (src && src.startsWith(CDN) ? `${src}${src.includes("?") ? "&" : "?"}width=${w}` : null);
 const isNew = (p) => p.first_seen && Date.now() - Date.parse(p.first_seen) < NEW_FOR_MS;
 
