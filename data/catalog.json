@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10962871189788,
+   "title": "La Fortuna Brunello di Montalcino 2021",
+   "handle": "la-fortuna-brunello-di-montalcino-2021",
+   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-2021",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 80.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013761",
+   "variant_id": 54490396557596,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013761_1.jpg?v=1788377609",
+   "published_at": "2026-12-10T09:48:44-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:51:17Z"
+  },
+  {
    "id": 10940402172188,
    "title": "Bold Wine Co. Pinot Noir Monterey 2022",
    "handle": "bold-pinot-noir-monterey-2022",
@@ -99,30 +124,6 @@
    "first_seen": "2026-12-10T17:38:56Z"
   },
   {
-   "id": 11054373273884,
-   "title": "Domaine de Bellene Vieilles Vignes Côte de Nuits-Villages 2022",
-   "handle": "domaine-de-bellene-vieilles-vignes-cote-de-nuits-villages-2022",
-   "url": "https://lastbottlewines.com/products/domaine-de-bellene-vieilles-vignes-cote-de-nuits-villages-2022",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 80.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015362",
-   "variant_id": 54898751013148,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-01_b14e3e65-2f85-4a76-8cf3-9a0df6877fd4.jpg?v=1796674892",
-   "published_at": "2026-12-10T09:34:59-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:35:56Z"
-  },
-  {
    "id": 10988728189212,
    "title": "Waypost Red Blend Columbia Valley 2021",
    "handle": "waypost-red-blend-columbia-valley-2021",
@@ -167,29 +168,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T17:29:52Z"
-  },
-  {
-   "id": 11081818407196,
-   "title": "Thomas Fogarty Chardonnay Langley Hill Vineyard Santa Cruz Mountains 2022",
-   "handle": "thomas-fogarty-chardonnay-langley-hill-vineyard-santa-cruz-mountains-2022",
-   "url": "https://lastbottlewines.com/products/thomas-fogarty-chardonnay-langley-hill-vineyard-santa-cruz-mountains-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 60.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001070",
-   "variant_id": 54988579733788,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_0d68ba84-7bf1-4a94-acf2-f65d8723119e.jpg?v=1796699690",
-   "published_at": "2026-12-10T09:24:40-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T17:26:50Z"
   },
   {
    "id": 10980516069660,
@@ -768,31 +746,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-10-13T06:15:15Z"
-  },
-  {
-   "id": 10660921409820,
-   "title": "Status Quo Pinot Noir Russian River Valley 2023",
-   "handle": "status-quo-pinot-noir-russian-river-valley-2023",
-   "url": "https://lastbottlewines.com/products/status-quo-pinot-noir-russian-river-valley-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 19.0,
-   "retail": 60.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011297",
-   "variant_id": 53345825816860,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011297-698482.jpg?v=1763797880",
-   "published_at": "2026-10-06T11:58:10-07:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "status:pdp"
-   ],
-   "first_seen": "2026-10-06T19:00:19Z"
   },
   {
    "id": 10846355652892,
