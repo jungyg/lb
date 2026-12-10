@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10988740739356,
+   "title": "Mullan Road Cabernet Franc Royal Slope 2022",
+   "handle": "mullan-road-cabernet-franc-royal-slope-2022",
+   "url": "https://lastbottlewines.com/products/mullan-road-cabernet-franc-royal-slope-2022",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 55.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000630",
+   "variant_id": 54623794331932,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_38e8fbb1-268d-42dd-a9b4-3fd031dc889e.jpg?v=1796169478",
+   "published_at": "2026-12-10T12:17:31-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:19:43Z"
+  },
+  {
    "id": 11074862612764,
    "title": "Wayfarer Pinot Noir The Estate Fort Ross-Seaview 2023",
    "handle": "wayfarer-pinot-noir-the-estate-fort-ross-seaview-2023",
@@ -99,30 +123,6 @@
    "first_seen": "2026-12-10T20:10:33Z"
   },
   {
-   "id": 11077862129948,
-   "title": "Cos d'Estournel Grand Cru Classé Saint-Estèphe 2020",
-   "handle": "cos-d-estournel-grand-cru-classe-saint-estephe-2020",
-   "url": "https://lastbottlewines.com/products/cos-d-estournel-grand-cru-classe-saint-estephe-2020",
-   "status": "other",
-   "available": true,
-   "price": 155.0,
-   "retail": 250.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015027",
-   "variant_id": 54975000379676,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-48_e24163d1-94fd-4ae7-a56c-3d1934daf436.jpg?v=1796442928",
-   "published_at": "2026-12-10T12:04:33-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:07:32Z"
-  },
-  {
    "id": 10958674198812,
    "title": "Domaine Jean-Marc Bernhard Pinot Noir Vogelgarten Alsace 2024",
    "handle": "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
@@ -140,29 +140,6 @@
    "variant_id": 54475794284828,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49_dcb890bb-0a88-451f-aeeb-391a7d4eb439.jpg?v=1795724173",
    "published_at": "2026-12-10T12:02:19-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T20:04:29Z"
-  },
-  {
-   "id": 10940132032796,
-   "title": "Westwood Estate Chardonnay Sangiacomo Roberts Road Vineyard Sonoma Coast 2022",
-   "handle": "westwood-estate-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2022",
-   "url": "https://lastbottlewines.com/products/westwood-estate-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 60.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000176",
-   "variant_id": 54422525575452,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_4337c3d7-1f8e-47e2-9fa8-ba3ed853504a.jpg?v=1786573856",
-   "published_at": "2026-12-10T12:02:15-08:00",
    "tags": [
     "freeship:1"
    ],
