@@ -1,6 +1,79 @@
 {
  "products": [
   {
+   "id": 10796522635548,
+   "title": "Grape Culture Cabernet Sauvignon Beckstoffer GIII Rutherford Napa Valley 2022",
+   "handle": "grape-culture-cabernet-sauvignon-beckstoffer-giii-rutherford-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-beckstoffer-giii-rutherford-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 75.0,
+   "retail": 200.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "WineBid",
+   "sku": "1013785",
+   "variant_id": 53990991429916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8040.jpg?v=1774292804",
+   "published_at": "2026-12-10T13:06:04-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:06:11Z"
+  },
+  {
+   "id": 10756717478172,
+   "title": "Penfolds Shiraz St. Henri South Australia 2017",
+   "handle": "penfolds-shiraz-st-henri-south-australia-2017",
+   "url": "https://lastbottlewines.com/products/penfolds-shiraz-st-henri-south-australia-2017",
+   "status": "other",
+   "available": true,
+   "price": 97.0,
+   "retail": 180.0,
+   "discount": 46,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013501",
+   "variant_id": 53880198594844,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013501_LB_BottleShot.jpg?v=1770831441",
+   "published_at": "2026-12-10T13:06:03-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:06:11Z"
+  },
+  {
+   "id": 10660926587164,
+   "title": "Giovanni Manzone Barolo Gramolere Riserva 1995",
+   "handle": "giovanni-manzone-barolo-gramolere-riserva-1995",
+   "url": "https://lastbottlewines.com/products/giovanni-manzone-barolo-gramolere-riserva-1995",
+   "status": "other",
+   "available": true,
+   "price": 219.0,
+   "retail": 300.0,
+   "discount": 27,
+   "free_ship": 1,
+   "vintage": 1995,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1006805",
+   "variant_id": 53345830994204,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1006805-236524.jpg?v=1769374428",
+   "published_at": "2026-12-10T13:05:19-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:06:11Z"
+  },
+  {
    "id": 11054373241116,
    "title": "Maison Roche de Bellene Chambolle-Musigny 2021",
    "handle": "maison-roche-de-bellene-chambolle-musigny-2021",
@@ -42,102 +115,6 @@
    "variant_id": 54413094912284,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8184_0273a96f-5b13-48dd-8911-b461df977102.jpg?v=1787168446",
    "published_at": "2026-12-10T13:01:55-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:03:06Z"
-  },
-  {
-   "id": 11077861769500,
-   "title": "Château Pape Clément Rouge Pessac-Léognan 2020",
-   "handle": "chateau-pape-clement-rouge-pessac-leognan-2020",
-   "url": "https://lastbottlewines.com/products/chateau-pape-clement-rouge-pessac-leognan-2020",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 145.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000824",
-   "variant_id": 54974999757084,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-39_5e81ba08-13e3-48cd-b297-4eeb71499d29.jpg?v=1796442170",
-   "published_at": "2026-12-10T13:01:35-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:03:06Z"
-  },
-  {
-   "id": 10612536475932,
-   "title": "E. Guigal Ermitage Ex-Voto Rouge 2018",
-   "handle": "e-guigal-ermitage-ex-voto-rouge-2018",
-   "url": "https://lastbottlewines.com/products/e-guigal-ermitage-ex-voto-rouge-2018",
-   "status": "other",
-   "available": true,
-   "price": 238.0,
-   "retail": 350.0,
-   "discount": 32,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBR33718",
-   "variant_id": 53005978599708,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-42_090364a1-3d9f-49c9-bbe8-a0ca43d0fd8a.jpg?v=1796701031",
-   "published_at": "2026-12-10T13:01:10-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:03:06Z"
-  },
-  {
-   "id": 11047020495132,
-   "title": "Mending Wall Cabernet Sauvignon Godward Vineyard Rutherford Napa Valley 2021",
-   "handle": "mending-wall-cabernet-sauvignon-godward-vineyard-rutherford-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/mending-wall-cabernet-sauvignon-godward-vineyard-rutherford-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 99.0,
-   "retail": 160.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007392",
-   "variant_id": 54861613367580,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-08-3.jpg?v=1796684867",
-   "published_at": "2026-12-10T13:00:29-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:03:06Z"
-  },
-  {
-   "id": 11077862687004,
-   "title": "Domaine de la Romanée-Conti Corton Grand Cru 2019",
-   "handle": "domaine-de-la-romanee-conti-corton-grand-cru-2019",
-   "url": "https://lastbottlewines.com/products/domaine-de-la-romanee-conti-corton-grand-cru-2019",
-   "status": "other",
-   "available": true,
-   "price": 2699.0,
-   "retail": 2900.0,
-   "discount": 7,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000830",
-   "variant_id": 54975001821468,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-06_64664ee8-194f-40a0-b32f-6cb04d5e643a.jpg?v=1796435129",
-   "published_at": "2026-12-10T13:00:28-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
@@ -234,30 +211,6 @@
    "published_at": "2026-12-10T12:35:55-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-10T20:38:06Z"
-  },
-  {
-   "id": 10744257085724,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2017 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 199.0,
-   "retail": 750.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012979",
-   "variant_id": 53796680270108,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012979_LB_BottleShot-6.jpg?v=1787766153",
-   "published_at": "2026-12-10T12:35:07-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
    ],
    "first_seen": "2026-12-10T20:38:06Z"
   },
