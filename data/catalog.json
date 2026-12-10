@@ -27,30 +27,6 @@
    "first_seen": "2026-12-10T20:41:00Z"
   },
   {
-   "id": 11081712566556,
-   "title": "E. Guigal Blanc Lieu-Dit Saint-Joseph 2023",
-   "handle": "e-guigal-blanc-lieu-dit-saint-joseph-2023",
-   "url": "https://lastbottlewines.com/products/e-guigal-blanc-lieu-dit-saint-joseph-2023",
-   "status": "other",
-   "available": true,
-   "price": 64.0,
-   "retail": 96.0,
-   "discount": 33,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001033",
-   "variant_id": 54988333121820,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_bde1df86-7459-4004-8731-f09d9cccaf43.jpg?v=1796700338",
-   "published_at": "2026-12-10T12:40:14-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:41:00Z"
-  },
-  {
    "id": 10981330256156,
    "title": "Broccardo Barolo Bricco San Pietro 2022",
    "handle": "broccardo-barolo-bricco-san-pietro-2022",
@@ -81,9 +57,9 @@
    "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l",
    "status": "other",
    "available": true,
-   "price": 219.0,
+   "price": 199.0,
    "retail": 750.0,
-   "discount": 71,
+   "discount": 73,
    "free_ship": 1,
    "vintage": 2017,
    "is_wine": true,
