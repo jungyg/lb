@@ -599,32 +599,6 @@
    "first_seen": "2026-10-13T06:15:15Z"
   },
   {
-   "id": 10846355652892,
-   "title": "Stags' Leap Winery Chardonnay Napa Valley 2022 (Half Bottle 375mL)",
-   "handle": "stags-leap-winery-chardonnay-napa-valley-2022-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/stags-leap-winery-chardonnay-napa-valley-2022-half-bottle-375ml",
-   "status": "pdp",
-   "available": true,
-   "price": 10.0,
-   "retail": 20.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015241",
-   "variant_id": 54134637953308,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/StagsLeap_1015241_LB_BottleShot_2.jpg?v=1782227822",
-   "published_at": "2026-09-30T11:57:56-07:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "product:welcome_flow",
-    "status:pdp"
-   ],
-   "first_seen": "2026-09-30T19:00:25Z"
-  },
-  {
    "id": 10705891459356,
    "title": "Massimo Rivetti Froi Barbaresco 2021",
    "handle": "massimo-rivetti-froi-barbaresco-2021",
