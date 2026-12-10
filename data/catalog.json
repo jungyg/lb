@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11074862481692,
+   "title": "Fisher Vineyards Cabernet Sauvignon Wedding Vineyard Sonoma County 2019",
+   "handle": "fisher-vineyards-cabernet-sauvignon-wedding-vineyard-sonoma-county-2019",
+   "url": "https://lastbottlewines.com/products/fisher-vineyards-cabernet-sauvignon-wedding-vineyard-sonoma-county-2019",
+   "status": "other",
+   "available": true,
+   "price": 135.0,
+   "retail": 225.0,
+   "discount": 40,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000994",
+   "variant_id": 54961885315356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-109.jpg?v=1796698005",
+   "published_at": "2026-12-10T13:32:34-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:33:14Z"
+  },
+  {
+   "id": 11077862457628,
+   "title": "Château Pichon Longueville Comtesse de Lalande Grand Cru Classé Pauillac 2020",
+   "handle": "chateau-pichon-longueville-comtesse-de-lalande-grand-cru-classe-pauillac-2020",
+   "url": "https://lastbottlewines.com/products/chateau-pichon-longueville-comtesse-de-lalande-grand-cru-classe-pauillac-2020",
+   "status": "other",
+   "available": true,
+   "price": 149.0,
+   "retail": 300.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014448",
+   "variant_id": 54975001428252,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-32.jpg?v=1796441032",
+   "published_at": "2026-12-10T13:30:41-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:33:14Z"
+  },
+  {
    "id": 10824282702108,
    "title": "Cascina Adelaide Barolo Cannubi 2020",
    "handle": "cascina-adelaide-barolo-cannubi-2020",
@@ -68,8 +116,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-123.jpg?v=1796699032",
    "published_at": "2026-12-10T13:28:09-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T21:30:12Z"
   },
@@ -92,32 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010170-133802.jpg?v=1769374335",
    "published_at": "2026-12-10T13:26:10-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:27:12Z"
-  },
-  {
-   "id": 11074861990172,
-   "title": "Paul Hobbs Pinot Noir Cleary Estate Sonoma Coast 2024",
-   "handle": "paul-hobbs-pinot-noir-cleary-estate-sonoma-coast-2024",
-   "url": "https://lastbottlewines.com/products/paul-hobbs-pinot-noir-cleary-estate-sonoma-coast-2024",
-   "status": "other",
-   "available": true,
-   "price": 85.0,
-   "retail": 120.0,
-   "discount": 29,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000689",
-   "variant_id": 54961884823836,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-122-2.jpg?v=1796698991",
-   "published_at": "2026-12-10T13:25:08-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T21:27:12Z"
   },
@@ -791,57 +813,6 @@
     "freeship:4",
     "status:pdp",
     "status:pdp_ad"
-   ],
-   "first_seen": null
-  },
-  {
-   "id": 10776263000348,
-   "title": "8th Art Cabernet Sauvignon Napa Valley 2024",
-   "handle": "8th-art-cabernet-sauvignon-napa-valley-2024",
-   "url": "https://lastbottlewines.com/products/8th-art-cabernet-sauvignon-napa-valley-2024",
-   "status": "pdp",
-   "available": true,
-   "price": 29.0,
-   "retail": 105.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013509",
-   "variant_id": 53937148231964,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013509_LB_BottleShot_1.jpg?v=1776786758",
-   "published_at": "2026-09-08T15:36:28-07:00",
-   "tags": [
-    "collection:swirl",
-    "display:no-seo",
-    "freeship:1",
-    "freeship:3",
-    "status:pdp"
-   ],
-   "first_seen": null
-  },
-  {
-   "id": 10861550567708,
-   "title": "Il Molino di Grace Chianti Classico Riserva 2022",
-   "handle": "ii-molino-di-grace-chianti-classico-riserva-2022",
-   "url": "https://lastbottlewines.com/products/ii-molino-di-grace-chianti-classico-riserva-2022",
-   "status": "pdp",
-   "available": true,
-   "price": 24.0,
-   "retail": 45.0,
-   "discount": 47,
-   "free_ship": 3,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012480",
-   "variant_id": 54174540497180,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IlMolinoDiGrace_1012480_LB_BottleShot.jpg?v=1783096419",
-   "published_at": "2026-09-07T09:21:16-07:00",
-   "tags": [
-    "freeship:3",
-    "status:pdp"
    ],
    "first_seen": null
   },
