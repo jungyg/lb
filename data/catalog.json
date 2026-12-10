@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081712566556,
+   "title": "E. Guigal Blanc Lieu-Dit Saint-Joseph 2023",
+   "handle": "e-guigal-blanc-lieu-dit-saint-joseph-2023",
+   "url": "https://lastbottlewines.com/products/e-guigal-blanc-lieu-dit-saint-joseph-2023",
+   "status": "other",
+   "available": true,
+   "price": 64.0,
+   "retail": 96.0,
+   "discount": 33,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001033",
+   "variant_id": 54988333121820,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_bde1df86-7459-4004-8731-f09d9cccaf43.jpg?v=1796700338",
+   "published_at": "2026-12-10T12:45:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:47:05Z"
+  },
+  {
    "id": 10660934385948,
    "title": "Alberto Voerzio La Serra Barolo 2021",
    "handle": "alberto-voerzio-la-serra-barolo-2021",
@@ -100,30 +124,6 @@
    "first_seen": "2026-12-10T20:34:54Z"
   },
   {
-   "id": 11054372978972,
-   "title": "Maison Roche de Bellene Mercurey 2021",
-   "handle": "maison-roche-de-bellene-mercurey-2021",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-mercurey-2021",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 65.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015361",
-   "variant_id": 54898750718236,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-23_a9bf8942-27c4-4fa8-aa87-e64edd55f199.jpg?v=1796677814",
-   "published_at": "2026-12-10T12:28:48-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:28:49Z"
-  },
-  {
    "id": 11081874440476,
    "title": "Cordant Red Blend Indocile Central Coast 2023",
    "handle": "cordant-red-blend-indocile-central-coast-2023-1",
@@ -145,53 +145,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T20:28:49Z"
-  },
-  {
-   "id": 11047185449244,
-   "title": "Champagne Vincent Testulat Carte d’Or Blanc de Noirs Brut NV",
-   "handle": "champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
-   "url": "https://lastbottlewines.com/products/champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 50.0,
-   "discount": 22,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010003",
-   "variant_id": 54862004912412,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneVincentTestulatCartedOrBlancdeNoirsBrutNV_1010003_LB_BottleShot-18.jpg?v=1795665475",
-   "published_at": "2026-12-10T12:20:01-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-10T20:22:45Z"
-  },
-  {
-   "id": 10988740739356,
-   "title": "Mullan Road Cabernet Franc Royal Slope 2022",
-   "handle": "mullan-road-cabernet-franc-royal-slope-2022",
-   "url": "https://lastbottlewines.com/products/mullan-road-cabernet-franc-royal-slope-2022",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 55.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000630",
-   "variant_id": 54623794331932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_38e8fbb1-268d-42dd-a9b4-3fd031dc889e.jpg?v=1796169478",
-   "published_at": "2026-12-10T12:17:31-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T20:19:43Z"
   },
   {
    "id": 10980516069660,
