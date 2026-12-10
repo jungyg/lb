@@ -1,6 +1,127 @@
 {
  "products": [
   {
+   "id": 10941442949404,
+   "title": "Domaine de Bellene Les Grèves Beaune Premier Cru 2020",
+   "handle": "domaine-de-bellene-les-greves-beaune-premier-cru-2020",
+   "url": "https://lastbottlewines.com/products/domaine-de-bellene-les-greves-beaune-premier-cru-2020",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 200.0,
+   "discount": 45,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015318",
+   "variant_id": 54425019679004,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-55.jpg?v=1787099569",
+   "published_at": "2026-12-10T13:38:33-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:39:14Z"
+  },
+  {
+   "id": 11081712828700,
+   "title": "E. Guigal La Turque Côte-Rôtie 2021",
+   "handle": "e-guigal-la-turque-cote-rotie-2021",
+   "url": "https://lastbottlewines.com/products/e-guigal-la-turque-cote-rotie-2021",
+   "status": "other",
+   "available": true,
+   "price": 400.0,
+   "retail": 430.0,
+   "discount": 7,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001041",
+   "variant_id": 54988333383964,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40_ab05fdc5-78ae-42ba-b49c-a16fb66e72c7.jpg?v=1796700925",
+   "published_at": "2026-12-10T13:37:38-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:39:14Z"
+  },
+  {
+   "id": 10776092868892,
+   "title": "Kapcsándy Cabernet Franc Rapszodia Yountville Napa Valley 2018",
+   "handle": "kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2018",
+   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2018",
+   "status": "other",
+   "available": true,
+   "price": 129.0,
+   "retail": 350.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013488",
+   "variant_id": 53936556278044,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7579.jpg?v=1772651522",
+   "published_at": "2026-12-10T13:37:11-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:39:14Z"
+  },
+  {
+   "id": 11081712402716,
+   "title": "Petrolo Cabernet Sauvignon Campo Lusso Val d'Arno di Sopra 2021",
+   "handle": "petrolo-cabernet-sauvignon-campo-lusso-val-d-arno-di-sopra-2021",
+   "url": "https://lastbottlewines.com/products/petrolo-cabernet-sauvignon-campo-lusso-val-d-arno-di-sopra-2021",
+   "status": "other",
+   "available": true,
+   "price": 68.0,
+   "retail": 157.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001048",
+   "variant_id": 54988332957980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_0cdc238f-1ca5-44de-92af-ad01c2087782.jpg?v=1796699661",
+   "published_at": "2026-12-10T13:37:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:39:14Z"
+  },
+  {
+   "id": 11054373175580,
+   "title": "Maison Roche de Bellene Charmes Meursault Premier Cru 2022",
+   "handle": "maison-roche-de-bellene-charmes-meursault-premier-cru-2022",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-charmes-meursault-premier-cru-2022",
+   "status": "other",
+   "available": true,
+   "price": 120.0,
+   "retail": 170.0,
+   "discount": 29,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015331",
+   "variant_id": 54898750914844,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-38_6753cece-3e65-4822-beb5-c093e8e49d08.jpg?v=1796695553",
+   "published_at": "2026-12-10T13:36:57-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:39:14Z"
+  },
+  {
    "id": 10798784774428,
    "title": "Champagne Louis Roederer Cristal Vinothèque Edition Brut 2004 (Magnum 1.5L)",
    "handle": "champagne-louis-roederer-cristal-vinotheque-edition-brut-2004-magnum-1-5l",
@@ -47,79 +168,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T21:36:14Z"
-  },
-  {
-   "id": 11074862481692,
-   "title": "Fisher Vineyards Cabernet Sauvignon Wedding Vineyard Sonoma County 2019",
-   "handle": "fisher-vineyards-cabernet-sauvignon-wedding-vineyard-sonoma-county-2019",
-   "url": "https://lastbottlewines.com/products/fisher-vineyards-cabernet-sauvignon-wedding-vineyard-sonoma-county-2019",
-   "status": "other",
-   "available": true,
-   "price": 135.0,
-   "retail": 225.0,
-   "discount": 40,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000994",
-   "variant_id": 54961885315356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-109.jpg?v=1796698005",
-   "published_at": "2026-12-10T13:32:34-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:33:14Z"
-  },
-  {
-   "id": 11077862457628,
-   "title": "Château Pichon Longueville Comtesse de Lalande Grand Cru Classé Pauillac 2020",
-   "handle": "chateau-pichon-longueville-comtesse-de-lalande-grand-cru-classe-pauillac-2020",
-   "url": "https://lastbottlewines.com/products/chateau-pichon-longueville-comtesse-de-lalande-grand-cru-classe-pauillac-2020",
-   "status": "other",
-   "available": true,
-   "price": 149.0,
-   "retail": 300.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014448",
-   "variant_id": 54975001428252,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-32.jpg?v=1796441032",
-   "published_at": "2026-12-10T13:30:41-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:33:14Z"
-  },
-  {
-   "id": 10824282702108,
-   "title": "Cascina Adelaide Barolo Cannubi 2020",
-   "handle": "cascina-adelaide-barolo-cannubi-2020",
-   "url": "https://lastbottlewines.com/products/cascina-adelaide-barolo-cannubi-2020",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 125.0,
-   "discount": 53,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012926",
-   "variant_id": 54067013320988,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012926_LB_BottleShot_2.jpg?v=1777999747",
-   "published_at": "2026-12-10T13:30:02-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:30:12Z"
   },
   {
    "id": 11081712795932,
@@ -812,8 +860,7 @@
    "tags": [
     "freeship:1",
     "freeship:4",
-    "status:pdp",
-    "status:pdp_ad"
+    "status:pdp"
    ],
    "first_seen": null
   },
