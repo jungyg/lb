@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11074862252316,
+   "title": "Silver Oak Cabernet Sauvignon Alexander Valley 2022",
+   "handle": "silver-oak-cabernet-sauvignon-alexander-valley-2022",
+   "url": "https://lastbottlewines.com/products/silver-oak-cabernet-sauvignon-alexander-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 80.0,
+   "discount": 26,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000996",
+   "variant_id": 54961885085980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-106.jpg?v=1796697819",
+   "published_at": "2026-12-10T10:20:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:21:36Z"
+  },
+  {
+   "id": 11007707545884,
+   "title": "Alma Rosa Chardonnay North Slope Vineyard Sta. Rita Hills 2023",
+   "handle": "alma-rosa-chardonnay-north-slope-vineyard-sta-rita-hills-2023",
+   "url": "https://lastbottlewines.com/products/alma-rosa-chardonnay-north-slope-vineyard-sta-rita-hills-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 40.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000786",
+   "variant_id": 54688828490012,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_71704231-6ad6-4e3f-9ba6-87bc5c08302d.jpg?v=1796778139",
+   "published_at": "2026-12-10T10:18:47-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:21:36Z"
+  },
+  {
    "id": 11077863276828,
    "title": "Château Le Gay Pomerol 2020",
    "handle": "chateau-le-gay-pomerol-2020",
@@ -73,30 +121,6 @@
    "first_seen": "2026-12-10T18:12:33Z"
   },
   {
-   "id": 11101264806172,
-   "title": "Crescere Red Blend Alexander Valley 2018",
-   "handle": "crescere-red-blend-alexander-valley-2018",
-   "url": "https://lastbottlewines.com/products/crescere-red-blend-alexander-valley-2018",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 100.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000581",
-   "variant_id": 55040479789340,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-22_31a41aad-93a5-4058-a41a-8b2bf7a77a86.jpg?v=1796780847",
-   "published_at": "2026-12-10T10:09:14-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:12:33Z"
-  },
-  {
    "id": 10979819290908,
    "title": "Tour Saint Martin Rouge Pommerais Menetou Salon 2022",
    "handle": "tour-saint-martin-rouge-pommerais-menetou-salon-2022",
@@ -115,8 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-69.jpg?v=1795650963",
    "published_at": "2026-12-10T10:08:20-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T18:09:26Z"
   },
