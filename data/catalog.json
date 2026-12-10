@@ -108,7 +108,7 @@
    "price": 95.0,
    "retail": 150.0,
    "discount": 37,
-   "free_ship": 2,
+   "free_ship": 1,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -117,6 +117,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-JeanDeus-ExMachinaChateauneuf-du-Pape2023_1014056_LB_BottleShot.jpg?v=1795203900",
    "published_at": "2026-11-23T09:53:35-08:00",
    "tags": [
+    "freeship:1",
     "freeship:2",
     "status:pdp"
    ],
@@ -156,7 +157,7 @@
    "price": 35.0,
    "retail": 68.0,
    "discount": 49,
-   "free_ship": 4,
+   "free_ship": 1,
    "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -165,6 +166,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DomaineJean-MarcBernhardPinotNoirHinterburgAlsace2022_1015260_LB_BottleShot.jpg?v=1794937782",
    "published_at": "2026-11-19T09:57:19-08:00",
    "tags": [
+    "freeship:1",
     "freeship:4",
     "status:pdp"
    ],
@@ -331,7 +333,7 @@
    "price": 35.0,
    "retail": 98.0,
    "discount": 64,
-   "free_ship": 4,
+   "free_ship": 1,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -340,6 +342,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Dylans_Ghost_1015240_LB_BottleShot_1.jpg?v=1781028351",
    "published_at": "2026-11-04T11:06:34-08:00",
    "tags": [
+    "freeship:1",
     "freeship:4",
     "last-bottle-credit-awarded",
     "status:pdp"
@@ -480,7 +483,7 @@
    "price": 59.0,
    "retail": 111.0,
    "discount": 47,
-   "free_ship": 2,
+   "free_ship": 1,
    "vintage": 2017,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -489,6 +492,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Blackbird_1015451_LB_BottleShot.jpg?v=1784652300",
    "published_at": "2026-10-19T16:05:21-07:00",
    "tags": [
+    "freeship:1",
     "freeship:2",
     "status:pdp"
    ],
@@ -504,7 +508,7 @@
    "price": 49.0,
    "retail": 175.0,
    "discount": 72,
-   "free_ship": 2,
+   "free_ship": 1,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -514,6 +518,7 @@
    "published_at": "2026-10-15T10:23:27-07:00",
    "tags": [
     "backup",
+    "freeship:1",
     "freeship:2",
     "status:pdp",
     "status:pdp_ad"
@@ -581,7 +586,7 @@
    "price": 36.0,
    "retail": 89.0,
    "discount": 60,
-   "free_ship": 3,
+   "free_ship": 1,
    "vintage": 2020,
    "is_wine": true,
    "vendor": "ASSETING S.R.L.",
@@ -590,6 +595,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Sleeper_Brunello_di_Montalcino_2020_1012494_LB_BottleShot.jpg?v=1789090425",
    "published_at": "2026-10-12T23:05:24-07:00",
    "tags": [
+    "freeship:1",
     "freeship:3",
     "status:pdp",
     "status:pdp_ad"
@@ -606,7 +612,7 @@
    "price": 19.0,
    "retail": 60.0,
    "discount": 68,
-   "free_ship": 4,
+   "free_ship": 1,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -615,6 +621,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011297-698482.jpg?v=1763797880",
    "published_at": "2026-10-06T11:58:10-07:00",
    "tags": [
+    "freeship:1",
     "freeship:4",
     "status:pdp"
    ],
@@ -630,7 +637,7 @@
    "price": 10.0,
    "retail": 20.0,
    "discount": 50,
-   "free_ship": 4,
+   "free_ship": 1,
    "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -639,6 +646,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/StagsLeap_1015241_LB_BottleShot_2.jpg?v=1782227822",
    "published_at": "2026-09-30T11:57:56-07:00",
    "tags": [
+    "freeship:1",
     "freeship:4",
     "product:welcome_flow",
     "status:pdp"
@@ -679,7 +687,7 @@
    "price": 22.0,
    "retail": 65.0,
    "discount": 66,
-   "free_ship": 4,
+   "free_ship": 1,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -688,6 +696,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000036.jpg?v=1788378590",
    "published_at": "2026-09-11T10:22:58-07:00",
    "tags": [
+    "freeship:1",
     "freeship:4",
     "status:pdp",
     "status:pdp_ad"
@@ -704,7 +713,7 @@
    "price": 29.0,
    "retail": 105.0,
    "discount": 72,
-   "free_ship": 3,
+   "free_ship": 1,
    "vintage": 2024,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -715,6 +724,7 @@
    "tags": [
     "collection:swirl",
     "display:no-seo",
+    "freeship:1",
     "freeship:3",
     "status:pdp"
    ],
@@ -807,7 +817,7 @@
    "price": 15.0,
    "retail": 35.0,
    "discount": 57,
-   "free_ship": 6,
+   "free_ship": 1,
    "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -816,6 +826,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NorthValleyVineyards_1015516_LB_BottleShot-5.jpg?v=1781110920",
    "published_at": "2026-08-26T10:18:32-07:00",
    "tags": [
+    "freeship:1",
     "freeship:6",
     "status:pdp",
     "status:pdp_ad"
@@ -857,7 +868,7 @@
    "price": 49.0,
    "retail": 150.0,
    "discount": 67,
-   "free_ship": 2,
+   "free_ship": 1,
    "vintage": 2021,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -867,6 +878,7 @@
    "published_at": "2026-08-24T11:58:42-07:00",
    "tags": [
     "display:no-seo",
+    "freeship:1",
     "freeship:2",
     "status:pdp",
     "status:pdp_ad"
@@ -908,7 +920,7 @@
    "price": 35.0,
    "retail": 75.0,
    "discount": 53,
-   "free_ship": 2,
+   "free_ship": 1,
    "vintage": 2020,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -917,6 +929,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012463_LB_BottleShot.jpg?v=1773158035",
    "published_at": "2026-08-20T11:25:48-07:00",
    "tags": [
+    "freeship:1",
     "freeship:2",
     "pdp",
     "product:welcome_flow",
@@ -2352,7 +2365,7 @@
    "price": 39.0,
    "retail": 132.0,
    "discount": 70,
-   "free_ship": 4,
+   "free_ship": 1,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -2361,6 +2374,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013893_LB_BottleShot.jpg?v=1780338951",
    "published_at": "2026-06-02T09:53:24-07:00",
    "tags": [
+    "freeship:1",
     "freeship:4",
     "last-bottle-credit-awarded",
     "status:pastoffer"
