@@ -1,6 +1,78 @@
 {
  "products": [
   {
+   "id": 11074862285084,
+   "title": "Nickel & Nickel 'John C. Sullenger Vineyard' Cabernet Sauvignon Oakville 2022",
+   "handle": "nickel-nickel-john-c-sullenger-vineyard-cabernet-sauvignon-oakville-2022",
+   "url": "https://lastbottlewines.com/products/nickel-nickel-john-c-sullenger-vineyard-cabernet-sauvignon-oakville-2022",
+   "status": "other",
+   "available": true,
+   "price": 82.0,
+   "retail": 135.0,
+   "discount": 39,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008051",
+   "variant_id": 54961885118748,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-119.jpg?v=1796698696",
+   "published_at": "2026-12-10T13:12:01-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:12:08Z"
+  },
+  {
+   "id": 11077862818076,
+   "title": "Château Cheval Blanc Saint-Émilion Grand Cru Classe 2020",
+   "handle": "chateau-cheval-blanc-saint-emilion-grand-cru-classe-2020",
+   "url": "https://lastbottlewines.com/products/chateau-cheval-blanc-saint-emilion-grand-cru-classe-2020",
+   "status": "other",
+   "available": true,
+   "price": 549.0,
+   "retail": 775.0,
+   "discount": 29,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010034",
+   "variant_id": 54975002444060,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-08_8f12597a-c806-4413-8fd9-8a01b440312b.jpg?v=1796435275",
+   "published_at": "2026-12-10T13:11:17-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:12:08Z"
+  },
+  {
+   "id": 10660902502684,
+   "title": "Castello di Montepò by Jacopo Biondi BBS11 Santi Poggio Ferro Toscana 2020",
+   "handle": "castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
+   "url": "https://lastbottlewines.com/products/castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
+   "status": "other",
+   "available": true,
+   "price": 119.0,
+   "retail": 275.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "LBTARGPF",
+   "variant_id": 53345802617116,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBTARGPF-600464.jpg?v=1763797785",
+   "published_at": "2026-12-10T13:09:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:12:08Z"
+  },
+  {
    "id": 11077862752540,
    "title": "Château Haut-Brion Premier Grand Cru Classé Pessac-Léognan 2020",
    "handle": "chateau-haut-brion-premier-grand-cru-classe-pessac-leognan-2020",
@@ -23,78 +95,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T21:09:06Z"
-  },
-  {
-   "id": 11054373962012,
-   "title": "Cobb Pinot Noir Estate Coastlands Vineyard Sonoma Coast 2021",
-   "handle": "cobb-pinot-noir-estate-coastlands-vineyard-sonoma-coast-2021",
-   "url": "https://lastbottlewines.com/products/cobb-pinot-noir-estate-coastlands-vineyard-sonoma-coast-2021",
-   "status": "other",
-   "available": true,
-   "price": 51.0,
-   "retail": 90.0,
-   "discount": 43,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "AALH7TU1",
-   "variant_id": 54898751930652,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-30_b619c9ac-52a8-4994-876c-b7500f114886.jpg?v=1796694223",
-   "published_at": "2026-12-10T13:06:59-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:09:06Z"
-  },
-  {
-   "id": 11077863407900,
-   "title": "Château Lafleur Pomerol 2010",
-   "handle": "chateau-lafleur-pomerol-2010",
-   "url": "https://lastbottlewines.com/products/chateau-lafleur-pomerol-2010",
-   "status": "other",
-   "available": true,
-   "price": 979.0,
-   "retail": 2000.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2010,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000828",
-   "variant_id": 54975003525404,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-38_9e9097d3-f266-41d8-b8f3-ade6acc68c0b.jpg?v=1796442100",
-   "published_at": "2026-12-10T13:06:24-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:09:06Z"
-  },
-  {
-   "id": 10796522635548,
-   "title": "Grape Culture Cabernet Sauvignon Beckstoffer GIII Rutherford Napa Valley 2022",
-   "handle": "grape-culture-cabernet-sauvignon-beckstoffer-giii-rutherford-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-beckstoffer-giii-rutherford-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 75.0,
-   "retail": 200.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "WineBid",
-   "sku": "1013785",
-   "variant_id": 53990991429916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8040.jpg?v=1774292804",
-   "published_at": "2026-12-10T13:06:04-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:06:11Z"
   },
   {
    "id": 10807833461020,
@@ -142,29 +142,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T20:50:06Z"
-  },
-  {
-   "id": 11081712566556,
-   "title": "E. Guigal Blanc Lieu-Dit Saint-Joseph 2023",
-   "handle": "e-guigal-blanc-lieu-dit-saint-joseph-2023",
-   "url": "https://lastbottlewines.com/products/e-guigal-blanc-lieu-dit-saint-joseph-2023",
-   "status": "other",
-   "available": true,
-   "price": 64.0,
-   "retail": 96.0,
-   "discount": 33,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001033",
-   "variant_id": 54988333121820,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_bde1df86-7459-4004-8731-f09d9cccaf43.jpg?v=1796700338",
-   "published_at": "2026-12-10T12:45:00-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T20:47:05Z"
   },
   {
    "id": 10980516069660,
