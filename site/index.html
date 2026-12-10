@@ -458,9 +458,9 @@ async function load() {
         }
       : null;
     // Show whichever copy is newest: normally the live one; the deployed one if the store is unreachable.
-    const best = [state.data, state.saved, liveData].filter(Boolean)
-      .reduce((a, b) => (Date.parse(b.updated) > Date.parse(a.updated) ? b : a), null);
-    if (!best) throw savedErr || live.reason;
+    const copies = [state.data, state.saved, liveData].filter(Boolean);
+    if (!copies.length) throw savedErr || live.reason;
+    const best = copies.reduce((a, b) => (Date.parse(b.updated) > Date.parse(a.updated) ? b : a));
     const key = (d) => JSON.stringify([d.products, d.current || null, d.offer || null]);
     const changed = !state.data || key(best) !== key(state.data);
     state.data = best;
