@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11054373273884,
+   "title": "Domaine de Bellene Vieilles Vignes Côte de Nuits-Villages 2022",
+   "handle": "domaine-de-bellene-vieilles-vignes-cote-de-nuits-villages-2022",
+   "url": "https://lastbottlewines.com/products/domaine-de-bellene-vieilles-vignes-cote-de-nuits-villages-2022",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 80.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015362",
+   "variant_id": 54898751013148,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-01_b14e3e65-2f85-4a76-8cf3-9a0df6877fd4.jpg?v=1796674892",
+   "published_at": "2026-12-10T09:34:59-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:35:56Z"
+  },
+  {
+   "id": 11047185350940,
+   "title": "Hiller Sparkling Grüner Veltliner Reserve Brut Niederösterreich 2023",
+   "handle": "hiller-sparkling-gruner-veltliner-reserve-brut-niederosterreich-2023",
+   "url": "https://lastbottlewines.com/products/hiller-sparkling-gruner-veltliner-reserve-brut-niederosterreich-2023",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 55.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015429",
+   "variant_id": 54862004814108,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_89eb37fc-4179-451a-ac1e-245baa23f8f1.jpg?v=1796799290",
+   "published_at": "2026-12-10T09:34:07-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:35:56Z"
+  },
+  {
    "id": 10988728189212,
    "title": "Waypost Red Blend Columbia Valley 2021",
    "handle": "waypost-red-blend-columbia-valley-2021",
@@ -71,54 +119,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T17:26:50Z"
-  },
-  {
-   "id": 11077862195484,
-   "title": "Château Haut-Bailly Grand Cru Classé Pessac-Léognan 2020",
-   "handle": "chateau-haut-bailly-grand-cru-classe-pessac-leognan-2020",
-   "url": "https://lastbottlewines.com/products/chateau-haut-bailly-grand-cru-classe-pessac-leognan-2020",
-   "status": "other",
-   "available": true,
-   "price": 109.0,
-   "retail": 200.0,
-   "discount": 45,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014197",
-   "variant_id": 54975000445212,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-45.jpg?v=1796442742",
-   "published_at": "2026-12-10T09:20:54-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:23:37Z"
-  },
-  {
-   "id": 11081874506012,
-   "title": "Cordant Pinot Noir Radian Vineyard Sta Rita Hills 2024",
-   "handle": "cordant-pinot-noir-radian-vineyard-sta-rita-hills-2024",
-   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-radian-vineyard-sta-rita-hills-2024",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 60.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000981",
-   "variant_id": 54988738330908,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_45485e69-98dd-47b0-b842-a2a38a64729d.jpg?v=1796703245",
-   "published_at": "2026-12-10T09:16:42-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:17:27Z"
   },
   {
    "id": 10830746485020,
