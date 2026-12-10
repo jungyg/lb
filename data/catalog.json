@@ -1,6 +1,57 @@
 {
  "products": [
   {
+   "id": 9659093156124,
+   "title": "Angela Vineyards Pinot Noir Bramble Hill Vineyard Yamhill-Carlton 2019",
+   "handle": "angela-vineyards-pinot-noir-bramble-hill-vineyard-yamhill-carlton-2019-13719",
+   "url": "https://lastbottlewines.com/products/angela-vineyards-pinot-noir-bramble-hill-vineyard-yamhill-carlton-2019-13719",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 38.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1009929",
+   "variant_id": 49891609706780,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-62.jpg?v=1795570477",
+   "published_at": "2026-12-10T11:30:57-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:31:07Z"
+  },
+  {
+   "id": 10660921409820,
+   "title": "Status Quo Pinot Noir Russian River Valley 2023",
+   "handle": "status-quo-pinot-noir-russian-river-valley-2023",
+   "url": "https://lastbottlewines.com/products/status-quo-pinot-noir-russian-river-valley-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011297",
+   "variant_id": 53345825816860,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011297-698482.jpg?v=1763797880",
+   "published_at": "2026-12-10T11:30:10-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-10T19:31:07Z"
+  },
+  {
    "id": 11054374060316,
    "title": "Cobb Pinot Noir Docs Ranch Swan & Calera Clone Selection Sonoma Coast 2021",
    "handle": "cobb-pinot-noir-docs-ranch-swan-calera-clone-selection-sonoma-coast-2021",
@@ -74,79 +125,6 @@
    "first_seen": "2026-12-10T19:28:04Z"
   },
   {
-   "id": 10829303283996,
-   "title": "Emeritus Vineyards Pinot Noir Pinot Hill Vineyard Sonoma Coast 2022",
-   "handle": "emeritus-vineyards-pinot-noir-pinot-hill-vineyard-sonoma-coast-2022",
-   "url": "https://lastbottlewines.com/products/emeritus-vineyards-pinot-noir-pinot-hill-vineyard-sonoma-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 80.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014168",
-   "variant_id": 54081378222364,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/EmeritusPinotHill_SKU_LB_BottleShot.jpg?v=1783098482",
-   "published_at": "2026-12-10T11:23:56-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:25:09Z"
-  },
-  {
-   "id": 10879344869660,
-   "title": "By Farr Pinot Noir Farrside Vineyard Geelong 2022",
-   "handle": "by-farr-pinot-noir-farrside-vineyard-geelong-2022",
-   "url": "https://lastbottlewines.com/products/by-farr-pinot-noir-farrside-vineyard-geelong-2022",
-   "status": "other",
-   "available": false,
-   "price": 69.0,
-   "retail": 94.0,
-   "discount": 27,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012295",
-   "variant_id": 54238881775900,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-05_9f5bb5ca-e9fe-46f9-a27a-3d9eef74f362.jpg?v=1796435040",
-   "published_at": "2026-12-10T11:19:12-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:22:04Z"
-  },
-  {
-   "id": 11007707808028,
-   "title": "Alma Rosa Pinot Noir Rancho La Vina Vineyard Sta. Rita Hills 2021",
-   "handle": "alma-rosa-pinot-noir-rancho-la-vina-vineyard-sta-rita-hills-2021",
-   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-rancho-la-vina-vineyard-sta-rita-hills-2021",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 85.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000790",
-   "variant_id": 54688829145372,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20_cf7a148d-1f9b-4d15-92c7-760ecb0e9a18.jpg?v=1796780442",
-   "published_at": "2026-12-10T11:16:40-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:19:03Z"
-  },
-  {
    "id": 10810937901340,
    "title": "Scott Paul Pinot Noir La Paulée Willamette Valley 2024",
    "handle": "scott-paul-pinot-noir-la-paulee-willamette-valley-2024",
@@ -170,29 +148,6 @@
     "status:pastoffer"
    ],
    "first_seen": "2026-12-10T19:13:03Z"
-  },
-  {
-   "id": 10941575299356,
-   "title": "Domaine Philippe Livera Les Évocelles Gevrey-Chambertin 2023",
-   "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
-   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 110.0,
-   "discount": 28,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000442",
-   "variant_id": 54426763264284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
-   "published_at": "2026-12-10T11:06:36-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T19:06:56Z"
   },
   {
    "id": 11054378385692,
