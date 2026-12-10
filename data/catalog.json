@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10941575299356,
+   "title": "Domaine Philippe Livera Les Évocelles Gevrey-Chambertin 2023",
+   "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
+   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 110.0,
+   "discount": 28,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000442",
+   "variant_id": 54426763264284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
+   "published_at": "2026-12-10T11:53:15-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:55:26Z"
+  },
+  {
    "id": 10940402073884,
    "title": "Bold Wine Co. Pinot Noir Monterey 2023",
    "handle": "bold-pinot-noir-monterey-2023",
@@ -94,30 +118,6 @@
    "tags": [
     "freeship:1",
     "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:46:23Z"
-  },
-  {
-   "id": 10660913053980,
-   "title": "Marnet Pinot Noir McDougall Ranch Sonoma Coast 2023",
-   "handle": "marnet-pinot-noir-mcdougall-ranch-sonoma-coast-2023",
-   "url": "https://lastbottlewines.com/products/marnet-pinot-noir-mcdougall-ranch-sonoma-coast-2023",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 75.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010717",
-   "variant_id": 53345814118684,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010717-512184.jpg?v=1763797837",
-   "published_at": "2026-12-10T11:44:15-08:00",
-   "tags": [
-    "freeship:1",
     "Marathon"
    ],
    "first_seen": "2026-12-10T19:46:23Z"
