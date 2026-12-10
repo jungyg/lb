@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10660894998812,
+   "title": "Sleeper Cabernet Sauvignon Vine Cliff Estate Napa Valley 2021",
+   "handle": "sleeper-cabernet-sauvignon-vine-cliff-estate-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/sleeper-cabernet-sauvignon-vine-cliff-estate-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 145.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "LBSCSV21",
+   "variant_id": 53345790558492,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBSCSV21_LB_BottleShot.jpg?v=1779955461",
+   "published_at": "2026-12-10T14:45:31-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon",
+    "NCD"
+   ],
+   "first_seen": "2026-12-10T22:46:04Z"
+  },
+  {
    "id": 10942671323420,
    "title": "Angela Vineyards Chardonnay Willamette Valley 2019",
    "handle": "angela-vineyards-chardonnay-willamette-valley-2019",
@@ -117,8 +142,7 @@
    "published_at": "2026-12-10T14:23:40-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-10T22:24:41Z"
   },
