@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11005809721628,
+   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2023",
+   "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
+   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 18.0,
+   "retail": 48.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000754",
+   "variant_id": 54681687589148,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-7.jpg?v=1795566223",
+   "published_at": "2026-12-10T12:54:44-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:56:52Z"
+  },
+  {
    "id": 10936559698204,
    "title": "Grape Culture Cabernet Franc Sugarloaf Mountain Vineyard Napa Valley 2023",
    "handle": "grape-culture-cabernet-franc-sugarloaf-vineyard-napa-valley-2023",
@@ -141,8 +165,7 @@
    "published_at": "2026-12-10T12:35:07-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-10T20:38:06Z"
   },
