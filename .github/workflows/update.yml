@@ -2,8 +2,8 @@ name: Update catalog
 
 on:
   schedule:
-    - cron: "7,37 * * * *"   # every 30 min, off the top of the hour when GitHub's queue is busiest
-  workflow_dispatch:           # "Run workflow" button in the Actions tab
+    - cron: "7,37 * * * *"   # backstop only: GitHub often skips or delays scheduled runs
+  workflow_dispatch:           # "Run workflow" button in the Actions tab; also how each run queues the next
   push:
     branches: [main]           # redeploy when you edit the page
 
@@ -11,7 +11,17 @@ permissions:
   contents: write              # commit data/catalog.json
   pages: write
   id-token: write
+  actions: write               # each run dispatches the next one
 
+# Until CHAIN_UNTIL, every run queues the next one CHAIN_EVERY seconds after it started.
+# After that, updates fall back to whatever else triggers this workflow.
+# To stop early: disable the workflow in the Actions tab, or move CHAIN_UNTIL into the past.
+env:
+  CHAIN_EVERY: 180
+  CHAIN_UNTIL: "2026-12-15T05:00:00Z"
+
+# GitHub keeps at most one queued run per group and cancels the older one, so extra triggers
+# (pushes, the cron, outside dispatches) merge into the chain instead of starting a second one.
 concurrency:
   group: catalog
   cancel-in-progress: false
@@ -23,6 +33,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
+      - name: Note the start time
+        run: echo "RUN_START=$(date +%s)" >> "$GITHUB_ENV"
+
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
@@ -64,3 +77,18 @@ jobs:
       - id: deploy_retry
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+      # Runs even if a step above failed, so one bad fetch doesn't end the chain.
+      - name: Queue the next run
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%s)" -ge "$(date -u -d "$CHAIN_UNTIL" +%s)" ]; then
+            echo "Past $CHAIN_UNTIL; not queueing another run."
+            exit 0
+          fi
+          # About 10 s pass between a dispatch and the next run's first step.
+          wait=$(( CHAIN_EVERY - 10 - ($(date +%s) - ${RUN_START:-0}) ))
+          if [ "$wait" -gt 0 ]; then sleep "$wait"; fi
+          gh workflow run update.yml --repo "$GITHUB_REPOSITORY" --ref main

@@ -141,7 +141,7 @@
   </main>
 
   <footer class="wrap">
-    <p id="footnote">Prices and availability come from Last Bottle’s public product feed and refresh about every 30 minutes, so confirm on the product page before ordering. “Retail” and “% off” use Last Bottle’s own list price. Not affiliated with Last Bottle.</p>
+    <p id="footnote">Prices and availability come from Last Bottle’s public product feed and refresh several times an hour, so confirm on the product page before ordering. “Retail” and “% off” use Last Bottle’s own list price. Not affiliated with Last Bottle.</p>
   </footer>
 
 <script>
@@ -324,7 +324,7 @@ async function load() {
 
 document.title = `${SHOP.name} catalog`;
 $("#title").textContent = document.title;
-$("#footnote").textContent = `Prices and availability come from ${SHOP.owner} public product feed and refresh about every 30 minutes, so confirm on the product page before ordering. “Retail” and “% off” use ${SHOP.owner} own list price. Not affiliated with ${SHOP.name}.`;
+$("#footnote").textContent = `Prices and availability come from ${SHOP.owner} public product feed and refresh several times an hour, so confirm on the product page before ordering. “Retail” and “% off” use ${SHOP.owner} own list price. Not affiliated with ${SHOP.name}.`;
 document.querySelectorAll(".stores a").forEach((a) => a.dataset.store === storeKey && a.setAttribute("aria-current", "page"));
 
 document.querySelectorAll(".views button").forEach((btn) => btn.addEventListener("click", () => {
@@ -336,7 +336,7 @@ $("#q").addEventListener("input", (e) => { state.q = e.target.value; if (state.d
 $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; if (state.data) renderList(); });
 
 load();
-setInterval(load, 10 * 60e3);
+setInterval(load, 60e3);
 setInterval(() => state.data && renderStatus(), 60e3);
 </script>
 </body>
