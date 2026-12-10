@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11045324161308,
+   "title": "Castello di Gabbiano Cavaliere d'Oro Alleanza Toscana 2017",
+   "handle": "castello-di-gabbiano-cavaliere-d-oro-alleanza-toscana-2017",
+   "url": "https://lastbottlewines.com/products/castello-di-gabbiano-cavaliere-d-oro-alleanza-toscana-2017",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 65.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000946",
+   "variant_id": 54855851376924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-02_e2539dd4-6e98-4ebb-bce7-0c31ad08bb9b.jpg?v=1796703107",
+   "published_at": "2026-12-10T15:25:59-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:28:11Z"
+  },
+  {
+   "id": 11053053083932,
+   "title": "POE Pinot Noir Van der Kamp Vineyard Sonoma Mountain 2022",
+   "handle": "poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
+   "url": "https://lastbottlewines.com/products/poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000933",
+   "variant_id": 54889900966172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20_e2ce37f6-ec46-4517-8520-40d6102b457a.jpg?v=1796791852",
+   "published_at": "2026-12-10T15:25:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:28:11Z"
+  },
+  {
    "id": 10958666465564,
    "title": "Trinitas Cellars Petite Sirah Lodi 2022",
    "handle": "trinitas-cellars-petite-sirah-lodi-2022",
@@ -49,79 +97,6 @@
    "first_seen": "2026-12-10T23:25:09Z"
   },
   {
-   "id": 10720525320476,
-   "title": "Trattore Farms Red Blend Tractor Red Dry Creek Valley 2022",
-   "handle": "trattore-farms-red-blend-tractor-red-dry-creek-valley-2022",
-   "url": "https://lastbottlewines.com/products/trattore-farms-red-blend-tractor-red-dry-creek-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 38.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012209",
-   "variant_id": 53626851164444,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012209-377917.jpg?v=1769209406",
-   "published_at": "2026-12-10T15:18:34-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:19:10Z"
-  },
-  {
-   "id": 11045324095772,
-   "title": "Stags' Leap Winery Petite Sirah Napa Valley 2017",
-   "handle": "stags-leap-winery-petite-sirah-napa-valley-2017",
-   "url": "https://lastbottlewines.com/products/stags-leap-winery-petite-sirah-napa-valley-2017",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000944",
-   "variant_id": 54855851311388,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-06_bddfbe47-3aaf-4b09-9f62-521ed47de0ee.jpg?v=1796703289",
-   "published_at": "2026-12-10T15:16:39-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:19:10Z"
-  },
-  {
-   "id": 10979816243484,
-   "title": "2 Vite Rosso Campania 2021",
-   "handle": "2-vite-rosso-campania-2021",
-   "url": "https://lastbottlewines.com/products/2-vite-rosso-campania-2021",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 50.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000350",
-   "variant_id": 54574849491228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-2_858ccdaf-9a87-43fd-a65c-fb0fce228c69.jpg?v=1795561364",
-   "published_at": "2026-12-10T15:14:23-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:16:10Z"
-  },
-  {
    "id": 10934925132060,
    "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
    "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
@@ -143,29 +118,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T23:13:10Z"
-  },
-  {
-   "id": 11047185645852,
-   "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
-   "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 40.0,
-   "discount": 35,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008931",
-   "variant_id": 54862005109020,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
-   "published_at": "2026-12-10T15:00:44-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T23:01:08Z"
   },
   {
    "id": 9658990493980,
@@ -640,6 +592,7 @@
    "tags": [
     "freeship:1",
     "freeship:4",
+    "Marathon",
     "product:welcome_flow",
     "status:pdp"
    ],
