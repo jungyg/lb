@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10942671323420,
+   "title": "Angela Vineyards Chardonnay Willamette Valley 2019",
+   "handle": "angela-vineyards-chardonnay-willamette-valley-2019",
+   "url": "https://lastbottlewines.com/products/angela-vineyards-chardonnay-willamette-valley-2019",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 38.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000312",
+   "variant_id": 54428746645788,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-61.jpg?v=1795566826",
+   "published_at": "2026-12-10T14:42:05-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:43:04Z"
+  },
+  {
    "id": 9658989412636,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Stags Leap District Napa Valley 2020",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2020-13171",
@@ -48,30 +72,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T22:36:43Z"
-  },
-  {
-   "id": 11083314331932,
-   "title": "Beringer Vineyards Cabernet Sauvignon Knights Valley 2019 (Magnum 1.5L)",
-   "handle": "beringer-vineyards-cabernet-sauvignon-knights-valley-2019-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/beringer-vineyards-cabernet-sauvignon-knights-valley-2019-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 80.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001104",
-   "variant_id": 54995876053276,
-   "image": null,
-   "published_at": "2026-12-10T14:32:32-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:33:42Z"
   },
   {
    "id": 10980491755804,
