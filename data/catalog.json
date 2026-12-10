@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10979819225372,
+   "title": "Granite Project Pais Granito Itata Valley 2023",
+   "handle": "granite-project-pais-granito-itata-valley-2023",
+   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000319",
+   "variant_id": 54574857683228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GraniteProjectPaisGranitoItataValley2022_2000319_LB_Marathon.jpg?v=1796163038",
+   "published_at": "2026-12-10T14:20:35-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:21:46Z"
+  },
+  {
+   "id": 11054378254620,
+   "title": "Negretti Barolo Rive 2020",
+   "handle": "negretti-barolo-rive-2020",
+   "url": "https://lastbottlewines.com/products/negretti-barolo-rive-2020",
+   "status": "other",
+   "available": true,
+   "price": 36.0,
+   "retail": 90.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007242",
+   "variant_id": 54898761564444,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-03_329ffd00-deec-4860-b23f-423a91d0d065.jpg?v=1796675175",
+   "published_at": "2026-12-10T14:19:38-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:21:46Z"
+  },
+  {
    "id": 11054372782364,
    "title": "Maison Roche de Bellene Vieilles Vignes Gevrey-Chambertin 2021",
    "handle": "maison-roche-de-bellene-vieilles-vignes-gevrey-chambertin-2021",
@@ -97,54 +145,6 @@
    "first_seen": "2026-12-10T22:12:30Z"
   },
   {
-   "id": 10941469917468,
-   "title": "Coup de Foudre Cabernet Sauvignon Lightning Bolt Napa Valley 2023",
-   "handle": "coup-de-foudre-cabernet-sauvignon-lightning-bolt-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/coup-de-foudre-cabernet-sauvignon-lightning-bolt-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 150.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013609",
-   "variant_id": 54425090228508,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_15.jpg?v=1786939654",
-   "published_at": "2026-12-10T14:07:45-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:09:29Z"
-  },
-  {
-   "id": 11081873752348,
-   "title": "Cordant Red Blend Pandemonium Central Coast 2020",
-   "handle": "cordant-red-blend-pandemonium-central-coast-2020",
-   "url": "https://lastbottlewines.com/products/cordant-red-blend-pandemonium-central-coast-2020",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 42.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000967",
-   "variant_id": 54988731810076,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Pandemonium750.jpg?v=1796925596",
-   "published_at": "2026-12-10T14:04:30-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:06:29Z"
-  },
-  {
    "id": 11047185875228,
    "title": "Champagne Camille Jacquet Rosé Brut NV",
    "handle": "champagne-camille-jacquet-rose-brut-nv",
@@ -165,29 +165,6 @@
    "tags": [
     "freeship:1",
     "freeship:2"
-   ],
-   "first_seen": "2026-12-10T22:03:29Z"
-  },
-  {
-   "id": 11005809721628,
-   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2023",
-   "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
-   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 18.0,
-   "retail": 48.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000754",
-   "variant_id": 54681687589148,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-7.jpg?v=1795566223",
-   "published_at": "2026-12-10T14:02:02-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-10T22:03:29Z"
   },
