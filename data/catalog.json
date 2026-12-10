@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11056749773084,
+   "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2019",
+   "handle": "solomon-hills-estate-chardonnay-santa-maria-valley-2019",
+   "url": "https://lastbottlewines.com/products/solomon-hills-estate-chardonnay-santa-maria-valley-2019",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001001",
+   "variant_id": 54907821228316,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_199df25d-ddd4-4df4-8eaa-03e5d64e4ec5.jpg?v=1796427540",
+   "published_at": "2026-12-10T14:52:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:55:11Z"
+  },
+  {
    "id": 10931066110236,
    "title": "Pope Valley Winery Proprietary Blend Faultline Napa Valley 2023",
    "handle": "pope-valley-winery-proprietary-blend-faultline-napa-valley-2023",
@@ -96,31 +120,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T22:43:04Z"
-  },
-  {
-   "id": 9658989412636,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Stags Leap District Napa Valley 2020",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2020-13171",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2020-13171",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 115.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000988",
-   "variant_id": 49891424960796,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-63_bbacc936-94b1-4bb1-bb53-06a5c3287bca.jpg?v=1787191647",
-   "published_at": "2026-12-10T14:39:04-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:39:51Z"
   },
   {
    "id": 10980491755804,
