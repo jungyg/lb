@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10937320210716,
+   "title": "Benovia Grenache Sonoma Mountain 2022",
+   "handle": "benovia-grenache-sonoma-mountain-2022",
+   "url": "https://lastbottlewines.com/products/benovia-grenache-sonoma-mountain-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 45.0,
+   "discount": 58,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000225",
+   "variant_id": 54415112208668,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000225.jpg?v=1791587666",
+   "published_at": "2026-12-10T10:48:23-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:48:56Z"
+  },
+  {
+   "id": 11054378385692,
+   "title": "Marchesi Antinori Tenuta Guado al Tasso Bolgheri Superiore 2021",
+   "handle": "marchesi-antinori-tenuta-guado-al-tasso-bolgheri-superiore-2021",
+   "url": "https://lastbottlewines.com/products/marchesi-antinori-tenuta-guado-al-tasso-bolgheri-superiore-2021",
+   "status": "other",
+   "available": true,
+   "price": 124.0,
+   "retail": 190.0,
+   "discount": 35,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008739",
+   "variant_id": 54898761728284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-05_76fe93fe-f0c3-48d7-aac0-ca7dfd01cda2.jpg?v=1796675724",
+   "published_at": "2026-12-10T10:47:50-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:48:56Z"
+  },
+  {
    "id": 10940132032796,
    "title": "Westwood Estate Chardonnay Sangiacomo Roberts Road Vineyard Sonoma Coast 2022",
    "handle": "westwood-estate-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2022",
@@ -74,32 +122,6 @@
    "first_seen": "2026-12-10T18:39:46Z"
   },
   {
-   "id": 10705891328284,
-   "title": "Dashe Cellars Zinfandel Vineyard Select California 2022",
-   "handle": "dashe-cellars-zinfandel-vineyard-select-california-2022",
-   "url": "https://lastbottlewines.com/products/dashe-cellars-zinfandel-vineyard-select-california-2022",
-   "status": "other",
-   "available": true,
-   "price": 11.0,
-   "retail": 26.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012809",
-   "variant_id": 53556262076700,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012809-360170.jpg?v=1769209085",
-   "published_at": "2026-12-10T10:38:20-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:39:46Z"
-  },
-  {
    "id": 10824217854236,
    "title": "Joseph Paget Volnay 2023",
    "handle": "joseph-paget-volnay-2023",
@@ -118,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013986_1.jpg?v=1788304697",
    "published_at": "2026-12-10T10:37:10-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T18:39:46Z"
   },
