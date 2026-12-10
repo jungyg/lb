@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10784467026204,
+   "title": "Mystery Red Blend Spring Mountain District Napa Valley 2017",
+   "handle": "mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2017",
+   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2017",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 180.0,
+   "discount": 78,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013764",
+   "variant_id": 53955726016796,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011143-681429.jpg?v=1776452727",
+   "published_at": "2026-12-10T11:59:17-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:01:34Z"
+  },
+  {
    "id": 10941575299356,
    "title": "Domaine Philippe Livera Les Évocelles Gevrey-Chambertin 2023",
    "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
@@ -68,34 +93,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-15_1.jpg?v=1786680919",
    "published_at": "2026-12-10T11:50:13-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T19:52:23Z"
-  },
-  {
-   "id": 11081874473244,
-   "title": "Cordant Pinot Noir Solomon Hills Vineyard Santa Maria Valley 2024",
-   "handle": "cordant-pinot-noir-solomon-hills-vineyard-santa-maria-valley-2024",
-   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-solomon-hills-vineyard-santa-maria-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 60.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000982",
-   "variant_id": 54988738298140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_56c5bf5d-6d6f-438e-bb6c-b1f403736ba0.jpg?v=1796703696",
-   "published_at": "2026-12-10T11:47:11-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:49:24Z"
   },
   {
    "id": 11081818308892,
