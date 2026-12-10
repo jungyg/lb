@@ -1,6 +1,79 @@
 {
  "products": [
   {
+   "id": 10847014158620,
+   "title": "Il Molino di Grace Chianti Classico 2024",
+   "handle": "il-molino-di-grace-chianti-classico-2024",
+   "url": "https://lastbottlewines.com/products/il-molino-di-grace-chianti-classico-2024",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 45.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013503",
+   "variant_id": 54137760317724,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Il_Molino_di_Grace_1013503_LB_BottleShot.jpg?v=1786679677",
+   "published_at": "2026-12-10T10:36:24-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:36:46Z"
+  },
+  {
+   "id": 10982385746204,
+   "title": "Hiller St. Laurent Reserve Niederösterreich 2023",
+   "handle": "hiller-st-laurent-reserve-niederosterreich-2023",
+   "url": "https://lastbottlewines.com/products/hiller-st-laurent-reserve-niederosterreich-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 40.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015432",
+   "variant_id": 54597752881436,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20.jpg?v=1796094292",
+   "published_at": "2026-12-10T10:35:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:36:46Z"
+  },
+  {
+   "id": 10942602969372,
+   "title": "Heymann-Löwenstein Riesling Auslese Goldkapsel Uhlen Roth Lay Mosel 2015",
+   "handle": "heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2015",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2015",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 128.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000421",
+   "variant_id": 54428589326620,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-78.jpg?v=1796196319",
+   "published_at": "2026-12-10T10:34:38-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:36:46Z"
+  },
+  {
    "id": 10660933370140,
    "title": "Leviathan Red Blend California 2022",
    "handle": "leviathan-red-blend-california-2022",
@@ -50,79 +123,6 @@
    "first_seen": "2026-12-10T18:33:53Z"
   },
   {
-   "id": 11054373863708,
-   "title": "Cobb Pinot Noir Monticue Vineyard Sonoma Coast 2021",
-   "handle": "cobb-pinot-noir-monticue-vineyard-sonoma-coast-2021",
-   "url": "https://lastbottlewines.com/products/cobb-pinot-noir-monticue-vineyard-sonoma-coast-2021",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 85.0,
-   "discount": 42,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008636",
-   "variant_id": 54898751832348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-41_16793dce-4866-4923-b943-b7a4af9e35d7.jpg?v=1796696352",
-   "published_at": "2026-12-10T10:32:17-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:33:53Z"
-  },
-  {
-   "id": 10796090687772,
-   "title": "Guarachi Cabernet Sauvignon Meadowrock Vineyard Atlas Peak Napa Valley 2023",
-   "handle": "guarachi-cabernet-sauvignon-meadowrock-vineyard-atlas-peak-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/guarachi-cabernet-sauvignon-meadowrock-vineyard-atlas-peak-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 110.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Titan Wine Selections",
-   "sku": "1013751",
-   "variant_id": 53989720097052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013751_1.jpg?v=1787942125",
-   "published_at": "2026-12-10T10:29:50-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:30:40Z"
-  },
-  {
-   "id": 11045324128540,
-   "title": "Etude Pinot Noir Fiddlestix Vineyard Sta. Rita Hills 2018",
-   "handle": "etude-pinot-noir-fiddlestix-vineyard-sta-rita-hills-2018",
-   "url": "https://lastbottlewines.com/products/etude-pinot-noir-fiddlestix-vineyard-sta-rita-hills-2018",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 50.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000945",
-   "variant_id": 54855851344156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15_1bc83c84-bc8e-400b-a8e0-b38c7d60ea21.jpg?v=1796703738",
-   "published_at": "2026-12-10T10:29:14-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:30:40Z"
-  },
-  {
    "id": 10705892966684,
    "title": "Casisano Brunello di Montalcino 2020",
    "handle": "casisano-brunello-di-montalcino-2020",
@@ -167,29 +167,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T18:21:36Z"
-  },
-  {
-   "id": 10979816243484,
-   "title": "2 Vite Rosso Campania 2021",
-   "handle": "2-vite-rosso-campania-2021",
-   "url": "https://lastbottlewines.com/products/2-vite-rosso-campania-2021",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 50.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000350",
-   "variant_id": 54574849491228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-2_858ccdaf-9a87-43fd-a65c-fb0fce228c69.jpg?v=1795561364",
-   "published_at": "2026-12-10T10:12:27-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T18:12:33Z"
   },
   {
    "id": 10980516069660,
