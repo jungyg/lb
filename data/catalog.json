@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10940401713436,
+   "title": "Seabold Mourvèdre Rodnick Farm Vineyard Chalone 2020",
+   "handle": "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
+   "url": "https://lastbottlewines.com/products/seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 40.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000116",
+   "variant_id": 54423195386140,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_3.jpg?v=1786732337",
+   "published_at": "2026-12-10T12:32:53-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:34:54Z"
+  },
+  {
    "id": 11054372978972,
    "title": "Maison Roche de Bellene Mercurey 2021",
    "handle": "maison-roche-de-bellene-mercurey-2021",
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_38e8fbb1-268d-42dd-a9b4-3fd031dc889e.jpg?v=1796169478",
    "published_at": "2026-12-10T12:17:31-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T20:19:43Z"
   },
