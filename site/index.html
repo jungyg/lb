@@ -146,8 +146,9 @@
 
 <script>
 const STORES = {
-  bottle: { name: "Last Bottle", owner: "Last Bottle’s", origin: "https://lastbottlewines.com", data: "products.json" },
-  bubbles: { name: "Last Bubbles", owner: "Last Bubbles’", origin: "https://lastbubbles.com", data: "bubbles.json" },
+  // untaggedPages: whether products with no status:* tag have a working product page.
+  bottle: { name: "Last Bottle", owner: "Last Bottle’s", origin: "https://lastbottlewines.com", data: "products.json", untaggedPages: false },
+  bubbles: { name: "Last Bubbles", owner: "Last Bubbles’", origin: "https://lastbubbles.com", data: "bubbles.json", untaggedPages: true },
 };
 const storeKey = new URLSearchParams(location.search).get("store") in STORES
   ? new URLSearchParams(location.search).get("store") : "bottle";
@@ -182,14 +183,14 @@ function ago(iso) {
   return hr < 48 ? plural(hr, "hour") + " ago" : plural(Math.round(hr / 24), "day") + " ago";
 }
 const fold = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-// Marathon wines' product pages show the store's 404 page: they can only be seen and bought on
-// the homepage, and only while featured. So the featured offer links to the homepage, and other
-// Marathon wines get no link.
-const marathonOnly = (p) => (p.tags || []).some((t) => /marathon/i.test(t));
+// Some product pages render the store's 404 page (with HTTP 200): Marathon wines, and on Last
+// Bottle every product without a status:* tag, which includes Marathon wines after they've been
+// featured. Those can only be bought on the homepage while featured, so the featured one links
+// there and the rest get no link.
+const hasPage = (p) =>
+  !(p.tags || []).some((t) => /marathon/i.test(t)) && (SHOP.untaggedPages || !["other", "sample"].includes(p.status));
 function safeUrl(p) {
-  const featuredOnHome = state.offers.has(p) && (marathonOnly(p) || (state.data.offer && state.data.offer.special));
-  if (featuredOnHome) return SHOP.origin + "/";
-  if (marathonOnly(p)) return null;
+  if (!hasPage(p)) return state.offers.has(p) ? SHOP.origin + "/" : null;
   return p.url && p.url.startsWith(STORE) ? p.url : null;
 }
 const thumb = (src, w) => (src && src.startsWith(CDN) ? `${src}${src.includes("?") ? "&" : "?"}width=${w}` : null);
