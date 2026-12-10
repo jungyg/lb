@@ -1,6 +1,79 @@
 {
  "products": [
   {
+   "id": 10824282702108,
+   "title": "Cascina Adelaide Barolo Cannubi 2020",
+   "handle": "cascina-adelaide-barolo-cannubi-2020",
+   "url": "https://lastbottlewines.com/products/cascina-adelaide-barolo-cannubi-2020",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 125.0,
+   "discount": 53,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012926",
+   "variant_id": 54067013320988,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012926_LB_BottleShot_2.jpg?v=1777999747",
+   "published_at": "2026-12-10T13:30:02-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:30:12Z"
+  },
+  {
+   "id": 11081712795932,
+   "title": "E. Guigal La Landonne Côte-Rôtie 2021",
+   "handle": "e-guigal-la-landonne-cote-rotie-2021",
+   "url": "https://lastbottlewines.com/products/e-guigal-la-landonne-cote-rotie-2021",
+   "status": "other",
+   "available": true,
+   "price": 390.0,
+   "retail": 622.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001039",
+   "variant_id": 54988333351196,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-34_50705531-727d-4fc4-85c7-56338b50256a.jpg?v=1796700715",
+   "published_at": "2026-12-10T13:29:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:30:12Z"
+  },
+  {
+   "id": 11074862022940,
+   "title": "Cade Cabernet Sauvignon Reserve Howell Mountain Napa Valley 2022",
+   "handle": "cade-cabernet-sauvignon-reserve-howell-mountain-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/cade-cabernet-sauvignon-reserve-howell-mountain-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 189.0,
+   "retail": 280.0,
+   "discount": 32,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012797",
+   "variant_id": 54961884856604,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-123.jpg?v=1796699032",
+   "published_at": "2026-12-10T13:28:09-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:30:12Z"
+  },
+  {
    "id": 10660909777180,
    "title": "Domaine Georges Lignier & Fils Bonnes Mares Grand Cru 2021",
    "handle": "domaine-georges-lignier-fils-bonnes-mares-grand-cru-2021",
@@ -49,79 +122,6 @@
    "first_seen": "2026-12-10T21:27:12Z"
   },
   {
-   "id": 10660911087900,
-   "title": "Kapcsándy Cabernet Sauvignon Grand Vin State Lane Vineyard Yountville Napa Valley 2017",
-   "handle": "kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2017",
-   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2017",
-   "status": "other",
-   "available": true,
-   "price": 149.0,
-   "retail": 395.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010537",
-   "variant_id": 53345812152604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010537-170592.jpg?v=1769374485",
-   "published_at": "2026-12-10T13:24:32-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:27:12Z"
-  },
-  {
-   "id": 11081712632092,
-   "title": "E. Guigal Ex-Voto Ermitage 2019",
-   "handle": "e-guigal-ex-voto-ermitage-2019",
-   "url": "https://lastbottlewines.com/products/e-guigal-ex-voto-ermitage-2019",
-   "status": "other",
-   "available": true,
-   "price": 276.0,
-   "retail": 650.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001031",
-   "variant_id": 54988333187356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-41.jpg?v=1796700960",
-   "published_at": "2026-12-10T13:23:37-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:24:11Z"
-  },
-  {
-   "id": 10807021666588,
-   "title": "La Massa Giorgio Primo Toscana 2014 (Magnum 1.5L)",
-   "handle": "la-massa-giorgio-primo-toscana-2014-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/la-massa-giorgio-primo-toscana-2014-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 159.0,
-   "retail": 300.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2014,
-   "is_wine": true,
-   "vendor": "Viteoak",
-   "sku": "1013019",
-   "variant_id": 54017986625820,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-16.jpg?v=1786058541",
-   "published_at": "2026-12-10T13:22:38-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:24:11Z"
-  },
-  {
    "id": 10847014027548,
    "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
    "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
@@ -143,29 +143,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T21:15:13Z"
-  },
-  {
-   "id": 10660902502684,
-   "title": "Castello di Montepò by Jacopo Biondi BBS11 Santi Poggio Ferro Toscana 2020",
-   "handle": "castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
-   "url": "https://lastbottlewines.com/products/castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
-   "status": "other",
-   "available": true,
-   "price": 119.0,
-   "retail": 275.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBTARGPF",
-   "variant_id": 53345802617116,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBTARGPF-600464.jpg?v=1763797785",
-   "published_at": "2026-12-10T13:09:54-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T21:12:08Z"
   },
   {
    "id": 10807833461020,
@@ -342,12 +319,12 @@
    "title": "Domaine Jean-Marc Bernhard Pinot Noir Hinterburg Alsace 2022",
    "handle": "domaine-jean-marc-bernhard-pinot-noir-hinterburg-alsace-2022",
    "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-pinot-noir-hinterburg-alsace-2022",
-   "status": "pdp",
+   "status": "other",
    "available": true,
    "price": 35.0,
    "retail": 68.0,
    "discount": 49,
-   "free_ship": 1,
+   "free_ship": 4,
    "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -356,9 +333,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DomaineJean-MarcBernhardPinotNoirHinterburgAlsace2022_1015260_LB_BottleShot.jpg?v=1794937782",
    "published_at": "2026-11-19T09:57:19-08:00",
    "tags": [
-    "freeship:1",
-    "freeship:4",
-    "status:pdp"
+    "freeship:4"
    ],
    "first_seen": "2026-11-19T18:00:32Z"
   },
@@ -866,8 +841,7 @@
    "published_at": "2026-09-07T09:21:16-07:00",
    "tags": [
     "freeship:3",
-    "status:pdp",
-    "status:pdp_ad"
+    "status:pdp"
    ],
    "first_seen": null
   },
