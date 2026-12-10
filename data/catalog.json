@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 9659005239580,
+   "title": "Harbison Estate Cabernet Sauvignon Pony Express Oakville Napa Valley 2018",
+   "handle": "harbison-estate-cabernet-sauvignon-pony-express-oakville-napa-valley-2018-13254",
+   "url": "https://lastbottlewines.com/products/harbison-estate-cabernet-sauvignon-pony-express-oakville-napa-valley-2018-13254",
+   "status": "other",
+   "available": true,
+   "price": 179.0,
+   "retail": 450.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1004094",
+   "variant_id": 49891446227228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBRR6TFC-922493.jpg?v=1726273298",
+   "published_at": "2026-12-10T13:17:47-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:18:10Z"
+  },
+  {
    "id": 10847014027548,
    "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
    "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
@@ -115,8 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBTARGPF-600464.jpg?v=1763797785",
    "published_at": "2026-12-10T13:09:54-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T21:12:08Z"
   },
