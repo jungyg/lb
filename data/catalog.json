@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081818407196,
+   "title": "Thomas Fogarty Chardonnay Langley Hill Vineyard Santa Cruz Mountains 2022",
+   "handle": "thomas-fogarty-chardonnay-langley-hill-vineyard-santa-cruz-mountains-2022",
+   "url": "https://lastbottlewines.com/products/thomas-fogarty-chardonnay-langley-hill-vineyard-santa-cruz-mountains-2022",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 60.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001070",
+   "variant_id": 54988579733788,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_0d68ba84-7bf1-4a94-acf2-f65d8723119e.jpg?v=1796699690",
+   "published_at": "2026-12-10T09:24:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:26:50Z"
+  },
+  {
    "id": 11077862195484,
    "title": "Château Haut-Bailly Grand Cru Classé Pessac-Léognan 2020",
    "handle": "chateau-haut-bailly-grand-cru-classe-pessac-leognan-2020",
@@ -96,30 +120,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T17:17:27Z"
-  },
-  {
-   "id": 10931066208540,
-   "title": "Pope Valley Winery Sauvignon Blanc Reserve Napa Valley 2023",
-   "handle": "pope-valley-winery-sauvignon-blanc-reserve-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-sauvignon-blanc-reserve-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 36.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000069",
-   "variant_id": 54400514949404,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000069.jpg?v=1788377907",
-   "published_at": "2026-12-10T09:00:20-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:01:54Z"
   },
   {
    "id": 10980516069660,
