@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10980516102428,
+   "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
+   "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
+   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-willamette-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 70.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000695",
+   "variant_id": 54577355718940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
+   "published_at": "2026-12-10T15:45:20-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:46:17Z"
+  },
+  {
    "id": 10976368951580,
    "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
    "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
@@ -118,33 +142,9 @@
    "published_at": "2026-12-10T15:28:23-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-10T23:31:10Z"
-  },
-  {
-   "id": 11053053083932,
-   "title": "POE Pinot Noir Van der Kamp Vineyard Sonoma Mountain 2022",
-   "handle": "poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
-   "url": "https://lastbottlewines.com/products/poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000933",
-   "variant_id": 54889900966172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20_e2ce37f6-ec46-4517-8520-40d6102b457a.jpg?v=1796791852",
-   "published_at": "2026-12-10T15:25:36-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T23:28:11Z"
   },
   {
    "id": 9658990493980,
