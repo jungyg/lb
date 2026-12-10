@@ -124,30 +124,6 @@
    "first_seen": "2026-12-10T23:01:08Z"
   },
   {
-   "id": 10942603067676,
-   "title": "Heymann-Löwenstein Riesling Trockenbeerenauslese Uhlen Laubach Mosel 2019 (Half Bottle 375mL)",
-   "handle": "heymann-lowenstein-riesling-trockenbeerenauslese-uhlen-laubach-mosel-2019-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-trockenbeerenauslese-uhlen-laubach-mosel-2019-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 295.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000416",
-   "variant_id": 54428589424924,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-83_c869c4a0-7ae6-4043-a626-dd4747596706.jpg?v=1796699263",
-   "published_at": "2026-12-10T15:00:12-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:01:08Z"
-  },
-  {
    "id": 9658990493980,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Diamond Mountain District Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-diamond-mountain-district-napa-valley-2021-13174",
@@ -167,58 +143,9 @@
    "published_at": "2026-12-10T14:57:46-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-10T22:58:11Z"
-  },
-  {
-   "id": 10978498183452,
-   "title": "Harvest Napa Cab 6-Bottle Mystery Case",
-   "handle": "harvest-napa-cab-6-bottle-mystery-case",
-   "url": "https://lastbottlewines.com/products/harvest-napa-cab-6-bottle-mystery-case",
-   "status": "other",
-   "available": true,
-   "price": 299.0,
-   "retail": 872.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000676",
-   "variant_id": 54571965022492,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/HarvestMystery_6_CABERNET12.jpg?v=1790703876",
-   "published_at": "2026-12-10T14:56:25-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:58:11Z"
-  },
-  {
-   "id": 11056749773084,
-   "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2019",
-   "handle": "solomon-hills-estate-chardonnay-santa-maria-valley-2019",
-   "url": "https://lastbottlewines.com/products/solomon-hills-estate-chardonnay-santa-maria-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001001",
-   "variant_id": 54907821228316,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_199df25d-ddd4-4df4-8eaa-03e5d64e4ec5.jpg?v=1796427540",
-   "published_at": "2026-12-10T14:52:36-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:55:11Z"
   },
   {
    "id": 10979815719196,
