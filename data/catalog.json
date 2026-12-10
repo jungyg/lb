@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10751095243036,
+   "title": "Castello Romitorio Brunello di Montalcino Riserva 2019",
+   "handle": "castello-di-romitorio-brunello-di-montalcino-riserva-2019",
+   "url": "https://lastbottlewines.com/products/castello-di-romitorio-brunello-di-montalcino-riserva-2019",
+   "status": "other",
+   "available": true,
+   "price": 199.0,
+   "retail": 314.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012444",
+   "variant_id": 53854457757980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012444_LB_BottleShot.jpg?v=1778103102",
+   "published_at": "2026-12-10T13:47:58-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:48:19Z"
+  },
+  {
    "id": 10941575266588,
    "title": "Champagne Egly-Ouriet Brut Grand Cru 2015",
    "handle": "champagne-egly-ouriet-brut-grand-cru-2015",
@@ -73,30 +98,6 @@
    "first_seen": "2026-12-10T21:45:18Z"
   },
   {
-   "id": 11081714172188,
-   "title": "Tenuta Luce Luce Toscana 2021 (Double Magnum 3L)",
-   "handle": "tenuta-luce-luce-toscana-2021-double-magnum-3l",
-   "url": "https://lastbottlewines.com/products/tenuta-luce-luce-toscana-2021-double-magnum-3l",
-   "status": "other",
-   "available": true,
-   "price": 490.0,
-   "retail": 654.0,
-   "discount": 25,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001024",
-   "variant_id": 54988334727452,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_515720c5-c41e-4c69-a0ca-c2effe7262dd.jpg?v=1796699977",
-   "published_at": "2026-12-10T13:42:09-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:42:20Z"
-  },
-  {
    "id": 11081712828700,
    "title": "E. Guigal La Turque Côte-Rôtie 2021",
    "handle": "e-guigal-la-turque-cote-rotie-2021",
@@ -141,29 +142,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T21:36:14Z"
-  },
-  {
-   "id": 11081712795932,
-   "title": "E. Guigal La Landonne Côte-Rôtie 2021",
-   "handle": "e-guigal-la-landonne-cote-rotie-2021",
-   "url": "https://lastbottlewines.com/products/e-guigal-la-landonne-cote-rotie-2021",
-   "status": "other",
-   "available": true,
-   "price": 390.0,
-   "retail": 622.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001039",
-   "variant_id": 54988333351196,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-34_50705531-727d-4fc4-85c7-56338b50256a.jpg?v=1796700715",
-   "published_at": "2026-12-10T13:29:25-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T21:30:12Z"
   },
   {
    "id": 10807833461020,
@@ -735,7 +713,6 @@
    "published_at": "2026-09-26T09:31:18-07:00",
    "tags": [
     "freeship:1",
-    "Marathon",
     "status:pdp"
    ],
    "first_seen": "2026-09-26T16:45:14Z"
