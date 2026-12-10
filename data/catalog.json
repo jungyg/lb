@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10958674198812,
+   "title": "Domaine Jean-Marc Bernhard Pinot Noir Vogelgarten Alsace 2024",
+   "handle": "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
+   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 80.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015259",
+   "variant_id": 54475794284828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49_dcb890bb-0a88-451f-aeeb-391a7d4eb439.jpg?v=1795724173",
+   "published_at": "2026-12-10T10:52:20-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:54:52Z"
+  },
+  {
    "id": 10937320210716,
    "title": "Benovia Grenache Sonoma Mountain 2022",
    "handle": "benovia-grenache-sonoma-mountain-2022",
@@ -98,30 +122,6 @@
    "first_seen": "2026-12-10T18:42:54Z"
   },
   {
-   "id": 11113241837852,
-   "title": "Crescere Syrah Alexander Valley 2019",
-   "handle": "crescere-syrah-alexander-valley-2019",
-   "url": "https://lastbottlewines.com/products/crescere-syrah-alexander-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 100.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000585",
-   "variant_id": 55094121922844,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_7e6863a0-460c-46f6-8ba7-ce794dbcffe5.jpg?v=1796843423",
-   "published_at": "2026-12-10T10:39:00-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:39:46Z"
-  },
-  {
    "id": 10824217854236,
    "title": "Joseph Paget Volnay 2023",
    "handle": "joseph-paget-volnay-2023",
@@ -165,29 +165,6 @@
    "tags": [
     "freeship:1",
     "freeship:4"
-   ],
-   "first_seen": "2026-12-10T18:36:46Z"
-  },
-  {
-   "id": 10982385746204,
-   "title": "Hiller St. Laurent Reserve Niederösterreich 2023",
-   "handle": "hiller-st-laurent-reserve-niederosterreich-2023",
-   "url": "https://lastbottlewines.com/products/hiller-st-laurent-reserve-niederosterreich-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 40.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015432",
-   "variant_id": 54597752881436,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20.jpg?v=1796094292",
-   "published_at": "2026-12-10T10:35:40-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-10T18:36:46Z"
   },
