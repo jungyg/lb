@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10796090687772,
+   "title": "Guarachi Cabernet Sauvignon Meadowrock Vineyard Atlas Peak Napa Valley 2023",
+   "handle": "guarachi-cabernet-sauvignon-meadowrock-vineyard-atlas-peak-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/guarachi-cabernet-sauvignon-meadowrock-vineyard-atlas-peak-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 110.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Titan Wine Selections",
+   "sku": "1013751",
+   "variant_id": 53989720097052,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013751_1.jpg?v=1787942125",
+   "published_at": "2026-12-10T10:29:50-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:30:40Z"
+  },
+  {
+   "id": 11045324128540,
+   "title": "Etude Pinot Noir Fiddlestix Vineyard Sta. Rita Hills 2018",
+   "handle": "etude-pinot-noir-fiddlestix-vineyard-sta-rita-hills-2018",
+   "url": "https://lastbottlewines.com/products/etude-pinot-noir-fiddlestix-vineyard-sta-rita-hills-2018",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 50.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000945",
+   "variant_id": 54855851344156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15_1bc83c84-bc8e-400b-a8e0-b38c7d60ea21.jpg?v=1796703738",
+   "published_at": "2026-12-10T10:29:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:30:40Z"
+  },
+  {
    "id": 11077863538972,
    "title": "Château Pavie Premier Grand Cru Classé A Saint-Émilion Grand Cru 2020",
    "handle": "chateau-pavie-premier-grand-cru-classe-a-saint-emilion-grand-cru-2020",
@@ -74,30 +123,6 @@
    "first_seen": "2026-12-10T18:24:44Z"
   },
   {
-   "id": 11074862252316,
-   "title": "Silver Oak Cabernet Sauvignon Alexander Valley 2022",
-   "handle": "silver-oak-cabernet-sauvignon-alexander-valley-2022",
-   "url": "https://lastbottlewines.com/products/silver-oak-cabernet-sauvignon-alexander-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 80.0,
-   "discount": 26,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000996",
-   "variant_id": 54961885085980,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-106.jpg?v=1796697819",
-   "published_at": "2026-12-10T10:20:18-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:21:36Z"
-  },
-  {
    "id": 11007707545884,
    "title": "Alma Rosa Chardonnay North Slope Vineyard Sta. Rita Hills 2023",
    "handle": "alma-rosa-chardonnay-north-slope-vineyard-sta-rita-hills-2023",
@@ -116,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_71704231-6ad6-4e3f-9ba6-87bc5c08302d.jpg?v=1796778139",
    "published_at": "2026-12-10T10:18:47-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T18:21:36Z"
   },
@@ -143,29 +167,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T18:12:33Z"
-  },
-  {
-   "id": 10979819290908,
-   "title": "Tour Saint Martin Rouge Pommerais Menetou Salon 2022",
-   "handle": "tour-saint-martin-rouge-pommerais-menetou-salon-2022",
-   "url": "https://lastbottlewines.com/products/tour-saint-martin-rouge-pommerais-menetou-salon-2022",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 50.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000315",
-   "variant_id": 54574857748764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-69.jpg?v=1795650963",
-   "published_at": "2026-12-10T10:08:20-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T18:09:26Z"
   },
   {
    "id": 10980516069660,
