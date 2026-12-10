@@ -1,6 +1,79 @@
 {
  "products": [
   {
+   "id": 11054374060316,
+   "title": "Cobb Pinot Noir Docs Ranch Swan & Calera Clone Selection Sonoma Coast 2021",
+   "handle": "cobb-pinot-noir-docs-ranch-swan-calera-clone-selection-sonoma-coast-2021",
+   "url": "https://lastbottlewines.com/products/cobb-pinot-noir-docs-ranch-swan-calera-clone-selection-sonoma-coast-2021",
+   "status": "other",
+   "available": true,
+   "price": 45.0,
+   "retail": 100.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012995",
+   "variant_id": 54898752454940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-04_26700c1e-30a0-439c-a565-eaaac5863e66.jpg?v=1796434746",
+   "published_at": "2026-12-10T11:27:42-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:28:04Z"
+  },
+  {
+   "id": 10729695543580,
+   "title": "Montagu Pinot Noir Charles Heintz Vineyard Sonoma Coast 2024",
+   "handle": "montagu-pinot-noir-charles-heintz-vineyard-sonoma-coast-2024",
+   "url": "https://lastbottlewines.com/products/montagu-pinot-noir-charles-heintz-vineyard-sonoma-coast-2024",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 85.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011803",
+   "variant_id": 53681759781148,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Montagu_PNR24_CHV_SC_1011803_BottleShot.jpg?v=1768840801",
+   "published_at": "2026-12-10T11:27:41-08:00",
+   "tags": [
+    "freeship:1",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:28:04Z"
+  },
+  {
+   "id": 10936559337756,
+   "title": "Grape Culture Pinot Noir Sangiacomo Roberts Road Vineyard Sonoma Coast 2023",
+   "handle": "grape-culture-pinot-noir-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
+   "url": "https://lastbottlewines.com/products/grape-culture-pinot-noir-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000037",
+   "variant_id": 54413170278684,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000037.jpg?v=1788378380",
+   "published_at": "2026-12-10T11:26:27-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:28:04Z"
+  },
+  {
    "id": 10829303283996,
    "title": "Emeritus Vineyards Pinot Noir Pinot Hill Vineyard Sonoma Coast 2022",
    "handle": "emeritus-vineyards-pinot-noir-pinot-hill-vineyard-sonoma-coast-2022",
@@ -31,7 +104,7 @@
    "handle": "by-farr-pinot-noir-farrside-vineyard-geelong-2022",
    "url": "https://lastbottlewines.com/products/by-farr-pinot-noir-farrside-vineyard-geelong-2022",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 69.0,
    "retail": 94.0,
    "discount": 27,
@@ -72,55 +145,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T19:19:03Z"
-  },
-  {
-   "id": 11074862514460,
-   "title": "Senses Pinot Noir Russian River 2022",
-   "handle": "senses-pinot-noir-russian-river-2022",
-   "url": "https://lastbottlewines.com/products/senses-pinot-noir-russian-river-2022",
-   "status": "other",
-   "available": true,
-   "price": 45.0,
-   "retail": 65.0,
-   "discount": 31,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011426",
-   "variant_id": 54961885348124,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-095.jpg?v=1796697237",
-   "published_at": "2026-12-10T11:14:52-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:16:03Z"
-  },
-  {
-   "id": 10795671486748,
-   "title": "Gary Farrell Pinot Noir Klopp Ranch Vineyard Russian River Valley 2023",
-   "handle": "gary-farrell-pinot-noir-klopp-ranch-vineyard-russian-river-valley-2023",
-   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-klopp-ranch-vineyard-russian-river-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 75.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Gary Farrell",
-   "sku": "1013710",
-   "variant_id": 53987581264156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013710_LB_BottleShot_2.jpg?v=1777649833",
-   "published_at": "2026-12-10T11:12:04-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:13:03Z"
   },
   {
    "id": 10810937901340,
@@ -169,30 +193,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T19:06:56Z"
-  },
-  {
-   "id": 10940402073884,
-   "title": "Bold Wine Co. Pinot Noir Monterey 2023",
-   "handle": "bold-pinot-noir-monterey-2023",
-   "url": "https://lastbottlewines.com/products/bold-pinot-noir-monterey-2023",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 30.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000107",
-   "variant_id": 54423195779356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Bold_PNR23_Monterey_2000107_LB_BottleShot.jpg?v=1789401276",
-   "published_at": "2026-12-10T11:00:26-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-10T19:00:54Z"
   },
   {
    "id": 11054378385692,
