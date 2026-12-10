@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 9658990493980,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Diamond Mountain District Napa Valley 2021",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-diamond-mountain-district-napa-valley-2021-13174",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-diamond-mountain-district-napa-valley-2021-13174",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000991",
+   "variant_id": 49891426042140,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_0243.jpg?v=1787174621",
+   "published_at": "2026-12-10T14:57:46-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:58:11Z"
+  },
+  {
+   "id": 10978498183452,
+   "title": "Harvest Napa Cab 6-Bottle Mystery Case",
+   "handle": "harvest-napa-cab-6-bottle-mystery-case",
+   "url": "https://lastbottlewines.com/products/harvest-napa-cab-6-bottle-mystery-case",
+   "status": "other",
+   "available": true,
+   "price": 299.0,
+   "retail": 872.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000676",
+   "variant_id": 54571965022492,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/HarvestMystery_6_CABERNET12.jpg?v=1790703876",
+   "published_at": "2026-12-10T14:56:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:58:11Z"
+  },
+  {
    "id": 11056749773084,
    "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2019",
    "handle": "solomon-hills-estate-chardonnay-santa-maria-valley-2019",
@@ -23,30 +72,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T22:55:11Z"
-  },
-  {
-   "id": 10931066110236,
-   "title": "Pope Valley Winery Proprietary Blend Faultline Napa Valley 2023",
-   "handle": "pope-valley-winery-proprietary-blend-faultline-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-proprietary-blend-faultline-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 98.0,
-   "discount": 74,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000074",
-   "variant_id": 54400514851100,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000074.jpg?v=1788377325",
-   "published_at": "2026-12-10T14:51:38-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:52:05Z"
   },
   {
    "id": 10979815719196,
@@ -98,30 +123,6 @@
    "first_seen": "2026-12-10T22:46:04Z"
   },
   {
-   "id": 10942671323420,
-   "title": "Angela Vineyards Chardonnay Willamette Valley 2019",
-   "handle": "angela-vineyards-chardonnay-willamette-valley-2019",
-   "url": "https://lastbottlewines.com/products/angela-vineyards-chardonnay-willamette-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 38.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000312",
-   "variant_id": 54428746645788,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-61.jpg?v=1795566826",
-   "published_at": "2026-12-10T14:42:05-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:43:04Z"
-  },
-  {
    "id": 10980491755804,
    "title": "Famille Chaudiere Rosé Le Paradou Côtes de Provence 2024",
    "handle": "famille-chaudiere-rose-le-paradou-cotes-de-provence-2024",
@@ -141,30 +142,6 @@
    "published_at": "2026-12-10T14:24:14-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-10T22:24:41Z"
-  },
-  {
-   "id": 10660934779164,
-   "title": "Cupano Sant'Antimo Ombrone Tuscany 2021",
-   "handle": "cupano-sant-antimo-ombrone-tuscany-2021",
-   "url": "https://lastbottlewines.com/products/cupano-sant-antimo-ombrone-tuscany-2021",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 150.0,
-   "discount": 54,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008917",
-   "variant_id": 53345845051676,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008917_LB_BottleShot.jpg?v=1771174665",
-   "published_at": "2026-12-10T14:23:40-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
    ],
    "first_seen": "2026-12-10T22:24:41Z"
   },
