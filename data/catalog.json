@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11074862514460,
+   "title": "Senses Pinot Noir Russian River 2022",
+   "handle": "senses-pinot-noir-russian-river-2022",
+   "url": "https://lastbottlewines.com/products/senses-pinot-noir-russian-river-2022",
+   "status": "other",
+   "available": true,
+   "price": 45.0,
+   "retail": 65.0,
+   "discount": 31,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011426",
+   "variant_id": 54961885348124,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-095.jpg?v=1796697237",
+   "published_at": "2026-12-10T11:14:52-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:16:03Z"
+  },
+  {
    "id": 10795671486748,
    "title": "Gary Farrell Pinot Noir Klopp Ranch Vineyard Russian River Valley 2023",
    "handle": "gary-farrell-pinot-noir-klopp-ranch-vineyard-russian-river-valley-2023",
@@ -119,8 +143,7 @@
    "published_at": "2026-12-10T11:00:26-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-10T19:00:54Z"
   },
