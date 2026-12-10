@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10807833461020,
+   "title": "The Red Showcase 12-Pack Mystery Case",
+   "handle": "the-red-showcase-12-pack-mystery-case",
+   "url": "https://lastbottlewines.com/products/the-red-showcase-12-pack-mystery-case",
+   "status": "other",
+   "available": true,
+   "price": 179.0,
+   "retail": 768.0,
+   "discount": 77,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014088",
+   "variant_id": 54019772547356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/unnamed_20.jpg?v=1776400436",
+   "published_at": "2026-12-10T12:59:08-08:00",
+   "tags": [
+    "freeship:1",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:59:57Z"
+  },
+  {
+   "id": 11081712238876,
+   "title": "Petrolo Torrione Toscana 2023",
+   "handle": "petrolo-torrione-toscana-2023",
+   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2023",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 45.0,
+   "discount": 38,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001025",
+   "variant_id": 54988332794140,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
+   "published_at": "2026-12-10T12:57:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:59:57Z"
+  },
+  {
    "id": 11005809721628,
    "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2023",
    "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
@@ -23,30 +72,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T20:56:52Z"
-  },
-  {
-   "id": 10936559698204,
-   "title": "Grape Culture Cabernet Franc Sugarloaf Mountain Vineyard Napa Valley 2023",
-   "handle": "grape-culture-cabernet-franc-sugarloaf-vineyard-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-franc-sugarloaf-vineyard-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 32.0,
-   "retail": 125.0,
-   "discount": 74,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000034",
-   "variant_id": 54413170737436,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000034-16.jpg?v=1788378297",
-   "published_at": "2026-12-10T12:50:09-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:53:07Z"
   },
   {
    "id": 10979816112412,
@@ -97,31 +122,6 @@
    "first_seen": "2026-12-10T20:47:05Z"
   },
   {
-   "id": 10660934385948,
-   "title": "Alberto Voerzio La Serra Barolo 2021",
-   "handle": "alberto-voerzio-la-serra-barolo-2021",
-   "url": "https://lastbottlewines.com/products/alberto-voerzio-la-serra-barolo-2021",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 140.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011487",
-   "variant_id": 53345844658460,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/AlbertoVoerzioLaSerraBarolo2021_1011487_BottleShot.jpg?v=1768757028",
-   "published_at": "2026-12-10T12:40:44-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-10T20:41:00Z"
-  },
-  {
    "id": 10981330256156,
    "title": "Broccardo Barolo Bricco San Pietro 2022",
    "handle": "broccardo-barolo-bricco-san-pietro-2022",
@@ -140,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_c61ccb3e-4c78-43d0-8288-770d75d1789e.jpg?v=1795661031",
    "published_at": "2026-12-10T12:35:55-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T20:38:06Z"
   },
