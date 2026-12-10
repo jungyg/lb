@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10931066110236,
+   "title": "Pope Valley Winery Proprietary Blend Faultline Napa Valley 2023",
+   "handle": "pope-valley-winery-proprietary-blend-faultline-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/pope-valley-winery-proprietary-blend-faultline-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 98.0,
+   "discount": 74,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000074",
+   "variant_id": 54400514851100,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000074.jpg?v=1788377325",
+   "published_at": "2026-12-10T14:51:38-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:52:05Z"
+  },
+  {
+   "id": 10979815719196,
+   "title": "Seckinger Riesling Vom Löss Pfalz 2021",
+   "handle": "seckinger-riesling-vom-loss-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-riesling-vom-loss-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 20.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000363",
+   "variant_id": 54574847787292,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-11_7e5042ba-2fe6-4b10-abe4-8f86d4254c54.jpg?v=1796435449",
+   "published_at": "2026-12-10T14:49:31-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:52:05Z"
+  },
+  {
    "id": 10660894998812,
    "title": "Sleeper Cabernet Sauvignon Vine Cliff Estate Napa Valley 2021",
    "handle": "sleeper-cabernet-sauvignon-vine-cliff-estate-napa-valley-2021",
@@ -56,9 +104,9 @@
    "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2020-13171",
    "status": "other",
    "available": true,
-   "price": 49.0,
+   "price": 39.0,
    "retail": 115.0,
-   "discount": 57,
+   "discount": 66,
    "free_ship": 1,
    "vintage": 2020,
    "is_wine": true,
@@ -73,30 +121,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T22:39:51Z"
-  },
-  {
-   "id": 11081712959772,
-   "title": "E. Guigal Vignes de l'Hospice Saint-Joseph 2022",
-   "handle": "e-guigal-vignes-de-l-hospice-saint-joseph-2022",
-   "url": "https://lastbottlewines.com/products/e-guigal-vignes-de-l-hospice-saint-joseph-2022",
-   "status": "other",
-   "available": true,
-   "price": 99.0,
-   "retail": 145.0,
-   "discount": 32,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001042",
-   "variant_id": 54988333547804,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-33_3ea1a36e-9c41-435e-bd81-2c7c0bfe2c16.jpg?v=1796700664",
-   "published_at": "2026-12-10T14:35:53-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:36:43Z"
   },
   {
    "id": 10980491755804,
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000044.jpg?v=1795208230",
    "published_at": "2026-12-10T14:24:14-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T22:24:41Z"
   },
@@ -145,29 +168,6 @@
     "freeship:3"
    ],
    "first_seen": "2026-12-10T22:24:41Z"
-  },
-  {
-   "id": 10979819225372,
-   "title": "Granite Project Pais Granito Itata Valley 2023",
-   "handle": "granite-project-pais-granito-itata-valley-2023",
-   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000319",
-   "variant_id": 54574857683228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GraniteProjectPaisGranitoItataValley2022_2000319_LB_Marathon.jpg?v=1796163038",
-   "published_at": "2026-12-10T14:20:35-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T22:21:46Z"
   },
   {
    "id": 10980516069660,
