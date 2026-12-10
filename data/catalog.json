@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10981330256156,
+   "title": "Broccardo Barolo Bricco San Pietro 2022",
+   "handle": "broccardo-barolo-bricco-san-pietro-2022",
+   "url": "https://lastbottlewines.com/products/broccardo-barolo-bricco-san-pietro-2022",
+   "status": "other",
+   "available": true,
+   "price": 36.0,
+   "retail": 40.0,
+   "discount": 10,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015262",
+   "variant_id": 54581337096476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_c61ccb3e-4c78-43d0-8288-770d75d1789e.jpg?v=1795661031",
+   "published_at": "2026-12-10T12:35:55-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:38:06Z"
+  },
+  {
+   "id": 10744257085724,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2017 (Magnum 1.5L)",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 219.0,
+   "retail": 750.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012979",
+   "variant_id": 53796680270108,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012979_LB_BottleShot-6.jpg?v=1787766153",
+   "published_at": "2026-12-10T12:35:07-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:38:06Z"
+  },
+  {
    "id": 10940401713436,
    "title": "Seabold Mourvèdre Rodnick Farm Vineyard Chalone 2020",
    "handle": "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
@@ -73,31 +122,6 @@
    "first_seen": "2026-12-10T20:28:49Z"
   },
   {
-   "id": 10807833493788,
-   "title": "Patio Pounder White, Rosé, Sparkling 12-Pack Mystery Case",
-   "handle": "patio-pounder-white-rose-sparkling-12-pack-mystery-case",
-   "url": "https://lastbottlewines.com/products/patio-pounder-white-rose-sparkling-12-pack-mystery-case",
-   "status": "other",
-   "available": true,
-   "price": 149.0,
-   "retail": 404.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014087",
-   "variant_id": 54019772580124,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/unnamed_19.jpg?v=1776399821",
-   "published_at": "2026-12-10T12:23:42-08:00",
-   "tags": [
-    "freeship:1",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:25:48Z"
-  },
-  {
    "id": 11047185449244,
    "title": "Champagne Vincent Testulat Carte d’Or Blanc de Noirs Brut NV",
    "handle": "champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
@@ -117,8 +141,7 @@
    "published_at": "2026-12-10T12:20:01-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-10T20:22:45Z"
   },
@@ -144,29 +167,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T20:19:43Z"
-  },
-  {
-   "id": 11000864571676,
-   "title": "Vigo Cellars Grenache Los Olivos District Santa Barbara County 2022",
-   "handle": "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022",
-   "url": "https://lastbottlewines.com/products/vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 45.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000751",
-   "variant_id": 54666911777052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_78986041-5dd3-4e0e-88cd-43aeb1632a79.jpg?v=1795651972",
-   "published_at": "2026-12-10T12:13:56-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T20:16:47Z"
   },
   {
    "id": 10980516069660,
