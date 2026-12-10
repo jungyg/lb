@@ -141,7 +141,7 @@
   </main>
 
   <footer class="wrap">
-    <p id="footnote">Prices and availability come from Last Bottle’s public product feed and refresh several times an hour, so confirm on the product page before ordering. “Retail” and “% off” use Last Bottle’s own list price. Not affiliated with Last Bottle.</p>
+    <p id="footnote">Prices and availability come from Last Bottle’s public product feed, read live every 30 seconds while this page is open. Still, confirm on the product page before ordering. “Retail” and “% off” use Last Bottle’s own list price. Not affiliated with Last Bottle.</p>
   </footer>
 
 <script>
@@ -295,7 +295,7 @@ function renderStatus() {
   const { products, updated } = state.data;
   const orderable = products.filter((p) => p.is_wine && p.available && p.status !== "pastoffer").length;
   $("#status").textContent = `${products.length} products in the store feed, ${plural(orderable, "wine")} you can order now.`;
-  $("#updated").textContent = `Updated ${ago(updated)}.`;
+  $("#updated").textContent = state.data.live ? `Checked the store ${ago(updated)}.` : `Updated ${ago(updated)}.`;
   $("#updated").title = new Date(updated).toLocaleString();
 }
 
@@ -306,25 +306,145 @@ function render() {
   renderList();
 }
 
-async function load() {
-  try {
-    const res = await fetch(`${SHOP.data}?t=${Date.now()}`, { cache: "no-store" });
+// Live feed. The store's public Shopify feed allows cross-origin reads, so the page reads it
+// directly and shows a new offer within LIVE_EVERY_MS instead of waiting for the next deploy.
+// normalize() mirrors scripts/fetch.py. The deployed copy (SHOP.data) supplies first_seen
+// history, and is shown instead whenever the store can't be reached from the browser.
+const LIVE_EVERY_MS = 30e3;
+const PAGE_SIZE = 250;
+const STATUS_ORDER = ["dailyoffer", "pdp", "pastoffer", "upsell", "buyable"];
+const VINTAGE = /\b(19[5-9]\d|20[0-4]\d)\b/g;
+const liveFirstSeen = new Map(); // id -> when this page first saw a product the deployed copy lacks
+
+const parseTags = (raw) => (typeof raw === "string" ? raw.split(",").map((t) => t.trim()).filter(Boolean) : [...(raw || [])]);
+const num = (v) => (v == null || v === "" || !Number.isFinite(Number(v)) ? null : Number(v));
+// Python's round() sends exact halves to the even neighbor (12.5 -> 12); match it so the live
+// and deployed copies agree on "% off".
+const roundEven = (x) => { const r = Math.round(x); return Math.abs(x % 1) === 0.5 && r % 2 ? r - 1 : r; };
+
+function statusOf(tags) {
+  const statuses = new Set(tags.filter((t) => t.startsWith("status:")).map((t) => t.slice(7)));
+  return STATUS_ORDER.find((s) => statuses.has(s)) || (tags.includes("SAMPLE") ? "sample" : "other");
+}
+
+function freeShipMin(tags) {
+  const counts = tags.filter((t) => /^freeship:\d+$/.test(t)).map((t) => Number(t.slice(9)));
+  return counts.length ? Math.min(...counts) : null;
+}
+
+// Prefer the studio bottle shot; later images are usually the label or lifestyle photos.
+function pickImage(images) {
+  const srcs = [...images].sort((a, b) => (a.position || 0) - (b.position || 0)).map((i) => i.src).filter(Boolean);
+  const shot = srcs.find((src) => {
+    const name = src.split("/").pop().toLowerCase();
+    return name.includes("bottleshot") && !name.includes("marathon");
+  });
+  return shot || srcs[0] || null;
+}
+
+// Last Bubbles leaves product_type blank on many of its wines, so blank counts as wine unless it's an add-on.
+function isWine(type, status) {
+  const kind = type.toLowerCase();
+  return kind.includes("wine") || kind.includes("sparkling") || (!kind && !["upsell", "buyable"].includes(status));
+}
+
+function normalize(p) {
+  const tags = parseTags(p.tags);
+  const variants = p.variants && p.variants.length ? p.variants : [{}];
+  const inStock = variants.filter((v) => v.available);
+  const v = (inStock.length ? inStock : variants)[0];
+  const price = num(v.price), retail = num(v.compare_at_price);
+  const vintages = p.title.match(VINTAGE) || [];
+  const status = statusOf(tags);
+  return {
+    id: p.id,
+    title: p.title.trim(),
+    handle: p.handle,
+    url: `${SHOP.origin}/products/${p.handle}`,
+    status,
+    available: inStock.length > 0,
+    price,
+    retail,
+    discount: price && retail && retail > price ? roundEven(100 * (1 - price / retail)) : null,
+    free_ship: freeShipMin(tags),
+    vintage: vintages.length ? Number(vintages[vintages.length - 1]) : null,
+    is_wine: isWine(p.product_type || "", status),
+    vendor: p.vendor ?? null,
+    sku: v.sku ?? null,
+    variant_id: v.id ?? null,
+    image: pickImage(p.images || []),
+    published_at: p.published_at ?? null,
+    tags,
+  };
+}
+
+async function fetchLive() {
+  const raw = [], seen = new Set();
+  for (let page = 1; page <= 10; page++) {
+    const res = await fetch(`${SHOP.origin}/products.json?limit=${PAGE_SIZE}&page=${page}`, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
-    if (state.data && state.data.updated === data.updated) return;
-    state.data = data;
-    render();
+    const batch = (await res.json()).products || [];
+    const fresh = batch.filter((p) => !seen.has(p.id));
+    if (!fresh.length) break; // empty page, or the store ignores ?page= and repeats page 1
+    for (const p of fresh) { seen.add(p.id); raw.push(p); }
+    if (batch.length < PAGE_SIZE) break;
+  }
+  if (!raw.length) throw new Error("the store feed was empty");
+  return raw.map(normalize);
+}
+
+async function fetchSaved() {
+  const res = await fetch(`${SHOP.data}?t=${Date.now()}`, { cache: "no-store" });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+// Carry first_seen over from the deployed copy, as fetch.py does between runs.
+function withHistory(products, saved) {
+  const history = new Map((saved ? saved.products : []).map((p) => [p.id, p.first_seen]));
+  const now = new Date().toISOString();
+  for (const p of products) {
+    if (history.has(p.id)) p.first_seen = history.get(p.id);
+    else if (!history.size) p.first_seen = null; // no history yet, so nothing counts as new
+    else {
+      if (!liveFirstSeen.has(p.id)) liveFirstSeen.set(p.id, now);
+      p.first_seen = liveFirstSeen.get(p.id);
+    }
+  }
+  const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+  return products.sort((a, b) => cmp(b.published_at || "", a.published_at || "") || b.id - a.id);
+}
+
+let loading = false;
+async function load() {
+  if (loading) return;
+  loading = true;
+  try {
+    const [saved, live] = await Promise.allSettled([fetchSaved(), fetchLive()]);
+    if (saved.status === "fulfilled") state.saved = saved.value;
+    const liveData = live.status === "fulfilled"
+      ? { updated: new Date().toISOString(), live: true, products: withHistory(live.value, state.saved) }
+      : null;
+    // Show whichever copy is newest: normally the live one; the deployed one if the store is unreachable.
+    const best = [state.data, state.saved, liveData].filter(Boolean)
+      .reduce((a, b) => (Date.parse(b.updated) > Date.parse(a.updated) ? b : a), null);
+    if (!best) throw saved.reason || live.reason;
+    const changed = !state.data || JSON.stringify(best.products) !== JSON.stringify(state.data.products);
+    state.data = best;
+    if (changed) render(); else renderStatus();
   } catch (err) {
     if (state.data) return; // keep showing the last good copy
     $("#status").textContent = "The catalog data couldn’t be loaded.";
     $("#list").replaceChildren(el("p", { class: "message" },
       `${SHOP.data} is missing or unreadable (${err.message}). On a new site, open the repository’s Actions tab and run the “Update catalog” workflow once.`));
+  } finally {
+    loading = false;
   }
 }
 
 document.title = `${SHOP.name} catalog`;
 $("#title").textContent = document.title;
-$("#footnote").textContent = `Prices and availability come from ${SHOP.owner} public product feed and refresh several times an hour, so confirm on the product page before ordering. “Retail” and “% off” use ${SHOP.owner} own list price. Not affiliated with ${SHOP.name}.`;
+$("#footnote").textContent = `Prices and availability come from ${SHOP.owner} public product feed, read live every 30 seconds while this page is open. Still, confirm on the product page before ordering. “Retail” and “% off” use ${SHOP.owner} own list price. Not affiliated with ${SHOP.name}.`;
 document.querySelectorAll(".stores a").forEach((a) => a.dataset.store === storeKey && a.setAttribute("aria-current", "page"));
 
 document.querySelectorAll(".views button").forEach((btn) => btn.addEventListener("click", () => {
@@ -336,7 +456,8 @@ $("#q").addEventListener("input", (e) => { state.q = e.target.value; if (state.d
 $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; if (state.data) renderList(); });
 
 load();
-setInterval(load, 60e3);
+setInterval(() => document.visibilityState === "visible" && load(), LIVE_EVERY_MS);
+document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && load());
 setInterval(() => state.data && renderStatus(), 60e3);
 </script>
 </body>
