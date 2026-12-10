@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10979763683612,
+   "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2017",
+   "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
+   "url": "https://lastbottlewines.com/products/breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 80.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000632",
+   "variant_id": 54574716518684,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40.jpg?v=1795573050",
+   "published_at": "2026-12-10T15:35:12-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:37:16Z"
+  },
+  {
    "id": 11007707676956,
    "title": "Alma Rosa Pinot Noir North Slope Vineyard Sta. Rita Hills 2022",
    "handle": "alma-rosa-pinot-noir-north-slope-vineyard-sta-rita-hills-2022",
@@ -92,8 +116,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20_e2ce37f6-ec46-4517-8520-40d6102b457a.jpg?v=1796791852",
    "published_at": "2026-12-10T15:25:36-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T23:28:11Z"
   },
