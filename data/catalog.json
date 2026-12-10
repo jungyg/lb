@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10979816243484,
+   "title": "2 Vite Rosso Campania 2021",
+   "handle": "2-vite-rosso-campania-2021",
+   "url": "https://lastbottlewines.com/products/2-vite-rosso-campania-2021",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 50.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000350",
+   "variant_id": 54574849491228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-2_858ccdaf-9a87-43fd-a65c-fb0fce228c69.jpg?v=1795561364",
+   "published_at": "2026-12-10T15:14:23-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:16:10Z"
+  },
+  {
    "id": 10979816145180,
    "title": "Seckinger Chardonnay Pur Pfalz 2020",
    "handle": "seckinger-chardonnay-pur-pfalz-2020",
@@ -95,33 +119,6 @@
    "tags": [
     "freeship:1",
     "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:01:08Z"
-  },
-  {
-   "id": 10852419993884,
-   "title": "North Valley Vineyards Pinot Noir Classic Willamette Valley 2022",
-   "handle": "north-valley-vineyards-pinot-noir-classic-willamette-valley-2022",
-   "url": "https://lastbottlewines.com/products/north-valley-vineyards-pinot-noir-classic-willamette-valley-2022",
-   "status": "pdp",
-   "available": true,
-   "price": 15.0,
-   "retail": 35.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015516",
-   "variant_id": 54151715717404,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NorthValleyVineyards_1015516_LB_BottleShot-5.jpg?v=1781110920",
-   "published_at": "2026-12-10T15:00:42-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon",
-    "status:pdp",
-    "status:pdp_ad"
    ],
    "first_seen": "2026-12-10T23:01:08Z"
   },
