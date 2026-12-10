@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10940254388508,
+   "title": "Dominus Proprietary Blend Napa Valley 2021",
+   "handle": "dominus-proprietary-blend-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/dominus-proprietary-blend-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 279.0,
+   "retail": 400.0,
+   "discount": 30,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014609",
+   "variant_id": 54422959980828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Dominus_Proprietary_Blend_Napa_Valley_2021_1014609_LB_BottleShot.jpg?v=1788108722",
+   "published_at": "2026-12-10T14:14:54-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:15:34Z"
+  },
+  {
+   "id": 10936431542556,
+   "title": "Eichenstein Gloria Dei Cuvée Mitterberg 2025",
+   "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2025",
+   "url": "https://lastbottlewines.com/products/eichenstein-gloria-dei-cuvee-mitterberg-2025",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013973",
+   "variant_id": 54412981797148,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013957_AND_1013973.jpg?v=1788372350",
+   "published_at": "2026-12-10T14:14:23-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:15:34Z"
+  },
+  {
    "id": 11018873274652,
    "title": "Keller Estate Syrah Precioso Petaluma Gap Sonoma County 2022",
    "handle": "keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
@@ -19,8 +68,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_425c45f3-9733-4c51-b2b0-d99472d8613b.jpg?v=1796791193",
    "published_at": "2026-12-10T14:09:30-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T22:12:30Z"
   },
@@ -142,31 +190,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T22:03:29Z"
-  },
-  {
-   "id": 10807833461020,
-   "title": "The Red Showcase 12-Pack Mystery Case",
-   "handle": "the-red-showcase-12-pack-mystery-case",
-   "url": "https://lastbottlewines.com/products/the-red-showcase-12-pack-mystery-case",
-   "status": "other",
-   "available": true,
-   "price": 179.0,
-   "retail": 768.0,
-   "discount": 77,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014088",
-   "variant_id": 54019772547356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/unnamed_20.jpg?v=1776400436",
-   "published_at": "2026-12-10T12:59:08-08:00",
-   "tags": [
-    "freeship:1",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:59:57Z"
   },
   {
    "id": 10979816112412,
