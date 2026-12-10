@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11083689165084,
+   "title": "Beau Vigne Cabernet Sauvignon AURA Napa Valley 2023",
+   "handle": "beau-vigne-cabernet-sauvignon-aura-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-aura-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 37.0,
+   "retail": 75.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001092",
+   "variant_id": 54996571062556,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_88b57a2c-9105-4cba-b390-7cdd785a244a.jpg?v=1796701930",
+   "published_at": "2026-12-10T09:52:08-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:54:14Z"
+  },
+  {
    "id": 10962871189788,
    "title": "La Fortuna Brunello di Montalcino 2021",
    "handle": "la-fortuna-brunello-di-montalcino-2021",
@@ -118,8 +142,7 @@
    "published_at": "2026-12-10T09:38:19-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-10T17:38:56Z"
   },
@@ -145,29 +168,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T17:32:55Z"
-  },
-  {
-   "id": 10934925164828,
-   "title": "Famiglia Fusi Tenute Fusi Chianti Classico 2023",
-   "handle": "famiglia-fusi-tenute-fusi-chianti-classico-2023",
-   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-chianti-classico-2023",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 45.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014121",
-   "variant_id": 54410141073692,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_9112f6e8-895d-46e6-9e4b-d50f7f2ee81e.jpg?v=1795828558",
-   "published_at": "2026-12-10T09:26:56-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T17:29:52Z"
   },
   {
    "id": 10980516069660,
