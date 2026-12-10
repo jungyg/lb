@@ -1,15 +1,39 @@
 {
  "products": [
   {
+   "id": 10705890836764,
+   "title": "Peake Ranch Pinot Noir Sta. Rita Hills 2022",
+   "handle": "peake-ranch-pinot-noir-sta-rita-hills-2022",
+   "url": "https://lastbottlewines.com/products/peake-ranch-pinot-noir-sta-rita-hills-2022",
+   "status": "other",
+   "available": true,
+   "price": 23.0,
+   "retail": 45.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012648",
+   "variant_id": 53556261454108,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012648_LB_BottleShot.jpg?v=1769883067",
+   "published_at": "2026-12-10T11:41:27-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:43:21Z"
+  },
+  {
    "id": 11081818308892,
    "title": "Thomas Fogarty Pinot Noir La Vida Bella Vineyard Santa Cruz Mountains 2022",
    "handle": "thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
    "url": "https://lastbottlewines.com/products/thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
    "status": "other",
    "available": true,
-   "price": 29.0,
+   "price": 27.0,
    "retail": 85.0,
-   "discount": 66,
+   "discount": 68,
    "free_ship": 1,
    "vintage": 2022,
    "is_wine": true,
@@ -97,31 +121,6 @@
     "pdp"
    ],
    "first_seen": "2026-12-10T19:34:09Z"
-  },
-  {
-   "id": 9659093156124,
-   "title": "Angela Vineyards Pinot Noir Bramble Hill Vineyard Yamhill-Carlton 2019",
-   "handle": "angela-vineyards-pinot-noir-bramble-hill-vineyard-yamhill-carlton-2019-13719",
-   "url": "https://lastbottlewines.com/products/angela-vineyards-pinot-noir-bramble-hill-vineyard-yamhill-carlton-2019-13719",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 38.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1009929",
-   "variant_id": 49891609706780,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-62.jpg?v=1795570477",
-   "published_at": "2026-12-10T11:30:57-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:31:07Z"
   },
   {
    "id": 10660921409820,
