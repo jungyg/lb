@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10940402073884,
+   "title": "Bold Wine Co. Pinot Noir Monterey 2023",
+   "handle": "bold-pinot-noir-monterey-2023",
+   "url": "https://lastbottlewines.com/products/bold-pinot-noir-monterey-2023",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 30.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000107",
+   "variant_id": 54423195779356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Bold_PNR23_Monterey_2000107_LB_BottleShot.jpg?v=1789401276",
+   "published_at": "2026-12-10T11:51:36-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:52:23Z"
+  },
+  {
+   "id": 10941301948700,
+   "title": "Modus Operandi Cellars Pinot Noir UV-Laguna Vineyard Sonoma Coast 2022",
+   "handle": "modus-operandi-cellars-pinot-noir-uv-laguna-vineyard-sonoma-coast-2022",
+   "url": "https://lastbottlewines.com/products/modus-operandi-cellars-pinot-noir-uv-laguna-vineyard-sonoma-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 85.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000026",
+   "variant_id": 54424669192476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-15_1.jpg?v=1786680919",
+   "published_at": "2026-12-10T11:50:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:52:23Z"
+  },
+  {
    "id": 11081874473244,
    "title": "Cordant Pinot Noir Solomon Hills Vineyard Santa Maria Valley 2024",
    "handle": "cordant-pinot-noir-solomon-hills-vineyard-santa-maria-valley-2024",
@@ -74,30 +123,6 @@
    "first_seen": "2026-12-10T19:46:23Z"
   },
   {
-   "id": 10705890836764,
-   "title": "Peake Ranch Pinot Noir Sta. Rita Hills 2022",
-   "handle": "peake-ranch-pinot-noir-sta-rita-hills-2022",
-   "url": "https://lastbottlewines.com/products/peake-ranch-pinot-noir-sta-rita-hills-2022",
-   "status": "other",
-   "available": true,
-   "price": 23.0,
-   "retail": 45.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012648",
-   "variant_id": 53556261454108,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012648_LB_BottleShot.jpg?v=1769883067",
-   "published_at": "2026-12-10T11:41:27-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:43:21Z"
-  },
-  {
    "id": 11081818308892,
    "title": "Thomas Fogarty Pinot Noir La Vida Bella Vineyard Santa Cruz Mountains 2022",
    "handle": "thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
@@ -116,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_aebffb93-36d9-4dce-9b88-a8d2996cfa0c.jpg?v=1796699735",
    "published_at": "2026-12-10T11:39:06-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T19:40:14Z"
   },
