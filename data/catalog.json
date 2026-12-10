@@ -1,28 +1,28 @@
 {
  "products": [
   {
-   "id": 10980407181596,
-   "title": "Crescere Syrah Alexander Valley 2021",
-   "handle": "crescere-syrah-alexander-valley-2021",
-   "url": "https://lastbottlewines.com/products/crescere-syrah-alexander-valley-2021",
+   "id": 11083314331932,
+   "title": "Beringer Vineyards Cabernet Sauvignon Knights Valley 2019 (Magnum 1.5L)",
+   "handle": "beringer-vineyards-cabernet-sauvignon-knights-valley-2019-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/beringer-vineyards-cabernet-sauvignon-knights-valley-2019-magnum-1-5l",
    "status": "other",
    "available": true,
-   "price": 29.0,
-   "retail": 100.0,
-   "discount": 71,
+   "price": 39.0,
+   "retail": 80.0,
+   "discount": 51,
    "free_ship": 1,
-   "vintage": 2021,
+   "vintage": 2019,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000586",
-   "variant_id": 54576958734620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_4405d41e-1a66-4c77-ade7-049508d524a8.jpg?v=1796777856",
-   "published_at": "2026-12-10T14:26:47-08:00",
+   "sku": "2001104",
+   "variant_id": 54995876053276,
+   "image": null,
+   "published_at": "2026-12-10T14:32:32-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-10T22:27:41Z"
+   "first_seen": "2026-12-10T22:33:42Z"
   },
   {
    "id": 10980491755804,
