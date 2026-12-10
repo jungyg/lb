@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10962215928092,
+   "title": "Negretti Barolo 2021",
+   "handle": "negretti-barolo-2021",
+   "url": "https://lastbottlewines.com/products/negretti-barolo-2021",
+   "status": "other",
+   "available": true,
+   "price": 32.0,
+   "retail": 60.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014044",
+   "variant_id": 54486490743068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NegrettiBarolo2021_1014044_LB_BottleShot.jpg?v=1790875211",
+   "published_at": "2026-12-10T09:38:19-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:38:56Z"
+  },
+  {
    "id": 11054373273884,
    "title": "Domaine de Bellene Vieilles Vignes Côte de Nuits-Villages 2022",
    "handle": "domaine-de-bellene-vieilles-vignes-cote-de-nuits-villages-2022",
@@ -115,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_0d68ba84-7bf1-4a94-acf2-f65d8723119e.jpg?v=1796699690",
    "published_at": "2026-12-10T09:24:40-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T17:26:50Z"
   },
