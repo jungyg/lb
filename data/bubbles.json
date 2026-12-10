@@ -499,7 +499,7 @@
    "handle": "champagne-laherte-freres-pinot-meunier-extra-brut-les-vignes-dautrefois-2019",
    "url": "https://lastbubbles.com/products/champagne-laherte-freres-pinot-meunier-extra-brut-les-vignes-dautrefois-2019",
    "status": "upsell",
-   "available": true,
+   "available": false,
    "price": 89.0,
    "retail": 135.0,
    "discount": 34,

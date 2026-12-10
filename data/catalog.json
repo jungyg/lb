@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081874473244,
+   "title": "Cordant Pinot Noir Solomon Hills Vineyard Santa Maria Valley 2024",
+   "handle": "cordant-pinot-noir-solomon-hills-vineyard-santa-maria-valley-2024",
+   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-solomon-hills-vineyard-santa-maria-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 60.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000982",
+   "variant_id": 54988738298140,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_56c5bf5d-6d6f-438e-bb6c-b1f403736ba0.jpg?v=1796703696",
+   "published_at": "2026-12-10T11:47:11-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:49:24Z"
+  },
+  {
    "id": 10855672578332,
    "title": "No Love Lost Pinot Noir Russian River Valley 2024",
    "handle": "no-love-lost-pinot-noir-russian-river-valley-2024",
@@ -96,54 +120,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T19:40:14Z"
-  },
-  {
-   "id": 11056749576476,
-   "title": "Solomon Hills Estate Pinot Noir Santa Maria Valley 2022",
-   "handle": "solomon-hills-estate-pinot-noir-santa-maria-valley-2022",
-   "url": "https://lastbottlewines.com/products/solomon-hills-estate-pinot-noir-santa-maria-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 75.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001004",
-   "variant_id": 54907821031708,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_f376b02e-7264-4f92-a545-e7367e72fe86.jpg?v=1796427223",
-   "published_at": "2026-12-10T11:36:04-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:37:08Z"
-  },
-  {
-   "id": 10660921409820,
-   "title": "Status Quo Pinot Noir Russian River Valley 2023",
-   "handle": "status-quo-pinot-noir-russian-river-valley-2023",
-   "url": "https://lastbottlewines.com/products/status-quo-pinot-noir-russian-river-valley-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 19.0,
-   "retail": 60.0,
-   "discount": 68,
-   "free_ship": 4,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011297",
-   "variant_id": 53345825816860,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011297-698482.jpg?v=1763797880",
-   "published_at": "2026-12-10T11:30:10-08:00",
-   "tags": [
-    "freeship:4",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-10T19:31:07Z"
   },
   {
    "id": 11054378385692,
