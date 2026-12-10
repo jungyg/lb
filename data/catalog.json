@@ -1,6 +1,79 @@
 {
  "products": [
   {
+   "id": 11081874506012,
+   "title": "Cordant Pinot Noir Radian Vineyard Sta Rita Hills 2024",
+   "handle": "cordant-pinot-noir-radian-vineyard-sta-rita-hills-2024",
+   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-radian-vineyard-sta-rita-hills-2024",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000981",
+   "variant_id": 54988738330908,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_45485e69-98dd-47b0-b842-a2a38a64729d.jpg?v=1796703245",
+   "published_at": "2026-12-10T09:16:42-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:17:27Z"
+  },
+  {
+   "id": 10830746485020,
+   "title": "Mystery Red Blend Spring Mountain District Napa Valley 2014",
+   "handle": "mystery-red-blend-spring-mountain-district-napa-valley-2014",
+   "url": "https://lastbottlewines.com/products/mystery-red-blend-spring-mountain-district-napa-valley-2014",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 160.0,
+   "discount": 76,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015440",
+   "variant_id": 54084822794524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064.jpg?v=1781283637",
+   "published_at": "2026-12-10T09:12:07-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:17:27Z"
+  },
+  {
+   "id": 11077861998876,
+   "title": "Château La Mission Haut-Brion Pessac-Léognan 2020",
+   "handle": "chateau-la-mission-haut-brion-pessac-leognan-2020",
+   "url": "https://lastbottlewines.com/products/chateau-la-mission-haut-brion-pessac-leognan-2020",
+   "status": "other",
+   "available": true,
+   "price": 309.0,
+   "retail": 500.0,
+   "discount": 38,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014623",
+   "variant_id": 54975000248604,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-41.jpg?v=1796442308",
+   "published_at": "2026-12-10T09:05:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:17:27Z"
+  },
+  {
    "id": 10931066208540,
    "title": "Pope Valley Winery Sauvignon Blanc Reserve Napa Valley 2023",
    "handle": "pope-valley-winery-sauvignon-blanc-reserve-napa-valley-2023",
@@ -44,55 +117,6 @@
    "published_at": "2026-12-10T09:00:18-08:00",
    "tags": [
     "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:01:54Z"
-  },
-  {
-   "id": 10980406395164,
-   "title": "Crescere Pinot Noir Platt Vineyard Sonoma Coast 2018",
-   "handle": "crescere-pinot-noir-platt-vineyard-sonoma-coast-2018",
-   "url": "https://lastbottlewines.com/products/crescere-pinot-noir-platt-vineyard-sonoma-coast-2018",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 120.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000579",
-   "variant_id": 54576957260060,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8_83fde0ef-dd30-46f7-b8d5-3f1d7ed41eed.jpg?v=1796777989",
-   "published_at": "2026-12-10T09:00:17-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:01:54Z"
-  },
-  {
-   "id": 10612551123228,
-   "title": "Stags' Leap Winery Investor Red Napa Valley 2020",
-   "handle": "stags-leap-winery-investor-red-napa-valley-2020",
-   "url": "https://lastbottlewines.com/products/stags-leap-winery-investor-red-napa-valley-2020",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 40.0,
-   "discount": 12,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBCOUP9A",
-   "variant_id": 53005997441308,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_42b53bf4-dd8d-4297-924a-f2c922ab0ab8.jpg?v=1796703792",
-   "published_at": "2026-12-10T09:00:12-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
     "Marathon"
    ],
    "first_seen": "2026-12-10T17:01:54Z"
