@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10807833493788,
+   "title": "Patio Pounder White, Rosé, Sparkling 12-Pack Mystery Case",
+   "handle": "patio-pounder-white-rose-sparkling-12-pack-mystery-case",
+   "url": "https://lastbottlewines.com/products/patio-pounder-white-rose-sparkling-12-pack-mystery-case",
+   "status": "other",
+   "available": true,
+   "price": 149.0,
+   "retail": 404.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014087",
+   "variant_id": 54019772580124,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/unnamed_19.jpg?v=1776399821",
+   "published_at": "2026-12-10T12:23:42-08:00",
+   "tags": [
+    "freeship:1",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:25:48Z"
+  },
+  {
    "id": 11047185449244,
    "title": "Champagne Vincent Testulat Carte d’Or Blanc de Noirs Brut NV",
    "handle": "champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
@@ -96,31 +121,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T20:16:47Z"
-  },
-  {
-   "id": 9658983711004,
-   "title": "Conn Creek Cabernet Sauvignon Veloqx Vineyard Atlas Peak Napa Valley 2018",
-   "handle": "conn-creek-cabernet-sauvignon-veloqx-vineyard-atlas-peak-napa-valley-2018-13146",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-veloqx-vineyard-atlas-peak-napa-valley-2018-13146",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 130.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000020",
-   "variant_id": 49891413262620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-41.jpg?v=1786174677",
-   "published_at": "2026-12-10T12:10:55-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:13:43Z"
   },
   {
    "id": 10958674198812,
