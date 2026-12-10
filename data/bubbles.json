@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 15928967135601,
+   "title": "Champagne Georges Laval Cumières Brut Nature Premier Cru NV",
+   "handle": "champagne-georges-laval-cumieres-brut-nature-premier-cru-nv",
+   "url": "https://lastbubbles.com/products/champagne-georges-laval-cumieres-brut-nature-premier-cru-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 114.0,
+   "retail": 150.0,
+   "discount": 24,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1013022",
+   "variant_id": 64259770941809,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ChampagneGeorgesLavalCumieresBrutNaturePremierCruNV_1013022_BUB_BottleShot.jpg?v=1790724655",
+   "published_at": "2026-12-10T09:30:01-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-10T17:32:55Z"
+  },
+  {
    "id": 15204897358193,
    "title": "Champagne Piollot Cuvée Come des Tallants Brut Nature NV",
    "handle": "champagne-piollot-cuvve-come-des-tallants-extra-brut-nv",
