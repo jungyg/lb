@@ -4,6 +4,8 @@
 Writes two files per store:
   data/<catalog>.json   stable fields only; committed, so git history records every change
   site/<site>.json      same data plus a fetch timestamp and the current offer; deployed to GitHub Pages
+
+When DISCORD_WEBHOOK_URL is set, a change of featured offer is also posted to Discord (see notify.py).
 """
 from __future__ import annotations
 
@@ -15,6 +17,8 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+
+import notify
 
 ROOT = Path(__file__).resolve().parent.parent
 # (store URL, committed catalog, deployed site data)
@@ -86,6 +90,25 @@ def fetch_offer(store: str) -> dict | None:
     except Exception as err:  # noqa: BLE001 - any failure just means no offer hint this run
         print(f"{store}: couldn't read the homepage offer ({err!r})", file=sys.stderr)
         return None
+
+
+def offer_product(store: str, offer: dict | None, products: list[dict]) -> dict | None:
+    """The featured product's details: from the feed, or else the first product of the offer's collection."""
+    if not offer or not offer.get("handle"):
+        return None
+    for p in products:
+        if p["handle"] == offer["handle"]:
+            return p
+    if offer.get("collection"):
+        try:
+            url = f"{store}/collections/{offer['collection']}/products.json?limit=1"
+            with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=30) as resp:
+                first = json.load(resp)["products"][:1]
+            if first and first[0]["handle"] == offer["handle"]:
+                return normalize(first[0], store)
+        except Exception as err:  # noqa: BLE001
+            print(f"{store}: couldn't read the {offer['collection']} collection ({err!r})", file=sys.stderr)
+    return None
 
 
 def parse_tags(raw) -> list[str]:
@@ -190,6 +213,7 @@ def update(name: str, store: str, catalog: Path, site_data: Path, now: str) -> b
         counts[p["status"]] = counts.get(p["status"], 0) + 1
     print(f"{name}: {len(products)} products: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
     print(f"{name}: current offer {offer}")
+    notify.announce(name, store, offer, lambda: offer_product(store, offer, products), now)
     return True
 
 

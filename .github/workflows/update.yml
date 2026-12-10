@@ -47,6 +47,8 @@ jobs:
 
       - name: Fetch products
         run: python scripts/fetch.py
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}   # optional; posts each new offer to Discord
 
       - name: Commit catalog changes
         run: |
