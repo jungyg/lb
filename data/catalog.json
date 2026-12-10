@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10958666465564,
+   "title": "Trinitas Cellars Petite Sirah Lodi 2022",
+   "handle": "trinitas-cellars-petite-sirah-lodi-2022",
+   "url": "https://lastbottlewines.com/products/trinitas-cellars-petite-sirah-lodi-2022",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 34.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012748",
+   "variant_id": 54475725078812,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-46b.jpg?v=1795830876",
+   "published_at": "2026-12-10T15:24:20-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:25:09Z"
+  },
+  {
+   "id": 11054373372188,
+   "title": "Domaine de Bellene Rouge Vieilles Vignes Saint-Romain 2021",
+   "handle": "domaine-de-bellene-rouge-vieilles-vignes-saint-romain-2021",
+   "url": "https://lastbottlewines.com/products/domaine-de-bellene-rouge-vieilles-vignes-saint-romain-2021",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 65.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015352",
+   "variant_id": 54898751111452,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-18_ea23be30-0c9b-4b05-9b07-1a450e918779.jpg?v=1796676782",
+   "published_at": "2026-12-10T15:22:50-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:25:09Z"
+  },
+  {
    "id": 10720525320476,
    "title": "Trattore Farms Red Blend Tractor Red Dry Creek Valley 2022",
    "handle": "trattore-farms-red-blend-tractor-red-dry-creek-valley-2022",
@@ -74,30 +122,6 @@
    "first_seen": "2026-12-10T23:16:10Z"
   },
   {
-   "id": 10979816145180,
-   "title": "Seckinger Chardonnay Pur Pfalz 2020",
-   "handle": "seckinger-chardonnay-pur-pfalz-2020",
-   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-pur-pfalz-2020",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 36.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000352",
-   "variant_id": 54574849392924,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_9321f3b7-61e8-4fea-b02d-e6740f5625fe.jpg?v=1796917540",
-   "published_at": "2026-12-10T15:13:04-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:13:10Z"
-  },
-  {
    "id": 10934925132060,
    "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
    "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_17d4706b-71f9-4467-bc59-aeb97508c8fd.jpg?v=1795828432",
    "published_at": "2026-12-10T15:10:20-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T23:13:10Z"
   },
