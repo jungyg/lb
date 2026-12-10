@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11054372978972,
+   "title": "Maison Roche de Bellene Mercurey 2021",
+   "handle": "maison-roche-de-bellene-mercurey-2021",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-mercurey-2021",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 65.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015361",
+   "variant_id": 54898750718236,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-23_a9bf8942-27c4-4fa8-aa87-e64edd55f199.jpg?v=1796677814",
+   "published_at": "2026-12-10T12:28:48-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:28:49Z"
+  },
+  {
+   "id": 11081874440476,
+   "title": "Cordant Red Blend Indocile Central Coast 2023",
+   "handle": "cordant-red-blend-indocile-central-coast-2023-1",
+   "url": "https://lastbottlewines.com/products/cordant-red-blend-indocile-central-coast-2023-1",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 48.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000983",
+   "variant_id": 54988737610012,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-03_33f07c66-6345-40a5-807a-7ee30b77198a.jpg?v=1796703145",
+   "published_at": "2026-12-10T12:27:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:28:49Z"
+  },
+  {
    "id": 10807833493788,
    "title": "Patio Pounder White, Rosé, Sparkling 12-Pack Mystery Case",
    "handle": "patio-pounder-white-rose-sparkling-12-pack-mystery-case",
@@ -75,30 +123,6 @@
    "first_seen": "2026-12-10T20:19:43Z"
   },
   {
-   "id": 11074862612764,
-   "title": "Wayfarer Pinot Noir The Estate Fort Ross-Seaview 2023",
-   "handle": "wayfarer-pinot-noir-the-estate-fort-ross-seaview-2023",
-   "url": "https://lastbottlewines.com/products/wayfarer-pinot-noir-the-estate-fort-ross-seaview-2023",
-   "status": "other",
-   "available": true,
-   "price": 71.0,
-   "retail": 100.0,
-   "discount": 29,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012830",
-   "variant_id": 54961885479196,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-091.jpg?v=1796693558",
-   "published_at": "2026-12-10T12:16:13-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:16:47Z"
-  },
-  {
    "id": 11000864571676,
    "title": "Vigo Cellars Grenache Los Olivos District Santa Barbara County 2022",
    "handle": "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022",
@@ -117,33 +141,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_78986041-5dd3-4e0e-88cd-43aeb1632a79.jpg?v=1795651972",
    "published_at": "2026-12-10T12:13:56-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:16:47Z"
-  },
-  {
-   "id": 10958674198812,
-   "title": "Domaine Jean-Marc Bernhard Pinot Noir Vogelgarten Alsace 2024",
-   "handle": "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
-   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 80.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015259",
-   "variant_id": 54475794284828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49_dcb890bb-0a88-451f-aeeb-391a7d4eb439.jpg?v=1795724173",
-   "published_at": "2026-12-10T12:02:19-08:00",
-   "tags": [
     "freeship:1"
    ],
-   "first_seen": "2026-12-10T20:04:29Z"
+   "first_seen": "2026-12-10T20:16:47Z"
   },
   {
    "id": 10980516069660,
