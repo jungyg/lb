@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11077863276828,
+   "title": "Château Le Gay Pomerol 2020",
+   "handle": "chateau-le-gay-pomerol-2020",
+   "url": "https://lastbottlewines.com/products/chateau-le-gay-pomerol-2020",
+   "status": "other",
+   "available": true,
+   "price": 92.0,
+   "retail": 210.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000819",
+   "variant_id": 54975003296028,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-54.jpg?v=1796443410",
+   "published_at": "2026-12-10T10:16:33-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:18:34Z"
+  },
+  {
    "id": 10979816243484,
    "title": "2 Vite Rosso Campania 2021",
    "handle": "2-vite-rosso-campania-2021",
@@ -119,29 +143,6 @@
     "freeship:2"
    ],
    "first_seen": "2026-12-10T18:03:22Z"
-  },
-  {
-   "id": 11037371629852,
-   "title": "Broc Cellars Zinfandel Wirth Vineyard Solano County Green Valley 2022",
-   "handle": "broc-cellars-zinfandel-wirth-vineyard-solano-county-green-valley-2022",
-   "url": "https://lastbottlewines.com/products/broc-cellars-zinfandel-wirth-vineyard-solano-county-green-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 32.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000836",
-   "variant_id": 54825432416540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-14.jpg?v=1795574216",
-   "published_at": "2026-12-10T09:55:23-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T17:57:20Z"
   },
   {
    "id": 10980516069660,
@@ -974,7 +975,6 @@
     "display:no-seo",
     "freeship:1",
     "freeship:2",
-    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
