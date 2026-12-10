@@ -1,6 +1,78 @@
 {
  "products": [
   {
+   "id": 10979816243484,
+   "title": "2 Vite Rosso Campania 2021",
+   "handle": "2-vite-rosso-campania-2021",
+   "url": "https://lastbottlewines.com/products/2-vite-rosso-campania-2021",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 50.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000350",
+   "variant_id": 54574849491228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-2_858ccdaf-9a87-43fd-a65c-fb0fce228c69.jpg?v=1795561364",
+   "published_at": "2026-12-10T10:12:27-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:12:33Z"
+  },
+  {
+   "id": 11054373208348,
+   "title": "Maison Roche de Bellene Chambolle-Musigny 2022",
+   "handle": "maison-roche-de-bellene-chambolle-musigny-2022",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-chambolle-musigny-2022",
+   "status": "other",
+   "available": true,
+   "price": 75.0,
+   "retail": 195.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015337",
+   "variant_id": 54898750947612,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-28_d2adfd12-77fd-4bd2-9f04-e64158239d20.jpg?v=1796919364",
+   "published_at": "2026-12-10T10:10:27-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:12:33Z"
+  },
+  {
+   "id": 11101264806172,
+   "title": "Crescere Red Blend Alexander Valley 2018",
+   "handle": "crescere-red-blend-alexander-valley-2018",
+   "url": "https://lastbottlewines.com/products/crescere-red-blend-alexander-valley-2018",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 100.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000581",
+   "variant_id": 55040479789340,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-22_31a41aad-93a5-4058-a41a-8b2bf7a77a86.jpg?v=1796780847",
+   "published_at": "2026-12-10T10:09:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:12:33Z"
+  },
+  {
    "id": 10979819290908,
    "title": "Tour Saint Martin Rouge Pommerais Menetou Salon 2022",
    "handle": "tour-saint-martin-rouge-pommerais-menetou-salon-2022",
@@ -44,58 +116,9 @@
    "published_at": "2026-12-10T10:01:49-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-10T18:03:22Z"
-  },
-  {
-   "id": 11113254977820,
-   "title": "Penfolds Cabernet Sauvignon Shiraz Bin 389 South Australia 2023",
-   "handle": "penfolds-cabernet-sauvignon-shiraz-bin-389-south-australia-2023",
-   "url": "https://lastbottlewines.com/products/penfolds-cabernet-sauvignon-shiraz-bin-389-south-australia-2023",
-   "status": "other",
-   "available": true,
-   "price": 52.0,
-   "retail": 80.0,
-   "discount": 35,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000385",
-   "variant_id": 55094568911132,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-43_90a75095-216b-42a1-af7d-a329ef99d0eb.jpg?v=1796851225",
-   "published_at": "2026-12-10T10:00:28-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:03:22Z"
-  },
-  {
-   "id": 11074862711068,
-   "title": "Flowers Pinot Noir Sonoma Coast 2023",
-   "handle": "flowers-pinot-noir-sonoma-coast-2023",
-   "url": "https://lastbottlewines.com/products/flowers-pinot-noir-sonoma-coast-2023",
-   "status": "other",
-   "available": true,
-   "price": 38.0,
-   "retail": 50.0,
-   "discount": 24,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010745",
-   "variant_id": 54961885544732,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/flowers_marathon_pnr23-2.jpg?v=1796925956",
-   "published_at": "2026-12-10T09:56:01-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:57:20Z"
   },
   {
    "id": 11037371629852,
@@ -119,30 +142,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T17:57:20Z"
-  },
-  {
-   "id": 10962871189788,
-   "title": "La Fortuna Brunello di Montalcino 2021",
-   "handle": "la-fortuna-brunello-di-montalcino-2021",
-   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-2021",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 80.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013761",
-   "variant_id": 54490396557596,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013761_1.jpg?v=1788377609",
-   "published_at": "2026-12-10T09:48:44-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4"
-   ],
-   "first_seen": "2026-12-10T17:51:17Z"
   },
   {
    "id": 10980516069660,
