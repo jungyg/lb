@@ -1,6 +1,32 @@
 {
  "products": [
   {
+   "id": 10795671191836,
+   "title": "Gary Farrell Pinot Noir McDonald Mountain Vineyard Russian River Valley 2023",
+   "handle": "gary-farrell-pinot-noir-mcdonald-mountain-vineyard-russian-river-valley-2023",
+   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-mcdonald-mountain-vineyard-russian-river-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 75.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Gary Farrell",
+   "sku": "1013713",
+   "variant_id": 53987580936476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013713_LB_BottleShot_2.jpg?v=1777650634",
+   "published_at": "2026-12-10T11:33:04-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon",
+    "pdp"
+   ],
+   "first_seen": "2026-12-10T19:34:09Z"
+  },
+  {
    "id": 9659093156124,
    "title": "Angela Vineyards Pinot Noir Bramble Hill Vineyard Yamhill-Carlton 2019",
    "handle": "angela-vineyards-pinot-noir-bramble-hill-vineyard-yamhill-carlton-2019-13719",
@@ -99,55 +125,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T19:28:04Z"
-  },
-  {
-   "id": 10936559337756,
-   "title": "Grape Culture Pinot Noir Sangiacomo Roberts Road Vineyard Sonoma Coast 2023",
-   "handle": "grape-culture-pinot-noir-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
-   "url": "https://lastbottlewines.com/products/grape-culture-pinot-noir-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000037",
-   "variant_id": 54413170278684,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000037.jpg?v=1788378380",
-   "published_at": "2026-12-10T11:26:27-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:28:04Z"
-  },
-  {
-   "id": 10810937901340,
-   "title": "Scott Paul Pinot Noir La Paulée Willamette Valley 2024",
-   "handle": "scott-paul-pinot-noir-la-paulee-willamette-valley-2024",
-   "url": "https://lastbottlewines.com/products/scott-paul-pinot-noir-la-paulee-willamette-valley-2024",
-   "status": "pastoffer",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012039",
-   "variant_id": 54028572229916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012039_LB_BottleShot_4.jpg?v=1776876618",
-   "published_at": "2026-12-10T11:10:43-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "status:pastoffer"
-   ],
-   "first_seen": "2026-12-10T19:13:03Z"
   },
   {
    "id": 11054378385692,
