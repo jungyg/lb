@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10705892966684,
+   "title": "Casisano Brunello di Montalcino 2020",
+   "handle": "casisano-brunello-di-montalcino-2020",
+   "url": "https://lastbottlewines.com/products/casisano-brunello-di-montalcino-2020",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 60.0,
+   "discount": 18,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012902",
+   "variant_id": 53556264075548,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012902_LB_BottleShot.jpg?v=1787859948",
+   "published_at": "2026-12-10T10:21:50-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:24:44Z"
+  },
+  {
    "id": 11074862252316,
    "title": "Silver Oak Cabernet Sauvignon Alexander Valley 2022",
    "handle": "silver-oak-cabernet-sauvignon-alexander-valley-2022",
@@ -97,30 +121,6 @@
    "first_seen": "2026-12-10T18:12:33Z"
   },
   {
-   "id": 11054373208348,
-   "title": "Maison Roche de Bellene Chambolle-Musigny 2022",
-   "handle": "maison-roche-de-bellene-chambolle-musigny-2022",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-chambolle-musigny-2022",
-   "status": "other",
-   "available": true,
-   "price": 75.0,
-   "retail": 195.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015337",
-   "variant_id": 54898750947612,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-28_d2adfd12-77fd-4bd2-9f04-e64158239d20.jpg?v=1796919364",
-   "published_at": "2026-12-10T10:10:27-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:12:33Z"
-  },
-  {
    "id": 10979819290908,
    "title": "Tour Saint Martin Rouge Pommerais Menetou Salon 2022",
    "handle": "tour-saint-martin-rouge-pommerais-menetou-salon-2022",
@@ -142,30 +142,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T18:09:26Z"
-  },
-  {
-   "id": 11047186039068,
-   "title": "Ca'Erto La Diva Bollicina Verona Garganega Frizzante IGT 2023",
-   "handle": "ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
-   "url": "https://lastbottlewines.com/products/ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 25.0,
-   "discount": 44,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1006536",
-   "variant_id": 54862005502236,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CaErtoLaDivaBollicinaVeronaGarganegaFrizzanteIGT2023_1006536_LB_BottleShot-11.jpg?v=1795662133",
-   "published_at": "2026-12-10T10:01:49-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-10T18:03:22Z"
   },
   {
    "id": 10980516069660,
