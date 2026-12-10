@@ -1,76 +1,77 @@
 {
  "products": [
   {
-   "id": 11081712566556,
-   "title": "E. Guigal Blanc Lieu-Dit Saint-Joseph 2023",
-   "handle": "e-guigal-blanc-lieu-dit-saint-joseph-2023",
-   "url": "https://lastbottlewines.com/products/e-guigal-blanc-lieu-dit-saint-joseph-2023",
+   "id": 11047185875228,
+   "title": "Champagne Camille Jacquet Rosé Brut NV",
+   "handle": "champagne-camille-jacquet-rose-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-camille-jacquet-rose-brut-nv",
    "status": "other",
    "available": true,
-   "price": 64.0,
-   "retail": 96.0,
-   "discount": 33,
+   "price": 44.0,
+   "retail": 80.0,
+   "discount": 45,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007114-001",
+   "variant_id": 54862005338396,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneCamilleJacquetRoseBrutNV_1007114_LB_BottleShot-16.jpg?v=1795664588",
+   "published_at": "2026-12-10T14:02:07-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:03:29Z"
+  },
+  {
+   "id": 11081712238876,
+   "title": "Petrolo Torrione Toscana 2023",
+   "handle": "petrolo-torrione-toscana-2023",
+   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2023",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 45.0,
+   "discount": 38,
    "free_ship": 1,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2001033",
-   "variant_id": 54988333121820,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_bde1df86-7459-4004-8731-f09d9cccaf43.jpg?v=1796700338",
-   "published_at": "2026-12-10T14:00:00-08:00",
+   "sku": "2001025",
+   "variant_id": 54988332794140,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
+   "published_at": "2026-12-10T14:02:05-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-10T22:00:33Z"
+   "first_seen": "2026-12-10T22:03:29Z"
   },
   {
-   "id": 11081712795932,
-   "title": "E. Guigal La Landonne Côte-Rôtie 2021",
-   "handle": "e-guigal-la-landonne-cote-rotie-2021",
-   "url": "https://lastbottlewines.com/products/e-guigal-la-landonne-cote-rotie-2021",
+   "id": 11005809721628,
+   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2023",
+   "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
+   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
    "status": "other",
    "available": true,
-   "price": 390.0,
-   "retail": 622.0,
-   "discount": 37,
+   "price": 18.0,
+   "retail": 48.0,
+   "discount": 62,
    "free_ship": 1,
-   "vintage": 2021,
+   "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2001039",
-   "variant_id": 54988333351196,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-34_50705531-727d-4fc4-85c7-56338b50256a.jpg?v=1796700715",
-   "published_at": "2026-12-10T13:59:41-08:00",
+   "sku": "2000754",
+   "variant_id": 54681687589148,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-7.jpg?v=1795566223",
+   "published_at": "2026-12-10T14:02:02-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-10T22:00:33Z"
-  },
-  {
-   "id": 10660909777180,
-   "title": "Domaine Georges Lignier & Fils Bonnes Mares Grand Cru 2021",
-   "handle": "domaine-georges-lignier-fils-bonnes-mares-grand-cru-2021",
-   "url": "https://lastbottlewines.com/products/domaine-georges-lignier-fils-bonnes-mares-grand-cru-2021",
-   "status": "other",
-   "available": true,
-   "price": 399.0,
-   "retail": 546.65,
-   "discount": 27,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010170",
-   "variant_id": 53345810841884,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010170-133802.jpg?v=1769374335",
-   "published_at": "2026-12-10T13:57:49-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:00:33Z"
+   "first_seen": "2026-12-10T22:03:29Z"
   },
   {
    "id": 10847014027548,
@@ -94,56 +95,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T21:57:31Z"
-  },
-  {
-   "id": 10660902502684,
-   "title": "Castello di Montepò by Jacopo Biondi BBS11 Santi Poggio Ferro Toscana 2020",
-   "handle": "castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
-   "url": "https://lastbottlewines.com/products/castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
-   "status": "other",
-   "available": true,
-   "price": 119.0,
-   "retail": 275.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBTARGPF",
-   "variant_id": 53345802617116,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBTARGPF-600464.jpg?v=1763797785",
-   "published_at": "2026-12-10T13:54:44-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:57:31Z"
-  },
-  {
-   "id": 10950060409116,
-   "title": "Adversity Cellars Red Blend Riley’s Napa Valley 2024",
-   "handle": "adversity-cellars-red-blend-rileys-napa-valley-2024",
-   "url": "https://lastbottlewines.com/products/adversity-cellars-red-blend-rileys-napa-valley-2024",
-   "status": "pdp",
-   "available": true,
-   "price": 99.0,
-   "retail": 225.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000051",
-   "variant_id": 54452850819356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000051.jpg?v=1787504542",
-   "published_at": "2026-12-10T13:54:14-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-12-10T21:54:23Z"
   },
   {
    "id": 10660889788700,
@@ -258,7 +209,8 @@
    "published_at": "2026-12-10T12:59:08-08:00",
    "tags": [
     "freeship:1",
-    "last-bottle-credit-awarded"
+    "last-bottle-credit-awarded",
+    "Marathon"
    ],
    "first_seen": "2026-12-10T20:59:57Z"
   },
@@ -281,7 +233,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_d3ef5972-45ec-460e-8d81-26c010a78fc0.jpg?v=1796162454",
    "published_at": "2026-12-10T12:48:32-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-10T20:50:06Z"
   },
