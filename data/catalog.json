@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11056749740316,
+   "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2021",
+   "handle": "solomon-hills-estate-chardonnay-santa-maria-valley-2021",
+   "url": "https://lastbottlewines.com/products/solomon-hills-estate-chardonnay-santa-maria-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001002",
+   "variant_id": 54907821162780,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13.jpg?v=1796427291",
+   "published_at": "2026-12-10T09:41:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:41:58Z"
+  },
+  {
    "id": 10962215928092,
    "title": "Negretti Barolo 2021",
    "handle": "negretti-barolo-2021",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_9112f6e8-895d-46e6-9e4b-d50f7f2ee81e.jpg?v=1795828558",
    "published_at": "2026-12-10T09:26:56-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T17:29:52Z"
   },
@@ -143,30 +166,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T17:26:50Z"
-  },
-  {
-   "id": 10830746485020,
-   "title": "Mystery Red Blend Spring Mountain District Napa Valley 2014",
-   "handle": "mystery-red-blend-spring-mountain-district-napa-valley-2014",
-   "url": "https://lastbottlewines.com/products/mystery-red-blend-spring-mountain-district-napa-valley-2014",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 160.0,
-   "discount": 76,
-   "free_ship": 1,
-   "vintage": 2014,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015440",
-   "variant_id": 54084822794524,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064.jpg?v=1781283637",
-   "published_at": "2026-12-10T09:12:07-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-10T17:17:27Z"
   },
   {
    "id": 10980516069660,
