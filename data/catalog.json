@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10936559698204,
+   "title": "Grape Culture Cabernet Franc Sugarloaf Mountain Vineyard Napa Valley 2023",
+   "handle": "grape-culture-cabernet-franc-sugarloaf-vineyard-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-franc-sugarloaf-vineyard-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 32.0,
+   "retail": 125.0,
+   "discount": 74,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000034",
+   "variant_id": 54413170737436,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000034-16.jpg?v=1788378297",
+   "published_at": "2026-12-10T12:50:09-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:53:07Z"
+  },
+  {
    "id": 10979816112412,
    "title": "Seckinger Chardonnay Pur Pfalz 2021",
    "handle": "seckinger-chardonnay-pur-pfalz-2021",
@@ -141,33 +165,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_3.jpg?v=1786732337",
    "published_at": "2026-12-10T12:32:53-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T20:34:54Z"
-  },
-  {
-   "id": 11081874440476,
-   "title": "Cordant Red Blend Indocile Central Coast 2023",
-   "handle": "cordant-red-blend-indocile-central-coast-2023-1",
-   "url": "https://lastbottlewines.com/products/cordant-red-blend-indocile-central-coast-2023-1",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 48.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000983",
-   "variant_id": 54988737610012,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-03_33f07c66-6345-40a5-807a-7ee30b77198a.jpg?v=1796703145",
-   "published_at": "2026-12-10T12:27:14-08:00",
-   "tags": [
     "freeship:1"
    ],
-   "first_seen": "2026-12-10T20:28:49Z"
+   "first_seen": "2026-12-10T20:34:54Z"
   },
   {
    "id": 10980516069660,
