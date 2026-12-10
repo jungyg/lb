@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10798784774428,
+   "title": "Champagne Louis Roederer Cristal Vinothèque Edition Brut 2004 (Magnum 1.5L)",
+   "handle": "champagne-louis-roederer-cristal-vinotheque-edition-brut-2004-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/champagne-louis-roederer-cristal-vinotheque-edition-brut-2004-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 1999.0,
+   "retail": 2600.0,
+   "discount": 23,
+   "free_ship": 1,
+   "vintage": 2004,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013437",
+   "variant_id": 53995528093980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8290.jpg?v=1774394095",
+   "published_at": "2026-12-10T13:35:17-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:36:14Z"
+  },
+  {
+   "id": 11054372847900,
+   "title": "Maison Roche de Bellene Romanée-Saint-Vivant Grand Cru 2012",
+   "handle": "maison-roche-de-bellene-romanee-saint-vivant-grand-cru-2012",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-romanee-saint-vivant-grand-cru-2012",
+   "status": "other",
+   "available": true,
+   "price": 599.0,
+   "retail": 1489.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2012,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015287",
+   "variant_id": 54898750587164,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-11_cd5eca69-4431-4d65-986d-18134b35d4e6.jpg?v=1796676076",
+   "published_at": "2026-12-10T13:33:19-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:36:14Z"
+  },
+  {
    "id": 11074862481692,
    "title": "Fisher Vineyards Cabernet Sauvignon Wedding Vineyard Sonoma County 2019",
    "handle": "fisher-vineyards-cabernet-sauvignon-wedding-vineyard-sonoma-county-2019",
@@ -92,30 +140,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-34_50705531-727d-4fc4-85c7-56338b50256a.jpg?v=1796700715",
    "published_at": "2026-12-10T13:29:25-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:30:12Z"
-  },
-  {
-   "id": 11074862022940,
-   "title": "Cade Cabernet Sauvignon Reserve Howell Mountain Napa Valley 2022",
-   "handle": "cade-cabernet-sauvignon-reserve-howell-mountain-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/cade-cabernet-sauvignon-reserve-howell-mountain-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 189.0,
-   "retail": 280.0,
-   "discount": 32,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012797",
-   "variant_id": 54961884856604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-123.jpg?v=1796699032",
-   "published_at": "2026-12-10T13:28:09-08:00",
-   "tags": [
     "freeship:1"
    ],
    "first_seen": "2026-12-10T21:30:12Z"
@@ -142,29 +166,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T21:27:12Z"
-  },
-  {
-   "id": 10847014027548,
-   "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
-   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
-   "url": "https://lastbottlewines.com/products/clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 150.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014057",
-   "variant_id": 54137760186652,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
-   "published_at": "2026-12-10T13:14:56-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T21:15:13Z"
   },
   {
    "id": 10807833461020,
