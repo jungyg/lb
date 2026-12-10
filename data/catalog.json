@@ -1,6 +1,32 @@
 {
  "products": [
   {
+   "id": 10731196514588,
+   "title": "Le Mistral Red Blend Joseph's Arroyo Seco 2021",
+   "handle": "le-mistral-red-blend-josephs-arroyo-seco-2021",
+   "url": "https://lastbottlewines.com/products/le-mistral-red-blend-josephs-arroyo-seco-2021",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013415",
+   "variant_id": 53694179705116,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013415_LB_BottleShot.jpg?v=1769636037",
+   "published_at": "2026-12-10T15:07:39-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:10:09Z"
+  },
+  {
    "id": 11047185645852,
    "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
    "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
@@ -118,8 +144,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
    "published_at": "2026-12-10T15:00:18-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T23:01:08Z"
   },
