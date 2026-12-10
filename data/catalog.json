@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10934925132060,
+   "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
+   "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
+   "url": "https://lastbottlewines.com/products/famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014122",
+   "variant_id": 54410141040924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_17d4706b-71f9-4467-bc59-aeb97508c8fd.jpg?v=1795828432",
+   "published_at": "2026-12-10T15:55:43-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:58:31Z"
+  },
+  {
    "id": 11047185645852,
    "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
    "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
@@ -98,31 +122,6 @@
    "first_seen": "2026-12-10T23:43:24Z"
   },
   {
-   "id": 10660916232476,
-   "title": "Big Basin Vineyards Red Altitude 2292 Coastview Vineyard Monterey County 2018",
-   "handle": "big-basin-vineyards-red-altitude-2292-coastview-vineyard-monterey-county-2018",
-   "url": "https://lastbottlewines.com/products/big-basin-vineyards-red-altitude-2292-coastview-vineyard-monterey-county-2018",
-   "status": "other",
-   "available": true,
-   "price": 27.0,
-   "retail": 89.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010947",
-   "variant_id": 53345820180764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010947-313437.jpg?v=1769374095",
-   "published_at": "2026-12-10T15:37:54-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:40:13Z"
-  },
-  {
    "id": 10979763683612,
    "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2017",
    "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
@@ -144,30 +143,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T23:37:16Z"
-  },
-  {
-   "id": 10980374806812,
-   "title": "Cedar Knoll Vineyard Cabernet Sauvignon Napa Valley 2022",
-   "handle": "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 75.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000462",
-   "variant_id": 54576897032476,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CedarKnollVineyardCabernetSauvignonNapaValley2022_2000462_LB_BottleShot.jpg?v=1794961827",
-   "published_at": "2026-12-10T15:28:23-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-10T23:31:10Z"
   },
   {
    "id": 9658990493980,
