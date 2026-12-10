@@ -1,6 +1,80 @@
 {
  "products": [
   {
+   "id": 11113241837852,
+   "title": "Crescere Syrah Alexander Valley 2019",
+   "handle": "crescere-syrah-alexander-valley-2019",
+   "url": "https://lastbottlewines.com/products/crescere-syrah-alexander-valley-2019",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 100.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000585",
+   "variant_id": 55094121922844,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_7e6863a0-460c-46f6-8ba7-ce794dbcffe5.jpg?v=1796843423",
+   "published_at": "2026-12-10T10:39:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:39:46Z"
+  },
+  {
+   "id": 10705891328284,
+   "title": "Dashe Cellars Zinfandel Vineyard Select California 2022",
+   "handle": "dashe-cellars-zinfandel-vineyard-select-california-2022",
+   "url": "https://lastbottlewines.com/products/dashe-cellars-zinfandel-vineyard-select-california-2022",
+   "status": "other",
+   "available": true,
+   "price": 11.0,
+   "retail": 26.0,
+   "discount": 58,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012809",
+   "variant_id": 53556262076700,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012809-360170.jpg?v=1769209085",
+   "published_at": "2026-12-10T10:38:20-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:39:46Z"
+  },
+  {
+   "id": 10824217854236,
+   "title": "Joseph Paget Volnay 2023",
+   "handle": "joseph-paget-volnay-2023",
+   "url": "https://lastbottlewines.com/products/joseph-paget-volnay-2023",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 100.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013986",
+   "variant_id": 54066827985180,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013986_1.jpg?v=1788304697",
+   "published_at": "2026-12-10T10:37:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:39:46Z"
+  },
+  {
    "id": 10847014158620,
    "title": "Il Molino di Grace Chianti Classico 2024",
    "handle": "il-molino-di-grace-chianti-classico-2024",
@@ -50,79 +124,6 @@
    "first_seen": "2026-12-10T18:36:46Z"
   },
   {
-   "id": 10942602969372,
-   "title": "Heymann-Löwenstein Riesling Auslese Goldkapsel Uhlen Roth Lay Mosel 2015",
-   "handle": "heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2015",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2015",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 128.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2015,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000421",
-   "variant_id": 54428589326620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-78.jpg?v=1796196319",
-   "published_at": "2026-12-10T10:34:38-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:36:46Z"
-  },
-  {
-   "id": 10660933370140,
-   "title": "Leviathan Red Blend California 2022",
-   "handle": "leviathan-red-blend-california-2022",
-   "url": "https://lastbottlewines.com/products/leviathan-red-blend-california-2022",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 40.0,
-   "discount": 28,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010746",
-   "variant_id": 53345843642652,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010746_LB_BottleShot.jpg?v=1787863674",
-   "published_at": "2026-12-10T10:33:35-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:33:53Z"
-  },
-  {
-   "id": 10796090917148,
-   "title": "Gaslighter Sauvignon Blanc California 2021",
-   "handle": "gaslighter-sauvignon-blanc-california-2021",
-   "url": "https://lastbottlewines.com/products/gaslighter-sauvignon-blanc-california-2021",
-   "status": "other",
-   "available": true,
-   "price": 10.0,
-   "retail": 20.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Zero Link Markets, Inc.",
-   "sku": "1013730",
-   "variant_id": 53989720326428,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013730_LB_Bottleshot.jpg?v=1774366341",
-   "published_at": "2026-12-10T10:33:00-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:33:53Z"
-  },
-  {
    "id": 10705892966684,
    "title": "Casisano Brunello di Montalcino 2020",
    "handle": "casisano-brunello-di-montalcino-2020",
@@ -144,29 +145,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T18:24:44Z"
-  },
-  {
-   "id": 11007707545884,
-   "title": "Alma Rosa Chardonnay North Slope Vineyard Sta. Rita Hills 2023",
-   "handle": "alma-rosa-chardonnay-north-slope-vineyard-sta-rita-hills-2023",
-   "url": "https://lastbottlewines.com/products/alma-rosa-chardonnay-north-slope-vineyard-sta-rita-hills-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 40.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000786",
-   "variant_id": 54688828490012,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_71704231-6ad6-4e3f-9ba6-87bc5c08302d.jpg?v=1796778139",
-   "published_at": "2026-12-10T10:18:47-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T18:21:36Z"
   },
   {
    "id": 10980516069660,
