@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 11047186039068,
+   "title": "Ca'Erto La Diva Bollicina Verona Garganega Frizzante IGT 2023",
+   "handle": "ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
+   "url": "https://lastbottlewines.com/products/ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 25.0,
+   "discount": 44,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1006536",
+   "variant_id": 54862005502236,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CaErtoLaDivaBollicinaVeronaGarganegaFrizzanteIGT2023_1006536_LB_BottleShot-11.jpg?v=1795662133",
+   "published_at": "2026-12-10T10:01:49-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:03:22Z"
+  },
+  {
+   "id": 11113254977820,
+   "title": "Penfolds Cabernet Sauvignon Shiraz Bin 389 South Australia 2023",
+   "handle": "penfolds-cabernet-sauvignon-shiraz-bin-389-south-australia-2023",
+   "url": "https://lastbottlewines.com/products/penfolds-cabernet-sauvignon-shiraz-bin-389-south-australia-2023",
+   "status": "other",
+   "available": true,
+   "price": 52.0,
+   "retail": 80.0,
+   "discount": 35,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000385",
+   "variant_id": 55094568911132,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-43_90a75095-216b-42a1-af7d-a329ef99d0eb.jpg?v=1796851225",
+   "published_at": "2026-12-10T10:00:28-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:03:22Z"
+  },
+  {
    "id": 11074862711068,
    "title": "Flowers Pinot Noir Sonoma Coast 2023",
    "handle": "flowers-pinot-noir-sonoma-coast-2023",
@@ -49,30 +98,6 @@
    "first_seen": "2026-12-10T17:57:20Z"
   },
   {
-   "id": 11083689165084,
-   "title": "Beau Vigne Cabernet Sauvignon AURA Napa Valley 2023",
-   "handle": "beau-vigne-cabernet-sauvignon-aura-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-aura-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 150.0,
-   "discount": 77,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001092",
-   "variant_id": 54996571062556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_88b57a2c-9105-4cba-b390-7cdd785a244a.jpg?v=1796701930",
-   "published_at": "2026-12-10T09:52:08-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:54:14Z"
-  },
-  {
    "id": 10962871189788,
    "title": "La Fortuna Brunello di Montalcino 2021",
    "handle": "la-fortuna-brunello-di-montalcino-2021",
@@ -92,8 +117,7 @@
    "published_at": "2026-12-10T09:48:44-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
-    "Marathon"
+    "freeship:4"
    ],
    "first_seen": "2026-12-10T17:51:17Z"
   },
@@ -141,33 +165,10 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_f2943ac9-f36e-49ca-9aac-448bd23df8c4.jpg?v=1796702223",
    "published_at": "2026-12-10T09:45:21-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-10T17:48:12Z"
-  },
-  {
-   "id": 10962215928092,
-   "title": "Negretti Barolo 2021",
-   "handle": "negretti-barolo-2021",
-   "url": "https://lastbottlewines.com/products/negretti-barolo-2021",
-   "status": "other",
-   "available": true,
-   "price": 32.0,
-   "retail": 60.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014044",
-   "variant_id": 54486490743068,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NegrettiBarolo2021_1014044_LB_BottleShot.jpg?v=1790875211",
-   "published_at": "2026-12-10T09:38:19-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-10T17:38:56Z"
   },
   {
    "id": 10980516069660,
