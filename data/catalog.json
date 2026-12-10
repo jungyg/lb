@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11077862195484,
+   "title": "Château Haut-Bailly Grand Cru Classé Pessac-Léognan 2020",
+   "handle": "chateau-haut-bailly-grand-cru-classe-pessac-leognan-2020",
+   "url": "https://lastbottlewines.com/products/chateau-haut-bailly-grand-cru-classe-pessac-leognan-2020",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 200.0,
+   "discount": 45,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014197",
+   "variant_id": 54975000445212,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-45.jpg?v=1796442742",
+   "published_at": "2026-12-10T09:20:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:23:37Z"
+  },
+  {
    "id": 11081874506012,
    "title": "Cordant Pinot Noir Radian Vineyard Sta Rita Hills 2024",
    "handle": "cordant-pinot-noir-radian-vineyard-sta-rita-hills-2024",
@@ -91,30 +115,6 @@
    "variant_id": 54400514949404,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000069.jpg?v=1788377907",
    "published_at": "2026-12-10T09:00:20-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:01:54Z"
-  },
-  {
-   "id": 11056749543708,
-   "title": "Bien Nacido Estate Syrah The XO Santa Maria Valley 2021",
-   "handle": "bien-nacido-estate-syrah-the-xo-santa-maria-valley-2021",
-   "url": "https://lastbottlewines.com/products/bien-nacido-estate-syrah-the-xo-santa-maria-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 34.0,
-   "retail": 125.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001005",
-   "variant_id": 54907820998940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_0abcac21-3389-43a8-9259-a485f0a9829c.jpg?v=1796427721",
-   "published_at": "2026-12-10T09:00:18-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
