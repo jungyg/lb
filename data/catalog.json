@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10941469917468,
+   "title": "Coup de Foudre Cabernet Sauvignon Lightning Bolt Napa Valley 2023",
+   "handle": "coup-de-foudre-cabernet-sauvignon-lightning-bolt-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/coup-de-foudre-cabernet-sauvignon-lightning-bolt-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 150.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013609",
+   "variant_id": 54425090228508,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_15.jpg?v=1786939654",
+   "published_at": "2026-12-10T14:07:45-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:09:29Z"
+  },
+  {
    "id": 11081873752348,
    "title": "Cordant Red Blend Pandemonium Central Coast 2020",
    "handle": "cordant-red-blend-pandemonium-central-coast-2020",
@@ -68,8 +92,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
    "published_at": "2026-12-10T14:02:05-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T22:03:29Z"
   },
@@ -121,29 +144,6 @@
    "first_seen": "2026-12-10T21:57:31Z"
   },
   {
-   "id": 10660889788700,
-   "title": "Domaine Emmanuel Rouget Vosne-Romanee Cros Parantoux Premier Cru 2013",
-   "handle": "domaine-emmanuel-rouget-vosne-romanee-cros-parantoux-premier-cru-2013",
-   "url": "https://lastbottlewines.com/products/domaine-emmanuel-rouget-vosne-romanee-cros-parantoux-premier-cru-2013",
-   "status": "other",
-   "available": true,
-   "price": 1695.0,
-   "retail": 1700.0,
-   "discount": 0,
-   "free_ship": 1,
-   "vintage": 2013,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "WBP0OGI0",
-   "variant_id": 53345784987932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/WBP0OGI0-909023.jpg?v=1763797708",
-   "published_at": "2026-12-10T13:52:03-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T21:54:23Z"
-  },
-  {
    "id": 10660893131036,
    "title": "Dugat-Py Mazis-Chambertin Vieilles Vignes Grand Cru 2013",
    "handle": "dugat-py-mazis-chambertin-vieilles-vignes-grand-cru-2013",
@@ -165,29 +165,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T21:54:23Z"
-  },
-  {
-   "id": 10660909154588,
-   "title": "Domaine Harmand-Geoffroy Mazis-Chambertin Grand Cru 2021",
-   "handle": "domaine-harmand-geoffroy-mazis-chambertin-grand-cru-2021",
-   "url": "https://lastbottlewines.com/products/domaine-harmand-geoffroy-mazis-chambertin-grand-cru-2021",
-   "status": "other",
-   "available": true,
-   "price": 349.0,
-   "retail": 500.0,
-   "discount": 30,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010151",
-   "variant_id": 53345810219292,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010151-273871.jpg?v=1769374337",
-   "published_at": "2026-12-10T13:49:42-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T21:51:20Z"
   },
   {
    "id": 10807833461020,
