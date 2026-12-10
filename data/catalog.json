@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10847014027548,
+   "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
+   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
+   "url": "https://lastbottlewines.com/products/clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
+   "status": "other",
+   "available": true,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014057",
+   "variant_id": 54137760186652,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
+   "published_at": "2026-12-10T13:14:56-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:15:13Z"
+  },
+  {
+   "id": 11081713975580,
+   "title": "William Fevre Les Clos Chablis Grand Cru 2022",
+   "handle": "william-fevre-les-clos-chablis-grand-cru-2022",
+   "url": "https://lastbottlewines.com/products/william-fevre-les-clos-chablis-grand-cru-2022",
+   "status": "other",
+   "available": true,
+   "price": 129.0,
+   "retail": 257.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001038",
+   "variant_id": 54988334530844,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15_25e4dc7f-7ed5-4e84-91b1-9b4168d9232d.jpg?v=1796699850",
+   "published_at": "2026-12-10T13:12:35-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T21:15:13Z"
+  },
+  {
    "id": 11074862285084,
    "title": "Nickel & Nickel 'John C. Sullenger Vineyard' Cabernet Sauvignon Oakville 2022",
    "handle": "nickel-nickel-john-c-sullenger-vineyard-cabernet-sauvignon-oakville-2022",
@@ -71,30 +119,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T21:12:08Z"
-  },
-  {
-   "id": 11077862752540,
-   "title": "Château Haut-Brion Premier Grand Cru Classé Pessac-Léognan 2020",
-   "handle": "chateau-haut-brion-premier-grand-cru-classe-pessac-leognan-2020",
-   "url": "https://lastbottlewines.com/products/chateau-haut-brion-premier-grand-cru-classe-pessac-leognan-2020",
-   "status": "other",
-   "available": true,
-   "price": 439.0,
-   "retail": 800.0,
-   "discount": 45,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014308",
-   "variant_id": 54975002411292,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-40_ee023991-5481-4474-b1cf-99db1e48f351.jpg?v=1796442268",
-   "published_at": "2026-12-10T13:07:45-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T21:09:06Z"
   },
   {
    "id": 10807833461020,
@@ -690,7 +714,6 @@
    "published_at": "2026-10-13T13:25:58-07:00",
    "tags": [
     "freeship:1",
-    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
