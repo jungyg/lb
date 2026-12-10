@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 9658983711004,
+   "title": "Conn Creek Cabernet Sauvignon Veloqx Vineyard Atlas Peak Napa Valley 2018",
+   "handle": "conn-creek-cabernet-sauvignon-veloqx-vineyard-atlas-peak-napa-valley-2018-13146",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-veloqx-vineyard-atlas-peak-napa-valley-2018-13146",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 130.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000020",
+   "variant_id": 49891413262620,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-41.jpg?v=1786174677",
+   "published_at": "2026-12-10T12:10:55-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:13:43Z"
+  },
+  {
    "id": 10846354997532,
    "title": "No Love Lost Albariño Lodi 2025",
    "handle": "no-love-lost-albarino-lodi-2025",
@@ -143,30 +168,6 @@
     "freeship:3"
    ],
    "first_seen": "2026-12-10T20:01:34Z"
-  },
-  {
-   "id": 11054378385692,
-   "title": "Marchesi Antinori Tenuta Guado al Tasso Bolgheri Superiore 2021",
-   "handle": "marchesi-antinori-tenuta-guado-al-tasso-bolgheri-superiore-2021",
-   "url": "https://lastbottlewines.com/products/marchesi-antinori-tenuta-guado-al-tasso-bolgheri-superiore-2021",
-   "status": "other",
-   "available": true,
-   "price": 124.0,
-   "retail": 190.0,
-   "discount": 35,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008739",
-   "variant_id": 54898761728284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-05_76fe93fe-f0c3-48d7-aac0-ca7dfd01cda2.jpg?v=1796675724",
-   "published_at": "2026-12-10T10:47:50-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:48:56Z"
   },
   {
    "id": 10980516069660,
