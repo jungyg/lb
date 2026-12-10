@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10988728287516,
+   "title": "Mullan Road Chardonnay Royal Slope 2023",
+   "handle": "mullan-road-chardonnay-royal-slope-2023",
+   "url": "https://lastbottlewines.com/products/mullan-road-chardonnay-royal-slope-2023",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 35.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000625",
+   "variant_id": 54623748522268,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
+   "published_at": "2026-12-10T15:47:56-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T23:49:19Z"
+  },
+  {
    "id": 10980516102428,
    "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
    "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
@@ -97,30 +121,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T23:37:16Z"
-  },
-  {
-   "id": 11007707676956,
-   "title": "Alma Rosa Pinot Noir North Slope Vineyard Sta. Rita Hills 2022",
-   "handle": "alma-rosa-pinot-noir-north-slope-vineyard-sta-rita-hills-2022",
-   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-north-slope-vineyard-sta-rita-hills-2022",
-   "status": "other",
-   "available": true,
-   "price": 18.0,
-   "retail": 50.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000788",
-   "variant_id": 54688828850460,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-24_130f5b6e-41ad-4191-ade9-52a037a00c87.jpg?v=1796783171",
-   "published_at": "2026-12-10T15:30:14-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:31:10Z"
   },
   {
    "id": 10980374806812,
