@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10980491755804,
+   "title": "Famille Chaudiere Rosé Le Paradou Côtes de Provence 2024",
+   "handle": "famille-chaudiere-rose-le-paradou-cotes-de-provence-2024",
+   "url": "https://lastbottlewines.com/products/famille-chaudiere-rose-le-paradou-cotes-de-provence-2024",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 19.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000044",
+   "variant_id": 54577225040156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000044.jpg?v=1795208230",
+   "published_at": "2026-12-10T14:24:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:24:41Z"
+  },
+  {
+   "id": 10660934779164,
+   "title": "Cupano Sant'Antimo Ombrone Tuscany 2021",
+   "handle": "cupano-sant-antimo-ombrone-tuscany-2021",
+   "url": "https://lastbottlewines.com/products/cupano-sant-antimo-ombrone-tuscany-2021",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 150.0,
+   "discount": 54,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008917",
+   "variant_id": 53345845051676,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008917_LB_BottleShot.jpg?v=1771174665",
+   "published_at": "2026-12-10T14:23:40-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:24:41Z"
+  },
+  {
    "id": 10979819225372,
    "title": "Granite Project Pais Granito Itata Valley 2023",
    "handle": "granite-project-pais-granito-itata-valley-2023",
@@ -73,31 +122,6 @@
    "first_seen": "2026-12-10T22:18:36Z"
   },
   {
-   "id": 10940254388508,
-   "title": "Dominus Proprietary Blend Napa Valley 2021",
-   "handle": "dominus-proprietary-blend-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/dominus-proprietary-blend-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 279.0,
-   "retail": 400.0,
-   "discount": 30,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014609",
-   "variant_id": 54422959980828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Dominus_Proprietary_Blend_Napa_Valley_2021_1014609_LB_BottleShot.jpg?v=1788108722",
-   "published_at": "2026-12-10T14:14:54-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:15:34Z"
-  },
-  {
    "id": 10936431542556,
    "title": "Eichenstein Gloria Dei Cuvée Mitterberg 2025",
    "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2025",
@@ -116,33 +140,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013957_AND_1013973.jpg?v=1788372350",
    "published_at": "2026-12-10T14:14:23-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:15:34Z"
-  },
-  {
-   "id": 11018873274652,
-   "title": "Keller Estate Syrah Precioso Petaluma Gap Sonoma County 2022",
-   "handle": "keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
-   "url": "https://lastbottlewines.com/products/keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 70.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000778",
-   "variant_id": 54740704690460,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_425c45f3-9733-4c51-b2b0-d99472d8613b.jpg?v=1796791193",
-   "published_at": "2026-12-10T14:09:30-08:00",
-   "tags": [
     "freeship:1"
    ],
-   "first_seen": "2026-12-10T22:12:30Z"
+   "first_seen": "2026-12-10T22:15:34Z"
   },
   {
    "id": 11047185875228,
