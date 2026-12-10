@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081712959772,
+   "title": "E. Guigal Vignes de l'Hospice Saint-Joseph 2022",
+   "handle": "e-guigal-vignes-de-l-hospice-saint-joseph-2022",
+   "url": "https://lastbottlewines.com/products/e-guigal-vignes-de-l-hospice-saint-joseph-2022",
+   "status": "other",
+   "available": true,
+   "price": 99.0,
+   "retail": 145.0,
+   "discount": 32,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001042",
+   "variant_id": 54988333547804,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-33_3ea1a36e-9c41-435e-bd81-2c7c0bfe2c16.jpg?v=1796700664",
+   "published_at": "2026-12-10T14:35:53-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:36:43Z"
+  },
+  {
    "id": 11083314331932,
    "title": "Beringer Vineyards Cabernet Sauvignon Knights Valley 2019 (Magnum 1.5L)",
    "handle": "beringer-vineyards-cabernet-sauvignon-knights-valley-2019-magnum-1-5l",
@@ -96,53 +120,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-10T22:21:46Z"
-  },
-  {
-   "id": 11054378254620,
-   "title": "Negretti Barolo Rive 2020",
-   "handle": "negretti-barolo-rive-2020",
-   "url": "https://lastbottlewines.com/products/negretti-barolo-rive-2020",
-   "status": "other",
-   "available": true,
-   "price": 36.0,
-   "retail": 90.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007242",
-   "variant_id": 54898761564444,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-03_329ffd00-deec-4860-b23f-423a91d0d065.jpg?v=1796675175",
-   "published_at": "2026-12-10T14:19:38-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:21:46Z"
-  },
-  {
-   "id": 10936431542556,
-   "title": "Eichenstein Gloria Dei Cuvée Mitterberg 2025",
-   "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2025",
-   "url": "https://lastbottlewines.com/products/eichenstein-gloria-dei-cuvee-mitterberg-2025",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 60.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013973",
-   "variant_id": 54412981797148,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013957_AND_1013973.jpg?v=1788372350",
-   "published_at": "2026-12-10T14:14:23-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T22:15:34Z"
   },
   {
    "id": 10980516069660,
