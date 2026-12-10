@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10979819290908,
+   "title": "Tour Saint Martin Rouge Pommerais Menetou Salon 2022",
+   "handle": "tour-saint-martin-rouge-pommerais-menetou-salon-2022",
+   "url": "https://lastbottlewines.com/products/tour-saint-martin-rouge-pommerais-menetou-salon-2022",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 50.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000315",
+   "variant_id": 54574857748764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-69.jpg?v=1795650963",
+   "published_at": "2026-12-10T10:08:20-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:09:26Z"
+  },
+  {
    "id": 11047186039068,
    "title": "Ca'Erto La Diva Bollicina Verona Garganega Frizzante IGT 2023",
    "handle": "ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
@@ -92,8 +116,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-14.jpg?v=1795574216",
    "published_at": "2026-12-10T09:55:23-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T17:57:20Z"
   },
