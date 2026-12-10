@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081818308892,
+   "title": "Thomas Fogarty Pinot Noir La Vida Bella Vineyard Santa Cruz Mountains 2022",
+   "handle": "thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
+   "url": "https://lastbottlewines.com/products/thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 85.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001072",
+   "variant_id": 54988579635484,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_aebffb93-36d9-4dce-9b88-a8d2996cfa0c.jpg?v=1796699735",
+   "published_at": "2026-12-10T11:39:06-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:40:14Z"
+  },
+  {
    "id": 11056749576476,
    "title": "Solomon Hills Estate Pinot Noir Santa Maria Valley 2022",
    "handle": "solomon-hills-estate-pinot-noir-santa-maria-valley-2022",
@@ -109,7 +133,7 @@
    "price": 19.0,
    "retail": 60.0,
    "discount": 68,
-   "free_ship": 1,
+   "free_ship": 4,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -118,9 +142,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011297-698482.jpg?v=1763797880",
    "published_at": "2026-12-10T11:30:10-08:00",
    "tags": [
-    "freeship:1",
     "freeship:4",
-    "Marathon",
     "status:pdp"
    ],
    "first_seen": "2026-12-10T19:31:07Z"
