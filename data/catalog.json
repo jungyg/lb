@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11054372782364,
+   "title": "Maison Roche de Bellene Vieilles Vignes Gevrey-Chambertin 2021",
+   "handle": "maison-roche-de-bellene-vieilles-vignes-gevrey-chambertin-2021",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-vieilles-vignes-gevrey-chambertin-2021",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 150.0,
+   "discount": 54,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015339",
+   "variant_id": 54898750521628,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-13_e829764c-1e62-4fb6-a4a4-30b959ec2abd.jpg?v=1796676194",
+   "published_at": "2026-12-10T14:18:12-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:18:36Z"
+  },
+  {
    "id": 10940254388508,
    "title": "Dominus Proprietary Blend Napa Valley 2021",
    "handle": "dominus-proprietary-blend-napa-valley-2021",
@@ -140,31 +164,7 @@
    "published_at": "2026-12-10T14:02:07-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:03:29Z"
-  },
-  {
-   "id": 11081712238876,
-   "title": "Petrolo Torrione Toscana 2023",
-   "handle": "petrolo-torrione-toscana-2023",
-   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2023",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 45.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001025",
-   "variant_id": 54988332794140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
-   "published_at": "2026-12-10T14:02:05-08:00",
-   "tags": [
-    "freeship:1"
+    "freeship:2"
    ],
    "first_seen": "2026-12-10T22:03:29Z"
   },
@@ -190,29 +190,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T22:03:29Z"
-  },
-  {
-   "id": 10979816112412,
-   "title": "Seckinger Chardonnay Pur Pfalz 2021",
-   "handle": "seckinger-chardonnay-pur-pfalz-2021",
-   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-pur-pfalz-2021",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 36.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000353",
-   "variant_id": 54574849360156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_d3ef5972-45ec-460e-8d81-26c010a78fc0.jpg?v=1796162454",
-   "published_at": "2026-12-10T12:48:32-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T20:50:06Z"
   },
   {
    "id": 10980516069660,
