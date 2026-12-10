@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10937320112412,
+   "title": "Benovia Pinot Noir La Pommeraie Russian River Valley 2022",
+   "handle": "benovia-pinot-noir-la-pommeraie-russian-river-valley-2022",
+   "url": "https://lastbottlewines.com/products/benovia-pinot-noir-la-pommeraie-russian-river-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 75.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000222",
+   "variant_id": 54415112110364,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-9_2.jpg?v=1786725764",
+   "published_at": "2026-12-10T11:02:28-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T19:03:54Z"
+  },
+  {
    "id": 10940402073884,
    "title": "Bold Wine Co. Pinot Noir Monterey 2023",
    "handle": "bold-pinot-noir-monterey-2023",
@@ -98,78 +122,6 @@
    "first_seen": "2026-12-10T19:00:54Z"
   },
   {
-   "id": 10978424127772,
-   "title": "Sojourn Pinot Noir Russian River Valley 2023",
-   "handle": "sojourn-pinot-noir-russian-river-valley-2023",
-   "url": "https://lastbottlewines.com/products/sojourn-pinot-noir-russian-river-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 48.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000488",
-   "variant_id": 54571201888540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_1.jpg?v=1795652421",
-   "published_at": "2026-12-10T11:00:00-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T19:00:54Z"
-  },
-  {
-   "id": 10958674198812,
-   "title": "Domaine Jean-Marc Bernhard Pinot Noir Vogelgarten Alsace 2024",
-   "handle": "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
-   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 80.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015259",
-   "variant_id": 54475794284828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49_dcb890bb-0a88-451f-aeeb-391a7d4eb439.jpg?v=1795724173",
-   "published_at": "2026-12-10T10:52:20-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:54:52Z"
-  },
-  {
-   "id": 10937320210716,
-   "title": "Benovia Grenache Sonoma Mountain 2022",
-   "handle": "benovia-grenache-sonoma-mountain-2022",
-   "url": "https://lastbottlewines.com/products/benovia-grenache-sonoma-mountain-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 45.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000225",
-   "variant_id": 54415112208668,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000225.jpg?v=1791587666",
-   "published_at": "2026-12-10T10:48:23-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:48:56Z"
-  },
-  {
    "id": 11054378385692,
    "title": "Marchesi Antinori Tenuta Guado al Tasso Bolgheri Superiore 2021",
    "handle": "marchesi-antinori-tenuta-guado-al-tasso-bolgheri-superiore-2021",
@@ -188,34 +140,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-05_76fe93fe-f0c3-48d7-aac0-ca7dfd01cda2.jpg?v=1796675724",
    "published_at": "2026-12-10T10:47:50-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T18:48:56Z"
-  },
-  {
-   "id": 10940132032796,
-   "title": "Westwood Estate Chardonnay Sangiacomo Roberts Road Vineyard Sonoma Coast 2022",
-   "handle": "westwood-estate-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2022",
-   "url": "https://lastbottlewines.com/products/westwood-estate-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 60.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000176",
-   "variant_id": 54422525575452,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_4337c3d7-1f8e-47e2-9fa8-ba3ed853504a.jpg?v=1786573856",
-   "published_at": "2026-12-10T10:45:39-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T18:45:48Z"
   },
   {
    "id": 10784467026204,
