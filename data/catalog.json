@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10940132032796,
+   "title": "Westwood Estate Chardonnay Sangiacomo Roberts Road Vineyard Sonoma Coast 2022",
+   "handle": "westwood-estate-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2022",
+   "url": "https://lastbottlewines.com/products/westwood-estate-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 60.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000176",
+   "variant_id": 54422525575452,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_4337c3d7-1f8e-47e2-9fa8-ba3ed853504a.jpg?v=1786573856",
+   "published_at": "2026-12-10T10:45:39-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T18:45:48Z"
+  },
+  {
    "id": 10784467026204,
    "title": "Mystery Red Blend Spring Mountain District Napa Valley 2017",
    "handle": "mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2017",
@@ -119,8 +143,7 @@
    "published_at": "2026-12-10T10:36:24-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
-    "Marathon"
+    "freeship:4"
    ],
    "first_seen": "2026-12-10T18:36:46Z"
   },
@@ -143,8 +166,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20.jpg?v=1796094292",
    "published_at": "2026-12-10T10:35:40-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T18:36:46Z"
   },
