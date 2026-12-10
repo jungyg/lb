@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10846354997532,
+   "title": "No Love Lost Albariño Lodi 2025",
+   "handle": "no-love-lost-albarino-lodi-2025",
+   "url": "https://lastbottlewines.com/products/no-love-lost-albarino-lodi-2025",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014155",
+   "variant_id": 54134637297948,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014155_LB_BottleShot.jpg?v=1780078578",
+   "published_at": "2026-12-10T12:08:04-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T20:10:33Z"
+  },
+  {
    "id": 11077862129948,
    "title": "Cos d'Estournel Grand Cru Classé Saint-Estèphe 2020",
    "handle": "cos-d-estournel-grand-cru-classe-saint-estephe-2020",
@@ -91,8 +116,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_4337c3d7-1f8e-47e2-9fa8-ba3ed853504a.jpg?v=1786573856",
    "published_at": "2026-12-10T12:02:15-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T20:04:29Z"
   },
@@ -119,29 +143,6 @@
     "freeship:3"
    ],
    "first_seen": "2026-12-10T20:01:34Z"
-  },
-  {
-   "id": 10941301948700,
-   "title": "Modus Operandi Cellars Pinot Noir UV-Laguna Vineyard Sonoma Coast 2022",
-   "handle": "modus-operandi-cellars-pinot-noir-uv-laguna-vineyard-sonoma-coast-2022",
-   "url": "https://lastbottlewines.com/products/modus-operandi-cellars-pinot-noir-uv-laguna-vineyard-sonoma-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 85.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000026",
-   "variant_id": 54424669192476,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-15_1.jpg?v=1786680919",
-   "published_at": "2026-12-10T11:50:13-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T19:52:23Z"
   },
   {
    "id": 11054378385692,
