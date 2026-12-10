@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10934925164828,
+   "title": "Famiglia Fusi Tenute Fusi Chianti Classico 2023",
+   "handle": "famiglia-fusi-tenute-fusi-chianti-classico-2023",
+   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-chianti-classico-2023",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 45.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014121",
+   "variant_id": 54410141073692,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_9112f6e8-895d-46e6-9e4b-d50f7f2ee81e.jpg?v=1795828558",
+   "published_at": "2026-12-10T09:26:56-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T17:29:52Z"
+  },
+  {
    "id": 11081818407196,
    "title": "Thomas Fogarty Chardonnay Langley Hill Vineyard Santa Cruz Mountains 2022",
    "handle": "thomas-fogarty-chardonnay-langley-hill-vineyard-santa-cruz-mountains-2022",
@@ -93,30 +117,6 @@
    "tags": [
     "freeship:1",
     "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T17:17:27Z"
-  },
-  {
-   "id": 11077861998876,
-   "title": "Château La Mission Haut-Brion Pessac-Léognan 2020",
-   "handle": "chateau-la-mission-haut-brion-pessac-leognan-2020",
-   "url": "https://lastbottlewines.com/products/chateau-la-mission-haut-brion-pessac-leognan-2020",
-   "status": "other",
-   "available": true,
-   "price": 309.0,
-   "retail": 500.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014623",
-   "variant_id": 54975000248604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-41.jpg?v=1796442308",
-   "published_at": "2026-12-10T09:05:36-08:00",
-   "tags": [
-    "freeship:1",
     "Marathon"
    ],
    "first_seen": "2026-12-10T17:17:27Z"
