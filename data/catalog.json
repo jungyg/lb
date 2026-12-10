@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 9658989412636,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Stags Leap District Napa Valley 2020",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2020-13171",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2020-13171",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 115.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000988",
+   "variant_id": 49891424960796,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-63_bbacc936-94b1-4bb1-bb53-06a5c3287bca.jpg?v=1787191647",
+   "published_at": "2026-12-10T14:39:04-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-10T22:39:51Z"
+  },
+  {
    "id": 11081712959772,
    "title": "E. Guigal Vignes de l'Hospice Saint-Joseph 2022",
    "handle": "e-guigal-vignes-de-l-hospice-saint-joseph-2022",
@@ -116,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GraniteProjectPaisGranitoItataValley2022_2000319_LB_Marathon.jpg?v=1796163038",
    "published_at": "2026-12-10T14:20:35-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T22:21:46Z"
   },
