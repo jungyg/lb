@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11054377861404,
+   "title": "Domaine Amelie & Charles Sparr Riesling Altenbourg Alsace 2021",
+   "handle": "domaine-amelie-charles-sparr-riesling-altenbourg-alsace-2021",
+   "url": "https://lastbottlewines.com/products/domaine-amelie-charles-sparr-riesling-altenbourg-alsace-2021",
+   "status": "other",
+   "available": true,
+   "price": 21.0,
+   "retail": 50.0,
+   "discount": 58,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014104",
+   "variant_id": 54898761105692,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-04_42ee5964-8119-4b1d-b5ec-82195337955c.jpg?v=1796675412",
+   "published_at": "2026-12-11T09:29:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:30:20Z"
+  },
+  {
    "id": 10660916592924,
    "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2008",
    "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2008",
@@ -98,31 +122,6 @@
    "first_seen": "2026-12-11T17:21:18Z"
   },
   {
-   "id": 10795671453980,
-   "title": "Skinner Vineyards Syrah El Dorado 2020",
-   "handle": "skinner-vineyards-syrah-el-dorado-2020",
-   "url": "https://lastbottlewines.com/products/skinner-vineyards-syrah-el-dorado-2020",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 38.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Skinner Vineyards",
-   "sku": "1013512",
-   "variant_id": 53987581231388,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Skinner_1013512_LB_BottleShot.jpg?v=1781457210",
-   "published_at": "2026-12-11T09:18:50-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T17:21:18Z"
-  },
-  {
    "id": 9658990625052,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Oakville Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-oakville-napa-valley-2021-13177",
@@ -166,30 +165,6 @@
    "published_at": "2026-12-11T09:01:21-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-11T17:02:02Z"
-  },
-  {
-   "id": 10990657765660,
-   "title": "Mystery Merlot Reserve Yountville Napa Valley 2022",
-   "handle": "mystery-merlot-reserve-yountville-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/mystery-merlot-reserve-yountville-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 350.0,
-   "discount": 75,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000739",
-   "variant_id": 54631955693852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064_1.jpg?v=1790886230",
-   "published_at": "2026-12-11T09:01:20-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
    ],
    "first_seen": "2026-12-11T17:02:02Z"
   },
