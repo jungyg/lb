@@ -1,28 +1,77 @@
 {
  "products": [
   {
-   "id": 10979816309020,
-   "title": "2 Vite Rosso Campania 2019",
-   "handle": "2-vite-rosso-campania-2019",
-   "url": "https://lastbottlewines.com/products/2-vite-rosso-campania-2019",
+   "id": 10830746485020,
+   "title": "Mystery Red Blend Spring Mountain District Napa Valley 2014",
+   "handle": "mystery-red-blend-spring-mountain-district-napa-valley-2014",
+   "url": "https://lastbottlewines.com/products/mystery-red-blend-spring-mountain-district-napa-valley-2014",
    "status": "other",
    "available": true,
-   "price": 25.0,
-   "retail": 50.0,
-   "discount": 50,
+   "price": 39.0,
+   "retail": 160.0,
+   "discount": 76,
    "free_ship": 1,
-   "vintage": 2019,
+   "vintage": 2014,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000348",
-   "variant_id": 54574849556764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27.jpg?v=1795561040",
-   "published_at": "2026-12-10T20:40:07-08:00",
+   "sku": "1015440",
+   "variant_id": 54084822794524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064.jpg?v=1781283637",
+   "published_at": "2026-12-10T20:43:30-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:45:22Z"
+  },
+  {
+   "id": 10988740739356,
+   "title": "Mullan Road Cabernet Franc Royal Slope 2022",
+   "handle": "mullan-road-cabernet-franc-royal-slope-2022",
+   "url": "https://lastbottlewines.com/products/mullan-road-cabernet-franc-royal-slope-2022",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 55.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000630",
+   "variant_id": 54623794331932,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_38e8fbb1-268d-42dd-a9b4-3fd031dc889e.jpg?v=1796169478",
+   "published_at": "2026-12-10T20:43:15-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T04:42:22Z"
+   "first_seen": "2026-12-11T04:45:22Z"
+  },
+  {
+   "id": 10988728189212,
+   "title": "Waypost Red Blend Columbia Valley 2021",
+   "handle": "waypost-red-blend-columbia-valley-2021",
+   "url": "https://lastbottlewines.com/products/waypost-red-blend-columbia-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 25.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000631",
+   "variant_id": 54623748423964,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-31.jpg?v=1795649611",
+   "published_at": "2026-12-10T20:43:04-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:45:22Z"
   },
   {
    "id": 11074862121244,
@@ -91,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-108-2.jpg?v=1796697964",
    "published_at": "2026-12-10T20:33:23-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:33:24Z"
   },
@@ -144,55 +192,6 @@
    "first_seen": "2026-12-11T04:30:25Z"
   },
   {
-   "id": 10784446906652,
-   "title": "Nicolas Girard Sancerre Rouge 2023",
-   "handle": "nicholas-girard-sancerre-rouge-2023",
-   "url": "https://lastbottlewines.com/products/nicholas-girard-sancerre-rouge-2023",
-   "status": "other",
-   "available": false,
-   "price": 27.0,
-   "retail": 55.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010024",
-   "variant_id": 53955667525916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Nicolas_Girard_Sancerre_Rouge_1010024_LB_BottleShot.jpg?v=1784004603",
-   "published_at": "2026-12-10T20:25:29-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4"
-   ],
-   "first_seen": "2026-12-11T04:21:20Z"
-  },
-  {
-   "id": 10660929044764,
-   "title": "Conn Creek Cabernet Sauvignon Cuvee Collins Napa Valley 2021",
-   "handle": "conn-creek-cabernet-sauvignon-cuvee-collins-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-cuvee-collins-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 130.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1006922",
-   "variant_id": 53345838596380,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1006922-864603.jpg?v=1769405897",
-   "published_at": "2026-12-10T20:21:57-08:00",
-   "tags": [
-    "backup",
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-11T04:24:28Z"
-  },
-  {
    "id": 9659041284380,
    "title": "Hibou Pinot Noir Anderson Valley 2020",
    "handle": "hibou-pinot-noir-anderson-valley-2020-13475",
@@ -212,8 +211,7 @@
    "published_at": "2026-12-10T20:10:29-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T04:12:14Z"
   },
