@@ -17,7 +17,7 @@
    "sku": "LBT36XM6P",
    "variant_id": 53345795571996,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBT36XM6P-526243_23c71b88-639e-467d-b591-4b0aa3bd5335.jpg?v=1763797769",
-   "published_at": "2026-12-11T08:29:45-08:00",
+   "published_at": "2026-12-11T08:34:33-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
@@ -25,12 +25,60 @@
    "first_seen": "2026-12-11T16:31:44Z"
   },
   {
+   "id": 10847014027548,
+   "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
+   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
+   "url": "https://lastbottlewines.com/products/clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
+   "status": "other",
+   "available": true,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014057",
+   "variant_id": 54137760186652,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
+   "published_at": "2026-12-11T08:33:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T16:34:53Z"
+  },
+  {
+   "id": 11000864571676,
+   "title": "Vigo Cellars Grenache Los Olivos District Santa Barbara County 2022",
+   "handle": "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022",
+   "url": "https://lastbottlewines.com/products/vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 45.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000751",
+   "variant_id": 54666911777052,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_78986041-5dd3-4e0e-88cd-43aeb1632a79.jpg?v=1795651972",
+   "published_at": "2026-12-11T08:32:32-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T16:34:53Z"
+  },
+  {
    "id": 10940402073884,
    "title": "Bold Wine Co. Pinot Noir Monterey 2023",
    "handle": "bold-pinot-noir-monterey-2023",
    "url": "https://lastbottlewines.com/products/bold-pinot-noir-monterey-2023",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 12.0,
    "retail": 30.0,
    "discount": 60,
@@ -44,8 +92,7 @@
    "published_at": "2026-12-11T08:24:29-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T16:25:30Z"
   },
@@ -99,31 +146,6 @@
    "first_seen": "2026-12-11T16:16:25Z"
   },
   {
-   "id": 10824282603804,
-   "title": "Cascina Adelaide Barolo Baudana 2020",
-   "handle": "cascina-adelaide-barolo-baudana-2020",
-   "url": "https://lastbottlewines.com/products/cascina-adelaide-barolo-baudana-2020",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 125.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012928",
-   "variant_id": 54067013222684,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012928_LB_BottleShot.jpg?v=1777929702",
-   "published_at": "2026-12-11T08:13:52-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T16:16:25Z"
-  },
-  {
    "id": 10660904370460,
    "title": "Nellcôte Cabernet Sauvignon Rutherford Reserve Napa Valley 2021",
    "handle": "nellcote-cabernet-sauvignon-rutherford-reserve-napa-valley-2021",
@@ -149,29 +171,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-12-11T16:10:22Z"
-  },
-  {
-   "id": 10705892966684,
-   "title": "Casisano Brunello di Montalcino 2020",
-   "handle": "casisano-brunello-di-montalcino-2020",
-   "url": "https://lastbottlewines.com/products/casisano-brunello-di-montalcino-2020",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 80.0,
-   "discount": 39,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012902",
-   "variant_id": 53556264075548,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012902_LB_BottleShot.jpg?v=1787859948",
-   "published_at": "2026-12-11T08:03:05-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T16:04:19Z"
   },
   {
    "id": 10979819290908,
