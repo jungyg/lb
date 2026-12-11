@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10962871189788,
+   "title": "La Fortuna Brunello di Montalcino 2021",
+   "handle": "la-fortuna-brunello-di-montalcino-2021",
+   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-2021",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 80.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013761",
+   "variant_id": 54490396557596,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013761_1.jpg?v=1788377609",
+   "published_at": "2026-12-11T07:19:19-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:21:58Z"
+  },
+  {
    "id": 11081712238876,
    "title": "Petrolo Torrione Toscana 2023",
    "handle": "petrolo-torrione-toscana-2023",
@@ -44,31 +69,6 @@
    "published_at": "2026-12-11T07:17:03-08:00",
    "tags": [
     "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
-   "id": 9659041284380,
-   "title": "Hibou Pinot Noir Anderson Valley 2020",
-   "handle": "hibou-pinot-noir-anderson-valley-2020-13475",
-   "url": "https://lastbottlewines.com/products/hibou-pinot-noir-anderson-valley-2020-13475",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 65.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007246",
-   "variant_id": 49891519136028,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_1547f59d-e3b2-4661-bd2d-236a22914077.jpg?v=1796689391",
-   "published_at": "2026-12-11T07:15:39-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
     "Marathon"
    ],
    "first_seen": "2026-12-11T15:15:50Z"
