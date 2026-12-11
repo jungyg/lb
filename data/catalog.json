@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081874702620,
+   "title": "Cordant Grenache Cain Vineyard Willow Creek District of Paso Robles 2022",
+   "handle": "cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
+   "url": "https://lastbottlewines.com/products/cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000977",
+   "variant_id": 54988738625820,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/caingrenache21.jpg?v=1796927069",
+   "published_at": "2026-12-10T20:58:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:00:23Z"
+  },
+  {
    "id": 10979819290908,
    "title": "Tour Saint Martin Rouge Pommerais Menetou Salon 2022",
    "handle": "tour-saint-martin-rouge-pommerais-menetou-salon-2022",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27.jpg?v=1795561040",
    "published_at": "2026-12-10T20:46:13-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:48:21Z"
   },
@@ -167,29 +190,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T04:45:22Z"
-  },
-  {
-   "id": 11074862121244,
-   "title": "Romuald Valot Aloxe-Corton 2023",
-   "handle": "romuald-valot-aloxe-corton-2023",
-   "url": "https://lastbottlewines.com/products/romuald-valot-aloxe-corton-2023",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 90.0,
-   "discount": 46,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010016",
-   "variant_id": 54961884954908,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-118-2.jpg?v=1796698653",
-   "published_at": "2026-12-10T20:36:13-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:36:24Z"
   },
   {
    "id": 10756720820508,
