@@ -1,6 +1,32 @@
 {
  "products": [
   {
+   "id": 10660935008540,
+   "title": "Champagne Gardet Cuvée Charles Gardet Prestige Brut 2008",
+   "handle": "champagne-gardet-cuvee-charles-gardet-prestige-brut-2008",
+   "url": "https://lastbottlewines.com/products/champagne-gardet-cuvee-charles-gardet-prestige-brut-2008",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 160.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2008,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010099",
+   "variant_id": 53345845281052,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010099_LB_BottleShot.jpg?v=1780705801",
+   "published_at": "2026-12-10T22:24:09-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:24:47Z"
+  },
+  {
    "id": 10660906959132,
    "title": "Byrd Vineyard Cabernet Sauvignon Reserve Mendocino County 2019",
    "handle": "byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
@@ -115,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013802_1.jpg?v=1788305227",
    "published_at": "2026-12-10T22:11:02-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T06:12:44Z"
   },
@@ -138,29 +163,6 @@
    "variant_id": 49891389440284,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKXOY2R-924320.jpg?v=1726272797",
    "published_at": "2026-12-10T22:06:26-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:06:46Z"
-  },
-  {
-   "id": 10784468893980,
-   "title": "San Filippo Brunello di Montalcino Le Lucere 2017 (Magnum 1.5L)",
-   "handle": "san-filippo-brunello-di-montalcino-le-lucere-2017-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-2017-magnum-1-5l",
-   "status": "other",
-   "available": false,
-   "price": 169.0,
-   "retail": 325.0,
-   "discount": 48,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012473",
-   "variant_id": 53955731063068,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012473_SKU_LB_BottleShot.jpg?v=1787765678",
-   "published_at": "2026-12-10T22:04:45-08:00",
    "tags": [
     "freeship:1"
    ],
