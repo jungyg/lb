@@ -1,6 +1,32 @@
 {
- "current": "martin-ray-pinot-noir-mardikian-vineyard-sonoma-coast-2023",
+ "current": "masciarelli-rosato-abruzzo-2022",
  "offers": [
+  {
+   "ids": [
+    11081714467100
+   ],
+   "handles": [
+    "masciarelli-rosato-abruzzo-2022"
+   ],
+   "first_seen": "2026-12-11T20:19:47Z",
+   "featured": [
+    "2026-12-11T20:31:58Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 10.0,
+   "retail": 20.0,
+   "discount": 50,
+   "title": "Masciarelli Rosato Abruzzo 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/masciarelli-rosato-abruzzo-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_61fec72e-bead-4cd5-b5c4-829c46674c72.jpg?v=1796699531",
+   "sku": "2001075",
+   "free_ship": 1,
+   "published_at": "2026-12-11T12:17:59-08:00"
+  },
   {
    "ids": [
     10941470277916
@@ -76,30 +102,6 @@
    "sku": "1007651",
    "free_ship": 1,
    "published_at": "2026-12-11T12:10:31-08:00"
-  },
-  {
-   "ids": [
-    11081714467100
-   ],
-   "handles": [
-    "masciarelli-rosato-abruzzo-2022"
-   ],
-   "first_seen": "2026-12-11T20:19:47Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 10.0,
-   "retail": 20.0,
-   "discount": 50,
-   "title": "Masciarelli Rosato Abruzzo 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/masciarelli-rosato-abruzzo-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_61fec72e-bead-4cd5-b5c4-829c46674c72.jpg?v=1796699531",
-   "sku": "2001075",
-   "free_ship": 1,
-   "published_at": "2026-12-11T12:17:59-08:00"
   },
   {
    "ids": [
@@ -19485,9 +19487,10 @@
    "featured": [],
    "statuses": [
     "pdp",
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 13.0,
    "retail": 26.0,
    "discount": 50,

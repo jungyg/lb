@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10873372279068,
+   "title": "Head High Syrah Sonoma County 2023",
+   "handle": "head-high-syrah-sonoma-county-2023",
+   "url": "https://lastbottlewines.com/products/head-high-syrah-sonoma-county-2023",
+   "status": "other",
+   "available": true,
+   "price": 13.0,
+   "retail": 26.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015590",
+   "variant_id": 54216133280028,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Head_High_Syrah_Sonoma_County_2023_1015590_LB_BottleShot.jpg?v=1788211666",
+   "published_at": "2026-12-11T12:31:16-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:31:58Z"
+  },
+  {
    "id": 10978498969884,
    "title": "Poderi Luigi Einaudi Barolo Bussia 2019",
    "handle": "poderi-luigi-einaudi-barolo-bussia-2019",
@@ -92,8 +117,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_13.jpg?v=1786939354",
    "published_at": "2026-12-11T12:12:51-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T20:13:45Z"
   },
@@ -168,29 +192,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T20:07:47Z"
-  },
-  {
-   "id": 10942671356188,
-   "title": "Angela Vineyards Chardonnay Willamette Valley 2021",
-   "handle": "angela-vineyards-chardonnay-willamette-valley-2021",
-   "url": "https://lastbottlewines.com/products/angela-vineyards-chardonnay-willamette-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 38.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000313",
-   "variant_id": 54428746744092,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Angela21_CHD_Marathon_2.jpg?v=1795571760",
-   "published_at": "2026-12-11T12:03:05-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T20:04:39Z"
   },
   {
    "id": 10807002661148,
