@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11074862776604,
+   "title": "Ca Rome Barolo Rapet 2017",
+   "handle": "ca-rome-barolo-rapet-2017",
+   "url": "https://lastbottlewines.com/products/ca-rome-barolo-rapet-2017",
+   "status": "other",
+   "available": true,
+   "price": 41.0,
+   "retail": 65.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010261",
+   "variant_id": 54961885610268,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-100.jpg?v=1796697470",
+   "published_at": "2026-12-11T06:25:08-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T14:27:23Z"
+  },
+  {
    "id": 10744257020188,
    "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
    "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
@@ -68,8 +92,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40.jpg?v=1795573050",
    "published_at": "2026-12-11T06:02:43-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T14:03:07Z"
   },
