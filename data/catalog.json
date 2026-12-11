@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11054373077276,
+   "title": "Maison Roche de Bellene Gevrey-Chambertin Premier Cru 2020",
+   "handle": "maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 200.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015328",
+   "variant_id": 54898750816540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-36_c1dfe2f8-e6d1-4718-ab18-ae4572cf7a78.jpg?v=1796695384",
+   "published_at": "2026-12-11T03:18:55-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:19:58Z"
+  },
+  {
    "id": 10942602871068,
    "title": "Heymann-Löwenstein Riesling Auslese Goldkapsel Uhlen Roth Lay Mosel 2010",
    "handle": "heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2010",
@@ -143,8 +167,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-105.jpg?v=1796697775",
    "published_at": "2026-12-11T02:56:32-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T10:58:54Z"
   },
@@ -171,29 +194,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T10:55:53Z"
-  },
-  {
-   "id": 11074862350620,
-   "title": "Weingut Frederich Becker Pinot Noir Sankt Paul Grosses Gewachs Pfalz 2018",
-   "handle": "weingut-frederich-becker-pinot-noir-sankt-paul-grosses-gewachs-pfalz-2018",
-   "url": "https://lastbottlewines.com/products/weingut-frederich-becker-pinot-noir-sankt-paul-grosses-gewachs-pfalz-2018",
-   "status": "other",
-   "available": true,
-   "price": 85.0,
-   "retail": 150.0,
-   "discount": 43,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011732",
-   "variant_id": 54961885184284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-090.jpg?v=1796693513",
-   "published_at": "2026-12-11T02:46:01-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T10:46:57Z"
   },
   {
    "id": 10800252289308,
