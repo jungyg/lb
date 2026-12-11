@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10873691963676,
+   "title": "Domaine de Bellene Les Quartiers de Nuits Vosne-Romanée 2022",
+   "handle": "domaine-de-bellene-les-quartiers-de-nuits-vosne-romanee-2022",
+   "url": "https://lastbottlewines.com/products/domaine-de-bellene-les-quartiers-de-nuits-vosne-romanee-2022",
+   "status": "other",
+   "available": true,
+   "price": 99.0,
+   "retail": 182.0,
+   "discount": 46,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015364",
+   "variant_id": 54216793981212,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-51.jpg?v=1786165164",
+   "published_at": "2026-12-11T06:59:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:00:41Z"
+  },
+  {
+   "id": 10660906205468,
+   "title": "Erickson & Caradin Cabernet Sauvignon Reserve Diamond Mountain District Napa Valley 2022",
+   "handle": "erickson-caradin-cabernet-sauvignon-reserve-diamond-mountain-district-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/erickson-caradin-cabernet-sauvignon-reserve-diamond-mountain-district-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 45.0,
+   "retail": 140.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008361",
+   "variant_id": 53345807270172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008361-438189.jpg?v=1763797799",
+   "published_at": "2026-12-11T06:58:31-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:00:41Z"
+  },
+  {
    "id": 10976368951580,
    "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
    "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
@@ -48,78 +97,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T14:57:39Z"
-  },
-  {
-   "id": 10660903977244,
-   "title": "Metzker Cabernet Sauvignon Spring Mountain Napa Valley 2017 (Magnum 1.5L)",
-   "handle": "metzker-cabernet-sauvignon-spring-mountain-napa-valley-2017-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/metzker-cabernet-sauvignon-spring-mountain-napa-valley-2017-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 139.0,
-   "retail": 260.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007713",
-   "variant_id": 53345805041948,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007713-991928.jpg?v=1763797792",
-   "published_at": "2026-12-11T06:51:00-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T14:51:38Z"
-  },
-  {
-   "id": 10735239659804,
-   "title": "Red Car Rosé of Pinot Noir Sonoma Coast 2024",
-   "handle": "red-car-rose-of-pinot-noir-sonoma-coast-2024",
-   "url": "https://lastbottlewines.com/products/red-car-rose-of-pinot-noir-sonoma-coast-2024",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 30.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012970",
-   "variant_id": 53726048354588,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012970-731999.jpg?v=1768438063",
-   "published_at": "2026-12-11T06:45:44-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T14:48:44Z"
-  },
-  {
-   "id": 10936558977308,
-   "title": "Grape Culture Cabernet Sauvignon Nosotros Vineyard Napa Valley 2022",
-   "handle": "grape-culture-cabernet-sauvignon-nosotros-vineyard-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-nosotros-vineyard-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 45.0,
-   "retail": 150.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000035",
-   "variant_id": 54413169754396,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000035-9_1.jpg?v=1788464797",
-   "published_at": "2026-12-11T06:39:56-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T14:42:32Z"
   },
   {
    "id": 10744257020188,
@@ -188,7 +165,8 @@
    "published_at": "2026-12-11T05:43:38-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6"
+    "freeship:6",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T13:45:00Z"
   },
