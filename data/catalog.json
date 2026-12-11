@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11054378320156,
+   "title": "Mas Jullien Terrasses du Larzac 2018",
+   "handle": "mas-jullien-terrasses-du-larzac-2018",
+   "url": "https://lastbottlewines.com/products/mas-jullien-terrasses-du-larzac-2018",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 65.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015700",
+   "variant_id": 54898761662748,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_8c78e3f6-77d4-4091-b586-9523cc90fed4.jpg?v=1796695465",
+   "published_at": "2026-12-11T10:08:57-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:09:35Z"
+  },
+  {
+   "id": 11081712042268,
+   "title": "Petrolo Trebbiano Bòggina B Toscana 2023",
+   "handle": "petrolo-trebbiano-boggina-b-toscana-2023",
+   "url": "https://lastbottlewines.com/products/petrolo-trebbiano-boggina-b-toscana-2023",
+   "status": "other",
+   "available": true,
+   "price": 47.0,
+   "retail": 95.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001036",
+   "variant_id": 54988332499228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_7d3f15fa-591e-405c-917e-7c092e83d610.jpg?v=1796699822",
+   "published_at": "2026-12-11T10:08:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:09:35Z"
+  },
+  {
    "id": 11077861703964,
    "title": "Quintessa Proprietary Red Napa Valley 2018",
    "handle": "quintessa-proprietary-red-napa-valley-2018",
@@ -75,55 +123,6 @@
    "first_seen": "2026-12-11T18:00:30Z"
   },
   {
-   "id": 11077861671196,
-   "title": "Château Clinet Pomerol 2020",
-   "handle": "chateau-clinet-pomerol-2020",
-   "url": "https://lastbottlewines.com/products/chateau-clinet-pomerol-2020",
-   "status": "other",
-   "available": true,
-   "price": 95.0,
-   "retail": 150.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000826",
-   "variant_id": 54974999658780,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-44_9a870f65-ea5c-4a7f-bd06-b1a15e4922b6.jpg?v=1796442666",
-   "published_at": "2026-12-11T09:55:36-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T17:57:29Z"
-  },
-  {
-   "id": 10837256306972,
-   "title": "Domaine Besson Chablis Les Clos Grand Cru 2023",
-   "handle": "domaine-besson-chablis-les-clos-grand-cru-2023",
-   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-les-clos-grand-cru-2023",
-   "status": "other",
-   "available": true,
-   "price": 65.0,
-   "retail": 130.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Domaine Besson",
-   "sku": "1013708",
-   "variant_id": 54106726990108,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DomaineBesson_1013708_LB_BottleShot.jpg?v=1784754187",
-   "published_at": "2026-12-11T09:53:53-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T17:54:29Z"
-  },
-  {
    "id": 11054378025244,
    "title": "Beau Vigne Cabernet Sauvignon Guest Cottage Napa Valley 2023",
    "handle": "beau-vigne-cabernet-sauvignon-guest-cottage-napa-valley-2023",
@@ -145,29 +144,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T17:48:28Z"
-  },
-  {
-   "id": 10873691930908,
-   "title": "Maison Roche de Bellene Vieilles Vignes Meursault 2022",
-   "handle": "maison-roche-de-bellene-vieilles-vignes-meursault-2022",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-vieilles-vignes-meursault-2022",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015360",
-   "variant_id": 54216794013980,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-23.jpg?v=1786143591",
-   "published_at": "2026-12-11T09:43:53-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T17:45:28Z"
   },
   {
    "id": 10800252289308,
