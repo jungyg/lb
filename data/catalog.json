@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660931436828,
+   "title": "Vineyard 29 Cabernet Sauvignon Ceanda Napa Valley 2022",
+   "handle": "vineyard-29-cabernet-sauvignon-ceanda-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/vineyard-29-cabernet-sauvignon-ceanda-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 165.0,
+   "discount": 70,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012284",
+   "variant_id": 53345841709340,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012284-775016.jpg?v=1763797931",
+   "published_at": "2026-12-10T22:18:27-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:18:44Z"
+  },
+  {
    "id": 10937320767772,
    "title": "Benovia Chardonnay Three Sisters Fort Ross-Seaview 2022",
    "handle": "benovia-chardonnay-three-sisters-fort-ross-seaview-2022",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKXOY2R-924320.jpg?v=1726272797",
    "published_at": "2026-12-10T22:06:26-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T06:06:46Z"
   },
