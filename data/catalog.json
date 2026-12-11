@@ -1,6 +1,82 @@
 {
  "products": [
   {
+   "id": 10729722970396,
+   "title": "Une Femme Sparkling The Betty California NV",
+   "handle": "une-femme-sparkling-the-betty-california-nv",
+   "url": "https://lastbottlewines.com/products/une-femme-sparkling-the-betty-california-nv",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 29.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000613",
+   "variant_id": 53681954062620,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Une_Femme_Sparkling_The_Betty_California_NV_1000613_BottleShot.jpg?v=1768414445",
+   "published_at": "2026-12-11T10:58:08-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:58:14Z"
+  },
+  {
+   "id": 10660914299164,
+   "title": "Mystery Red Reserve Paso Robles 2021",
+   "handle": "mystery-red-reserve-paso-robles-2021",
+   "url": "https://lastbottlewines.com/products/mystery-red-reserve-paso-robles-2021",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 80.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011219",
+   "variant_id": 53345815396636,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011219-806511.jpg?v=1763797845",
+   "published_at": "2026-12-11T10:58:05-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:58:14Z"
+  },
+  {
+   "id": 10660923244828,
+   "title": "Massimo Rivetti Froi Barbera d'Alba 2023",
+   "handle": "massimo-rivetti-froi-barbera-dalba-2023",
+   "url": "https://lastbottlewines.com/products/massimo-rivetti-froi-barbera-dalba-2023",
+   "status": "other",
+   "available": true,
+   "price": 18.0,
+   "retail": 36.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008842",
+   "variant_id": 53345827651868,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008842-271414.jpg?v=1769374567",
+   "published_at": "2026-12-11T10:55:31-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:58:14Z"
+  },
+  {
    "id": 11081713025308,
    "title": "E. Guigal Vignes de l'Hospice Saint-Joseph 2021",
    "handle": "e-guigal-vignes-de-l-hospice-saint-joseph-2021",
@@ -91,8 +167,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_7d3f812e-e909-4e5d-a03e-edd01f19700f.jpg?v=1796850005",
    "published_at": "2026-12-11T10:37:07-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T18:40:03Z"
   },
@@ -118,29 +193,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T18:37:03Z"
-  },
-  {
-   "id": 10962215960860,
-   "title": "Negretti Barolo Rive 2021",
-   "handle": "negretti-barolo-rive-2021",
-   "url": "https://lastbottlewines.com/products/negretti-barolo-rive-2021",
-   "status": "other",
-   "available": true,
-   "price": 42.0,
-   "retail": 90.0,
-   "discount": 53,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014045",
-   "variant_id": 54486490775836,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014045.jpg?v=1791588311",
-   "published_at": "2026-12-11T10:30:05-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T18:31:00Z"
   },
   {
    "id": 10800252289308,
@@ -632,32 +684,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-10-22T18:30:20Z"
-  },
-  {
-   "id": 10861550600476,
-   "title": "Blackbird Vineyards Red Blend Contrarian Napa Valley 2017",
-   "handle": "blackbird-vineyards-red-blend-contrarian-napa-valley-2017",
-   "url": "https://lastbottlewines.com/products/blackbird-vineyards-red-blend-contrarian-napa-valley-2017",
-   "status": "pdp",
-   "available": true,
-   "price": 59.0,
-   "retail": 111.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015451",
-   "variant_id": 54174540529948,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Blackbird_1015451_LB_BottleShot.jpg?v=1784652300",
-   "published_at": "2026-10-19T16:05:21-07:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon",
-    "status:pdp"
-   ],
-   "first_seen": "2026-10-19T23:15:23Z"
   },
   {
    "id": 10837300773148,

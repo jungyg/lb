@@ -1,6 +1,80 @@
 {
- "current": "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
+ "current": "hiller-zweigelt-rose-niederosterreich-2025",
  "offers": [
+  {
+   "ids": [
+    10982385680668
+   ],
+   "handles": [
+    "hiller-zweigelt-rose-niederosterreich-2025"
+   ],
+   "first_seen": "2026-12-11T18:40:03Z",
+   "featured": [
+    "2026-12-11T18:58:14Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 19.0,
+   "retail": 35.0,
+   "discount": 46,
+   "title": "Hiller Zweigelt Rosé Niederösterreich 2025",
+   "vintage": 2025,
+   "url": "https://lastbottlewines.com/products/hiller-zweigelt-rose-niederosterreich-2025",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23.jpg?v=1796094332",
+   "sku": "1015430",
+   "free_ship": 1,
+   "published_at": "2026-12-11T10:39:27-08:00"
+  },
+  {
+   "ids": [
+    10660923244828
+   ],
+   "handles": [
+    "massimo-rivetti-froi-barbera-dalba-2023"
+   ],
+   "first_seen": "2026-12-11T18:58:14Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 18.0,
+   "retail": 36.0,
+   "discount": 50,
+   "title": "Massimo Rivetti Froi Barbera d'Alba 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/massimo-rivetti-froi-barbera-dalba-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008842-271414.jpg?v=1769374567",
+   "sku": "1008842",
+   "free_ship": 1,
+   "published_at": "2026-12-11T10:55:31-08:00"
+  },
+  {
+   "ids": [
+    10660914299164
+   ],
+   "handles": [
+    "mystery-red-reserve-paso-robles-2021"
+   ],
+   "first_seen": "2026-12-11T18:58:14Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 35.0,
+   "retail": 80.0,
+   "discount": 56,
+   "title": "Mystery Red Reserve Paso Robles 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/mystery-red-reserve-paso-robles-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011219-806511.jpg?v=1763797845",
+   "sku": "1011219",
+   "free_ship": 1,
+   "published_at": "2026-12-11T10:58:05-08:00"
+  },
   {
    "ids": [
     11081713025308
@@ -140,30 +214,6 @@
    "sku": "2000973",
    "free_ship": 1,
    "published_at": "2026-12-11T10:18:30-08:00"
-  },
-  {
-   "ids": [
-    10982385680668
-   ],
-   "handles": [
-    "hiller-zweigelt-rose-niederosterreich-2025"
-   ],
-   "first_seen": "2026-12-11T18:40:03Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 19.0,
-   "retail": 35.0,
-   "discount": 46,
-   "title": "Hiller Zweigelt Rosé Niederösterreich 2025",
-   "vintage": 2025,
-   "url": "https://lastbottlewines.com/products/hiller-zweigelt-rose-niederosterreich-2025",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23.jpg?v=1796094332",
-   "sku": "1015430",
-   "free_ship": 1,
-   "published_at": "2026-12-11T10:39:27-08:00"
   },
   {
    "ids": [
@@ -16707,9 +16757,10 @@
    "first_seen": "2026-10-06T19:15:18Z",
    "featured": [],
    "statuses": [
-    "pdp"
+    "pdp",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 12.0,
    "retail": 29.0,
    "discount": 59,
