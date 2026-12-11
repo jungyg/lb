@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10660919935260,
+   "title": "Beringer Vineyards Cabernet Sauvignon Bancroft Ranch Vineyard Howell Mountain Napa Valley Vertical Multi Vintage (3-Pack)",
+   "handle": "beringer-vineyards-cabernet-sauvignon-bancroft-ranch-vineyard-howell-mountain-napa-valley-vertical-multi-vintage-3-pack",
+   "url": "https://lastbottlewines.com/products/beringer-vineyards-cabernet-sauvignon-bancroft-ranch-vineyard-howell-mountain-napa-valley-vertical-multi-vintage-3-pack",
+   "status": "other",
+   "available": true,
+   "price": 299.0,
+   "retail": 470.0,
+   "discount": 36,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011522",
+   "variant_id": 53345824342300,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011522-584827.jpg?v=1763797878",
+   "published_at": "2026-12-10T16:07:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:07:33Z"
+  },
+  {
+   "id": 10979816079644,
+   "title": "Seckinger Grauburgunder Vom Kalkstein Pfalz 2021",
+   "handle": "seckinger-grauburgunder-vom-kalkstein-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-grauburgunder-vom-kalkstein-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 30.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000354",
+   "variant_id": 54574849327388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-21_bf83116b-cd84-48b7-9b59-dbef7ed689f6.jpg?v=1796162147",
+   "published_at": "2026-12-10T16:04:46-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:07:33Z"
+  },
+  {
    "id": 11005809623324,
    "title": "Amista Mourvedre Morningsong Vineyard Dry Creek Valley 2022",
    "handle": "amista-mourvedre-morningsong-vineyard-dry-creek-valley-2022",
@@ -74,54 +122,6 @@
    "first_seen": "2026-12-11T00:01:31Z"
   },
   {
-   "id": 10978498183452,
-   "title": "Harvest Napa Cab 6-Bottle Mystery Case",
-   "handle": "harvest-napa-cab-6-bottle-mystery-case",
-   "url": "https://lastbottlewines.com/products/harvest-napa-cab-6-bottle-mystery-case",
-   "status": "other",
-   "available": false,
-   "price": 299.0,
-   "retail": 872.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000676",
-   "variant_id": 54571965022492,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/HarvestMystery_6_CABERNET12.jpg?v=1790703876",
-   "published_at": "2026-12-10T16:00:37-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:01:31Z"
-  },
-  {
-   "id": 11056749773084,
-   "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2019",
-   "handle": "solomon-hills-estate-chardonnay-santa-maria-valley-2019",
-   "url": "https://lastbottlewines.com/products/solomon-hills-estate-chardonnay-santa-maria-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001001",
-   "variant_id": 54907821228316,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_199df25d-ddd4-4df4-8eaa-03e5d64e4ec5.jpg?v=1796427540",
-   "published_at": "2026-12-10T16:00:35-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:01:31Z"
-  },
-  {
    "id": 10979815719196,
    "title": "Seckinger Riesling Vom Löss Pfalz 2021",
    "handle": "seckinger-riesling-vom-loss-pfalz-2021",
@@ -190,31 +190,6 @@
     "freeship:3"
    ],
    "first_seen": "2026-12-10T23:43:24Z"
-  },
-  {
-   "id": 9658990493980,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Diamond Mountain District Napa Valley 2021",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-diamond-mountain-district-napa-valley-2021-13174",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-diamond-mountain-district-napa-valley-2021-13174",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 125.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000991",
-   "variant_id": 49891426042140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_0243.jpg?v=1787174621",
-   "published_at": "2026-12-10T14:57:46-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T22:58:11Z"
   },
   {
    "id": 10980516069660,
