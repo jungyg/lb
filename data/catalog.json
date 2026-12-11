@@ -1,6 +1,53 @@
 {
  "products": [
   {
+   "id": 10941470310684,
+   "title": "Typicite Pinot Noir Dutton Ranch Russian River Valley 2021",
+   "handle": "typicite-pinot-noir-dutton-ranch-russian-river-valley-2021",
+   "url": "https://lastbottlewines.com/products/typicite-pinot-noir-dutton-ranch-russian-river-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 75.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000267",
+   "variant_id": 54425090621724,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_3.jpg?v=1786937670",
+   "published_at": "2026-12-10T22:36:46-08:00",
+   "tags": [
+    "freeship:1"
+   ],
+   "first_seen": "2026-12-11T06:36:50Z"
+  },
+  {
+   "id": 10800252289308,
+   "title": "Edge Hill Red Blend Mixed Blacks Napa Valley 2018 (Double Magnum 3L)",
+   "handle": "edge-hill-red-blend-mixed-blacks-napa-valley-2018-double-magnum-3l",
+   "url": "https://lastbottlewines.com/products/edge-hill-red-blend-mixed-blacks-napa-valley-2018-double-magnum-3l",
+   "status": "other",
+   "available": true,
+   "price": 179.0,
+   "retail": 650.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Joel Gott Wines LLC",
+   "sku": "1013646",
+   "variant_id": 53998399422748,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8004.jpg?v=1785397021",
+   "published_at": "2026-12-10T22:36:45-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:36:50Z"
+  },
+  {
    "id": 10940402368796,
    "title": "BOLD Carignan Redwood Valley 2021",
    "handle": "bold-carignan-redwood-valley-2021",
@@ -140,8 +187,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008447-530038.jpg?v=1763797805",
    "published_at": "2026-12-10T22:20:06-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T06:21:52Z"
   },
@@ -190,29 +236,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T06:15:44Z"
-  },
-  {
-   "id": 10906710606108,
-   "title": "Benoit Chauveau Sainte Clélie Pouilly Fumé 2023",
-   "handle": "benoit-chauveau-sainte-clelie-pouilly-fume-2023",
-   "url": "https://lastbottlewines.com/products/benoit-chauveau-sainte-clelie-pouilly-fume-2023",
-   "status": "other",
-   "available": true,
-   "price": 27.0,
-   "retail": 50.0,
-   "discount": 46,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013802",
-   "variant_id": 54326422077724,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013802_1.jpg?v=1788305227",
-   "published_at": "2026-12-10T22:11:02-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:12:44Z"
   },
   {
    "id": 10744257151260,
