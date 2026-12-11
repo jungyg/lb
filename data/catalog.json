@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10976368951580,
+   "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
+   "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
+   "url": "https://lastbottlewines.com/products/rose-arrow-pinot-noir-red-label-willamette-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 70.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000482",
+   "variant_id": 54564002726172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/RoseArrow_PNR24_RedLabelWillametteValley2024_2000482_LB_BottleShot.jpg?v=1790031315",
+   "published_at": "2026-12-10T19:44:44-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:45:06Z"
+  },
+  {
    "id": 11074861596956,
    "title": "Mon Trajet Chardonnay Sta. Rita Hilla 2022",
    "handle": "mon-trajet-chardonnay-sta-rita-hilla-2022",
@@ -115,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
    "published_at": "2026-12-10T19:31:33-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:32:59Z"
   },
@@ -163,30 +187,6 @@
    "published_at": "2026-12-10T19:28:11-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:29:57Z"
-  },
-  {
-   "id": 10824282603804,
-   "title": "Cascina Adelaide Barolo Baudana 2020",
-   "handle": "cascina-adelaide-barolo-baudana-2020",
-   "url": "https://lastbottlewines.com/products/cascina-adelaide-barolo-baudana-2020",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 125.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012928",
-   "variant_id": 54067013222684,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012928_LB_BottleShot.jpg?v=1777929702",
-   "published_at": "2026-12-10T19:26:38-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
    ],
    "first_seen": "2026-12-11T03:29:57Z"
   },
