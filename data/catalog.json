@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660903977244,
+   "title": "Metzker Cabernet Sauvignon Spring Mountain Napa Valley 2017 (Magnum 1.5L)",
+   "handle": "metzker-cabernet-sauvignon-spring-mountain-napa-valley-2017-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/metzker-cabernet-sauvignon-spring-mountain-napa-valley-2017-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 139.0,
+   "retail": 260.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007713",
+   "variant_id": 53345805041948,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007713-991928.jpg?v=1763797792",
+   "published_at": "2026-12-11T06:51:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T14:51:38Z"
+  },
+  {
    "id": 10735239659804,
    "title": "Red Car Rosé of Pinot Noir Sonoma Coast 2024",
    "handle": "red-car-rose-of-pinot-noir-sonoma-coast-2024",
@@ -98,29 +122,6 @@
    "first_seen": "2026-12-11T14:21:20Z"
   },
   {
-   "id": 10980516102428,
-   "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
-   "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
-   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-willamette-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 70.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000695",
-   "variant_id": 54577355718940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
-   "published_at": "2026-12-11T06:07:27-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T14:09:08Z"
-  },
-  {
    "id": 10941445144860,
    "title": "Alphonse Mellot Les Romains Sancerre 2025",
    "handle": "alphonse-mellot-les-romains-sancerre-2025",
@@ -139,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
    "published_at": "2026-12-11T05:44:30-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T13:45:00Z"
   },
