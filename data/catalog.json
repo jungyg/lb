@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10837256372508,
+   "title": "Domaine Besson Chablis Vaillons Premier Cru 2024",
+   "handle": "domaine-besson-chablis-vaillons-premier-cru-2024",
+   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-vaillons-premier-cru-2024",
+   "status": "other",
+   "available": true,
+   "price": 34.0,
+   "retail": 70.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Domaine Besson",
+   "sku": "1013704",
+   "variant_id": 54106727055644,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_LB_1013704_Bottleshot_83147d68-25e5-44c6-aefb-4d7ff3801625.jpg?v=1785268133",
+   "published_at": "2026-12-10T23:33:21-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:34:12Z"
+  },
+  {
+   "id": 10660933402908,
+   "title": "Gary Farrell Pinot Noir Hallberg Vineyard Russian River Valley 2022",
+   "handle": "gary-farrell-pinot-noir-hallberg-vineyard-russian-river-valley-2022",
+   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-hallberg-vineyard-russian-river-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 65.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012429",
+   "variant_id": 53345843675420,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012429-175232.jpg?v=1763797950",
+   "published_at": "2026-12-10T23:32:23-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:34:12Z"
+  },
+  {
    "id": 10660918067484,
    "title": "Due Fontane Cabernet Sauvignon Alexander Valley 2022",
    "handle": "due-fontane-cabernet-sauvignon-alexander-valley-2022",
@@ -94,30 +142,6 @@
    "variant_id": 54428588572956,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-59_1.jpg?v=1796261434",
    "published_at": "2026-12-10T23:25:09-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:25:11Z"
-  },
-  {
-   "id": 10660909613340,
-   "title": "Domaine Edmond Cornu & Fils Corton-Bressandes Grand Cru 2021",
-   "handle": "domaine-edmond-cornu-fils-corton-bressandes-grand-cru-2021",
-   "url": "https://lastbottlewines.com/products/domaine-edmond-cornu-fils-corton-bressandes-grand-cru-2021",
-   "status": "other",
-   "available": true,
-   "price": 149.0,
-   "retail": 200.0,
-   "discount": 26,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010160",
-   "variant_id": 53345810678044,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010160-454241.jpg?v=1769374330",
-   "published_at": "2026-12-10T23:25:08-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
