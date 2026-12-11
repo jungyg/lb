@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10660927242524,
+   "title": "Chronister Family Wines Grenache Them Bones Jemrose Vineyard Sonoma County 2018",
+   "handle": "chronister-family-wines-grenache-them-bones-jemrose-vineyard-sonoma-county-2018",
+   "url": "https://lastbottlewines.com/products/chronister-family-wines-grenache-them-bones-jemrose-vineyard-sonoma-county-2018",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 36.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011384",
+   "variant_id": 53345831649564,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011384-802524.jpg?v=1769374233",
+   "published_at": "2026-12-10T19:15:04-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:17:46Z"
+  },
+  {
    "id": 10980510302492,
    "title": "Meteor Vineyard Estate Cabernet Sauvignon Perseid Napa Valley 2021 (Magnum 1.5L)",
    "handle": "meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2021-magnum-1-5l",
@@ -73,29 +98,6 @@
    "first_seen": "2026-12-11T03:11:41Z"
   },
   {
-   "id": 11081818308892,
-   "title": "Thomas Fogarty Pinot Noir La Vida Bella Vineyard Santa Cruz Mountains 2022",
-   "handle": "thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
-   "url": "https://lastbottlewines.com/products/thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
-   "status": "other",
-   "available": true,
-   "price": 27.0,
-   "retail": 85.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001072",
-   "variant_id": 54988579635484,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_aebffb93-36d9-4dce-9b88-a8d2996cfa0c.jpg?v=1796699735",
-   "published_at": "2026-12-10T18:59:44-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:02:37Z"
-  },
-  {
    "id": 10660902502684,
    "title": "Castello di Montepò by Jacopo Biondi BBS11 Santi Poggio Ferro Toscana 2020",
    "handle": "castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
@@ -147,7 +149,7 @@
    "handle": "kochana-pinot-noir-edna-valley-2022",
    "url": "https://lastbottlewines.com/products/kochana-pinot-noir-edna-valley-2022",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 13.0,
    "retail": 35.0,
    "discount": 63,
@@ -160,8 +162,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8267.jpg?v=1774393774",
    "published_at": "2026-12-10T18:56:15-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:56:38Z"
   },
