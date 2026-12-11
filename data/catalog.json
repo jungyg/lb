@@ -1,6 +1,32 @@
 {
  "products": [
   {
+   "id": 10744257347868,
+   "title": "Trattore Farms Red Blend Gratitude Dry Creek Valley 2022",
+   "handle": "trattore-farms-red-blend-gratitude-dry-creek-valley-2022",
+   "url": "https://lastbottlewines.com/products/trattore-farms-red-blend-gratitude-dry-creek-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 55.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012208",
+   "variant_id": 53796680532252,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Trattore_RED22_Gratitude_DCV_1012208_BottleShot_dab2b125-4af6-47a7-a390-f565a715acb6.jpg?v=1770309783",
+   "published_at": "2026-12-10T20:16:20-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:18:19Z"
+  },
+  {
    "id": 10660923408668,
    "title": "Massimo Rivetti Barbaresco 2021",
    "handle": "massimo-rivetti-barbaresco-2021",
@@ -68,8 +94,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008768-001-612958.jpg?v=1763797932",
    "published_at": "2026-12-10T20:11:08-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:12:14Z"
   },
@@ -168,52 +193,6 @@
     "freeship:2"
    ],
    "first_seen": "2026-12-11T04:06:13Z"
-  },
-  {
-   "id": 11081873719580,
-   "title": "Cordant Red Blend Pandemonium Central Coast 2020 (Magnum 1.5L)",
-   "handle": "cordant-red-blend-pandemonium-central-coast-2020-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/cordant-red-blend-pandemonium-central-coast-2020-magnum-1-5l",
-   "status": "other",
-   "available": false,
-   "price": 29.0,
-   "retail": 84.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000968",
-   "variant_id": 54988731777308,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_792ceae4-4d07-41a0-ba77-c2233294857a.jpg?v=1796703606",
-   "published_at": "2026-12-10T19:59:15-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:00:12Z"
-  },
-  {
-   "id": 10979815915804,
-   "title": "Seckinger Riesling Göttsacker Pfalz 2021",
-   "handle": "seckinger-riesling-gottsacker-pfalz-2021",
-   "url": "https://lastbottlewines.com/products/seckinger-riesling-gottsacker-pfalz-2021",
-   "status": "other",
-   "available": false,
-   "price": 15.0,
-   "retail": 40.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000358",
-   "variant_id": 54574849163548,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25.jpg?v=1796160788",
-   "published_at": "2026-12-10T19:59:07-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:00:12Z"
   },
   {
    "id": 11054372684060,
