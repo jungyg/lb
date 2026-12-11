@@ -1,6 +1,78 @@
 {
  "products": [
   {
+   "id": 10934925132060,
+   "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
+   "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
+   "url": "https://lastbottlewines.com/products/famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014122",
+   "variant_id": 54410141040924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_17d4706b-71f9-4467-bc59-aeb97508c8fd.jpg?v=1795828432",
+   "published_at": "2026-12-10T19:32:33-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:32:59Z"
+  },
+  {
+   "id": 10980516102428,
+   "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
+   "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
+   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-willamette-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 70.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000695",
+   "variant_id": 54577355718940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
+   "published_at": "2026-12-10T19:31:33-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:32:59Z"
+  },
+  {
+   "id": 10988728287516,
+   "title": "Mullan Road Chardonnay Royal Slope 2023",
+   "handle": "mullan-road-chardonnay-royal-slope-2023",
+   "url": "https://lastbottlewines.com/products/mullan-road-chardonnay-royal-slope-2023",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 35.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000625",
+   "variant_id": 54623748522268,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
+   "published_at": "2026-12-10T19:29:59-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:32:59Z"
+  },
+  {
    "id": 10847014027548,
    "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
    "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
@@ -50,30 +122,6 @@
    "first_seen": "2026-12-11T03:29:57Z"
   },
   {
-   "id": 10660899094812,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Veloqx Vineyard Atlas Peak Napa Valley 2017",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-veloqx-vineyard-atlas-peak-napa-valley-2017",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-veloqx-vineyard-atlas-peak-napa-valley-2017",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 135.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBCCKATIYT",
-   "variant_id": 53345794752796,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKATIYT-4104.jpg?v=1769374261",
-   "published_at": "2026-12-10T19:25:24-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T03:26:53Z"
-  },
-  {
    "id": 10660931502364,
    "title": "Champagne André Robert Blanc de Blancs Terre du Mesnil Brut Grand Cru 2017",
    "handle": "champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
@@ -93,8 +141,7 @@
    "published_at": "2026-12-10T19:24:35-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T03:26:53Z"
   },
@@ -244,29 +291,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T03:17:46Z"
-  },
-  {
-   "id": 10936431509788,
-   "title": "Eichenstein Gloria Dei Cuvée Mitterberg 2024",
-   "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2024",
-   "url": "https://lastbottlewines.com/products/eichenstein-gloria-dei-cuvee-mitterberg-2024",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 60.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013957",
-   "variant_id": 54412981764380,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013957_AND_1013973.jpg?v=1788372350",
-   "published_at": "2026-12-10T19:09:48-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:11:41Z"
   },
   {
    "id": 10660922425628,
