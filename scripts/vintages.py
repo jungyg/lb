@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "vintages.json"
-OLDEST_YEAR = 2007  # the chart runs from the newest widely rated vintage back to this one
+OLDEST_YEAR = 1990  # the chart runs from the newest widely rated vintage back to this one
 
 SOURCES = {
     "WA": {"name": "Wine Advocate", "edition": "Vintage Chart 1970–2023 (Oct 2024)",

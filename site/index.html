@@ -110,14 +110,27 @@
   .vintages > summary::after { grid-area: 1 / 2; content: "Show"; color: var(--claret); font-size: 0.85rem; font-weight: 500; }
   .vintages[open] > summary::after { content: "Hide"; }
   .vint-body { padding: 0 10px 14px; }
-  /* Too narrow for every year (phones), the table scrolls sideways with the region names pinned */
-  .vint-scroll { overflow-x: auto; }
-  .vint { width: 100%; min-width: 450px; border-collapse: separate; border-spacing: 2px; table-layout: fixed;
+  /* The years scroll sideways; the region column stays pinned on the left */
+  .vint-scroll { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--rule) transparent;
+                 scroll-snap-type: x proximity; scroll-padding-left: 136px; }
+  .vint tr.country:first-child th.yr { scroll-snap-align: start; }
+  /* Each year column is a tenth of the room beside the names, so the view is a 10-year window;
+     the table is as wide as all the years and the rest scroll into it. */
+  .vint { --name: 132px; --col: calc((100% - var(--name) - 4px) / 10);
+          width: calc(var(--name) + 4px + var(--years, 10) * var(--col)); border-collapse: separate; border-spacing: 2px; table-layout: fixed;
           font: 500 0.74rem/1.1 var(--sans); font-variant-numeric: lining-nums tabular-nums; }
   .vint th, .vint td { padding: 0; text-align: center; }
-  .vint col.name { width: 132px; }
+  .vint col.name { width: var(--name); }
   .vint tbody th { text-align: left; font-weight: 400; color: var(--ink); padding: 0 4px 0 2px; }
-  .vint tbody th:first-child { position: sticky; left: 0; z-index: 1; background: var(--field); box-shadow: 2px 0 0 var(--field); }
+  .vint tbody th:first-child { position: sticky; left: 0; z-index: 1; background: var(--field); box-shadow: -2px 0 0 var(--field), 2px 0 0 var(--field); }
+  .vint-nav { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+              background: var(--field); padding: 4px 2px 8px; }
+  .vint-nav[hidden] { display: none; }
+  .vint-nav button { font: 500 0.78rem/1 var(--sans); color: var(--claret); background: none; border: 1px solid var(--rule);
+                     border-radius: 999px; padding: 5px 11px; cursor: pointer; }
+  .vint-nav button:hover:not(:disabled) { border-color: var(--claret); }
+  .vint-nav button:disabled { color: var(--rule); cursor: default; }
+  .vint-nav span { font: 500 0.8rem/1 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
   .vint tr.country th { font: 600 0.66rem/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
                         padding: 3px 2px; vertical-align: bottom; }
   .vint tr.country th:first-child { font: 600 0.95rem/1.15 var(--serif); letter-spacing: 0; text-transform: none; color: var(--ink);
@@ -127,14 +140,16 @@
   .vint tr.gap td { height: 19px; border-radius: 0; background: linear-gradient(var(--rule), var(--rule)) center / 100% 1px no-repeat; }
   .vint td { height: 21px; border-radius: 3px; }
   .vint td.na { color: var(--rule); }
-  /* One claret hue, light to dark (OKLCH L .93 → .41); dark ink on the light steps, white on the dark */
+  /* One claret hue, light to dark (OKLCH L .93 → .41); dark ink on the light steps, white on the dark.
+     The weakest vintages get an outline instead of a fill, the lightest step of all. */
+  .s0 { background: none; color: var(--muted); box-shadow: inset 0 0 0 1px var(--rule); }
   .s1 { background: #F8E1E3; color: var(--ink); }
   .s2 { background: #F0C4C9; color: var(--ink); }
   .s3 { background: #E29FA7; color: var(--ink); }
   .s4 { background: #CE7380; color: var(--ink); }
   .s5 { background: #B24359; color: #fff; }
   .s6 { background: #831F37; color: #fff; }
-  .vint-legend { display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px; margin: 10px 2px 0; font: 500 0.7rem/1 var(--sans); }
+  .vint-legend { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; margin: 10px 2px 0; font: 500 0.7rem/1 var(--sans); }
   .vint-legend span { text-align: center; padding: 4px 0; border-radius: 3px; }
   .vint-note { color: var(--muted); font-size: 0.78rem; line-height: 1.45; margin: 10px 2px 0; }
   .vint-note a { color: var(--muted); }
@@ -145,15 +160,15 @@
   .vint-tip .row-tip span:first-child { color: var(--claret-soft); }
 
   @media (max-width: 560px) {
-    .vint { font-size: 0.68rem; min-width: 440px; }
-    .vint col.name { width: 104px; }
+    .vint { font-size: 0.68rem; --name: 104px; }
+    .vint-scroll { scroll-padding-left: 108px; }
     .vint tr.country th:first-child { font-size: 0.84rem; padding-left: 5px; white-space: nowrap; }
     .vint-body { padding: 0 6px 12px; }
   }
-  @media (min-width: 1280px) {
+  @media (min-width: 1180px) {
     .wrap { max-width: 1480px; }
     /* The list stops at 920px and any extra width goes to the gap, pushing the chart right */
-    main.wrap { display: grid; grid-template-columns: minmax(690px, 920px) minmax(480px, 540px); justify-content: space-between;
+    main.wrap { display: grid; grid-template-columns: minmax(640px, 920px) minmax(420px, 460px); justify-content: space-between;
                 column-gap: 48px; align-items: start; }
     main.wrap > .controls, main.wrap > #list { grid-column: 1; }
     .vintages { grid-column: 2; grid-row: 1 / span 2; align-self: start; position: sticky; top: 16px;
@@ -577,8 +592,8 @@ $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; if (
 
 // Vintage chart: vintages.json holds one average score per region and year across critics
 // (built by scripts/vintages.py). The panel stays hidden if the file can't be read.
-const BANDS = [[97, "97+"], [95, "95–96"], [93, "93–94"], [91, "91–92"], [89, "89–90"], [0, "≤88"]];
-const band = (score) => 6 - BANDS.findIndex(([min]) => score >= min); // 6 = darkest
+const BANDS = [[97, "97+"], [95, "95–96"], [93, "93–94"], [91, "91–92"], [89, "89–90"], [85, "85–88"], [0, "≤84"]];
+const band = (score) => 6 - BANDS.findIndex(([min]) => score >= min); // 6 = darkest, 0 = outline only
 
 async function loadVintages() {
   const res = await fetch("vintages.json", { cache: "no-cache" });
@@ -607,6 +622,7 @@ function renderVintages(v) {
         }))),
     ])));
 
+  table.style.setProperty("--years", v.years.length);
   const lookup = new Map(v.countries.flatMap((c) => c.regions.map((r) => [r.name, r])));
   const tip = el("div", { class: "vint-tip", role: "tooltip", hidden: true });
   document.body.append(tip);
@@ -629,17 +645,46 @@ function renderVintages(v) {
   addEventListener("scroll", hide, { passive: true, capture: true });
 
   const sources = v.sources.flatMap((s, i) => [i ? ", " : "", el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.name)]);
-  $("#vint-body").replaceChildren(el("div", { class: "vint-scroll" }, table),
+  // Newer/Older buttons page through the years and name the ones in view; trackpads and
+  // shift+wheel scroll the table directly.
+  const scroller = el("div", { class: "vint-scroll" }, table);
+  const heads = [...table.querySelector("tr.country").querySelectorAll("th.yr")];
+  const newer = el("button", { type: "button" }, "‹ Newer");
+  const older = el("button", { type: "button" }, "Older ›");
+  const inView = el("span", { "aria-live": "polite" });
+  const nav = el("div", { class: "vint-nav" }, newer, inView, older);
+  const page = () => { // the width of the visible year columns, less one so a column carries over
+    const col = heads[1].offsetLeft - heads[0].offsetLeft;
+    return Math.max(col, Math.floor((scroller.clientWidth - heads[0].offsetLeft) / col - 1) * col);
+  };
+  function updateNav() {
+    if (!scroller.clientWidth) return; // panel closed
+    nav.hidden = scroller.scrollWidth <= scroller.clientWidth + 1;
+    const from = scroller.scrollLeft + heads[0].offsetLeft - 1, to = scroller.scrollLeft + scroller.clientWidth + 1;
+    const shown = heads.filter((h) => h.offsetLeft >= from && h.offsetLeft + h.offsetWidth <= to);
+    if (shown.length) inView.textContent = `${shown[shown.length - 1].getAttribute("aria-label")}–${shown[0].getAttribute("aria-label")}`;
+    newer.disabled = scroller.scrollLeft <= 1;
+    older.disabled = scroller.scrollLeft + scroller.clientWidth >= scroller.scrollWidth - 1;
+  }
+  newer.addEventListener("click", () => scroller.scrollBy({ left: -page(), behavior: "smooth" }));
+  older.addEventListener("click", () => scroller.scrollBy({ left: page(), behavior: "smooth" }));
+  scroller.addEventListener("scroll", updateNav, { passive: true });
+  addEventListener("resize", updateNav);
+
+  $("#vint-body").replaceChildren(nav, scroller,
     el("div", { class: "vint-legend", "aria-hidden": "true" },
       [...BANDS].reverse().map(([min, label]) => el("span", { class: `s${band(min)}` }, label))),
     el("p", { class: "vint-note" },
       "Each cell averages the 100-point vintage scores of ", sources,
-      ", with a range counted as its midpoint. Wine Spectator’s current chart covers only recent vintages, ",
-      "so most older cells average the other two. Hover or tap a score for each critic’s number. ",
+      ", with a range counted as its midpoint. Wine Spectator’s current chart covers only recent vintages and ",
+      "Wine Enthusiast’s starts in 1997, so older cells average fewer critics, and before 1997 they are Wine Advocate’s alone. ",
+      "Hover or tap a score for each critic’s number. ",
       "A dot means no critic has rated that vintage yet."));
   const panel = $("#vintages");
-  panel.open = matchMedia("(min-width: 1280px)").matches;
+  panel.open = matchMedia("(min-width: 1180px)").matches;
   panel.hidden = false;
+  panel.addEventListener("toggle", updateNav);
+  updateNav();
 }
 
 loadVintages().catch(() => {}); // optional panel; the catalog works without it
