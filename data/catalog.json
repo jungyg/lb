@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10958666563868,
+   "title": "High Pass Winery Pinot Noir Union School Vineyard Lower Long Tom Willamette Valley Oregon 2023",
+   "handle": "high-pass-winery-pinot-noir-union-school-vineyard-lower-long-tom-willamette-valley-oregon-2023",
+   "url": "https://lastbottlewines.com/products/high-pass-winery-pinot-noir-union-school-vineyard-lower-long-tom-willamette-valley-oregon-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 45.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012842",
+   "variant_id": 54475725177116,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-53.jpg?v=1796094081",
+   "published_at": "2026-12-10T20:52:02-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:54:21Z"
+  },
+  {
    "id": 10705890738460,
    "title": "Cupano Sant'Antimo Ombrone Tuscany 2018",
    "handle": "cupano-ombrone-santantimo-2018",
@@ -93,8 +117,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_38e8fbb1-268d-42dd-a9b4-3fd031dc889e.jpg?v=1796169478",
    "published_at": "2026-12-10T20:43:15-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:45:22Z"
   },
@@ -167,53 +190,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T04:36:24Z"
-  },
-  {
-   "id": 11074862678300,
-   "title": "Ca Rome Barbaresco Rio Sordo 2020",
-   "handle": "ca-rome-barbaresco-rio-sordo-2020",
-   "url": "https://lastbottlewines.com/products/ca-rome-barbaresco-rio-sordo-2020",
-   "status": "other",
-   "available": false,
-   "price": 41.0,
-   "retail": 65.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010260",
-   "variant_id": 54961885511964,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-108-2.jpg?v=1796697964",
-   "published_at": "2026-12-10T20:33:23-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:33:24Z"
-  },
-  {
-   "id": 9659041284380,
-   "title": "Hibou Pinot Noir Anderson Valley 2020",
-   "handle": "hibou-pinot-noir-anderson-valley-2020-13475",
-   "url": "https://lastbottlewines.com/products/hibou-pinot-noir-anderson-valley-2020-13475",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 65.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007246",
-   "variant_id": 49891519136028,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_1547f59d-e3b2-4661-bd2d-236a22914077.jpg?v=1796689391",
-   "published_at": "2026-12-10T20:10:29-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T04:12:14Z"
   },
   {
    "id": 10756720820508,
