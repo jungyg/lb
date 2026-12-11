@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10979815948572,
+   "title": "Seckinger Riesling Tal Pfalz 2021",
+   "handle": "seckinger-riesling-tal-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-riesling-tal-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 60.0,
+   "discount": 42,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000357",
+   "variant_id": 54574849196316,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23_dfb89c4e-9cc5-4182-bdef-21a11e3fd748.jpg?v=1796443789",
+   "published_at": "2026-12-11T05:36:46-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T13:38:57Z"
+  },
+  {
    "id": 10660906959132,
    "title": "Byrd Vineyard Cabernet Sauvignon Reserve Mendocino County 2019",
    "handle": "byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
@@ -116,8 +140,7 @@
    "published_at": "2026-12-11T05:16:52-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T13:17:41Z"
   },
@@ -143,29 +166,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T12:59:25Z"
-  },
-  {
-   "id": 10941575299356,
-   "title": "Domaine Philippe Livera Les Évocelles Gevrey-Chambertin 2023",
-   "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
-   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 110.0,
-   "discount": 28,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000442",
-   "variant_id": 54426763264284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
-   "published_at": "2026-12-11T04:50:14-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T12:50:22Z"
   },
   {
    "id": 10800252289308,
