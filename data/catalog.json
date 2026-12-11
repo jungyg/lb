@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660933337372,
+   "title": "Caymus Vineyards Cabernet Sauvignon Napa Valley 2023 (1-Liter)",
+   "handle": "caymus-vineyards-cabernet-sauvignon-napa-valley-2023-1-liter",
+   "url": "https://lastbottlewines.com/products/caymus-vineyards-cabernet-sauvignon-napa-valley-2023-1-liter",
+   "status": "other",
+   "available": true,
+   "price": 68.0,
+   "retail": 100.0,
+   "discount": 32,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012423",
+   "variant_id": 53345843609884,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012423_LB_BottleShot-5.jpg?v=1787863811",
+   "published_at": "2026-12-11T00:25:15-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:25:19Z"
+  },
+  {
    "id": 10941302669596,
    "title": "Pope Valley Winery Sangiovese Rosé Napa Valley 2024",
    "handle": "pope-valley-winery-sangiovese-rose-napa-valley-2024",
@@ -98,32 +122,6 @@
    "first_seen": "2026-12-11T08:13:17Z"
   },
   {
-   "id": 10820831314204,
-   "title": "Isola del Cinghiale Brunello di Montalcino 2019",
-   "handle": "isola-del-cinghiale-brunello-di-montalcino-2019",
-   "url": "https://lastbottlewines.com/products/isola-del-cinghiale-brunello-di-montalcino-2019",
-   "status": "other",
-   "available": true,
-   "price": 32.0,
-   "retail": 80.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "ASSETING S.R.L.",
-   "sku": "1012489",
-   "variant_id": 54055823245596,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IsoladelCinghiale_1012489_LB_BottleShot.jpg?v=1784825805",
-   "published_at": "2026-12-11T00:09:02-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T08:10:15Z"
-  },
-  {
    "id": 10942602477852,
    "title": "Heymann-Löwenstein Riesling Uhlen Laubach Mosel 2014 (Magnum 1.5L)",
    "handle": "heymann-lowenstein-riesling-uhlen-laubach-mosel-2014-magnum-1-5l",
@@ -142,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-67_4393e427-fc74-40b8-aa5e-52f977d4b673.jpg?v=1796442279",
    "published_at": "2026-12-11T00:06:50-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T08:07:18Z"
   },
@@ -168,29 +165,6 @@
    "tags": [
     "freeship:1",
     "freeship:3"
-   ],
-   "first_seen": "2026-12-11T08:04:16Z"
-  },
-  {
-   "id": 10660914725148,
-   "title": "The Vice Cabernet Sauvignon The Hostage Oak Knoll Napa Valley 2019",
-   "handle": "the-vice-cabernet-sauvignon-the-hostage-oak-knoll-napa-valley-2019",
-   "url": "https://lastbottlewines.com/products/the-vice-cabernet-sauvignon-the-hostage-oak-knoll-napa-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 88.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011224",
-   "variant_id": 53345815789852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011224-907131.jpg?v=1763797848",
-   "published_at": "2026-12-11T00:02:01-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-11T08:04:16Z"
   },
