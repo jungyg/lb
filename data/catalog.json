@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 9658773012764,
+   "title": "Nicolette Christopher Cabernet Sauvignon Napa Valley 2017",
+   "handle": "nicolette-christopher-cabernet-sauvignon-napa-valley-2017-10063",
+   "url": "https://lastbottlewines.com/products/nicolette-christopher-cabernet-sauvignon-napa-valley-2017-10063",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1009551",
+   "variant_id": 49890960736540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-58_27cc588b-c556-444f-823c-2aeb22bf325d.jpg?v=1787192144",
+   "published_at": "2026-12-11T02:09:12-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:10:52Z"
+  },
+  {
+   "id": 10705895555356,
+   "title": "E. Guigal Côtes du Rhône Blanc 2020",
+   "handle": "e-guigal-cotes-du-rhone-blanc-2020",
+   "url": "https://lastbottlewines.com/products/e-guigal-cotes-du-rhone-blanc-2020",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 20.0,
+   "discount": 40,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013002",
+   "variant_id": 53556267450652,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7765_04c26968-b553-46d2-b4d2-b99583a61e28.jpg?v=1785387774",
+   "published_at": "2026-12-11T02:08:22-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:10:52Z"
+  },
+  {
    "id": 11047020232988,
    "title": "Le Cecche Barolo Bricco San Pietro 2018",
    "handle": "le-cecche-barolo-bricco-san-pietro-2018-1",
@@ -73,36 +122,12 @@
    "first_seen": "2026-12-11T09:58:50Z"
   },
   {
-   "id": 10660921868572,
-   "title": "Verdon Estate Proprietary Red Reserve No. 3 Napa Valley 2023",
-   "handle": "verdon-estate-proprietary-red-reserve-no-3-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/verdon-estate-proprietary-red-reserve-no-3-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 88.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011450",
-   "variant_id": 53345826275612,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011450-891837.jpg?v=1763797887",
-   "published_at": "2026-12-11T01:53:44-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T09:55:48Z"
-  },
-  {
    "id": 10795646189852,
    "title": "Skinner Vineyards Mourvèdre El Dorado 2020",
    "handle": "skinner-vineyards-mourvedre-el-dorado-2020",
    "url": "https://lastbottlewines.com/products/skinner-vineyards-mourvedre-el-dorado-2020",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 14.0,
    "retail": 38.0,
    "discount": 63,
@@ -116,8 +141,7 @@
    "published_at": "2026-12-11T01:51:57-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T09:52:49Z"
   },
@@ -143,29 +167,6 @@
     "freeship:1",
     "freeship:6",
     "last-bottle-credit-awarded"
-   ],
-   "first_seen": "2026-12-11T09:49:48Z"
-  },
-  {
-   "id": 10873691963676,
-   "title": "Domaine de Bellene Les Quartiers de Nuits Vosne-Romanée 2022",
-   "handle": "domaine-de-bellene-les-quartiers-de-nuits-vosne-romanee-2022",
-   "url": "https://lastbottlewines.com/products/domaine-de-bellene-les-quartiers-de-nuits-vosne-romanee-2022",
-   "status": "other",
-   "available": true,
-   "price": 99.0,
-   "retail": 182.0,
-   "discount": 46,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015364",
-   "variant_id": 54216793981212,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-51.jpg?v=1786165164",
-   "published_at": "2026-12-11T01:47:33-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-11T09:49:48Z"
   },
