@@ -1,6 +1,57 @@
 {
  "products": [
   {
+   "id": 10824218411292,
+   "title": "Domaine de l'Accent Rouge Una Notte France 2023",
+   "handle": "domaine-de-laccent-rouge-una-notte-france-2023",
+   "url": "https://lastbottlewines.com/products/domaine-de-laccent-rouge-una-notte-france-2023",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 30.0,
+   "discount": 53,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013978",
+   "variant_id": 54066828607772,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Domaine_de_l_Accent_Rouge_Una_Notte_France_2023_1013978_LB_BottleShot.jpg?v=1788189371",
+   "published_at": "2026-12-11T01:28:33-08:00",
+   "tags": [
+    "backup",
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:28:43Z"
+  },
+  {
+   "id": 10660906205468,
+   "title": "Erickson & Caradin Cabernet Sauvignon Reserve Diamond Mountain District Napa Valley 2022",
+   "handle": "erickson-caradin-cabernet-sauvignon-reserve-diamond-mountain-district-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/erickson-caradin-cabernet-sauvignon-reserve-diamond-mountain-district-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 45.0,
+   "retail": 140.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008361",
+   "variant_id": 53345807270172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008361-438189.jpg?v=1763797799",
+   "published_at": "2026-12-11T01:26:40-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:28:43Z"
+  },
+  {
    "id": 10824218378524,
    "title": "Marqués de Riscal Rosado Rioja 2024",
    "handle": "marques-de-riscal-rosado-rioja-2024",
@@ -126,31 +177,6 @@
    "first_seen": "2026-12-11T09:04:30Z"
   },
   {
-   "id": 10795670765852,
-   "title": "Gary Farrell Pinot Noir Martaella Vineyard Russian River Valley 2022",
-   "handle": "gary-farrell-pinot-noir-martella-vineyard-russian-river-valley-2022",
-   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-martella-vineyard-russian-river-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 75.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Gary Farrell",
-   "sku": "1013711",
-   "variant_id": 53987580543260,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013711_LB_BottleShot_3.jpg?v=1777597012",
-   "published_at": "2026-12-11T01:02:37-08:00",
-   "tags": [
-    "freeship:1",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T09:04:30Z"
-  },
-  {
    "id": 10660924424476,
    "title": "Terra Valentine Cabernet Sauvignon Fountain Grove Sonoma County 2017",
    "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
@@ -171,29 +197,6 @@
    "tags": [
     "freeship:1",
     "freeship:6"
-   ],
-   "first_seen": "2026-12-11T08:58:32Z"
-  },
-  {
-   "id": 10942603034908,
-   "title": "Heymann-Löwenstein Riesling Auslese Lange Goldkapsel Uhlen Laubach Mosel 2009 (Half Bottle 375mL)",
-   "handle": "heymann-lowenstein-riesling-auslese-lange-goldkapsel-uhlen-laubach-mosel-2009-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-auslese-lange-goldkapsel-uhlen-laubach-mosel-2009-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 128.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2009,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000412",
-   "variant_id": 54428589392156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-75_0916751b-8f88-47d8-8409-4d0f750616bc.jpg?v=1796198305",
-   "published_at": "2026-12-11T00:57:02-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-11T08:58:32Z"
   },
