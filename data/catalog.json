@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10612114555164,
+   "title": "Arrivé Cellars Cabernet Sauvignon Napa Valley 2023",
+   "handle": "arrive-cellars-cabernet-sauvignon-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/arrive-cellars-cabernet-sauvignon-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 150.0,
+   "discount": 81,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010949",
+   "variant_id": 53005446971676,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010949-172628.jpg?v=1769208970",
+   "published_at": "2026-12-11T02:33:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:34:54Z"
+  },
+  {
    "id": 10941575397660,
    "title": "Diego Conterno Barolo 2020",
    "handle": "diego-conterno-barolo-2020",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007713-991928.jpg?v=1763797792",
    "published_at": "2026-12-11T02:16:10-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T10:16:52Z"
   },
@@ -144,30 +167,6 @@
     "freeship:4"
    ],
    "first_seen": "2026-12-11T10:13:51Z"
-  },
-  {
-   "id": 9658773012764,
-   "title": "Nicolette Christopher Cabernet Sauvignon Napa Valley 2017",
-   "handle": "nicolette-christopher-cabernet-sauvignon-napa-valley-2017-10063",
-   "url": "https://lastbottlewines.com/products/nicolette-christopher-cabernet-sauvignon-napa-valley-2017-10063",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 125.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1009551",
-   "variant_id": 49890960736540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-58_27cc588b-c556-444f-823c-2aeb22bf325d.jpg?v=1787192144",
-   "published_at": "2026-12-11T02:09:12-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T10:10:52Z"
   },
   {
    "id": 10800252289308,
