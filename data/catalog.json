@@ -1,6 +1,82 @@
 {
  "products": [
   {
+   "id": 10824219722012,
+   "title": "Nellcôte Cabernet Sauvignon 500 Chevaux Napa Valley 2017",
+   "handle": "nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
+   "url": "https://lastbottlewines.com/products/nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014094",
+   "variant_id": 54066832769308,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Nellcote_Cabernet_Sauvignon_500_Chevaux_Napa_Valley_2017_101409_LB_BottleShot_1.jpg?v=1793914735",
+   "published_at": "2026-12-11T11:57:55-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:58:34Z"
+  },
+  {
+   "id": 10776161354012,
+   "title": "Beau Vigne Cabernet Sauvignon Old Rutherford Napa Valley 2023",
+   "handle": "beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 42.0,
+   "retail": 150.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013465",
+   "variant_id": 53936799252764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013465_FB_BottleShot.jpg?v=1772644197",
+   "published_at": "2026-12-11T11:57:17-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:58:34Z"
+  },
+  {
+   "id": 10820831281436,
+   "title": "Arrivé Cellars Cabernet Sauvignon Reserve Stags Leap Wine District Napa Valley 2023",
+   "handle": "arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 160.0,
+   "discount": 78,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013872",
+   "variant_id": 54055823212828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Arrive_1013872_LB_BottleShot_2.jpg?v=1785776148",
+   "published_at": "2026-12-11T11:56:21-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:58:34Z"
+  },
+  {
    "id": 10936551178524,
    "title": "Grape Culture Cabernet Sauvignon Veeder Mount Veeder Napa Valley 2023",
    "handle": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
@@ -49,57 +125,6 @@
    "first_seen": "2026-12-11T19:49:31Z"
   },
   {
-   "id": 10942787715356,
-   "title": "Rudius Cabernet Sauvignon K.E. Oakville Napa Valley 2023",
-   "handle": "rudius-cabernet-sauvignon-k-e-oakville-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/rudius-cabernet-sauvignon-k-e-oakville-napa-valley-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 39.0,
-   "retail": 142.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000244",
-   "variant_id": 54429008331036,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Rudius_CSV23_K_E_Oakville_NV_2000244_LB_BottleShot.jpg?v=1787354234",
-   "published_at": "2026-12-11T11:46:35-08:00",
-   "tags": [
-    "backup",
-    "freeship:1",
-    "freeship:3",
-    "Marathon",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-11T19:49:31Z"
-  },
-  {
-   "id": 11074862743836,
-   "title": "Bella Union Cabernet Sauvignon Napa Valley 2022",
-   "handle": "bella-union-cabernet-sauvignon-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/bella-union-cabernet-sauvignon-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 46.0,
-   "retail": 70.0,
-   "discount": 34,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008657",
-   "variant_id": 54961885577500,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-107.jpg?v=1796697880",
-   "published_at": "2026-12-11T11:43:37-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:46:29Z"
-  },
-  {
    "id": 10795623547164,
    "title": "Beringer Cabernet Sauvignon Pauli Vineyard Howell Mountain Napa Valley 2019",
    "handle": "beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2019",
@@ -119,8 +144,7 @@
    "published_at": "2026-12-11T11:41:08-08:00",
    "tags": [
     "display:no-seo",
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T19:43:28Z"
   },
@@ -684,33 +708,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-10-22T18:30:20Z"
-  },
-  {
-   "id": 10837300773148,
-   "title": "Decades 5 Cabernet Sauvignon Napa Valley 2023",
-   "handle": "decades-5-cabernet-sauvignon-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/decades-5-cabernet-sauvignon-napa-valley-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 49.0,
-   "retail": 175.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015436",
-   "variant_id": 54106838761756,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015436_LB_BottleShot.jpg?v=1778695542",
-   "published_at": "2026-10-15T10:23:27-07:00",
-   "tags": [
-    "backup",
-    "freeship:1",
-    "freeship:2",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-10-15T17:30:20Z"
   },
   {
    "id": 10897459446044,
