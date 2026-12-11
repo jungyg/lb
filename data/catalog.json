@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10824217919772,
+   "title": "Joseph Paget Pouilly-Fuissé 2023",
+   "handle": "joseph-paget-pouilly-fuisse-2023",
+   "url": "https://lastbottlewines.com/products/joseph-paget-pouilly-fuisse-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 40.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013988",
+   "variant_id": 54066828017948,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/JosephPaget_1013988_LB_BottleShot_2.jpg?v=1782508060",
+   "published_at": "2026-12-11T00:43:19-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:43:24Z"
+  },
+  {
+   "id": 10660915675420,
+   "title": "Fort Ross Vineyard Pinot Noir Fort Ross-Seaview Sonoma Coast 2021",
+   "handle": "fort-ross-vineyard-pinot-noir-fort-ross-seaview-sonoma-coast-2021",
+   "url": "https://lastbottlewines.com/products/fort-ross-vineyard-pinot-noir-fort-ross-seaview-sonoma-coast-2021",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 54.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010894",
+   "variant_id": 53345816740124,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010894-329226.jpg?v=1763797853",
+   "published_at": "2026-12-11T00:42:23-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:43:24Z"
+  },
+  {
    "id": 10847014453532,
    "title": "Keplinger Cabernet Sauvignon Oakville Ranch Oakville Napa Valley 2022",
    "handle": "keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
@@ -117,8 +166,7 @@
    "published_at": "2026-12-11T00:26:13-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
-    "Marathon"
+    "freeship:4"
    ],
    "first_seen": "2026-12-11T08:28:20Z"
   },
