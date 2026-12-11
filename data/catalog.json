@@ -1,6 +1,80 @@
 {
  "products": [
   {
+   "id": 10660924424476,
+   "title": "Terra Valentine Cabernet Sauvignon Fountain Grove Sonoma County 2017",
+   "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
+   "url": "https://lastbottlewines.com/products/terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 95.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011712",
+   "variant_id": 53345828831516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011712-772249.jpg?v=1769374762",
+   "published_at": "2026-12-11T00:57:04-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:58:32Z"
+  },
+  {
+   "id": 10942603034908,
+   "title": "Heymann-Löwenstein Riesling Auslese Lange Goldkapsel Uhlen Laubach Mosel 2009 (Half Bottle 375mL)",
+   "handle": "heymann-lowenstein-riesling-auslese-lange-goldkapsel-uhlen-laubach-mosel-2009-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-auslese-lange-goldkapsel-uhlen-laubach-mosel-2009-half-bottle-375ml",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 128.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2009,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000412",
+   "variant_id": 54428589392156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-75_0916751b-8f88-47d8-8409-4d0f750616bc.jpg?v=1796198305",
+   "published_at": "2026-12-11T00:57:02-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:58:32Z"
+  },
+  {
+   "id": 10660934451484,
+   "title": "Phantomir Ridge Cabernet Sauvignon Napa Valley 2023",
+   "handle": "phantomir-ridge-cabernet-sauvignon-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/phantomir-ridge-cabernet-sauvignon-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 100.0,
+   "discount": 74,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012324",
+   "variant_id": 53345844723996,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012324-490099.jpg?v=1763797957",
+   "published_at": "2026-12-11T00:57:01-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:58:32Z"
+  },
+  {
    "id": 10942602707228,
    "title": "Heymann-Löwenstein Riesling Uhlen Roth Lay Mosel 2014 (Magnum 1.5L)",
    "handle": "heymann-lowenstein-riesling-uhlen-roth-lay-mosel-2014-magnum-1-5l",
@@ -116,8 +190,7 @@
    "published_at": "2026-12-11T00:43:19-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T08:43:24Z"
   },
