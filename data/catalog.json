@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081873817884,
+   "title": "Cordant White Blend Resolution Paso Robles 2023",
+   "handle": "cordant-white-blend-resolution-paso-robles-2023",
+   "url": "https://lastbottlewines.com/products/cordant-white-blend-resolution-paso-robles-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 38.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000966",
+   "variant_id": 54988731875612,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/resolution2023.jpg?v=1796927788",
+   "published_at": "2026-12-10T17:42:57-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:44:19Z"
+  },
+  {
    "id": 10983115981084,
    "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
    "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
@@ -18,30 +42,6 @@
    "variant_id": 54600477311260,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
    "published_at": "2026-12-10T17:40:42-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:41:23Z"
-  },
-  {
-   "id": 10942602215708,
-   "title": "Heymann-Löwenstein Riesling Röttgen Mosel 2016 (Magnum 1.5L)",
-   "handle": "heymann-lowenstein-riesling-rottgen-mosel-2016-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-rottgen-mosel-2016-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 135.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000436",
-   "variant_id": 54428588343580,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_74bb10dd-ae17-460d-ba79-2ad4b5684b01.jpg?v=1796435885",
-   "published_at": "2026-12-10T17:39:33-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
@@ -72,31 +72,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T01:38:17Z"
-  },
-  {
-   "id": 10846355259676,
-   "title": "Salvestrin Sauvignon Blanc Napa Valley 2023",
-   "handle": "salvestrin-sauvignon-blanc-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/salvestrin-sauvignon-blanc-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 41.0,
-   "discount": 46,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015255",
-   "variant_id": 54134637560092,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Salvestrin_1015255_LB_BottleShot.jpg?v=1780075479",
-   "published_at": "2026-12-10T17:34:11-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:35:18Z"
   },
   {
    "id": 10936559042844,
@@ -171,29 +146,6 @@
    "first_seen": "2026-12-11T01:32:24Z"
   },
   {
-   "id": 10979816112412,
-   "title": "Seckinger Chardonnay Pur Pfalz 2021",
-   "handle": "seckinger-chardonnay-pur-pfalz-2021",
-   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-pur-pfalz-2021",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 36.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000353",
-   "variant_id": 54574849360156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_d3ef5972-45ec-460e-8d81-26c010a78fc0.jpg?v=1796162454",
-   "published_at": "2026-12-10T17:25:45-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T01:26:12Z"
-  },
-  {
    "id": 11054374093084,
    "title": "Cobb Chardonnay H. Klopp Vineyard Sonoma Coast 2022",
    "handle": "cobb-chardonnay-h-klopp-vineyard-sonoma-coast-2022",
@@ -212,7 +164,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-24_de05cced-9692-4c43-bd86-dd56f5307847.jpg?v=1796692732",
    "published_at": "2026-12-10T17:22:57-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T01:23:12Z"
   },
