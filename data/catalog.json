@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 11074862579996,
+   "title": "Fisher Vineyards Cabernet Sauvignon Unity North Coast 2022",
+   "handle": "fisher-vineyards-cabernet-sauvignon-unity-north-coast-2022",
+   "url": "https://lastbottlewines.com/products/fisher-vineyards-cabernet-sauvignon-unity-north-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 60.0,
+   "discount": 35,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000992",
+   "variant_id": 54961885413660,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-092.jpg?v=1796696702",
+   "published_at": "2026-12-10T20:29:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:30:25Z"
+  },
+  {
+   "id": 10830903935260,
+   "title": "Furioso Vineyards Pinot Noir Willamette Valley 2023",
+   "handle": "furioso-vineyards-pinot-noir-willamette-valley-2023",
+   "url": "https://lastbottlewines.com/products/furioso-vineyards-pinot-noir-willamette-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 40.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015230",
+   "variant_id": 54085720473884,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015230_LB_BottleShot.jpg?v=1778254620",
+   "published_at": "2026-12-10T20:28:40-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:30:25Z"
+  },
+  {
    "id": 10784446906652,
    "title": "Nicolas Girard Sancerre Rouge 2023",
    "handle": "nicholas-girard-sancerre-rouge-2023",
@@ -45,7 +94,6 @@
    "published_at": "2026-12-10T20:22:43-08:00",
    "tags": [
     "freeship:1",
-    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
@@ -101,54 +149,6 @@
    "first_seen": "2026-12-11T04:24:28Z"
   },
   {
-   "id": 10660903223580,
-   "title": "Domaine de la Janasse Châteauneuf-du-Pape Rouge 2021",
-   "handle": "domaine-de-la-janasse-chateauneuf-du-pape-rouge-2021",
-   "url": "https://lastbottlewines.com/products/domaine-de-la-janasse-chateauneuf-du-pape-rouge-2021",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 85.0,
-   "discount": 54,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBZ1WDMS",
-   "variant_id": 53345804288284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBZ1WDMS_LB_BottleShot_1.jpg?v=1771606498",
-   "published_at": "2026-12-10T20:21:37-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T04:24:28Z"
-  },
-  {
-   "id": 11047020200220,
-   "title": "Adelaide Thomas Sauvignon Blanc Russian River Valley 2022",
-   "handle": "adelaide-thomas-sauvignon-blanc-russian-river-valley-2022",
-   "url": "https://lastbottlewines.com/products/adelaide-thomas-sauvignon-blanc-russian-river-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 38.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013939",
-   "variant_id": 54861613039900,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-04_4a690e7a-4f8f-4108-8224-e134d92fc807.jpg?v=1796684069",
-   "published_at": "2026-12-10T20:19:13-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T04:21:20Z"
-  },
-  {
    "id": 10660923965724,
    "title": "Terra Valentine Cabernet Sauvignon Fountain Grove Sonoma County 2018",
    "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2018",
@@ -172,52 +172,6 @@
    "first_seen": "2026-12-11T04:15:21Z"
   },
   {
-   "id": 10906712015132,
-   "title": "Benoit Chauveau Silex Coteaux du Giennois Blanc 2025",
-   "handle": "benoit-chauveau-silex-coteaux-du-giennois-blanc-2025",
-   "url": "https://lastbottlewines.com/products/benoit-chauveau-silex-coteaux-du-giennois-blanc-2025",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 32.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013806",
-   "variant_id": 54326424502556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013806.jpg?v=1788305365",
-   "published_at": "2026-12-10T20:11:05-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:12:14Z"
-  },
-  {
-   "id": 10705895424284,
-   "title": "Ponzi Pinot Noir Tavola Willamette Valley 2022",
-   "handle": "ponzi-pinot-noir-tavola-willamette-valley-2022",
-   "url": "https://lastbottlewines.com/products/ponzi-pinot-noir-tavola-willamette-valley-2022",
-   "status": "other",
-   "available": false,
-   "price": 16.0,
-   "retail": 28.0,
-   "discount": 43,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012950",
-   "variant_id": 53556267286812,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012950_LB_BottleShot.jpg?v=1787863363",
-   "published_at": "2026-12-10T20:10:57-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:12:14Z"
-  },
-  {
    "id": 9659041284380,
    "title": "Hibou Pinot Noir Anderson Valley 2020",
    "handle": "hibou-pinot-noir-anderson-valley-2020-13475",
@@ -237,7 +191,8 @@
    "published_at": "2026-12-10T20:10:29-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6"
+    "freeship:6",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T04:12:14Z"
   },
