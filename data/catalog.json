@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10798784905500,
+   "title": "AXR Cabernet Sauvignon Crown Point Vineyard Happy Canyon 2022",
+   "handle": "axr-cabernet-sauvignon-crown-point-vineyard-happy-canyon-2022",
+   "url": "https://lastbottlewines.com/products/axr-cabernet-sauvignon-crown-point-vineyard-happy-canyon-2022",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 180.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013942",
+   "variant_id": 53995528192284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-62.jpg?v=1795574385",
+   "published_at": "2026-12-10T22:48:42-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:49:02Z"
+  },
+  {
    "id": 10942601953564,
    "title": "Heymann-Löwenstein Riesling Uhlen Blaufüsser Lay Mosel 2016 (Magnum 1.5L)",
    "handle": "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8214.jpg?v=1774545110",
    "published_at": "2026-12-10T22:37:22-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T06:40:00Z"
   },
@@ -189,29 +212,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T06:27:46Z"
-  },
-  {
-   "id": 10660906959132,
-   "title": "Byrd Vineyard Cabernet Sauvignon Reserve Mendocino County 2019",
-   "handle": "byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
-   "url": "https://lastbottlewines.com/products/byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 65.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008447",
-   "variant_id": 53345808023836,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008447-530038.jpg?v=1763797805",
-   "published_at": "2026-12-10T22:20:06-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:21:52Z"
   },
   {
    "id": 10744257151260,
