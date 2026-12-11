@@ -1,6 +1,106 @@
 {
  "products": [
   {
+   "id": 9659045118236,
+   "title": "San Filippo Brunello di Montalcino Le Lucére 2018",
+   "handle": "san-filippo-brunello-di-montalcino-le-lucere-2018-13489",
+   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-2018-13489",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 135.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1009452",
+   "variant_id": 49891527000348,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBSFBDMLL18-142715.jpg?v=1726273883",
+   "published_at": "2026-12-10T21:27:14-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:27:37Z"
+  },
+  {
+   "id": 10729875439900,
+   "title": "Skylark Rosé Pink Belly Mendocino County 2023",
+   "handle": "skylark-rose-pink-belly-mendocino-county-2023",
+   "url": "https://lastbottlewines.com/products/skylark-rose-pink-belly-mendocino-county-2023",
+   "status": "other",
+   "available": true,
+   "price": 11.0,
+   "retail": 22.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012991",
+   "variant_id": 53682825986332,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Skylark_ROS23_PinkBelly_MendocinoCounty_1012991_BottleShot.jpg?v=1769273313",
+   "published_at": "2026-12-10T21:26:54-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:27:37Z"
+  },
+  {
+   "id": 10660915839260,
+   "title": "Shipyard Acres Cabernet Sauvignon Napa Valley 2022",
+   "handle": "shipyard-acres-cabernet-sauvignon-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/shipyard-acres-cabernet-sauvignon-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 98.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010880",
+   "variant_id": 53345816903964,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010880-219905.jpg?v=1763797851",
+   "published_at": "2026-12-10T21:26:53-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:27:37Z"
+  },
+  {
+   "id": 11047020298524,
+   "title": "Andeluna Cellars Red Blend Pasionado Cuatro Cepas Mendoza 2010",
+   "handle": "andeluna-cellars-red-blend-pasionado-cuatro-cepas-mendoza-2010",
+   "url": "https://lastbottlewines.com/products/andeluna-cellars-red-blend-pasionado-cuatro-cepas-mendoza-2010",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 60.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2010,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011131",
+   "variant_id": 54861613138204,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-05_212d41c9-bf34-4b8b-8848-2a0d48110b91.jpg?v=1796684181",
+   "published_at": "2026-12-10T21:26:51-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:27:37Z"
+  },
+  {
    "id": 10931066044700,
    "title": "Pope Valley Winery Petit Verdot Napa Valley Napa Valley 2022",
    "handle": "pope-valley-winery-petit-verdot-napa-valley-napa-valley-2022",
@@ -98,54 +198,6 @@
    "first_seen": "2026-12-11T05:21:39Z"
   },
   {
-   "id": 11081873621276,
-   "title": "Cordant Syrah Central Coast 2020",
-   "handle": "cordant-syrah-central-coast-2020",
-   "url": "https://lastbottlewines.com/products/cordant-syrah-central-coast-2020",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 48.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000970",
-   "variant_id": 54988731547932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/syrah2020.png?v=1796951882",
-   "published_at": "2026-12-10T21:20:28-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:21:39Z"
-  },
-  {
-   "id": 10942602608924,
-   "title": "Heymann-Löwenstein Riesling Uhlen Roth Lay Mosel 2015 (Double Magnum 3L)",
-   "handle": "heymann-lowenstein-riesling-uhlen-roth-lay-mosel-2015-double-magnum-3l",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-roth-lay-mosel-2015-double-magnum-3l",
-   "status": "other",
-   "available": true,
-   "price": 129.0,
-   "retail": 325.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2015,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000409",
-   "variant_id": 54428588736796,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-79.jpg?v=1796252924",
-   "published_at": "2026-12-10T21:16:47-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:18:40Z"
-  },
-  {
    "id": 10744257020188,
    "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
    "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
@@ -168,56 +220,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T05:15:32Z"
-  },
-  {
-   "id": 10873692029212,
-   "title": "Maison Roche de Bellene Clos de Vougeot Grand Cru 2020",
-   "handle": "maison-roche-de-bellene-clos-de-vougeot-grand-cru-2020",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-clos-de-vougeot-grand-cru-2020",
-   "status": "other",
-   "available": true,
-   "price": 189.0,
-   "retail": 445.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015308",
-   "variant_id": 54216794079516,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MaisonRochedeBellene_1015308_LB_BottleShot.jpg?v=1783993560",
-   "published_at": "2026-12-10T21:11:29-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:12:33Z"
-  },
-  {
-   "id": 10678310928668,
-   "title": "Etude Chardonnay Grace Benoist Ranch Carneros 2022",
-   "handle": "etude-chardonnay-grace-benoist-ranch-carneros-2022",
-   "url": "https://lastbottlewines.com/products/etude-chardonnay-grace-benoist-ranch-carneros-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 40.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012821",
-   "variant_id": 53441886191900,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012821-393597.jpg?v=1764816592",
-   "published_at": "2026-12-10T21:06:39-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "last-bottle-credit-awarded"
-   ],
-   "first_seen": "2026-12-11T05:09:28Z"
   },
   {
    "id": 10756720820508,
