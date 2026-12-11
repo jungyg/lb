@@ -1,28 +1,52 @@
 {
  "products": [
   {
-   "id": 11074862383388,
-   "title": "Raen Chardonnay Lady Marjorie Cuvee Sonoma Coast 2024",
-   "handle": "raen-chardonnay-lady-marjorie-cuvee-sonoma-coast-2024",
-   "url": "https://lastbottlewines.com/products/raen-chardonnay-lady-marjorie-cuvee-sonoma-coast-2024",
+   "id": 10983115981084,
+   "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
+   "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+   "url": "https://lastbottlewines.com/products/bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
    "status": "other",
    "available": true,
-   "price": 59.0,
-   "retail": 80.0,
-   "discount": 26,
+   "price": 12.0,
+   "retail": 18.0,
+   "discount": 33,
    "free_ship": 1,
    "vintage": 2024,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1013385",
-   "variant_id": 54961885217052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-097.jpg?v=1796697337",
-   "published_at": "2026-12-10T17:36:58-08:00",
+   "sku": "2000706",
+   "variant_id": 54600477311260,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
+   "published_at": "2026-12-10T17:40:42-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T01:38:17Z"
+   "first_seen": "2026-12-11T01:41:23Z"
+  },
+  {
+   "id": 10942602215708,
+   "title": "Heymann-Löwenstein Riesling Röttgen Mosel 2016 (Magnum 1.5L)",
+   "handle": "heymann-lowenstein-riesling-rottgen-mosel-2016-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-rottgen-mosel-2016-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 135.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000436",
+   "variant_id": 54428588343580,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_74bb10dd-ae17-460d-ba79-2ad4b5684b01.jpg?v=1796435885",
+   "published_at": "2026-12-10T17:39:33-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:41:23Z"
   },
   {
    "id": 10612575863068,
@@ -99,30 +123,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-12-11T01:35:18Z"
-  },
-  {
-   "id": 10906711195932,
-   "title": "Benoit Chauveau Calcaire Coteaux du Giennois Blanc 2025",
-   "handle": "benoit-chauveau-calcaire-coteaux-du-giennois-blanc-2025",
-   "url": "https://lastbottlewines.com/products/benoit-chauveau-calcaire-coteaux-du-giennois-blanc-2025",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 28.0,
-   "discount": 39,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013807",
-   "variant_id": 54326422798620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-24_ddac05d7-bc1c-4a00-80c1-7bc3b5ed47fa.jpg?v=1787195174",
-   "published_at": "2026-12-10T17:32:22-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:32:24Z"
   },
   {
    "id": 10980406591772,
