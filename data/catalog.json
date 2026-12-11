@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081874702620,
+   "title": "Cordant Grenache Cain Vineyard Willow Creek District of Paso Robles 2022",
+   "handle": "cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
+   "url": "https://lastbottlewines.com/products/cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000977",
+   "variant_id": 54988738625820,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/caingrenache21.jpg?v=1796927069",
+   "published_at": "2026-12-11T08:20:48-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T16:22:26Z"
+  },
+  {
    "id": 11047185219868,
    "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
    "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
@@ -121,8 +145,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_3.jpg?v=1786732337",
    "published_at": "2026-12-11T08:00:36-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T16:01:15Z"
   },
