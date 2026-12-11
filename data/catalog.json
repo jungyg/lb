@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 11047185219868,
+   "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
+   "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
+   "url": "https://lastbottlewines.com/products/sinnet-extended-tirage-brut-nature-north-coast-2018",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013990",
+   "variant_id": 54862004683036,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SinnetExtendedTirageBrutNatureNorthCoast2018_1013990_LB_BottleShot-22.jpg?v=1795816814",
+   "published_at": "2026-12-11T07:23:04-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:24:58Z"
+  },
+  {
    "id": 10962871189788,
    "title": "La Fortuna Brunello di Montalcino 2021",
    "handle": "la-fortuna-brunello-di-montalcino-2021",
@@ -99,30 +124,6 @@
    "first_seen": "2026-12-11T15:15:50Z"
   },
   {
-   "id": 11074861596956,
-   "title": "Mon Trajet Chardonnay Sta. Rita Hilla 2022",
-   "handle": "mon-trajet-chardonnay-sta-rita-hilla-2022",
-   "url": "https://lastbottlewines.com/products/mon-trajet-chardonnay-sta-rita-hilla-2022",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010213",
-   "variant_id": 54961884397852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-099.jpg?v=1796697430",
-   "published_at": "2026-12-11T07:15:33-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
    "id": 11037371629852,
    "title": "Broc Cellars Zinfandel Wirth Vineyard Solano County Green Valley 2022",
    "handle": "broc-cellars-zinfandel-wirth-vineyard-solano-county-green-valley-2022",
@@ -144,29 +145,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
-   "id": 10660909383964,
-   "title": "Domaine Jean Chauvenet Nuits-Saint-Georges Les Vaucrains Premier Cru 2021",
-   "handle": "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
-   "url": "https://lastbottlewines.com/products/domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
-   "status": "other",
-   "available": true,
-   "price": 149.0,
-   "retail": 183.0,
-   "discount": 19,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010173",
-   "variant_id": 53345810448668,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010173-398219.jpg?v=1769374337",
-   "published_at": "2026-12-11T07:07:44-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T15:09:46Z"
   },
   {
    "id": 10800252289308,
