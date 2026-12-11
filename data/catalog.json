@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10934925132060,
+   "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
+   "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
+   "url": "https://lastbottlewines.com/products/famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014122",
+   "variant_id": 54410141040924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_17d4706b-71f9-4467-bc59-aeb97508c8fd.jpg?v=1795828432",
+   "published_at": "2026-12-11T04:20:47-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T12:23:13Z"
+  },
+  {
    "id": 11047185645852,
    "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
    "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
    "published_at": "2026-12-11T03:58:40-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T11:59:08Z"
   },
@@ -144,29 +167,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T11:56:08Z"
-  },
-  {
-   "id": 10941445144860,
-   "title": "Alphonse Mellot Les Romains Sancerre 2025",
-   "handle": "alphonse-mellot-les-romains-sancerre-2025",
-   "url": "https://lastbottlewines.com/products/alphonse-mellot-les-romains-sancerre-2025",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 90.0,
-   "discount": 34,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013880",
-   "variant_id": 54425023643932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
-   "published_at": "2026-12-11T03:52:54-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T11:53:10Z"
   },
   {
    "id": 10800252289308,
