@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10936558977308,
+   "title": "Grape Culture Cabernet Sauvignon Nosotros Vineyard Napa Valley 2022",
+   "handle": "grape-culture-cabernet-sauvignon-nosotros-vineyard-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-nosotros-vineyard-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 45.0,
+   "retail": 150.0,
+   "discount": 70,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000035",
+   "variant_id": 54413169754396,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000035-9_1.jpg?v=1788464797",
+   "published_at": "2026-12-11T06:39:56-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T14:42:32Z"
+  },
+  {
    "id": 11074862776604,
    "title": "Ca Rome Barolo Rapet 2017",
    "handle": "ca-rome-barolo-rapet-2017",
@@ -68,8 +92,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
    "published_at": "2026-12-11T06:07:27-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T14:09:08Z"
   },
