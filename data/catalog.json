@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081713451292,
+   "title": "Chateau de La Chaize Chapelle des Bois Lieu-dit Fleurie 2022",
+   "handle": "chateau-de-la-chaize-chapelle-des-bois-lieu-dit-fleurie-2022",
+   "url": "https://lastbottlewines.com/products/chateau-de-la-chaize-chapelle-des-bois-lieu-dit-fleurie-2022",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 55.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001045",
+   "variant_id": 54988334006556,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-01_8d397e27-4f41-4df4-85ed-b7b214e2a475.jpg?v=1796699173",
+   "published_at": "2026-12-10T16:09:16-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:10:35Z"
+  },
+  {
    "id": 10660919935260,
    "title": "Beringer Vineyards Cabernet Sauvignon Bancroft Ranch Vineyard Howell Mountain Napa Valley Vertical Multi Vintage (3-Pack)",
    "handle": "beringer-vineyards-cabernet-sauvignon-bancroft-ranch-vineyard-howell-mountain-napa-valley-vertical-multi-vintage-3-pack",
@@ -116,8 +140,7 @@
    "published_at": "2026-12-10T16:00:39-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T00:01:31Z"
   },
