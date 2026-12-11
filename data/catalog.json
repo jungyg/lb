@@ -1,6 +1,29 @@
 {
  "products": [
   {
+   "id": 11047020560668,
+   "title": "Stonestreet Estate Vineyards Cabernet Sauvignon Rockfall Vineyard Alexander Valley 2019",
+   "handle": "stonestreet-estate-vineyards-cabernet-sauvignon-rockfall-vineyard-alexander-valley-2019",
+   "url": "https://lastbottlewines.com/products/stonestreet-estate-vineyards-cabernet-sauvignon-rockfall-vineyard-alexander-valley-2019",
+   "status": "other",
+   "available": true,
+   "price": 89.0,
+   "retail": 180.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007315",
+   "variant_id": 54861613433116,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-22_3770e499-3f44-4576-9e90-d90c0270f661.jpg?v=1796686324",
+   "published_at": "2026-12-10T23:01:01-08:00",
+   "tags": [
+    "freeship:1"
+   ],
+   "first_seen": "2026-12-11T07:01:03Z"
+  },
+  {
    "id": 11054378058012,
    "title": "Romain & Vincent Papilloud Petite Arvine Cave du Vieux-Moulin Vétroz 2020",
    "handle": "romain-vincent-papilloud-petite-arvine-cave-du-vieux-moulin-vetroz-2020",
@@ -98,55 +121,6 @@
    "first_seen": "2026-12-11T06:52:05Z"
   },
   {
-   "id": 10612585759004,
-   "title": "Domaine Albin Jacumin Châteauneuf-du-Pape Rouge La Bégude des Papes 2022",
-   "handle": "domaine-albin-jacumin-ch-teauneuf-du-pape-rouge-la-b-gude-des-papes-2022",
-   "url": "https://lastbottlewines.com/products/domaine-albin-jacumin-ch-teauneuf-du-pape-rouge-la-b-gude-des-papes-2022",
-   "status": "other",
-   "available": true,
-   "price": 30.0,
-   "retail": 60.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008857",
-   "variant_id": 53006038565148,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008857-653889.jpg?v=1758318734",
-   "published_at": "2026-12-10T22:51:45-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:52:05Z"
-  },
-  {
-   "id": 10798784905500,
-   "title": "AXR Cabernet Sauvignon Crown Point Vineyard Happy Canyon 2022",
-   "handle": "axr-cabernet-sauvignon-crown-point-vineyard-happy-canyon-2022",
-   "url": "https://lastbottlewines.com/products/axr-cabernet-sauvignon-crown-point-vineyard-happy-canyon-2022",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 180.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013942",
-   "variant_id": 53995528192284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-62.jpg?v=1795574385",
-   "published_at": "2026-12-10T22:48:42-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:49:02Z"
-  },
-  {
    "id": 10942601953564,
    "title": "Heymann-Löwenstein Riesling Uhlen Blaufüsser Lay Mosel 2016 (Magnum 1.5L)",
    "handle": "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
@@ -165,8 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8_06ba4a6a-8fa7-42f7-879d-f249a9ffd143.jpg?v=1796435670",
    "published_at": "2026-12-10T22:45:28-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T06:46:03Z"
   },
@@ -215,29 +188,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T06:43:03Z"
-  },
-  {
-   "id": 10798292074780,
-   "title": "Iris Vineyards Chardonnay Willamette Valley 2021",
-   "handle": "iris-vineyards-chardonnay-willamette-valley-2021",
-   "url": "https://lastbottlewines.com/products/iris-vineyards-chardonnay-willamette-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 30.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "WineBid",
-   "sku": "1012364",
-   "variant_id": 53994496819484,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8214.jpg?v=1774545110",
-   "published_at": "2026-12-10T22:37:22-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:40:00Z"
   },
   {
    "id": 10800252289308,
