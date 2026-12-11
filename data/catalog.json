@@ -1,6 +1,178 @@
 {
  "products": [
   {
+   "id": 11047185678620,
+   "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV",
+   "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-1",
+   "url": "https://lastbottlewines.com/products/champagne-paul-berthelot-eminence-brut-premier-cru-nv-1",
+   "status": "other",
+   "available": true,
+   "price": 36.0,
+   "retail": 70.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000691-002",
+   "variant_id": 54862005141788,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_1000691-002_LB_BottleShot-13.jpg?v=1795665163",
+   "published_at": "2026-12-11T09:01:23-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:02:02Z"
+  },
+  {
+   "id": 10981330419996,
+   "title": "Broccardo Bianco Langhe 2025",
+   "handle": "broccardo-bianco-langhe-2025",
+   "url": "https://lastbottlewines.com/products/broccardo-bianco-langhe-2025",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 30.0,
+   "discount": 53,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015266",
+   "variant_id": 54581337555228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_ebd3a545-2a66-45ba-bc21-046eb578b5c8.jpg?v=1795661465",
+   "published_at": "2026-12-11T09:01:21-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:02:02Z"
+  },
+  {
+   "id": 10990657765660,
+   "title": "Mystery Merlot Reserve Yountville Napa Valley 2022",
+   "handle": "mystery-merlot-reserve-yountville-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/mystery-merlot-reserve-yountville-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 89.0,
+   "retail": 350.0,
+   "discount": 75,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000739",
+   "variant_id": 54631955693852,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064_1.jpg?v=1790886230",
+   "published_at": "2026-12-11T09:01:20-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:02:02Z"
+  },
+  {
+   "id": 11018873241884,
+   "title": "Keller Estate Pinot Noir Precioso Petaluma Gap Sonoma County 2023",
+   "handle": "keller-estate-pinot-noir-precioso-petaluma-gap-sonoma-county-2023",
+   "url": "https://lastbottlewines.com/products/keller-estate-pinot-noir-precioso-petaluma-gap-sonoma-county-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 70.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000777",
+   "variant_id": 54740704657692,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_3e2c9a65-4b4b-4358-b453-03464347ef12.jpg?v=1796791382",
+   "published_at": "2026-12-11T09:01:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:02:02Z"
+  },
+  {
+   "id": 11045324063004,
+   "title": "Beringer Vineyards Cabernet Sauvignon Knights Valley 2018 (Magnum 1.5L)",
+   "handle": "beringer-vineyards-cabernet-sauvignon-knights-valley-2018-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/beringer-vineyards-cabernet-sauvignon-knights-valley-2018-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 36.0,
+   "retail": 100.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000943",
+   "variant_id": 54855851278620,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_9209bee4-59e7-4d0d-b82f-ea01f4eb1615.jpg?v=1796703654",
+   "published_at": "2026-12-11T09:01:11-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:02:02Z"
+  },
+  {
+   "id": 11047186039068,
+   "title": "Ca'Erto La Diva Bollicina Verona Garganega Frizzante IGT 2023",
+   "handle": "ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
+   "url": "https://lastbottlewines.com/products/ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 25.0,
+   "discount": 44,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1006536",
+   "variant_id": 54862005502236,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CaErtoLaDivaBollicinaVeronaGarganegaFrizzanteIGT2023_1006536_LB_BottleShot-11.jpg?v=1795662133",
+   "published_at": "2026-12-11T09:00:35-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:02:02Z"
+  },
+  {
+   "id": 10962215928092,
+   "title": "Negretti Barolo 2021",
+   "handle": "negretti-barolo-2021",
+   "url": "https://lastbottlewines.com/products/negretti-barolo-2021",
+   "status": "other",
+   "available": true,
+   "price": 32.0,
+   "retail": 60.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014044",
+   "variant_id": 54486490743068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NegrettiBarolo2021_1014044_LB_BottleShot.jpg?v=1790875211",
+   "published_at": "2026-12-11T08:59:02-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:02:02Z"
+  },
+  {
    "id": 10934925164828,
    "title": "Famiglia Fusi Tenute Fusi Chianti Classico 2023",
    "handle": "famiglia-fusi-tenute-fusi-chianti-classico-2023",
@@ -91,8 +263,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBT36XM6P-526243_23c71b88-639e-467d-b591-4b0aa3bd5335.jpg?v=1763797769",
    "published_at": "2026-12-11T08:34:33-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T16:31:44Z"
   },
@@ -115,8 +286,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-69.jpg?v=1795650963",
    "published_at": "2026-12-11T07:30:26-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T15:30:59Z"
   },
