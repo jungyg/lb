@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10988728254748,
+   "title": "Mullan Road Red Blend Winemaker Selection Royal Slope 2021",
+   "handle": "mullan-road-red-blend-winemaker-selection-royal-slope-2021",
+   "url": "https://lastbottlewines.com/products/mullan-road-red-blend-winemaker-selection-royal-slope-2021",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000626",
+   "variant_id": 54623748489500,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26.jpg?v=1796186577",
+   "published_at": "2026-12-10T16:37:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:37:50Z"
+  },
+  {
+   "id": 11081874637084,
+   "title": "Cordant Grenache Cain Vineyard Willow Creek District of Paso Robles 2023",
+   "handle": "cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2023",
+   "url": "https://lastbottlewines.com/products/cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000978",
+   "variant_id": 54988738560284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/caingrenache23.jpg?v=1796927046",
+   "published_at": "2026-12-10T16:35:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:37:50Z"
+  },
+  {
    "id": 11047185219868,
    "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
    "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
@@ -119,8 +167,7 @@
    "published_at": "2026-12-10T16:17:25-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-11T00:19:48Z"
   },
