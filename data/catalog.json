@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11020209029404,
+   "title": "Halloween 12-bottle Mystery Case",
+   "handle": "halloween-12-bottle-mystery-case",
+   "url": "https://lastbottlewines.com/products/halloween-12-bottle-mystery-case",
+   "status": "other",
+   "available": true,
+   "price": 199.0,
+   "retail": 836.0,
+   "discount": 76,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000835",
+   "variant_id": 54746653360412,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/6ee7d297-12e3-448b-a2b4-77da20de6cc3.jpg?v=1793379306",
+   "published_at": "2026-12-11T10:43:16-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:46:08Z"
+  },
+  {
    "id": 10982385680668,
    "title": "Hiller Zweigelt Rosé Niederösterreich 2025",
    "handle": "hiller-zweigelt-rose-niederosterreich-2025",
@@ -119,29 +143,6 @@
     "freeship:2"
    ],
    "first_seen": "2026-12-11T18:18:43Z"
-  },
-  {
-   "id": 11054378320156,
-   "title": "Mas Jullien Terrasses du Larzac 2018",
-   "handle": "mas-jullien-terrasses-du-larzac-2018",
-   "url": "https://lastbottlewines.com/products/mas-jullien-terrasses-du-larzac-2018",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 65.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015700",
-   "variant_id": 54898761662748,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_8c78e3f6-77d4-4091-b586-9523cc90fed4.jpg?v=1796695465",
-   "published_at": "2026-12-11T10:08:57-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T18:09:35Z"
   },
   {
    "id": 10800252289308,
