@@ -1,30 +1,28 @@
 {
  "products": [
   {
-   "id": 10798291910940,
-   "title": "Trione Vineyards Sauvignon Blanc River Road Ranch Russian River Valley 2023",
-   "handle": "trione-vineyards-sauvignon-blanc-river-road-ranch-russian-river-valley-2023",
-   "url": "https://lastbottlewines.com/products/trione-vineyards-sauvignon-blanc-river-road-ranch-russian-river-valley-2023",
+   "id": 10936431509788,
+   "title": "Eichenstein Gloria Dei Cuvée Mitterberg 2024",
+   "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2024",
+   "url": "https://lastbottlewines.com/products/eichenstein-gloria-dei-cuvee-mitterberg-2024",
    "status": "other",
    "available": true,
-   "price": 12.0,
-   "retail": 25.0,
+   "price": 29.0,
+   "retail": 60.0,
    "discount": 52,
    "free_ship": 1,
-   "vintage": 2023,
+   "vintage": 2024,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1013829",
-   "variant_id": 53994496655644,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013829_LB_BottleShot-2.jpg?v=1777333496",
-   "published_at": "2026-12-10T19:06:44-08:00",
+   "sku": "1013957",
+   "variant_id": 54412981764380,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013957_AND_1013973.jpg?v=1788372350",
+   "published_at": "2026-12-10T19:09:48-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "last-bottle-credit-awarded",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T03:08:44Z"
+   "first_seen": "2026-12-11T03:11:41Z"
   },
   {
    "id": 11081818308892,
@@ -68,8 +66,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBTARGPF-600464.jpg?v=1763797785",
    "published_at": "2026-12-10T18:59:40-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:02:37Z"
   },
@@ -187,7 +184,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011261-856801.jpg?v=1763797870",
    "published_at": "2026-12-10T18:29:19-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T02:29:40Z"
   },
