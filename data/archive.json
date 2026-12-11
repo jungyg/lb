@@ -1,6 +1,128 @@
 {
- "current": "agricola-molino-barbaresco-teorema-2021",
+ "current": "conn-creek-napa-carneros-reserve-chardonnay-2024",
  "offers": [
+  {
+   "ids": [
+    10983025344796
+   ],
+   "handles": [
+    "petrified-forest-merlot-totem-ridge-vineyard-knights-valley-2016"
+   ],
+   "first_seen": "2026-12-11T23:54:21Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 15.0,
+   "retail": 90.0,
+   "discount": 83,
+   "title": "Petrified Forest Merlot Totem Ridge Vineyard Knights Valley 2016",
+   "vintage": 2016,
+   "url": "https://lastbottlewines.com/products/petrified-forest-merlot-totem-ridge-vineyard-knights-valley-2016",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_ebd60661-64e6-4f60-8262-40c29f05c6ab.jpg?v=1796190262",
+   "sku": "1014054",
+   "free_ship": 1,
+   "published_at": "2026-12-11T15:42:59-08:00"
+  },
+  {
+   "ids": [
+    10936543150364
+   ],
+   "handles": [
+    "nottingham-cellars-merlot-sugarloaf-mountain-vineyard-napa-valley-2022"
+   ],
+   "first_seen": "2026-12-11T23:54:21Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 19.0,
+   "retail": 75.0,
+   "discount": 75,
+   "title": "Nottingham Cellars Merlot Sugarloaf Mountain Vineyard Napa Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/nottingham-cellars-merlot-sugarloaf-mountain-vineyard-napa-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40_2079a60e-68f6-4424-aa84-cf85c794c6a5.jpg?v=1796169034",
+   "sku": "2000375",
+   "free_ship": 1,
+   "published_at": "2026-12-11T15:52:22-08:00"
+  },
+  {
+   "ids": [
+    10847014617372
+   ],
+   "handles": [
+    "conn-creek-napa-carneros-reserve-chardonnay-2024"
+   ],
+   "first_seen": "2026-12-11T23:54:21Z",
+   "featured": [
+    "2026-12-11T23:54:21Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "title": "Conn Creek Napa Carneros Reserve Chardonnay 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/conn-creek-napa-carneros-reserve-chardonnay-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ConnCreek_1011235_LB_BottleShot.jpg?v=1783702931",
+   "sku": "1011235",
+   "free_ship": 1,
+   "published_at": "2026-12-11T15:48:03-08:00"
+  },
+  {
+   "ids": [
+    10798292402460
+   ],
+   "handles": [
+    "nuxy-revenge-red-blend-red-hills-lake-county-2022"
+   ],
+   "first_seen": "2026-12-11T23:54:21Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 14.0,
+   "retail": 25.0,
+   "discount": 44,
+   "title": "Nuxy Revenge Red Blend Red Hills-Lake County 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/nuxy-revenge-red-blend-red-hills-lake-county-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013890_LB_BottleShot.jpg?v=1787872388",
+   "sku": "1013890",
+   "free_ship": 1,
+   "published_at": "2026-12-11T15:50:32-08:00"
+  },
+  {
+   "ids": [
+    10660898734364
+   ],
+   "handles": [
+    "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020"
+   ],
+   "first_seen": "2026-12-11T23:54:21Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": false,
+   "price": 39.0,
+   "retail": 125.0,
+   "discount": 69,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKU4GFA_LB_BottleShot.jpg?v=1779956960",
+   "sku": "LBCCKU4GFA",
+   "free_ship": 1,
+   "published_at": "2026-12-11T14:58:41-08:00"
+  },
   {
    "ids": [
     11081713058076
@@ -18379,9 +18501,10 @@
    "first_seen": "2026-10-02T17:00:21Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 17.0,
    "retail": 75.0,
    "discount": 77,
