@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 15944130527601,
+   "title": "Jean Bailly Crémant d'Alsace La Grande Cuvée Brut NV",
+   "handle": "jean-bailly-cremant-d-alsace-la-grande-cuvee-brut-nv",
+   "url": "https://lastbubbles.com/products/jean-bailly-cremant-d-alsace-la-grande-cuvee-brut-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 34.0,
+   "retail": 50.0,
+   "discount": 32,
+   "free_ship": 4,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1013875",
+   "variant_id": 64304070656369,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/JeanBaillyCremantdAlsaceLaGrandeCuveeBrutNV_1013875_BottleShot.jpg?v=1796932351",
+   "published_at": "2026-12-11T08:52:15-08:00",
+   "tags": [
+    "freeship:4",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-11T16:53:04Z"
+  },
+  {
    "id": 15928967135601,
    "title": "Champagne Georges Laval Cumières Brut Nature Premier Cru NV",
    "handle": "champagne-georges-laval-cumieres-brut-nature-premier-cru-nv",
