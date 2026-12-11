@@ -164,34 +164,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-113.jpg?v=1796698251",
    "published_at": "2026-12-10T21:59:38-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T06:00:38Z"
-  },
-  {
-   "id": 10744256626972,
-   "title": "Champagne LeClerc Briant Blanc de Blancs Extra Brut 2018",
-   "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
-   "url": "https://lastbottlewines.com/products/champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 145.0,
-   "discount": 39,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008011",
-   "variant_id": 53796679778588,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneLeClercBriantBlancdeBlancsExtraBrut2018_1008011_LB_BottleShot-04.jpg?v=1795665112",
-   "published_at": "2026-12-10T21:48:22-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-11T05:48:34Z"
   },
   {
    "id": 10744257151260,
