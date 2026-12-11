@@ -1,54 +1,150 @@
 {
  "products": [
   {
-   "id": 10830903935260,
-   "title": "Furioso Vineyards Pinot Noir Willamette Valley 2023",
-   "handle": "furioso-vineyards-pinot-noir-willamette-valley-2023",
-   "url": "https://lastbottlewines.com/products/furioso-vineyards-pinot-noir-willamette-valley-2023",
+   "id": 10958666432796,
+   "title": "Rasa Vineyards Ocam's Razor Pinot Gris Columbia Valley 2022",
+   "handle": "rasa-vineyards-ocam-s-razor-pinot-gris-columbia-valley-2022",
+   "url": "https://lastbottlewines.com/products/rasa-vineyards-ocam-s-razor-pinot-gris-columbia-valley-2022",
    "status": "other",
    "available": true,
-   "price": 17.0,
-   "retail": 40.0,
-   "discount": 57,
+   "price": 13.0,
+   "retail": 24.0,
+   "discount": 46,
    "free_ship": 1,
-   "vintage": 2023,
+   "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1015230",
-   "variant_id": 54085720473884,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015230_LB_BottleShot.jpg?v=1778254620",
-   "published_at": "2026-12-10T20:09:12-08:00",
+   "sku": "1012841",
+   "variant_id": 54475725046044,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-63.jpg?v=1796242139",
+   "published_at": "2026-12-10T20:11:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:12:14Z"
+  },
+  {
+   "id": 10660930847004,
+   "title": "Champagne Franck Pascal Fluence Brut Nature NV",
+   "handle": "champagne-franck-pascal-fluence-brut-nature-nv",
+   "url": "https://lastbottlewines.com/products/champagne-franck-pascal-fluence-brut-nature-nv",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 80.0,
+   "discount": 39,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008768-001",
+   "variant_id": 53345841119516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008768-001-612958.jpg?v=1763797932",
+   "published_at": "2026-12-10T20:11:08-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:12:14Z"
+  },
+  {
+   "id": 10906712015132,
+   "title": "Benoit Chauveau Silex Coteaux du Giennois Blanc 2025",
+   "handle": "benoit-chauveau-silex-coteaux-du-giennois-blanc-2025",
+   "url": "https://lastbottlewines.com/products/benoit-chauveau-silex-coteaux-du-giennois-blanc-2025",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 32.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013806",
+   "variant_id": 54326424502556,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013806.jpg?v=1788305365",
+   "published_at": "2026-12-10T20:11:05-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:12:14Z"
+  },
+  {
+   "id": 10796091244828,
+   "title": "Cerro Cabernet Sauvignon Napa Valley 2021",
+   "handle": "cerro-cabernet-sauvignon-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/cerro-cabernet-sauvignon-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 100.0,
+   "discount": 75,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "JDB Wines",
+   "sku": "1013782",
+   "variant_id": 53989720654108,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013782_LB_BottleShot.jpg?v=1775922984",
+   "published_at": "2026-12-10T20:11:00-08:00",
    "tags": [
     "freeship:1",
     "freeship:6",
+    "last-bottle-credit-awarded",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T04:09:14Z"
+   "first_seen": "2026-12-11T04:12:14Z"
   },
   {
-   "id": 10784446906652,
-   "title": "Nicolas Girard Sancerre Rouge 2023",
-   "handle": "nicholas-girard-sancerre-rouge-2023",
-   "url": "https://lastbottlewines.com/products/nicholas-girard-sancerre-rouge-2023",
+   "id": 10705895424284,
+   "title": "Ponzi Pinot Noir Tavola Willamette Valley 2022",
+   "handle": "ponzi-pinot-noir-tavola-willamette-valley-2022",
+   "url": "https://lastbottlewines.com/products/ponzi-pinot-noir-tavola-willamette-valley-2022",
    "status": "other",
    "available": true,
-   "price": 27.0,
-   "retail": 55.0,
-   "discount": 51,
+   "price": 16.0,
+   "retail": 28.0,
+   "discount": 43,
    "free_ship": 1,
-   "vintage": 2023,
+   "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1010024",
-   "variant_id": 53955667525916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Nicolas_Girard_Sancerre_Rouge_1010024_LB_BottleShot.jpg?v=1784004603",
-   "published_at": "2026-12-10T20:07:40-08:00",
+   "sku": "1012950",
+   "variant_id": 53556267286812,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012950_LB_BottleShot.jpg?v=1787863363",
+   "published_at": "2026-12-10T20:10:57-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T04:09:14Z"
+   "first_seen": "2026-12-11T04:12:14Z"
+  },
+  {
+   "id": 9659041284380,
+   "title": "Hibou Pinot Noir Anderson Valley 2020",
+   "handle": "hibou-pinot-noir-anderson-valley-2020-13475",
+   "url": "https://lastbottlewines.com/products/hibou-pinot-noir-anderson-valley-2020-13475",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 65.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007246",
+   "variant_id": 49891519136028,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_1547f59d-e3b2-4661-bd2d-236a22914077.jpg?v=1796689391",
+   "published_at": "2026-12-10T20:10:29-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6"
+   ],
+   "first_seen": "2026-12-11T04:12:14Z"
   },
   {
    "id": 10660923408668,
@@ -175,7 +271,7 @@
    "handle": "maison-roche-de-bellene-vieilles-vignes-gevrey-chambertin-2022-1",
    "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-vieilles-vignes-gevrey-chambertin-2022-1",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 59.0,
    "retail": 115.0,
    "discount": 49,
@@ -188,8 +284,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-29_23db4b80-25b3-4151-9746-15fa2df002f5.jpg?v=1796694156",
    "published_at": "2026-12-10T19:56:55-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:57:17Z"
   },
@@ -212,34 +307,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-33_fc1135fe-4c97-4f02-b3b6-22a3e10d47da.jpg?v=1796694977",
    "published_at": "2026-12-10T19:55:58-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:57:17Z"
-  },
-  {
-   "id": 10976368951580,
-   "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
-   "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
-   "url": "https://lastbottlewines.com/products/rose-arrow-pinot-noir-red-label-willamette-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 70.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000482",
-   "variant_id": 54564002726172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/RoseArrow_PNR24_RedLabelWillametteValley2024_2000482_LB_BottleShot.jpg?v=1790031315",
-   "published_at": "2026-12-10T19:44:44-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-11T03:45:06Z"
   },
   {
    "id": 10756720820508,
