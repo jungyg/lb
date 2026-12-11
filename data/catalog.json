@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10980406984988,
+   "title": "Crescere Syrah Alexander Valley 2018",
+   "handle": "crescere-syrah-alexander-valley-2018",
+   "url": "https://lastbottlewines.com/products/crescere-syrah-alexander-valley-2018",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 100.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000584",
+   "variant_id": 54576958505244,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23_b41d62c9-4fb9-4068-a67d-a71e660f7b9a.jpg?v=1796779559",
+   "published_at": "2026-12-11T09:32:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:33:19Z"
+  },
+  {
    "id": 11054377861404,
    "title": "Domaine Amelie & Charles Sparr Riesling Altenbourg Alsace 2021",
    "handle": "domaine-amelie-charles-sparr-riesling-altenbourg-alsace-2021",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-02_3c0a3433-8863-40f3-8592-495eced0c71f.jpg?v=1796675107",
    "published_at": "2026-12-11T09:20:50-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T17:21:18Z"
   },
@@ -144,29 +167,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T17:15:12Z"
-  },
-  {
-   "id": 10981330419996,
-   "title": "Broccardo Bianco Langhe 2025",
-   "handle": "broccardo-bianco-langhe-2025",
-   "url": "https://lastbottlewines.com/products/broccardo-bianco-langhe-2025",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 30.0,
-   "discount": 53,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015266",
-   "variant_id": 54581337555228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_ebd3a545-2a66-45ba-bc21-046eb578b5c8.jpg?v=1795661465",
-   "published_at": "2026-12-11T09:01:21-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T17:02:02Z"
   },
   {
    "id": 10800252289308,
