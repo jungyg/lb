@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10941470408988,
+   "title": "Ca Rome Cerretta Barolo 2018",
+   "handle": "ca-rome-cerretta-barolo-2018",
+   "url": "https://lastbottlewines.com/products/ca-rome-cerretta-barolo-2018",
+   "status": "other",
+   "available": true,
+   "price": 48.0,
+   "retail": 100.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010264",
+   "variant_id": 54425090720028,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-094-2.jpg?v=1796697180",
+   "published_at": "2026-12-10T23:56:06-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:58:16Z"
+  },
+  {
    "id": 10861550698780,
    "title": "Dancing Wind Cellars Pinot Noir Kendric Vineyard Petaluma Gap 2024",
    "handle": "dancing-wind-cellars-pinot-noir-kendric-vineyard-petaluma-gap-2024",
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012924-687940.jpg?v=1768438062",
    "published_at": "2026-12-10T23:41:29-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T07:43:14Z"
   },
@@ -167,29 +190,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T07:40:14Z"
-  },
-  {
-   "id": 10837256372508,
-   "title": "Domaine Besson Chablis Vaillons Premier Cru 2024",
-   "handle": "domaine-besson-chablis-vaillons-premier-cru-2024",
-   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-vaillons-premier-cru-2024",
-   "status": "other",
-   "available": false,
-   "price": 34.0,
-   "retail": 70.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Domaine Besson",
-   "sku": "1013704",
-   "variant_id": 54106727055644,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_LB_1013704_Bottleshot_83147d68-25e5-44c6-aefb-4d7ff3801625.jpg?v=1785268133",
-   "published_at": "2026-12-10T23:33:21-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T07:34:12Z"
   },
   {
    "id": 10800252289308,
