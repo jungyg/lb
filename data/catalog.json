@@ -148,54 +148,6 @@
    "first_seen": "2026-12-11T08:07:18Z"
   },
   {
-   "id": 10830746845468,
-   "title": "Tassi Brunello di Montalcino Giuseppe 2021",
-   "handle": "tassi-brunello-di-montalcino-giuseppe-2021",
-   "url": "https://lastbottlewines.com/products/tassi-brunello-di-montalcino-giuseppe-2021",
-   "status": "other",
-   "available": true,
-   "price": 139.0,
-   "retail": 180.0,
-   "discount": 23,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Tassi",
-   "sku": "1013306",
-   "variant_id": 54084823122204,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-8.jpg?v=1786054116",
-   "published_at": "2026-12-11T00:06:30-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T08:07:18Z"
-  },
-  {
-   "id": 11047020757276,
-   "title": "Emmolo Sparkling N3 California NV",
-   "handle": "emmolo-sparkling-n3-california-nv",
-   "url": "https://lastbottlewines.com/products/emmolo-sparkling-n3-california-nv",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 50.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000898",
-   "variant_id": 54861613629724,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-11_4291ce2d-ab39-46ad-965a-aa8db72e7eb3.jpg?v=1796685113",
-   "published_at": "2026-12-11T00:04:10-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T08:04:16Z"
-  },
-  {
    "id": 9658814136604,
    "title": "The Vice American Paradox Cabernet Sauvignon Napa Valley 2017",
    "handle": "the-vice-american-paradox-cabernet-sauvignon-napa-valley-2017-10978",
@@ -241,29 +193,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T08:04:16Z"
-  },
-  {
-   "id": 10941470408988,
-   "title": "Ca Rome Cerretta Barolo 2018",
-   "handle": "ca-rome-cerretta-barolo-2018",
-   "url": "https://lastbottlewines.com/products/ca-rome-cerretta-barolo-2018",
-   "status": "other",
-   "available": true,
-   "price": 48.0,
-   "retail": 100.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010264",
-   "variant_id": 54425090720028,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-094-2.jpg?v=1796697180",
-   "published_at": "2026-12-10T23:56:06-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T07:58:16Z"
   },
   {
    "id": 10800252289308,
