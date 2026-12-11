@@ -1,6 +1,79 @@
 {
  "products": [
   {
+   "id": 10660934025500,
+   "title": "Gary Farrell Pinot Noir Zio Tony Ranch Vineyard Russian River Valley 2023",
+   "handle": "gary-farrell-pinot-noir-zio-tony-ranch-vineyard-russian-river-valley-2023",
+   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-zio-tony-ranch-vineyard-russian-river-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 75.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012430",
+   "variant_id": 53345844298012,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012430-517710.jpg?v=1766041505",
+   "published_at": "2026-12-11T00:10:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:13:17Z"
+  },
+  {
+   "id": 10660915085596,
+   "title": "The Vice Cabernet Sauvignon Pizza Oven Yountville Napa Valley 2019",
+   "handle": "the-vice-cabernet-sauvignon-pizza-oven-yountville-napa-valley-2019",
+   "url": "https://lastbottlewines.com/products/the-vice-cabernet-sauvignon-pizza-oven-yountville-napa-valley-2019",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 88.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011225",
+   "variant_id": 53345816150300,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011225_LB_BottleShot.jpg?v=1779955512",
+   "published_at": "2026-12-11T00:10:39-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon",
+    "NCD"
+   ],
+   "first_seen": "2026-12-11T08:13:17Z"
+  },
+  {
+   "id": 10795670864156,
+   "title": "Armida Pinot Noir Castelli-Knight Ranch Russian River Valley 2019",
+   "handle": "armida-pinot-noir-castelli-knight-ranch-russian-river-valley-2019",
+   "url": "https://lastbottlewines.com/products/armida-pinot-noir-castelli-knight-ranch-russian-river-valley-2019",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 55.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Wines by Volume",
+   "sku": "1013576",
+   "variant_id": 53987580674332,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013576_SKU_LB_BottleShot.jpg?v=1787869701",
+   "published_at": "2026-12-11T00:10:37-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:13:17Z"
+  },
+  {
    "id": 10820831314204,
    "title": "Isola del Cinghiale Brunello di Montalcino 2019",
    "handle": "isola-del-cinghiale-brunello-di-montalcino-2019",
@@ -166,33 +239,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-094-2.jpg?v=1796697180",
    "published_at": "2026-12-10T23:56:06-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:58:16Z"
-  },
-  {
-   "id": 10958666531100,
-   "title": "Jessie's Grove Winery Steel Chardonnay Lodi 2024",
-   "handle": "jessie-s-grove-winery-steel-chardonnay-lodi-2024",
-   "url": "https://lastbottlewines.com/products/jessie-s-grove-winery-steel-chardonnay-lodi-2024",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 28.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013451",
-   "variant_id": 54475725144348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-55.jpg?v=1795829191",
-   "published_at": "2026-12-10T23:42:09-08:00",
-   "tags": [
     "freeship:1"
    ],
-   "first_seen": "2026-12-11T07:43:14Z"
+   "first_seen": "2026-12-11T07:58:16Z"
   },
   {
    "id": 10800252289308,
