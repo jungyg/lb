@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10976368951580,
+   "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
+   "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
+   "url": "https://lastbottlewines.com/products/rose-arrow-pinot-noir-red-label-willamette-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 70.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000482",
+   "variant_id": 54564002726172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/RoseArrow_PNR24_RedLabelWillametteValley2024_2000482_LB_BottleShot.jpg?v=1790031315",
+   "published_at": "2026-12-11T06:57:06-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T14:57:39Z"
+  },
+  {
+   "id": 10660935139612,
+   "title": "Frank Family Vineyards Chardonnay Lewis Vineyard Carneros 2022",
+   "handle": "frank-family-vineyards-chardonnay-lewis-vineyard-carneros-2022",
+   "url": "https://lastbottlewines.com/products/frank-family-vineyards-chardonnay-lewis-vineyard-carneros-2022",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 85.0,
+   "discount": 54,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012633",
+   "variant_id": 53345845412124,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012633-365910.jpg?v=1766041515",
+   "published_at": "2026-12-11T06:56:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T14:57:39Z"
+  },
+  {
    "id": 10660903977244,
    "title": "Metzker Cabernet Sauvignon Spring Mountain Napa Valley 2017 (Magnum 1.5L)",
    "handle": "metzker-cabernet-sauvignon-spring-mountain-napa-valley-2017-magnum-1-5l",
@@ -73,30 +122,6 @@
    "first_seen": "2026-12-11T14:42:32Z"
   },
   {
-   "id": 11074862776604,
-   "title": "Ca Rome Barolo Rapet 2017",
-   "handle": "ca-rome-barolo-rapet-2017",
-   "url": "https://lastbottlewines.com/products/ca-rome-barolo-rapet-2017",
-   "status": "other",
-   "available": true,
-   "price": 41.0,
-   "retail": 65.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010261",
-   "variant_id": 54961885610268,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-100.jpg?v=1796697470",
-   "published_at": "2026-12-11T06:25:08-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T14:27:23Z"
-  },
-  {
    "id": 10744257020188,
    "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
    "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
@@ -116,8 +141,7 @@
    "published_at": "2026-12-11T06:19:00-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T14:21:20Z"
   },
@@ -139,29 +163,6 @@
    "variant_id": 54425023643932,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
    "published_at": "2026-12-11T05:44:30-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T13:45:00Z"
-  },
-  {
-   "id": 10980406591772,
-   "title": "Crescere Chardonnay Sonoma Coast 2018",
-   "handle": "crescere-chardonnay-sonoma-coast-2018",
-   "url": "https://lastbottlewines.com/products/crescere-chardonnay-sonoma-coast-2018",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 80.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000580",
-   "variant_id": 54576957456668,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
-   "published_at": "2026-12-11T05:44:28-08:00",
    "tags": [
     "freeship:1"
    ],
