@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11054378025244,
+   "title": "Beau Vigne Cabernet Sauvignon Guest Cottage Napa Valley 2023",
+   "handle": "beau-vigne-cabernet-sauvignon-guest-cottage-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-guest-cottage-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 99.0,
+   "retail": 250.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013464",
+   "variant_id": 54898761335068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-34_d820db62-c76d-428b-894d-c397e3685a52.jpg?v=1796695179",
+   "published_at": "2026-12-11T09:45:44-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:48:28Z"
+  },
+  {
    "id": 10873691930908,
    "title": "Maison Roche de Bellene Vieilles Vignes Meursault 2022",
    "handle": "maison-roche-de-bellene-vieilles-vignes-meursault-2022",
@@ -97,30 +121,6 @@
    "first_seen": "2026-12-11T17:33:19Z"
   },
   {
-   "id": 11054377861404,
-   "title": "Domaine Amelie & Charles Sparr Riesling Altenbourg Alsace 2021",
-   "handle": "domaine-amelie-charles-sparr-riesling-altenbourg-alsace-2021",
-   "url": "https://lastbottlewines.com/products/domaine-amelie-charles-sparr-riesling-altenbourg-alsace-2021",
-   "status": "other",
-   "available": true,
-   "price": 21.0,
-   "retail": 50.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014104",
-   "variant_id": 54898761105692,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-04_42ee5964-8119-4b1d-b5ec-82195337955c.jpg?v=1796675412",
-   "published_at": "2026-12-11T09:29:13-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T17:30:20Z"
-  },
-  {
    "id": 10796090786076,
    "title": "Jean-Luc Colombo La Divine Côte-Rôtie 2023",
    "handle": "jean-luc-colombo-la-divine-cote-rotie-2023",
@@ -143,29 +143,6 @@
     "freeship:3"
    ],
    "first_seen": "2026-12-11T17:27:20Z"
-  },
-  {
-   "id": 11105362379036,
-   "title": "North Valley Vineyards Pinot Noir Thoma Vineyard Dundee Hills Willamette Valley 2021",
-   "handle": "north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
-   "url": "https://lastbottlewines.com/products/north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 65.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001082",
-   "variant_id": 55050092085532,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_c86d3360-ab42-4714-8f0e-3a0e9b461480.jpg?v=1796702000",
-   "published_at": "2026-12-11T09:21:34-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T17:24:18Z"
   },
   {
    "id": 10800252289308,
