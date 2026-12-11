@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10786970108188,
+   "title": "Bodegas Los Astrales Ribera del Duero Astrales 2019",
+   "handle": "bodegas-los-astrales-ribera-del-duero-astrales-2020",
+   "url": "https://lastbottlewines.com/products/bodegas-los-astrales-ribera-del-duero-astrales-2020",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1020012",
+   "variant_id": 53962239508764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-09_4e8a306c-f89a-4182-bb18-fd8545eb7de9.jpg?v=1796684933",
+   "published_at": "2026-12-10T21:33:33-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:36:35Z"
+  },
+  {
+   "id": 11047020462364,
+   "title": "Mending Wall Cabernet Sauvignon Tournahu Vineyard St. Helena Napa Valley 2021",
+   "handle": "mending-wall-cabernet-sauvignon-tournahu-vineyard-st-helena-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/mending-wall-cabernet-sauvignon-tournahu-vineyard-st-helena-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 89.0,
+   "retail": 160.0,
+   "discount": 44,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007393",
+   "variant_id": 54861613334812,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-08-2.jpg?v=1796684729",
+   "published_at": "2026-12-10T21:33:31-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:36:35Z"
+  },
+  {
    "id": 10979819094300,
    "title": "Domaine de Marcoux Vieilles Vignes Chateauneuf-du-Pape 2021 (Magnum 1.5L)",
    "handle": "domaine-de-marcoux-vieilles-vignes-chateauneuf-du-pape-2021-magnum-1-5l",
@@ -179,7 +227,7 @@
    "handle": "meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2010-double-magnum-3l",
    "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2010-double-magnum-3l",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 249.0,
    "retail": 900.0,
    "discount": 72,
@@ -193,8 +241,7 @@
    "published_at": "2026-12-10T21:28:05-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T05:30:36Z"
   },
@@ -219,81 +266,6 @@
    "tags": [
     "freeship:1",
     "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:27:37Z"
-  },
-  {
-   "id": 10729875439900,
-   "title": "Skylark Rosé Pink Belly Mendocino County 2023",
-   "handle": "skylark-rose-pink-belly-mendocino-county-2023",
-   "url": "https://lastbottlewines.com/products/skylark-rose-pink-belly-mendocino-county-2023",
-   "status": "other",
-   "available": true,
-   "price": 11.0,
-   "retail": 22.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012991",
-   "variant_id": 53682825986332,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Skylark_ROS23_PinkBelly_MendocinoCounty_1012991_BottleShot.jpg?v=1769273313",
-   "published_at": "2026-12-10T21:26:54-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:27:37Z"
-  },
-  {
-   "id": 10660915839260,
-   "title": "Shipyard Acres Cabernet Sauvignon Napa Valley 2022",
-   "handle": "shipyard-acres-cabernet-sauvignon-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/shipyard-acres-cabernet-sauvignon-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 98.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010880",
-   "variant_id": 53345816903964,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010880-219905.jpg?v=1763797851",
-   "published_at": "2026-12-10T21:26:53-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:27:37Z"
-  },
-  {
-   "id": 11047020298524,
-   "title": "Andeluna Cellars Red Blend Pasionado Cuatro Cepas Mendoza 2010",
-   "handle": "andeluna-cellars-red-blend-pasionado-cuatro-cepas-mendoza-2010",
-   "url": "https://lastbottlewines.com/products/andeluna-cellars-red-blend-pasionado-cuatro-cepas-mendoza-2010",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 60.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2010,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011131",
-   "variant_id": 54861613138204,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-05_212d41c9-bf34-4b8b-8848-2a0d48110b91.jpg?v=1796684181",
-   "published_at": "2026-12-10T21:26:51-08:00",
-   "tags": [
-    "freeship:1",
     "Marathon"
    ],
    "first_seen": "2026-12-11T05:27:37Z"
