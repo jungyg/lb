@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11047185252636,
+   "title": "No Love Lost Sparkling Riesling Seeing Stars Sonoma County 2025",
+   "handle": "no-love-lost-sparkling-riesling-seeing-stars-sonoma-county-2025",
+   "url": "https://lastbottlewines.com/products/no-love-lost-sparkling-riesling-seeing-stars-sonoma-county-2025",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 60.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014156",
+   "variant_id": 54862004715804,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-03_bd934d1c-3449-4ca8-babb-6c3d14ceabd4.jpg?v=1796799204",
+   "published_at": "2026-12-10T16:42:39-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:43:53Z"
+  },
+  {
+   "id": 11083689263388,
+   "title": "Couloir Pinot Noir Straight Line Napa Valley 2024",
+   "handle": "couloir-pinot-noir-straight-line-napa-valley-2024",
+   "url": "https://lastbottlewines.com/products/couloir-pinot-noir-straight-line-napa-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 85.0,
+   "discount": 78,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001095",
+   "variant_id": 54996571160860,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-06_befa1446-b942-46da-a1ac-264a39b49b7e.jpg?v=1796702056",
+   "published_at": "2026-12-10T16:40:53-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:43:53Z"
+  },
+  {
    "id": 11101191209244,
    "title": "Hundred Acre Cabernet Sauvignon Wraith Napa Valley 2017",
    "handle": "hundred-acre-cabernet-sauvignon-wraith-napa-valley-2017-1",
@@ -92,8 +140,7 @@
    "published_at": "2026-12-10T16:32:10-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T00:34:46Z"
   },
