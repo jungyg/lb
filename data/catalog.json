@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081713025308,
+   "title": "E. Guigal Vignes de l'Hospice Saint-Joseph 2021",
+   "handle": "e-guigal-vignes-de-l-hospice-saint-joseph-2021",
+   "url": "https://lastbottlewines.com/products/e-guigal-vignes-de-l-hospice-saint-joseph-2021",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 155.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001027",
+   "variant_id": 54988333580572,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-36.jpg?v=1796700794",
+   "published_at": "2026-12-11T10:49:22-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:52:13Z"
+  },
+  {
    "id": 11020209029404,
    "title": "Halloween 12-bottle Mystery Case",
    "handle": "halloween-12-bottle-mystery-case",
@@ -91,8 +115,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8.jpg?v=1795565936",
    "published_at": "2026-12-11T10:34:14-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T18:37:03Z"
   },
@@ -118,30 +141,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T18:31:00Z"
-  },
-  {
-   "id": 11047185842460,
-   "title": "Champagne Carole Haudot Blanc de Blancs Selection Parcellaire La Cul Crut Extra Brut NV",
-   "handle": "champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
-   "url": "https://lastbottlewines.com/products/champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
-   "status": "other",
-   "available": true,
-   "price": 64.0,
-   "retail": 85.0,
-   "discount": 25,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007991",
-   "variant_id": 54862005305628,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneCaroleHaudotBlancdeBlancsSelectionParcellaireLaCulCrutExtraBrutNV_1007991_LB_BottleShot-15.jpg?v=1795664630",
-   "published_at": "2026-12-11T10:16:03-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-11T18:18:43Z"
   },
   {
    "id": 10800252289308,

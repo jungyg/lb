@@ -1,6 +1,68 @@
 {
- "current": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022",
+ "current": "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
  "offers": [
+  {
+   "ids": [
+    11081713025308
+   ],
+   "handles": [
+    "e-guigal-vignes-de-l-hospice-saint-joseph-2021"
+   ],
+   "first_seen": "2026-12-11T18:52:13Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 69.0,
+   "retail": 155.0,
+   "discount": 55,
+   "title": "E. Guigal Vignes de l'Hospice Saint-Joseph 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/e-guigal-vignes-de-l-hospice-saint-joseph-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-36.jpg?v=1796700794",
+   "sku": "2001027",
+   "free_ship": 1,
+   "published_at": "2026-12-11T10:49:22-08:00"
+  },
+  {
+   "ids": [
+    10980510662940
+   ],
+   "handles": [
+    "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l"
+   ],
+   "first_seen": "2026-12-11T18:40:03Z",
+   "featured": [
+    "2026-12-11T18:52:13Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 199.0,
+   "retail": 750.0,
+   "discount": 73,
+   "title": "Meteor Vineyard Estate Cabernet Sauvignon Family Reserve Coombsville Napa Valley 2016 (Magnum 1.5L)",
+   "vintage": 2016,
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_7d3f812e-e909-4e5d-a03e-edd01f19700f.jpg?v=1796850005",
+   "sku": "1010865",
+   "free_ship": 1,
+   "published_at": "2026-12-11T10:37:07-08:00",
+   "prices": [
+    {
+     "at": "2026-12-11T18:40:03Z",
+     "price": 219.0,
+     "retail": 750.0
+    },
+    {
+     "at": "2026-12-11T18:49:11Z",
+     "price": 199.0,
+     "retail": 750.0
+    }
+   ]
+  },
   {
    "ids": [
     11005809656092
@@ -102,42 +164,6 @@
    "sku": "1015430",
    "free_ship": 1,
    "published_at": "2026-12-11T10:39:27-08:00"
-  },
-  {
-   "ids": [
-    10980510662940
-   ],
-   "handles": [
-    "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l"
-   ],
-   "first_seen": "2026-12-11T18:40:03Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 199.0,
-   "retail": 750.0,
-   "discount": 73,
-   "title": "Meteor Vineyard Estate Cabernet Sauvignon Family Reserve Coombsville Napa Valley 2016 (Magnum 1.5L)",
-   "vintage": 2016,
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_7d3f812e-e909-4e5d-a03e-edd01f19700f.jpg?v=1796850005",
-   "sku": "1010865",
-   "free_ship": 1,
-   "published_at": "2026-12-11T10:37:07-08:00",
-   "prices": [
-    {
-     "at": "2026-12-11T18:40:03Z",
-     "price": 219.0,
-     "retail": 750.0
-    },
-    {
-     "at": "2026-12-11T18:49:11Z",
-     "price": 199.0,
-     "retail": 750.0
-    }
-   ]
   },
   {
    "ids": [
