@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10660931633436,
+   "title": "J. Wilkes Cabernet Sauvignon Highlands District Paso Robles 2021",
+   "handle": "j-wilkes-cabernet-sauvignon-highlands-district-paso-robles-2021",
+   "url": "https://lastbottlewines.com/products/j-wilkes-cabernet-sauvignon-highlands-district-paso-robles-2021",
+   "status": "other",
+   "available": true,
+   "price": 13.0,
+   "retail": 40.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012138",
+   "variant_id": 53345841905948,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012138-427709.jpg?v=1763797939",
+   "published_at": "2026-12-10T23:48:27-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:49:13Z"
+  },
+  {
    "id": 11054378418460,
    "title": "Maison Roche de Bellene Volnay Les Caillerets Premier Cru 2020",
    "handle": "maison-roche-de-bellene-volnay-les-caillerets-premier-cru-2020",
@@ -115,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-102-2.jpg?v=1796697615",
    "published_at": "2026-12-10T23:37:46-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T07:40:14Z"
   },
@@ -142,29 +166,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T07:34:12Z"
-  },
-  {
-   "id": 9658975748380,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Probst Vineyard Atlas Peak Napa Valley 2015",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2015-13108",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2015-13108",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 145.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2015,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000942",
-   "variant_id": 49891397271836,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKI6REM-543955.jpg?v=1726272855",
-   "published_at": "2026-12-10T23:20:19-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T07:22:15Z"
   },
   {
    "id": 10800252289308,
