@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10735239659804,
+   "title": "Red Car Rosé of Pinot Noir Sonoma Coast 2024",
+   "handle": "red-car-rose-of-pinot-noir-sonoma-coast-2024",
+   "url": "https://lastbottlewines.com/products/red-car-rose-of-pinot-noir-sonoma-coast-2024",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 30.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012970",
+   "variant_id": 53726048354588,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012970-731999.jpg?v=1768438063",
+   "published_at": "2026-12-11T02:24:58-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:25:53Z"
+  },
+  {
    "id": 10936558977308,
    "title": "Grape Culture Cabernet Sauvignon Nosotros Vineyard Napa Valley 2022",
    "handle": "grape-culture-cabernet-sauvignon-nosotros-vineyard-napa-valley-2022",
@@ -144,8 +168,7 @@
    "published_at": "2026-12-11T02:09:12-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T10:10:52Z"
   },
@@ -171,29 +194,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T10:04:54Z"
-  },
-  {
-   "id": 10660935139612,
-   "title": "Frank Family Vineyards Chardonnay Lewis Vineyard Carneros 2022",
-   "handle": "frank-family-vineyards-chardonnay-lewis-vineyard-carneros-2022",
-   "url": "https://lastbottlewines.com/products/frank-family-vineyards-chardonnay-lewis-vineyard-carneros-2022",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 85.0,
-   "discount": 54,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012633",
-   "variant_id": 53345845412124,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012633-365910.jpg?v=1766041515",
-   "published_at": "2026-12-11T02:00:01-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T10:01:50Z"
   },
   {
    "id": 10800252289308,
