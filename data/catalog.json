@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10979816309020,
+   "title": "2 Vite Rosso Campania 2019",
+   "handle": "2-vite-rosso-campania-2019",
+   "url": "https://lastbottlewines.com/products/2-vite-rosso-campania-2019",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 50.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000348",
+   "variant_id": 54574849556764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27.jpg?v=1795561040",
+   "published_at": "2026-12-10T20:46:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:48:21Z"
+  },
+  {
    "id": 10830746485020,
    "title": "Mystery Red Blend Spring Mountain District Napa Valley 2014",
    "handle": "mystery-red-blend-spring-mountain-district-napa-valley-2014",
@@ -68,8 +92,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-31.jpg?v=1795649611",
    "published_at": "2026-12-10T20:43:04-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:45:22Z"
   },
@@ -127,7 +150,7 @@
    "handle": "ca-rome-barbaresco-rio-sordo-2020",
    "url": "https://lastbottlewines.com/products/ca-rome-barbaresco-rio-sordo-2020",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 41.0,
    "retail": 65.0,
    "discount": 37,
@@ -164,30 +187,6 @@
    "published_at": "2026-12-10T20:29:29-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:30:25Z"
-  },
-  {
-   "id": 10830903935260,
-   "title": "Furioso Vineyards Pinot Noir Willamette Valley 2023",
-   "handle": "furioso-vineyards-pinot-noir-willamette-valley-2023",
-   "url": "https://lastbottlewines.com/products/furioso-vineyards-pinot-noir-willamette-valley-2023",
-   "status": "other",
-   "available": false,
-   "price": 17.0,
-   "retail": 40.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015230",
-   "variant_id": 54085720473884,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015230_LB_BottleShot.jpg?v=1778254620",
-   "published_at": "2026-12-10T20:28:40-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
    ],
    "first_seen": "2026-12-11T04:30:25Z"
   },
