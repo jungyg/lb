@@ -1,52 +1,101 @@
 {
  "products": [
   {
-   "id": 10931066241308,
-   "title": "Pope Valley Winery Zinfandel Napa Valley 2023",
-   "handle": "pope-valley-winery-zinfandel-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-zinfandel-napa-valley-2023",
+   "id": 10660899094812,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Veloqx Vineyard Atlas Peak Napa Valley 2017",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-veloqx-vineyard-atlas-peak-napa-valley-2017",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-veloqx-vineyard-atlas-peak-napa-valley-2017",
    "status": "other",
    "available": true,
-   "price": 19.0,
-   "retail": 75.0,
-   "discount": 75,
+   "price": 49.0,
+   "retail": 135.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "LBCCKATIYT",
+   "variant_id": 53345794752796,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKATIYT-4104.jpg?v=1769374261",
+   "published_at": "2026-12-10T19:25:24-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:26:53Z"
+  },
+  {
+   "id": 10660931502364,
+   "title": "Champagne André Robert Blanc de Blancs Terre du Mesnil Brut Grand Cru 2017",
+   "handle": "champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
+   "url": "https://lastbottlewines.com/products/champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
+   "status": "other",
+   "available": true,
+   "price": 99.0,
+   "retail": 140.0,
+   "discount": 29,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000145",
+   "variant_id": 53345841774876,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1000145-839093.jpg?v=1763797938",
+   "published_at": "2026-12-10T19:24:35-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:26:53Z"
+  },
+  {
+   "id": 10979819225372,
+   "title": "Granite Project Pais Granito Itata Valley 2023",
+   "handle": "granite-project-pais-granito-itata-valley-2023",
+   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
    "free_ship": 1,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000067",
-   "variant_id": 54400514982172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000067.jpg?v=1788377407",
-   "published_at": "2026-12-10T19:21:14-08:00",
+   "sku": "2000319",
+   "variant_id": 54574857683228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GraniteProjectPaisGranitoItataValley2022_2000319_LB_Marathon.jpg?v=1796163038",
+   "published_at": "2026-12-10T19:24:22-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T03:23:50Z"
+   "first_seen": "2026-12-11T03:26:53Z"
   },
   {
-   "id": 10942602510620,
-   "title": "Heymann-Löwenstein Riesling Uhlen Laubach Mosel 2015 (Magnum 1.5L)",
-   "handle": "heymann-lowenstein-riesling-uhlen-laubach-mosel-2015-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-laubach-mosel-2015-magnum-1-5l",
+   "id": 11018873274652,
+   "title": "Keller Estate Syrah Precioso Petaluma Gap Sonoma County 2022",
+   "handle": "keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
+   "url": "https://lastbottlewines.com/products/keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
    "status": "other",
    "available": true,
-   "price": 69.0,
-   "retail": 200.0,
-   "discount": 66,
+   "price": 22.0,
+   "retail": 70.0,
+   "discount": 69,
    "free_ship": 1,
-   "vintage": 2015,
+   "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000403",
-   "variant_id": 54428588638492,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_0ad67dfb-84a3-4957-a135-d1fe792fefa3.jpg?v=1796201865",
-   "published_at": "2026-12-10T19:21:12-08:00",
+   "sku": "2000778",
+   "variant_id": 54740704690460,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_425c45f3-9733-4c51-b2b0-d99472d8613b.jpg?v=1796791193",
+   "published_at": "2026-12-10T19:23:53-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T03:23:50Z"
+   "first_seen": "2026-12-11T03:26:53Z"
   },
   {
    "id": 10660904370460,
@@ -70,35 +119,10 @@
     "display:no-seo",
     "freeship:1",
     "freeship:2",
-    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
    "first_seen": "2026-12-11T03:23:50Z"
-  },
-  {
-   "id": 11074861596956,
-   "title": "Mon Trajet Chardonnay Sta. Rita Hilla 2022",
-   "handle": "mon-trajet-chardonnay-sta-rita-hilla-2022",
-   "url": "https://lastbottlewines.com/products/mon-trajet-chardonnay-sta-rita-hilla-2022",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010213",
-   "variant_id": 54961884397852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-099.jpg?v=1796697430",
-   "published_at": "2026-12-10T19:20:41-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T03:20:47Z"
   },
   {
    "id": 10756720820508,
@@ -121,8 +145,7 @@
    "tags": [
     "display:no-seo",
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T03:20:47Z"
   },
@@ -198,29 +221,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T03:11:41Z"
-  },
-  {
-   "id": 10798292926748,
-   "title": "Kochana Pinot Noir Edna Valley 2022",
-   "handle": "kochana-pinot-noir-edna-valley-2022",
-   "url": "https://lastbottlewines.com/products/kochana-pinot-noir-edna-valley-2022",
-   "status": "other",
-   "available": false,
-   "price": 13.0,
-   "retail": 35.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Twins Bordeaux",
-   "sku": "1012603",
-   "variant_id": 53994497671452,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8267.jpg?v=1774393774",
-   "published_at": "2026-12-10T18:56:15-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T02:56:38Z"
   },
   {
    "id": 10660918657308,
