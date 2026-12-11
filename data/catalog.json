@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10988728287516,
+   "title": "Mullan Road Chardonnay Royal Slope 2023",
+   "handle": "mullan-road-chardonnay-royal-slope-2023",
+   "url": "https://lastbottlewines.com/products/mullan-road-chardonnay-royal-slope-2023",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 35.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000625",
+   "variant_id": 54623748522268,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
+   "published_at": "2026-12-11T04:11:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T12:11:15Z"
+  },
+  {
    "id": 10980516102428,
    "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
    "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
    "published_at": "2026-12-11T03:52:54-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T11:53:10Z"
   },
@@ -167,30 +190,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T11:50:07Z"
-  },
-  {
-   "id": 10744257020188,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
-   "status": "other",
-   "available": true,
-   "price": 109.0,
-   "retail": 370.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2010,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012988",
-   "variant_id": 53796680204572,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-81.jpg?v=1786171909",
-   "published_at": "2026-12-11T03:44:35-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T11:47:08Z"
   },
   {
    "id": 10800252289308,
