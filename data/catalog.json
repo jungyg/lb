@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10979816276252,
+   "title": "2 Vite Rosso Campania 2020",
+   "handle": "2-vite-rosso-campania-2020",
+   "url": "https://lastbottlewines.com/products/2-vite-rosso-campania-2020",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 50.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000349",
+   "variant_id": 54574849523996,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3.jpg?v=1795561239",
+   "published_at": "2026-12-11T09:38:38-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:39:25Z"
+  },
+  {
+   "id": 10936551309596,
+   "title": "Grape Culture Cabernet Sauvignon Dualridge Vineyard Howell Mountain Napa Valley 2023",
+   "handle": "grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 175.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000039",
+   "variant_id": 54413160513820,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_6e4f8138-aa7a-4366-809f-d0e11917448b.jpg?v=1796092809",
+   "published_at": "2026-12-11T09:36:27-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:39:25Z"
+  },
+  {
    "id": 10980406984988,
    "title": "Crescere Syrah Alexander Valley 2018",
    "handle": "crescere-syrah-alexander-valley-2018",
@@ -92,8 +140,7 @@
    "published_at": "2026-12-11T09:25:27-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-11T17:27:20Z"
   },
@@ -116,8 +163,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_c86d3360-ab42-4714-8f0e-3a0e9b461480.jpg?v=1796702000",
    "published_at": "2026-12-11T09:21:34-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T17:24:18Z"
   },
