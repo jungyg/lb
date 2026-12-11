@@ -25,31 +25,6 @@
    "first_seen": "2026-12-11T15:40:10Z"
   },
   {
-   "id": 10824282603804,
-   "title": "Cascina Adelaide Barolo Baudana 2020",
-   "handle": "cascina-adelaide-barolo-baudana-2020",
-   "url": "https://lastbottlewines.com/products/cascina-adelaide-barolo-baudana-2020",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 125.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012928",
-   "variant_id": 54067013222684,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012928_LB_BottleShot.jpg?v=1777929702",
-   "published_at": "2026-12-11T07:38:13-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:37:03Z"
-  },
-  {
    "id": 11074862121244,
    "title": "Romuald Valot Aloxe-Corton 2023",
    "handle": "romuald-valot-aloxe-corton-2023",
@@ -197,29 +172,6 @@
     "freeship:4"
    ],
    "first_seen": "2026-12-11T15:21:58Z"
-  },
-  {
-   "id": 11081712238876,
-   "title": "Petrolo Torrione Toscana 2023",
-   "handle": "petrolo-torrione-toscana-2023",
-   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2023",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 45.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001025",
-   "variant_id": 54988332794140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
-   "published_at": "2026-12-11T07:17:44-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
   },
   {
    "id": 10800252289308,
