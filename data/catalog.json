@@ -1,6 +1,78 @@
 {
  "products": [
   {
+   "id": 10660918657308,
+   "title": "Mommenpop Blood Orange Aperitif",
+   "handle": "mommenpop-blood-orange-aperitif",
+   "url": "https://lastbottlewines.com/products/mommenpop-blood-orange-aperitif",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 35.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011261",
+   "variant_id": 53345823064348,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011261-856801.jpg?v=1763797870",
+   "published_at": "2026-12-10T18:29:19-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:29:40Z"
+  },
+  {
+   "id": 10941301915932,
+   "title": "Modus Operandi Cellars Pinot Noir Aetherius Reserve Sonoma Coast 2022",
+   "handle": "modus-operandi-cellars-pinot-noir-aetherius-reserve-sonoma-coast-2022",
+   "url": "https://lastbottlewines.com/products/modus-operandi-cellars-pinot-noir-aetherius-reserve-sonoma-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 32.0,
+   "retail": 135.0,
+   "discount": 76,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000025",
+   "variant_id": 54424669159708,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000025.jpg?v=1791587926",
+   "published_at": "2026-12-10T18:28:50-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:29:40Z"
+  },
+  {
+   "id": 10612086636828,
+   "title": "Champagne Taittinger Blanc de Blancs Comtes De Champagne Brut Grand Cru 2007 (6 Liter)",
+   "handle": "champagne-taittinger-blanc-de-blancs-comtes-de-champagne-brut-grand-cru-2007-6-liter",
+   "url": "https://lastbottlewines.com/products/champagne-taittinger-blanc-de-blancs-comtes-de-champagne-brut-grand-cru-2007-6-liter",
+   "status": "other",
+   "available": true,
+   "price": 2199.0,
+   "retail": 3000.0,
+   "discount": 27,
+   "free_ship": 1,
+   "vintage": 2007,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "LBYEXZ1X",
+   "variant_id": 53005418627356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBYEXZ1X-938363_03a7a2d7-6ab0-4d62-a2d1-9885993beb51.jpg?v=1758316961",
+   "published_at": "2026-12-10T18:28:08-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:29:40Z"
+  },
+  {
    "id": 10786947105052,
    "title": "Roberto Voerzio Barolo 2021",
    "handle": "roberto-voerzio-barolo-2021",
@@ -51,30 +123,6 @@
    "first_seen": "2026-12-11T02:17:33Z"
   },
   {
-   "id": 10662986416412,
-   "title": "Benmar Pinot Noir Above the Clouds Willamette Valley 2023",
-   "handle": "benmar-pinot-noir-above-the-clouds-willamette-valley-2023",
-   "url": "https://lastbottlewines.com/products/benmar-pinot-noir-above-the-clouds-willamette-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 80.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011796",
-   "variant_id": 53352339865884,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011796-813584.jpg?v=1764816592",
-   "published_at": "2026-12-10T18:16:11-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T02:17:33Z"
-  },
-  {
    "id": 10660922425628,
    "title": "Gary Farrell Chardonnay La Rinconada Vineyard Santa Rita Hills 2021",
    "handle": "gary-farrell-chardonnay-la-rinconada-vineyard-santa-rita-hills-2021",
@@ -98,32 +146,6 @@
    "first_seen": "2026-12-11T02:14:32Z"
   },
   {
-   "id": 10744256889116,
-   "title": "Alma Rosa Pinot Noir Radian Vineyard Sta. Rita Hills 2022",
-   "handle": "alma-rosa-pinot-noir-radian-vineyard-sta-rita-hills-2022",
-   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-radian-vineyard-sta-rita-hills-2022",
-   "status": "other",
-   "available": true,
-   "price": 42.0,
-   "retail": 110.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012893",
-   "variant_id": 53796680073500,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012893_LB_BottleShot.jpg?v=1776009489",
-   "published_at": "2026-12-10T18:09:58-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T02:11:31Z"
-  },
-  {
    "id": 10940402204956,
    "title": "BOLD Chardonnay Monterey 2023",
    "handle": "bold-chardonnay-monterey-2023",
@@ -142,8 +164,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-12_4.jpg?v=1786936487",
    "published_at": "2026-12-10T18:07:53-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:08:29Z"
   },
