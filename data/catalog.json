@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10980374806812,
+   "title": "Cedar Knoll Vineyard Cabernet Sauvignon Napa Valley 2022",
+   "handle": "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 75.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000462",
+   "variant_id": 54576897032476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CedarKnollVineyardCabernetSauvignonNapaValley2022_2000462_LB_BottleShot.jpg?v=1794961827",
+   "published_at": "2026-12-11T04:28:47-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T12:29:20Z"
+  },
+  {
    "id": 10846355652892,
    "title": "Stags' Leap Winery Chardonnay Napa Valley 2022 (Half Bottle 375mL)",
    "handle": "stags-leap-winery-chardonnay-napa-valley-2022-half-bottle-375ml",
@@ -118,8 +143,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
    "published_at": "2026-12-11T04:07:14-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T12:08:09Z"
   },
@@ -145,29 +169,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T11:59:08Z"
-  },
-  {
-   "id": 10800252092700,
-   "title": "Iris Vineyards Sauvignon Blanc Rogue Valley 2024",
-   "handle": "iris-vineyards-sauvignon-blanc-rogue-valley-2024",
-   "url": "https://lastbottlewines.com/products/iris-vineyards-sauvignon-blanc-rogue-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 30.0,
-   "discount": 53,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "SARL Benoit Chauveau",
-   "sku": "1012368",
-   "variant_id": 53998399160604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8212.jpg?v=1785396802",
-   "published_at": "2026-12-11T03:54:45-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T11:56:08Z"
   },
   {
    "id": 10800252289308,
