@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081712075036,
+   "title": "Petrolo Trebbiano Bòggina B Toscana 2022",
+   "handle": "petrolo-trebbiano-boggina-b-toscana-2022",
+   "url": "https://lastbottlewines.com/products/petrolo-trebbiano-boggina-b-toscana-2022",
+   "status": "other",
+   "available": true,
+   "price": 44.0,
+   "retail": 93.0,
+   "discount": 53,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001034",
+   "variant_id": 54988332531996,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-22_dfd9be71-c21d-4b29-8c7c-d79cd3a0cf51.jpg?v=1796700113",
+   "published_at": "2026-12-10T16:57:21-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:59:02Z"
+  },
+  {
    "id": 10980510728476,
    "title": "Meteor Vineyard Estate Cabernet Sauvignon Special Family Reserve Coombsville Napa Valley 2015 (Magnum 1.5L)",
    "handle": "meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2015-magnum-1-5l",
@@ -43,8 +67,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
    "published_at": "2026-12-10T16:53:27-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T00:56:01Z"
   },
