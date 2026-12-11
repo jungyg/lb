@@ -1,6 +1,79 @@
 {
  "products": [
   {
+   "id": 11054378221852,
+   "title": "Red Car Chardonnay Mohrhardt Ridge Vineyard Fort Ross-Seaview 2022",
+   "handle": "red-car-chardonnay-mohrhardt-ridge-vineyard-fort-ross-seaview-2022",
+   "url": "https://lastbottlewines.com/products/red-car-chardonnay-mohrhardt-ridge-vineyard-fort-ross-seaview-2022",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 58.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012999",
+   "variant_id": 54898761531676,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-42_1a8d37d8-f87a-4be8-b0ee-6d3cb6e85b9d.jpg?v=1796696415",
+   "published_at": "2026-12-10T16:52:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:53:03Z"
+  },
+  {
+   "id": 10940401320220,
+   "title": "Adroît Aglianico Tres Pinos Creek Vineyard San Benito County 2020",
+   "handle": "adroit-aglianico-tres-pinos-creek-vineyard-san-benito-county-2020",
+   "url": "https://lastbottlewines.com/products/adroit-aglianico-tres-pinos-creek-vineyard-san-benito-county-2020",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 32.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000096",
+   "variant_id": 54423194927388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-15_2.jpg?v=1786731558",
+   "published_at": "2026-12-10T16:51:58-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:53:03Z"
+  },
+  {
+   "id": 10807833526556,
+   "title": "Collector's Edition 6-Pack Mystery Case",
+   "handle": "collectors-edition-6-pack-mystery-case",
+   "url": "https://lastbottlewines.com/products/collectors-edition-6-pack-mystery-case",
+   "status": "other",
+   "available": false,
+   "price": 399.0,
+   "retail": 1340.0,
+   "discount": 70,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014089",
+   "variant_id": 54019772612892,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/unnamed_21.jpg?v=1776400783",
+   "published_at": "2026-12-10T16:50:45-08:00",
+   "tags": [
+    "freeship:1",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:53:03Z"
+  },
+  {
    "id": 9658992066844,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Stags Leap District Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2021-13182",
@@ -74,30 +147,6 @@
    "first_seen": "2026-12-11T00:43:53Z"
   },
   {
-   "id": 11101191209244,
-   "title": "Hundred Acre Cabernet Sauvignon Wraith Napa Valley 2017",
-   "handle": "hundred-acre-cabernet-sauvignon-wraith-napa-valley-2017-1",
-   "url": "https://lastbottlewines.com/products/hundred-acre-cabernet-sauvignon-wraith-napa-valley-2017-1",
-   "status": "other",
-   "available": true,
-   "price": 479.0,
-   "retail": 750.0,
-   "discount": 36,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1004199",
-   "variant_id": 55040343277852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-62_1cad6fa6-de38-428d-b635-70a44047ad89.jpg?v=1796443903",
-   "published_at": "2026-12-10T16:39:55-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:40:50Z"
-  },
-  {
    "id": 10988728254748,
    "title": "Mullan Road Red Blend Winemaker Selection Royal Slope 2021",
    "handle": "mullan-road-red-blend-winemaker-selection-royal-slope-2021",
@@ -116,34 +165,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26.jpg?v=1796186577",
    "published_at": "2026-12-10T16:37:36-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T00:37:50Z"
-  },
-  {
-   "id": 11047185219868,
-   "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
-   "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
-   "url": "https://lastbottlewines.com/products/sinnet-extended-tirage-brut-nature-north-coast-2018",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013990",
-   "variant_id": 54862004683036,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SinnetExtendedTirageBrutNatureNorthCoast2018_1013990_LB_BottleShot-22.jpg?v=1795816814",
-   "published_at": "2026-12-10T16:32:10-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-11T00:34:46Z"
   },
   {
    "id": 11047185645852,
