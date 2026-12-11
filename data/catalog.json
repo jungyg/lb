@@ -115,8 +115,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
    "published_at": "2026-12-10T19:28:11-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:29:57Z"
   },
@@ -192,29 +191,6 @@
    "first_seen": "2026-12-11T03:26:53Z"
   },
   {
-   "id": 11018873274652,
-   "title": "Keller Estate Syrah Precioso Petaluma Gap Sonoma County 2022",
-   "handle": "keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
-   "url": "https://lastbottlewines.com/products/keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 70.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000778",
-   "variant_id": 54740704690460,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_425c45f3-9733-4c51-b2b0-d99472d8613b.jpg?v=1796791193",
-   "published_at": "2026-12-10T19:23:53-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:26:53Z"
-  },
-  {
    "id": 10756720820508,
    "title": "Beaulieu Vineyards BV Cabernet Sauvignon Napa Valley 2022",
    "handle": "beaulieu-vineyards-bv-cabernet-sauvignon-napa-valley-2022",
@@ -236,31 +212,6 @@
     "display:no-seo",
     "freeship:1",
     "freeship:2"
-   ],
-   "first_seen": "2026-12-11T03:20:47Z"
-  },
-  {
-   "id": 10660934385948,
-   "title": "Alberto Voerzio La Serra Barolo 2021",
-   "handle": "alberto-voerzio-la-serra-barolo-2021",
-   "url": "https://lastbottlewines.com/products/alberto-voerzio-la-serra-barolo-2021",
-   "status": "other",
-   "available": false,
-   "price": 59.0,
-   "retail": 140.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011487",
-   "variant_id": 53345844658460,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/AlbertoVoerzioLaSerraBarolo2021_1011487_BottleShot.jpg?v=1768757028",
-   "published_at": "2026-12-10T19:20:15-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:3"
    ],
    "first_seen": "2026-12-11T03:20:47Z"
   },
