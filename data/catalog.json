@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10980510761244,
+   "title": "Meteor Vineyard Estate Cabernet Sauvignon Perseid Coombsville Napa Valley 2015 (Magnum 1.5L)",
+   "handle": "meteor-vineyard-estate-cabernet-sauvignon-perseid-coombsville-napa-valley-2015-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-perseid-coombsville-napa-valley-2015-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 119.0,
+   "retail": 340.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000525",
+   "variant_id": 54577310597404,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MeteorVineyardEstateCabernetSauvignonPerseidNapaValley_Magnum_VintageRemoved__LB_Marathon.jpg?v=1796952829",
+   "published_at": "2026-12-11T12:34:11-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:35:11Z"
+  },
+  {
    "id": 10873372279068,
    "title": "Head High Syrah Sonoma County 2023",
    "handle": "head-high-syrah-sonoma-county-2023",
@@ -93,8 +117,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_61fec72e-bead-4cd5-b5c4-829c46674c72.jpg?v=1796699531",
    "published_at": "2026-12-11T12:17:59-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T20:19:47Z"
   },
