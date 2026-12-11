@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10956457017628,
+   "title": "Chateau Les Gravieres Saint-Émilion Grand Cru 2022",
+   "handle": "chateau-les-gravieres-saint-emilion-grand-cru-2022",
+   "url": "https://lastbottlewines.com/products/chateau-les-gravieres-saint-emilion-grand-cru-2022",
+   "status": "other",
+   "available": true,
+   "price": 23.0,
+   "retail": 45.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013813",
+   "variant_id": 54468800413980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013813.jpg?v=1791584859",
+   "published_at": "2026-12-11T07:06:15-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:06:46Z"
+  },
+  {
    "id": 10847014453532,
    "title": "Keplinger Cabernet Sauvignon Oakville Ranch Oakville Napa Valley 2022",
    "handle": "keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
@@ -94,34 +119,9 @@
    "published_at": "2026-12-11T06:57:06-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-11T14:57:39Z"
-  },
-  {
-   "id": 10744257020188,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
-   "status": "other",
-   "available": true,
-   "price": 109.0,
-   "retail": 370.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2010,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012988",
-   "variant_id": 53796680204572,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-81.jpg?v=1786171909",
-   "published_at": "2026-12-11T06:19:00-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T14:21:20Z"
   },
   {
    "id": 10824217919772,
