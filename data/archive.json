@@ -1,6 +1,32 @@
 {
- "current": "hiller-zweigelt-rose-niederosterreich-2025",
+ "current": "morlet-family-vineyards-cabernet-sauvignon-mon-chevalier-knights-valley-2014",
  "offers": [
+  {
+   "ids": [
+    10796522897692
+   ],
+   "handles": [
+    "morlet-family-vineyards-cabernet-sauvignon-mon-chevalier-knights-valley-2014"
+   ],
+   "first_seen": "2026-12-11T19:01:24Z",
+   "featured": [
+    "2026-12-11T19:01:24Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 89.0,
+   "retail": 250.0,
+   "discount": 64,
+   "title": "Morlet Family Vineyards Cabernet Sauvignon Mon Chevalier Knights Valley 2014",
+   "vintage": 2014,
+   "url": "https://lastbottlewines.com/products/morlet-family-vineyards-cabernet-sauvignon-mon-chevalier-knights-valley-2014",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Morlet_1013794_LB_BottleShot_2.jpg?v=1782508171",
+   "sku": "1013794",
+   "free_ship": 1,
+   "published_at": "2026-12-11T11:00:00-08:00"
+  },
   {
    "ids": [
     10982385680668

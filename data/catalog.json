@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10796522897692,
+   "title": "Morlet Family Vineyards Cabernet Sauvignon Mon Chevalier Knights Valley 2014",
+   "handle": "morlet-family-vineyards-cabernet-sauvignon-mon-chevalier-knights-valley-2014",
+   "url": "https://lastbottlewines.com/products/morlet-family-vineyards-cabernet-sauvignon-mon-chevalier-knights-valley-2014",
+   "status": "other",
+   "available": true,
+   "price": 89.0,
+   "retail": 250.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "WineBid",
+   "sku": "1013794",
+   "variant_id": 53990991692060,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Morlet_1013794_LB_BottleShot_2.jpg?v=1782508171",
+   "published_at": "2026-12-11T11:00:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:01:24Z"
+  },
+  {
    "id": 10729722970396,
    "title": "Une Femme Sparkling The Betty California NV",
    "handle": "une-femme-sparkling-the-betty-california-nv",
@@ -119,8 +143,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/6ee7d297-12e3-448b-a2b4-77da20de6cc3.jpg?v=1793379306",
    "published_at": "2026-12-11T10:43:16-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T18:46:08Z"
   },
@@ -143,8 +166,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23.jpg?v=1796094332",
    "published_at": "2026-12-11T10:39:27-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T18:40:03Z"
   },
@@ -170,29 +192,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T18:40:03Z"
-  },
-  {
-   "id": 11005809656092,
-   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2022",
-   "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022",
-   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 48.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000753",
-   "variant_id": 54681687523612,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8.jpg?v=1795565936",
-   "published_at": "2026-12-11T10:34:14-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T18:37:03Z"
   },
   {
    "id": 10800252289308,
