@@ -1,6 +1,80 @@
 {
  "products": [
   {
+   "id": 11074862317852,
+   "title": "Vasse Felix Chardonnay Heytesbury Margaret River 2023",
+   "handle": "vasse-felix-chardonnay-heytesbury-margaret-river-2023",
+   "url": "https://lastbottlewines.com/products/vasse-felix-chardonnay-heytesbury-margaret-river-2023",
+   "status": "other",
+   "available": true,
+   "price": 64.0,
+   "retail": 100.0,
+   "discount": 36,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000995",
+   "variant_id": 54961885151516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-113.jpg?v=1796698251",
+   "published_at": "2026-12-10T21:59:38-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:00:38Z"
+  },
+  {
+   "id": 10828863635740,
+   "title": "Emeritus Vineyards Pinot Noir Wesley's Reserve Hallberg Ranch Vineyard Russian River Valley 2022 (Half Bottle 375mL)",
+   "handle": "emeritus-vineyards-pinot-noir-wesleys-reserve-hallberg-ranch-vineyard-russian-river-valley-2022-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/emeritus-vineyards-pinot-noir-wesleys-reserve-hallberg-ranch-vineyard-russian-river-valley-2022-half-bottle-375ml",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 40.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014181",
+   "variant_id": 54079734874396,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Emeritus_1014181_LB_BottleShot_2.jpg?v=1782232160",
+   "published_at": "2026-12-10T21:59:36-08:00",
+   "tags": [
+    "freeship:1",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:00:38Z"
+  },
+  {
+   "id": 10660909711644,
+   "title": "Armida Zinfandel Dry Creek Valley 2021",
+   "handle": "armida-zinfandel-dry-creek-valley-2021",
+   "url": "https://lastbottlewines.com/products/armida-zinfandel-dry-creek-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 25.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010220",
+   "variant_id": 53345810776348,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010220-839472.jpg?v=1769556342",
+   "published_at": "2026-12-10T21:58:49-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:00:38Z"
+  },
+  {
    "id": 11054373110044,
    "title": "Maison Roche de Bellene Clos Saint-Jean Chassagne-Montrachet Premier Cru 2020",
    "handle": "maison-roche-de-bellene-clos-saint-jean-chassagne-montrachet-premier-cru-2020",
@@ -51,56 +125,6 @@
    "first_seen": "2026-12-11T05:54:35Z"
   },
   {
-   "id": 10772224803100,
-   "title": "Edict Cabernet Sauvignon Collinetta Oakville Napa Valley 2023",
-   "handle": "edict-cabernet-sauvignon-collinetta-vineyard-oakville-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/edict-cabernet-sauvignon-collinetta-vineyard-oakville-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 120.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013467",
-   "variant_id": 53926882574620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013467_LB_BottleShot.jpg?v=1771435275",
-   "published_at": "2026-12-10T21:53:23-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:51:35Z"
-  },
-  {
-   "id": 11047020331292,
-   "title": "D'Angelo Aglianico Canneto Basilicata 2016",
-   "handle": "d-angelo-aglianico-canneto-basilicata-2016",
-   "url": "https://lastbottlewines.com/products/d-angelo-aglianico-canneto-basilicata-2016",
-   "status": "other",
-   "available": true,
-   "price": 16.0,
-   "retail": 40.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013427",
-   "variant_id": 54861613170972,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-25_2c210ef5-53a5-4112-8e7f-d744a51e00a2.jpg?v=1796686516",
-   "published_at": "2026-12-10T21:48:23-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:48:34Z"
-  },
-  {
    "id": 10744256626972,
    "title": "Champagne LeClerc Briant Blanc de Blancs Extra Brut 2018",
    "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
@@ -120,33 +144,9 @@
    "published_at": "2026-12-10T21:48:22-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T05:48:34Z"
-  },
-  {
-   "id": 10786970108188,
-   "title": "Bodegas Los Astrales Ribera del Duero Astrales 2019",
-   "handle": "bodegas-los-astrales-ribera-del-duero-astrales-2020",
-   "url": "https://lastbottlewines.com/products/bodegas-los-astrales-ribera-del-duero-astrales-2020",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 60.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1020012",
-   "variant_id": 53962239508764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-09_4e8a306c-f89a-4182-bb18-fd8545eb7de9.jpg?v=1796684933",
-   "published_at": "2026-12-10T21:33:33-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T05:36:35Z"
   },
   {
    "id": 10744257151260,
