@@ -1,12 +1,61 @@
 {
  "products": [
   {
+   "id": 10931066339612,
+   "title": "Pope Valley Winery Sauvignon Blanc Parcel 3 Napa Valley 2025",
+   "handle": "pope-valley-winery-sauvignon-blanc-parcel-3-napa-valley-2025",
+   "url": "https://lastbottlewines.com/products/pope-valley-winery-sauvignon-blanc-parcel-3-napa-valley-2025",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 32.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000064",
+   "variant_id": 54400515113244,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Pope_Valley_SBL25_Parcel_3_NV_2000064_LB_BottleShot.jpg?v=1790032783",
+   "published_at": "2026-12-10T18:17:04-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:17:33Z"
+  },
+  {
+   "id": 10662986416412,
+   "title": "Benmar Pinot Noir Above the Clouds Willamette Valley 2023",
+   "handle": "benmar-pinot-noir-above-the-clouds-willamette-valley-2023",
+   "url": "https://lastbottlewines.com/products/benmar-pinot-noir-above-the-clouds-willamette-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 80.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011796",
+   "variant_id": 53352339865884,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011796-813584.jpg?v=1764816592",
+   "published_at": "2026-12-10T18:16:11-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:17:33Z"
+  },
+  {
    "id": 10660922425628,
    "title": "Gary Farrell Chardonnay La Rinconada Vineyard Santa Rita Hills 2021",
    "handle": "gary-farrell-chardonnay-la-rinconada-vineyard-santa-rita-hills-2021",
    "url": "https://lastbottlewines.com/products/gary-farrell-chardonnay-la-rinconada-vineyard-santa-rita-hills-2021",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 26.0,
    "retail": 65.0,
    "discount": 60,
@@ -118,8 +167,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_2.jpg?v=1796156647",
    "published_at": "2026-12-10T18:02:52-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:05:33Z"
   },
@@ -195,29 +243,6 @@
     "last-bottle-credit-awarded"
    ],
    "first_seen": "2026-12-11T02:02:23Z"
-  },
-  {
-   "id": 11054378221852,
-   "title": "Red Car Chardonnay Mohrhardt Ridge Vineyard Fort Ross-Seaview 2022",
-   "handle": "red-car-chardonnay-mohrhardt-ridge-vineyard-fort-ross-seaview-2022",
-   "url": "https://lastbottlewines.com/products/red-car-chardonnay-mohrhardt-ridge-vineyard-fort-ross-seaview-2022",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 58.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012999",
-   "variant_id": 54898761531676,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-42_1a8d37d8-f87a-4be8-b0ee-6d3cb6e85b9d.jpg?v=1796696415",
-   "published_at": "2026-12-10T16:52:00-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T00:53:03Z"
   },
   {
    "id": 10807833526556,
