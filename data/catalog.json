@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11005809623324,
+   "title": "Amista Mourvedre Morningsong Vineyard Dry Creek Valley 2022",
+   "handle": "amista-mourvedre-morningsong-vineyard-dry-creek-valley-2022",
+   "url": "https://lastbottlewines.com/products/amista-mourvedre-morningsong-vineyard-dry-creek-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 52.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000752",
+   "variant_id": 54681687490844,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-4.jpg?v=1795561939",
+   "published_at": "2026-12-10T16:04:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:04:39Z"
+  },
+  {
+   "id": 10942603067676,
+   "title": "Heymann-Löwenstein Riesling Trockenbeerenauslese Uhlen Laubach Mosel 2019 (Half Bottle 375mL)",
+   "handle": "heymann-lowenstein-riesling-trockenbeerenauslese-uhlen-laubach-mosel-2019-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-trockenbeerenauslese-uhlen-laubach-mosel-2019-half-bottle-375ml",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 295.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000416",
+   "variant_id": 54428589424924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-83_c869c4a0-7ae6-4043-a626-dd4747596706.jpg?v=1796699263",
+   "published_at": "2026-12-10T16:03:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:04:39Z"
+  },
+  {
    "id": 10660931502364,
    "title": "Champagne André Robert Blanc de Blancs Terre du Mesnil Brut Grand Cru 2017",
    "handle": "champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
@@ -31,7 +79,7 @@
    "handle": "harvest-napa-cab-6-bottle-mystery-case",
    "url": "https://lastbottlewines.com/products/harvest-napa-cab-6-bottle-mystery-case",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 299.0,
    "retail": 872.0,
    "discount": 66,
@@ -92,34 +140,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-11_7e5042ba-2fe6-4b10-abe4-8f86d4254c54.jpg?v=1796435449",
    "published_at": "2026-12-10T16:00:01-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T00:01:31Z"
-  },
-  {
-   "id": 10934925132060,
-   "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
-   "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
-   "url": "https://lastbottlewines.com/products/famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 60.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014122",
-   "variant_id": 54410141040924,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_17d4706b-71f9-4467-bc59-aeb97508c8fd.jpg?v=1795828432",
-   "published_at": "2026-12-10T15:55:43-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:58:31Z"
   },
   {
    "id": 11047185645852,
@@ -140,58 +163,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
    "published_at": "2026-12-10T15:54:00-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T23:55:21Z"
-  },
-  {
-   "id": 10988728287516,
-   "title": "Mullan Road Chardonnay Royal Slope 2023",
-   "handle": "mullan-road-chardonnay-royal-slope-2023",
-   "url": "https://lastbottlewines.com/products/mullan-road-chardonnay-royal-slope-2023",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 35.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000625",
-   "variant_id": 54623748522268,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
-   "published_at": "2026-12-10T15:47:56-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:49:19Z"
-  },
-  {
-   "id": 10980516102428,
-   "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
-   "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
-   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-willamette-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 70.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000695",
-   "variant_id": 54577355718940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
-   "published_at": "2026-12-10T15:45:20-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-10T23:46:17Z"
   },
   {
    "id": 10976368951580,
@@ -216,29 +190,6 @@
     "freeship:3"
    ],
    "first_seen": "2026-12-10T23:43:24Z"
-  },
-  {
-   "id": 10979763683612,
-   "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2017",
-   "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
-   "url": "https://lastbottlewines.com/products/breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 80.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000632",
-   "variant_id": 54574716518684,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40.jpg?v=1795573050",
-   "published_at": "2026-12-10T15:35:12-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-10T23:37:16Z"
   },
   {
    "id": 9658990493980,
