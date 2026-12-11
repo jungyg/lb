@@ -1,6 +1,79 @@
 {
  "products": [
   {
+   "id": 11047020757276,
+   "title": "Emmolo Sparkling N3 California NV",
+   "handle": "emmolo-sparkling-n3-california-nv",
+   "url": "https://lastbottlewines.com/products/emmolo-sparkling-n3-california-nv",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 50.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000898",
+   "variant_id": 54861613629724,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-11_4291ce2d-ab39-46ad-965a-aa8db72e7eb3.jpg?v=1796685113",
+   "published_at": "2026-12-11T00:04:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:04:16Z"
+  },
+  {
+   "id": 9658814136604,
+   "title": "The Vice American Paradox Cabernet Sauvignon Napa Valley 2017",
+   "handle": "the-vice-american-paradox-cabernet-sauvignon-napa-valley-2017-10978",
+   "url": "https://lastbottlewines.com/products/the-vice-american-paradox-cabernet-sauvignon-napa-valley-2017-10978",
+   "status": "other",
+   "available": true,
+   "price": 55.0,
+   "retail": 95.0,
+   "discount": 42,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1006206",
+   "variant_id": 49891046162716,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB2QE0PG-656817.jpg?v=1726270123",
+   "published_at": "2026-12-11T00:02:55-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:04:16Z"
+  },
+  {
+   "id": 10660914725148,
+   "title": "The Vice Cabernet Sauvignon The Hostage Oak Knoll Napa Valley 2019",
+   "handle": "the-vice-cabernet-sauvignon-the-hostage-oak-knoll-napa-valley-2019",
+   "url": "https://lastbottlewines.com/products/the-vice-cabernet-sauvignon-the-hostage-oak-knoll-napa-valley-2019",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 88.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011224",
+   "variant_id": 53345815789852,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011224-907131.jpg?v=1763797848",
+   "published_at": "2026-12-11T00:02:01-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:04:16Z"
+  },
+  {
    "id": 10941470408988,
    "title": "Ca Rome Cerretta Barolo 2018",
    "handle": "ca-rome-cerretta-barolo-2018",
@@ -75,30 +148,6 @@
    "first_seen": "2026-12-11T07:49:13Z"
   },
   {
-   "id": 11054378418460,
-   "title": "Maison Roche de Bellene Volnay Les Caillerets Premier Cru 2020",
-   "handle": "maison-roche-de-bellene-volnay-les-caillerets-premier-cru-2020",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-volnay-les-caillerets-premier-cru-2020",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 130.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1006776",
-   "variant_id": 54898761761052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-19_f9149f99-49ae-497a-aa8f-8952ccde7f56.jpg?v=1796676860",
-   "published_at": "2026-12-10T23:45:25-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:46:12Z"
-  },
-  {
    "id": 10958666531100,
    "title": "Jessie's Grove Winery Steel Chardonnay Lodi 2024",
    "handle": "jessie-s-grove-winery-steel-chardonnay-lodi-2024",
@@ -117,8 +166,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-55.jpg?v=1795829191",
    "published_at": "2026-12-10T23:42:09-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T07:43:14Z"
   },
@@ -144,29 +192,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T07:43:14Z"
-  },
-  {
-   "id": 9658798342428,
-   "title": "Champagne Paul Dethune Brut Grand Cru NV",
-   "handle": "champagne-paul-dethune-brut-grand-cru-nv-10810",
-   "url": "https://lastbottlewines.com/products/champagne-paul-dethune-brut-grand-cru-nv-10810",
-   "status": "other",
-   "available": true,
-   "price": 48.0,
-   "retail": 70.0,
-   "discount": 31,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000442",
-   "variant_id": 49891010838812,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB34RED2-175933.jpg?v=1726269851",
-   "published_at": "2026-12-10T23:39:09-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T07:40:14Z"
   },
   {
    "id": 10800252289308,
