@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10798292074780,
+   "title": "Iris Vineyards Chardonnay Willamette Valley 2021",
+   "handle": "iris-vineyards-chardonnay-willamette-valley-2021",
+   "url": "https://lastbottlewines.com/products/iris-vineyards-chardonnay-willamette-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 30.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "WineBid",
+   "sku": "1012364",
+   "variant_id": 53994496819484,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8214.jpg?v=1774545110",
+   "published_at": "2026-12-10T22:37:22-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:40:00Z"
+  },
+  {
    "id": 10941470310684,
    "title": "Typicite Pinot Noir Dutton Ranch Russian River Valley 2021",
    "handle": "typicite-pinot-noir-dutton-ranch-russian-river-valley-2021",
@@ -19,7 +43,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_3.jpg?v=1786937670",
    "published_at": "2026-12-10T22:36:46-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T06:36:50Z"
   },
@@ -42,8 +67,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8004.jpg?v=1785397021",
    "published_at": "2026-12-10T22:36:45-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T06:36:50Z"
   },
@@ -143,32 +167,6 @@
    "first_seen": "2026-12-11T06:27:46Z"
   },
   {
-   "id": 10660935008540,
-   "title": "Champagne Gardet Cuvée Charles Gardet Prestige Brut 2008",
-   "handle": "champagne-gardet-cuvee-charles-gardet-prestige-brut-2008",
-   "url": "https://lastbottlewines.com/products/champagne-gardet-cuvee-charles-gardet-prestige-brut-2008",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 160.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2008,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010099",
-   "variant_id": 53345845281052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010099_LB_BottleShot.jpg?v=1780705801",
-   "published_at": "2026-12-10T22:24:09-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:24:47Z"
-  },
-  {
    "id": 10660906959132,
    "title": "Byrd Vineyard Cabernet Sauvignon Reserve Mendocino County 2019",
    "handle": "byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
@@ -209,29 +207,6 @@
    "variant_id": 54415112962332,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-2_2.jpg?v=1786661772",
    "published_at": "2026-12-10T22:15:11-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:15:44Z"
-  },
-  {
-   "id": 11047020003612,
-   "title": "Martellotto Cabernet Sauvignon Bar None Stag's Leap Napa Valley 2023",
-   "handle": "martellotto-cabernet-sauvignon-bar-none-stag-s-leap-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/martellotto-cabernet-sauvignon-bar-none-stag-s-leap-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 45.0,
-   "retail": 150.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013481",
-   "variant_id": 54861612843292,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-28.jpg?v=1796687020",
-   "published_at": "2026-12-10T22:14:38-08:00",
    "tags": [
     "freeship:1"
    ],
