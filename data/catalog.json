@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10660916592924,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2008",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2008",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2008",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 370.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2008,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010860",
+   "variant_id": 53345820934428,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-26_7a80f170-d7ba-4dbb-86d5-09c0b8d71b83.jpg?v=1787097649",
+   "published_at": "2026-12-11T09:26:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:27:20Z"
+  },
+  {
+   "id": 10796090786076,
+   "title": "Jean-Luc Colombo La Divine Côte-Rôtie 2023",
+   "handle": "jean-luc-colombo-la-divine-cote-rotie-2023",
+   "url": "https://lastbottlewines.com/products/jean-luc-colombo-la-divine-cote-rotie-2023",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Vin DiVino LLC dba Gonzalez Byass USA",
+   "sku": "1013736",
+   "variant_id": 53989720195356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013736_LB_BottleShot.jpg?v=1775580539",
+   "published_at": "2026-12-11T09:25:27-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:27:20Z"
+  },
+  {
    "id": 11105362379036,
    "title": "North Valley Vineyards Pinot Noir Thoma Vineyard Dundee Hills Willamette Valley 2021",
    "handle": "north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
@@ -74,30 +123,6 @@
    "first_seen": "2026-12-11T17:21:18Z"
   },
   {
-   "id": 11077861605660,
-   "title": "Château La Fleur-Pétrus Pomerol 2020",
-   "handle": "chateau-la-fleur-petrus-pomerol-2020",
-   "url": "https://lastbottlewines.com/products/chateau-la-fleur-petrus-pomerol-2020",
-   "status": "other",
-   "available": true,
-   "price": 229.0,
-   "retail": 350.0,
-   "discount": 35,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000827",
-   "variant_id": 54974999626012,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-47_5abe3ff6-5c86-4095-b02b-72effc450ef4.jpg?v=1796442862",
-   "published_at": "2026-12-11T09:15:00-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T17:15:12Z"
-  },
-  {
    "id": 9658990625052,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Oakville Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-oakville-napa-valley-2021-13177",
@@ -117,8 +142,7 @@
    "published_at": "2026-12-11T09:11:12-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T17:15:12Z"
   },
@@ -166,29 +190,6 @@
    "tags": [
     "freeship:1",
     "freeship:2"
-   ],
-   "first_seen": "2026-12-11T17:02:02Z"
-  },
-  {
-   "id": 11018873241884,
-   "title": "Keller Estate Pinot Noir Precioso Petaluma Gap Sonoma County 2023",
-   "handle": "keller-estate-pinot-noir-precioso-petaluma-gap-sonoma-county-2023",
-   "url": "https://lastbottlewines.com/products/keller-estate-pinot-noir-precioso-petaluma-gap-sonoma-county-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 70.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000777",
-   "variant_id": 54740704657692,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_3e2c9a65-4b4b-4358-b453-03464347ef12.jpg?v=1796791382",
-   "published_at": "2026-12-11T09:01:18-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-11T17:02:02Z"
   },
