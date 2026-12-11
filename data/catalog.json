@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 9658971881756,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Rancho El Adobe Vineyard Chiles Valley Napa Valley 2014",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 160.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000927",
+   "variant_id": 49891389440284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKXOY2R-924320.jpg?v=1726272797",
+   "published_at": "2026-12-11T05:23:09-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T13:23:47Z"
+  },
+  {
    "id": 10744256626972,
    "title": "Champagne LeClerc Briant Blanc de Blancs Extra Brut 2018",
    "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
@@ -117,8 +141,7 @@
    "published_at": "2026-12-11T04:44:13-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T12:44:23Z"
   },
