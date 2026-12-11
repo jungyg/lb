@@ -93,8 +93,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-099.jpg?v=1796697430",
    "published_at": "2026-12-10T19:41:33-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:42:08Z"
   },
@@ -121,29 +120,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T03:42:08Z"
-  },
-  {
-   "id": 10936543117596,
-   "title": "Grape Culture Cabernet Sauvignon Dualridge Vineyard Howell Mountain Napa Valley 2022",
-   "handle": "grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 175.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000376",
-   "variant_id": 54413151338780,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-42.jpg?v=1796092561",
-   "published_at": "2026-12-10T19:35:12-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:35:59Z"
   },
   {
    "id": 10934925132060,
@@ -912,6 +888,7 @@
    "tags": [
     "freeship:1",
     "freeship:2",
+    "Marathon",
     "pdp",
     "product:welcome_flow",
     "status:pdp"
