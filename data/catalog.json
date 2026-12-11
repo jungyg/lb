@@ -97,30 +97,6 @@
    "first_seen": "2026-12-11T18:31:00Z"
   },
   {
-   "id": 11081873457436,
-   "title": "Cordant Pinot Noir Hyperbole Central Coast 2022",
-   "handle": "cordant-pinot-noir-hyperbole-central-coast-2022",
-   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-hyperbole-central-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 48.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000973",
-   "variant_id": 54988731318556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-1_1bda5437-1e09-4a4b-aace-54056e6e8efb.jpg?v=1797009934",
-   "published_at": "2026-12-11T10:18:30-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T18:18:43Z"
-  },
-  {
    "id": 11047185842460,
    "title": "Champagne Carole Haudot Blanc de Blancs Selection Parcellaire La Cul Crut Extra Brut NV",
    "handle": "champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
@@ -143,30 +119,6 @@
     "freeship:2"
    ],
    "first_seen": "2026-12-11T18:18:43Z"
-  },
-  {
-   "id": 10802253758748,
-   "title": "Mystery Red Blend Napa Valley NV13",
-   "handle": "mystery-red-blend-napa-valley-2013",
-   "url": "https://lastbottlewines.com/products/mystery-red-blend-napa-valley-2013",
-   "status": "other",
-   "available": true,
-   "price": 18.0,
-   "retail": 50.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Mystery",
-   "sku": "1014020",
-   "variant_id": 54003871351068,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064_1.jpg?v=1790886230",
-   "published_at": "2026-12-11T10:10:45-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-11T18:12:35Z"
   },
   {
    "id": 11054378320156,
