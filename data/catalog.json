@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11047020396828,
+   "title": "Champagne Chaudron Grande Réserve Brut NV",
+   "handle": "champagne-chaudron-grande-reserve-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-chaudron-grande-reserve-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 70.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007471",
+   "variant_id": 54861613269276,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-36_c8e5a7f3-aebe-4857-b03e-a902e3a1383b.jpg?v=1796689346",
+   "published_at": "2026-12-11T00:48:30-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:49:29Z"
+  },
+  {
+   "id": 11054373699868,
+   "title": "Cobb Pinot Noir Sonoma Coast 2022",
+   "handle": "cobb-pinot-noir-sonoma-coast-2022",
+   "url": "https://lastbottlewines.com/products/cobb-pinot-noir-sonoma-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 36.0,
+   "retail": 70.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008637",
+   "variant_id": 54898751602972,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-06_3a439711-05d3-49bf-8e0a-92bd8c084891.jpg?v=1796675797",
+   "published_at": "2026-12-11T00:47:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:49:29Z"
+  },
+  {
    "id": 10824217919772,
    "title": "Joseph Paget Pouilly-Fuissé 2023",
    "handle": "joseph-paget-pouilly-fuisse-2023",
@@ -75,54 +123,6 @@
    "first_seen": "2026-12-11T08:40:23Z"
   },
   {
-   "id": 10798292861212,
-   "title": "Harrow Cellars Merlot Ravenswood Vineyard Moon Mountain District 2020",
-   "handle": "harrow-cellars-merlot-ravenswood-vineyard-moon-mountain-district-2020",
-   "url": "https://lastbottlewines.com/products/harrow-cellars-merlot-ravenswood-vineyard-moon-mountain-district-2020",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 75.0,
-   "discount": 81,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "WineBid",
-   "sku": "1012085",
-   "variant_id": 53994497605916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8221.jpg?v=1774286577",
-   "published_at": "2026-12-11T00:35:31-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T08:37:24Z"
-  },
-  {
-   "id": 10660919279900,
-   "title": "Keenan Cabernet Sauvignon Reserve Spring Mountain District Napa Valley 2020",
-   "handle": "keenan-cabernet-sauvignon-reserve-spring-mountain-district-napa-valley-2020",
-   "url": "https://lastbottlewines.com/products/keenan-cabernet-sauvignon-reserve-spring-mountain-district-napa-valley-2020",
-   "status": "other",
-   "available": true,
-   "price": 45.0,
-   "retail": 130.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011447",
-   "variant_id": 53345823686940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011447-540048.jpg?v=1763797873",
-   "published_at": "2026-12-11T00:31:33-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T08:34:21Z"
-  },
-  {
    "id": 10784465387804,
    "title": "Les Vignerons Corsicans Rosé Terra Nostra Corse 2024",
    "handle": "les-vignerons-corsicans-rose-terra-nostra-corse-2024",
@@ -168,29 +168,6 @@
     "freeship:4"
    ],
    "first_seen": "2026-12-11T08:28:20Z"
-  },
-  {
-   "id": 10660933337372,
-   "title": "Caymus Vineyards Cabernet Sauvignon Napa Valley 2023 (1-Liter)",
-   "handle": "caymus-vineyards-cabernet-sauvignon-napa-valley-2023-1-liter",
-   "url": "https://lastbottlewines.com/products/caymus-vineyards-cabernet-sauvignon-napa-valley-2023-1-liter",
-   "status": "other",
-   "available": true,
-   "price": 68.0,
-   "retail": 100.0,
-   "discount": 32,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012423",
-   "variant_id": 53345843609884,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012423_LB_BottleShot-5.jpg?v=1787863811",
-   "published_at": "2026-12-11T00:25:15-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T08:25:19Z"
   },
   {
    "id": 10800252289308,
