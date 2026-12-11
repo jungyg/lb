@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047185645852,
+   "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
+   "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 40.0,
+   "discount": 35,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008931",
+   "variant_id": 54862005109020,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
+   "published_at": "2026-12-11T04:16:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T12:17:10Z"
+  },
+  {
    "id": 10988728287516,
    "title": "Mullan Road Chardonnay Royal Slope 2023",
    "handle": "mullan-road-chardonnay-royal-slope-2023",
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8212.jpg?v=1785396802",
    "published_at": "2026-12-11T03:54:45-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T11:56:08Z"
   },
@@ -144,29 +167,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T11:53:10Z"
-  },
-  {
-   "id": 10936431477020,
-   "title": "Eichenstein Sauvignon Blanc Knott South Tyrol 2024",
-   "handle": "eichenstein-sauvignon-blanc-knott-south-tyrol-2024",
-   "url": "https://lastbottlewines.com/products/eichenstein-sauvignon-blanc-knott-south-tyrol-2024",
-   "status": "other",
-   "available": true,
-   "price": 34.0,
-   "retail": 70.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013974",
-   "variant_id": 54412981731612,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013974.jpg?v=1788372236",
-   "published_at": "2026-12-11T03:49:55-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T11:50:07Z"
   },
   {
    "id": 10800252289308,
