@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11077861671196,
+   "title": "Château Clinet Pomerol 2020",
+   "handle": "chateau-clinet-pomerol-2020",
+   "url": "https://lastbottlewines.com/products/chateau-clinet-pomerol-2020",
+   "status": "other",
+   "available": true,
+   "price": 95.0,
+   "retail": 150.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000826",
+   "variant_id": 54974999658780,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-44_9a870f65-ea5c-4a7f-bd06-b1a15e4922b6.jpg?v=1796442666",
+   "published_at": "2026-12-11T09:55:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:57:29Z"
+  },
+  {
    "id": 10837256306972,
    "title": "Domaine Besson Chablis Les Clos Grand Cru 2023",
    "handle": "domaine-besson-chablis-les-clos-grand-cru-2023",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3.jpg?v=1795561239",
    "published_at": "2026-12-11T09:38:38-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T17:39:25Z"
   },
