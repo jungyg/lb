@@ -1,6 +1,81 @@
 {
  "products": [
   {
+   "id": 10983115981084,
+   "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
+   "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+   "url": "https://lastbottlewines.com/products/bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 18.0,
+   "discount": 33,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000706",
+   "variant_id": 54600477311260,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
+   "published_at": "2026-12-10T17:35:15-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:17:08Z"
+  },
+  {
+   "id": 10846355259676,
+   "title": "Salvestrin Sauvignon Blanc Napa Valley 2023",
+   "handle": "salvestrin-sauvignon-blanc-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/salvestrin-sauvignon-blanc-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 41.0,
+   "discount": 46,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015255",
+   "variant_id": 54134637560092,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Salvestrin_1015255_LB_BottleShot.jpg?v=1780075479",
+   "published_at": "2026-12-10T17:34:11-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:35:18Z"
+  },
+  {
+   "id": 10936559042844,
+   "title": "Grape Culture Chardonnay Sangiacomo Roberts Road Vineyard Sonoma Coast 2023",
+   "handle": "grape-culture-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
+   "url": "https://lastbottlewines.com/products/grape-culture-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000036",
+   "variant_id": 54413169819932,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000036.jpg?v=1788378590",
+   "published_at": "2026-12-10T17:32:44-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-11T01:35:18Z"
+  },
+  {
    "id": 10906711195932,
    "title": "Benoit Chauveau Calcaire Coteaux du Giennois Blanc 2025",
    "handle": "benoit-chauveau-calcaire-coteaux-du-giennois-blanc-2025",
@@ -43,32 +118,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
    "published_at": "2026-12-10T17:32:15-08:00",
    "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T01:32:24Z"
-  },
-  {
-   "id": 10658600550684,
-   "title": "Etude Pinot Gris Grace Benoist Ranch Carneros 2022",
-   "handle": "etude-pinot-gris-grace-benoist-ranch-carneros-2022",
-   "url": "https://lastbottlewines.com/products/etude-pinot-gris-grace-benoist-ranch-carneros-2022",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 35.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012432",
-   "variant_id": 53339311800604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012432-856210.jpg?v=1766041499",
-   "published_at": "2026-12-10T17:31:25-08:00",
-   "tags": [
     "freeship:1",
-    "freeship:6",
-    "last-bottle-credit-awarded",
     "Marathon"
    ],
    "first_seen": "2026-12-11T01:32:24Z"
@@ -92,8 +142,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
    "published_at": "2026-12-10T17:30:57-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T01:32:24Z"
   },
@@ -139,83 +188,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-24_de05cced-9692-4c43-bd86-dd56f5307847.jpg?v=1796692732",
    "published_at": "2026-12-10T17:22:57-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T01:23:12Z"
-  },
-  {
-   "id": 11081873817884,
-   "title": "Cordant White Blend Resolution Paso Robles 2023",
-   "handle": "cordant-white-blend-resolution-paso-robles-2023",
-   "url": "https://lastbottlewines.com/products/cordant-white-blend-resolution-paso-robles-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 38.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000966",
-   "variant_id": 54988731875612,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/resolution2023.jpg?v=1796927788",
-   "published_at": "2026-12-10T17:22:10-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:23:12Z"
-  },
-  {
-   "id": 10612575863068,
-   "title": "Ca'Erto Soave Classico 2023",
-   "handle": "caerto-soave-classico-2023",
-   "url": "https://lastbottlewines.com/products/caerto-soave-classico-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 28.0,
-   "discount": 46,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007679",
-   "variant_id": 53006027948316,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007679-820474.jpg?v=1758318702",
-   "published_at": "2026-12-10T17:18:34-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:20:11Z"
-  },
-  {
-   "id": 10983115981084,
-   "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
-   "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
-   "url": "https://lastbottlewines.com/products/bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 18.0,
-   "discount": 33,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000706",
-   "variant_id": 54600477311260,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
-   "published_at": "2026-12-10T17:15:29-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:17:08Z"
   },
   {
    "id": 10964412793116,
