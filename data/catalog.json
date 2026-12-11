@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10800250945820,
+   "title": "Edge Hill Red Blend Mixed Blacks Napa Valley 2013",
+   "handle": "edge-hill-red-blend-mixed-blacks-napa-valley-2013",
+   "url": "https://lastbottlewines.com/products/edge-hill-red-blend-mixed-blacks-napa-valley-2013",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 150.0,
+   "discount": 74,
+   "free_ship": 1,
+   "vintage": 2013,
+   "is_wine": true,
+   "vendor": "Joel Gott Wines LLC",
+   "sku": "1013632",
+   "variant_id": 53998398046492,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-03_edd945d2-5d72-4660-96a8-ef39d37eb0cc.jpg?v=1796682338",
+   "published_at": "2026-12-11T01:35:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:37:44Z"
+  },
+  {
    "id": 9659016184092,
    "title": "Kosich Pinot Noir Family Reserve Sonoma Coast 2020",
    "handle": "kosich-pinot-noir-family-reserve-sonoma-coast-2020-13342",
@@ -118,32 +142,6 @@
    "variant_id": 54066828542236,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013994_LB_BottleShot.jpg?v=1778022222",
    "published_at": "2026-12-11T01:22:16-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T09:22:36Z"
-  },
-  {
-   "id": 10784460374300,
-   "title": "Campo alle Comete Stupore Bolgheri Rosso 2023",
-   "handle": "campo-alle-comete-stupore-bolgheri-rosso-2023",
-   "url": "https://lastbottlewines.com/products/campo-alle-comete-stupore-bolgheri-rosso-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 50.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012465",
-   "variant_id": 53955703832860,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012465_LB_BottleShot.jpg?v=1774109337",
-   "published_at": "2026-12-11T01:21:15-08:00",
    "tags": [
     "freeship:1",
     "freeship:6",
