@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10776094671132,
+   "title": "Amor Fati Syrah Santa Maria Valley 2023",
+   "handle": "amor-fati-syrah-santa-maria-valley-2023",
+   "url": "https://lastbottlewines.com/products/amor-fati-syrah-santa-maria-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 69.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013531",
+   "variant_id": 53936560767260,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013531_LB_BottleShot.jpg?v=1772470485",
+   "published_at": "2026-12-10T16:30:35-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:31:46Z"
+  },
+  {
    "id": 10660914987292,
    "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2005",
    "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2005",
@@ -118,30 +143,6 @@
    "published_at": "2026-12-10T16:13:18-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-11T00:13:38Z"
-  },
-  {
-   "id": 10795671027996,
-   "title": "Armida Zinfandel Maple Vineyards Dry Creek Valley 2019",
-   "handle": "armida-zinfandel-maple-vineyards-dry-creek-valley-2019",
-   "url": "https://lastbottlewines.com/products/armida-zinfandel-maple-vineyards-dry-creek-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 52.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Wines by Volume",
-   "sku": "1013585",
-   "variant_id": 53987580870940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013585_LB_BottleShot.jpg?v=1787870171",
-   "published_at": "2026-12-10T16:10:43-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
    ],
    "first_seen": "2026-12-11T00:13:38Z"
   },
