@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10936431477020,
+   "title": "Eichenstein Sauvignon Blanc Knott South Tyrol 2024",
+   "handle": "eichenstein-sauvignon-blanc-knott-south-tyrol-2024",
+   "url": "https://lastbottlewines.com/products/eichenstein-sauvignon-blanc-knott-south-tyrol-2024",
+   "status": "other",
+   "available": true,
+   "price": 34.0,
+   "retail": 70.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013974",
+   "variant_id": 54412981731612,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013974.jpg?v=1788372236",
+   "published_at": "2026-12-11T03:49:55-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:50:07Z"
+  },
+  {
+   "id": 11081818308892,
+   "title": "Thomas Fogarty Pinot Noir La Vida Bella Vineyard Santa Cruz Mountains 2022",
+   "handle": "thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
+   "url": "https://lastbottlewines.com/products/thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
+   "status": "other",
+   "available": true,
+   "price": 27.0,
+   "retail": 85.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001072",
+   "variant_id": 54988579635484,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_aebffb93-36d9-4dce-9b88-a8d2996cfa0c.jpg?v=1796699735",
+   "published_at": "2026-12-11T03:47:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:50:07Z"
+  },
+  {
    "id": 10744257020188,
    "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
    "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
@@ -76,30 +124,6 @@
    "first_seen": "2026-12-11T11:41:08Z"
   },
   {
-   "id": 11074862547228,
-   "title": "Domaine Chanson Les Grèves Beaune Premier Cru 2021",
-   "handle": "domaine-chanson-les-greves-beaune-premier-cru-2021",
-   "url": "https://lastbottlewines.com/products/domaine-chanson-les-greves-beaune-premier-cru-2021",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 110.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014029",
-   "variant_id": 54961885380892,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-089.jpg?v=1796693468",
-   "published_at": "2026-12-11T03:35:21-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T11:38:13Z"
-  },
-  {
    "id": 10660922786076,
    "title": "Ochota Barrels Gamay Price of Silence Adelaide Hills 2023",
    "handle": "ochota-barrels-gamay-price-of-silence-adelaide-hills-2023",
@@ -119,8 +143,7 @@
    "published_at": "2026-12-11T03:32:03-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T11:32:13Z"
   },
