@@ -1,6 +1,103 @@
 {
  "products": [
   {
+   "id": 10660931502364,
+   "title": "Champagne André Robert Blanc de Blancs Terre du Mesnil Brut Grand Cru 2017",
+   "handle": "champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
+   "url": "https://lastbottlewines.com/products/champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
+   "status": "other",
+   "available": true,
+   "price": 99.0,
+   "retail": 140.0,
+   "discount": 29,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000145",
+   "variant_id": 53345841774876,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1000145-839093.jpg?v=1763797938",
+   "published_at": "2026-12-10T16:00:39-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:01:31Z"
+  },
+  {
+   "id": 10978498183452,
+   "title": "Harvest Napa Cab 6-Bottle Mystery Case",
+   "handle": "harvest-napa-cab-6-bottle-mystery-case",
+   "url": "https://lastbottlewines.com/products/harvest-napa-cab-6-bottle-mystery-case",
+   "status": "other",
+   "available": true,
+   "price": 299.0,
+   "retail": 872.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000676",
+   "variant_id": 54571965022492,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/HarvestMystery_6_CABERNET12.jpg?v=1790703876",
+   "published_at": "2026-12-10T16:00:37-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:01:31Z"
+  },
+  {
+   "id": 11056749773084,
+   "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2019",
+   "handle": "solomon-hills-estate-chardonnay-santa-maria-valley-2019",
+   "url": "https://lastbottlewines.com/products/solomon-hills-estate-chardonnay-santa-maria-valley-2019",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001001",
+   "variant_id": 54907821228316,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_199df25d-ddd4-4df4-8eaa-03e5d64e4ec5.jpg?v=1796427540",
+   "published_at": "2026-12-10T16:00:35-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:01:31Z"
+  },
+  {
+   "id": 10979815719196,
+   "title": "Seckinger Riesling Vom Löss Pfalz 2021",
+   "handle": "seckinger-riesling-vom-loss-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-riesling-vom-loss-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 20.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000363",
+   "variant_id": 54574847787292,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-11_7e5042ba-2fe6-4b10-abe4-8f86d4254c54.jpg?v=1796435449",
+   "published_at": "2026-12-10T16:00:01-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:01:31Z"
+  },
+  {
    "id": 10934925132060,
    "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
    "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
@@ -116,8 +213,7 @@
    "published_at": "2026-12-10T15:41:12-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-10T23:43:24Z"
   },
@@ -164,7 +260,8 @@
    "published_at": "2026-12-10T14:57:46-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6"
+    "freeship:6",
+    "Marathon"
    ],
    "first_seen": "2026-12-10T22:58:11Z"
   },
