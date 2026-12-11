@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10941445144860,
+   "title": "Alphonse Mellot Les Romains Sancerre 2025",
+   "handle": "alphonse-mellot-les-romains-sancerre-2025",
+   "url": "https://lastbottlewines.com/products/alphonse-mellot-les-romains-sancerre-2025",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 90.0,
+   "discount": 34,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013880",
+   "variant_id": 54425023643932,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
+   "published_at": "2026-12-11T03:52:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:53:10Z"
+  },
+  {
    "id": 10936431477020,
    "title": "Eichenstein Sauvignon Blanc Knott South Tyrol 2024",
    "handle": "eichenstein-sauvignon-blanc-knott-south-tyrol-2024",
@@ -118,8 +142,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-49_e29d6f54-5667-4ca5-9e54-e44c5fc926f1.jpg?v=1795830934",
    "published_at": "2026-12-11T03:38:10-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T11:41:08Z"
   },
@@ -167,30 +190,6 @@
    "published_at": "2026-12-11T03:30:45-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-11T11:32:13Z"
-  },
-  {
-   "id": 9658986987804,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Atlas Peak Napa Valley 2020",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-atlas-peak-napa-valley-2020-13167",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-atlas-peak-napa-valley-2020-13167",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 110.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000984",
-   "variant_id": 49891421815068,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_0372.jpg?v=1787173108",
-   "published_at": "2026-12-11T03:29:04-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
    ],
    "first_seen": "2026-12-11T11:32:13Z"
   },
