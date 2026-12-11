@@ -141,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7486.jpg?v=1772649437",
    "published_at": "2026-12-11T00:30:10-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T08:31:20Z"
   },
@@ -192,29 +191,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T08:25:19Z"
-  },
-  {
-   "id": 10941302669596,
-   "title": "Pope Valley Winery Sangiovese Rosé Napa Valley 2024",
-   "handle": "pope-valley-winery-sangiovese-rose-napa-valley-2024",
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-sangiovese-rose-napa-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 36.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000086",
-   "variant_id": 54424670667036,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-59_dd5a4d71-a3ac-42b2-975b-ffd050f7324e.jpg?v=1787191830",
-   "published_at": "2026-12-11T00:13:50-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T08:16:17Z"
   },
   {
    "id": 10800252289308,
