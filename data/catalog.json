@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10980516102428,
+   "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
+   "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
+   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-willamette-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 70.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000695",
+   "variant_id": 54577355718940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
+   "published_at": "2026-12-11T04:07:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T12:08:09Z"
+  },
+  {
    "id": 10936559042844,
    "title": "Grape Culture Chardonnay Sangiacomo Roberts Road Vineyard Sonoma Coast 2023",
    "handle": "grape-culture-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013974.jpg?v=1788372236",
    "published_at": "2026-12-11T03:49:55-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T11:50:07Z"
   },
