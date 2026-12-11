@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11005809656092,
+   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2022",
+   "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022",
+   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 48.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000753",
+   "variant_id": 54681687523612,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8.jpg?v=1795565936",
+   "published_at": "2026-12-11T10:34:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:37:03Z"
+  },
+  {
    "id": 10962215960860,
    "title": "Negretti Barolo Rive 2021",
    "handle": "negretti-barolo-rive-2021",
@@ -74,31 +98,6 @@
    "first_seen": "2026-12-11T18:18:43Z"
   },
   {
-   "id": 10612484800796,
-   "title": "World's End Proprietary Red Rocksteady Reserve Napa Valley 2016",
-   "handle": "worlds-end-proprietary-red-rocksteady-reserve-napa-valley-2016",
-   "url": "https://lastbottlewines.com/products/worlds-end-proprietary-red-rocksteady-reserve-napa-valley-2016",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 85.0,
-   "discount": 74,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBEC0CQW",
-   "variant_id": 53005906968860,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-21_b4a122ac-b246-446b-aef1-eab6868ed60b.jpg?v=1796854298",
-   "published_at": "2026-12-11T10:15:29-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T18:15:35Z"
-  },
-  {
    "id": 10802253758748,
    "title": "Mystery Red Blend Napa Valley NV13",
    "handle": "mystery-red-blend-napa-valley-2013",
@@ -141,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_8c78e3f6-77d4-4091-b586-9523cc90fed4.jpg?v=1796695465",
    "published_at": "2026-12-11T10:08:57-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T18:09:35Z"
   },
