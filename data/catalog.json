@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047019872540,
+   "title": "Olet'te Sparkling Blanc de Blancs California Brut NV",
+   "handle": "olet-te-sparkling-blanc-de-blancs-california-brut-nv",
+   "url": "https://lastbottlewines.com/products/olet-te-sparkling-blanc-de-blancs-california-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 50.0,
+   "discount": 42,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000418",
+   "variant_id": 54861612712220,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-31_8f737b37-1f9d-48dd-936b-4c5d14f2bbfd.jpg?v=1796688838",
+   "published_at": "2026-12-11T01:37:59-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:40:47Z"
+  },
+  {
    "id": 10800250945820,
    "title": "Edge Hill Red Blend Mixed Blacks Napa Valley 2013",
    "handle": "edge-hill-red-blend-mixed-blacks-napa-valley-2013",
@@ -172,29 +196,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T09:19:34Z"
-  },
-  {
-   "id": 10942602903836,
-   "title": "Heymann-Löwenstein Riesling Auslese Goldkapsel Uhlen Roth Lay Mosel 2007 (Half Bottle 375mL)",
-   "handle": "heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2007-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2007-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 70.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2007,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000411",
-   "variant_id": 54428589261084,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-54.jpg?v=1796172348",
-   "published_at": "2026-12-11T01:04:10-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T09:04:30Z"
   },
   {
    "id": 10800252289308,
