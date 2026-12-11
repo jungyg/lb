@@ -18722,7 +18722,7 @@
     "dailyoffer",
     "pdp"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 36.0,
    "retail": 89.0,
    "discount": 60,

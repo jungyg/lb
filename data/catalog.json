@@ -141,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Angela21_CHD_Marathon_2.jpg?v=1795571760",
    "published_at": "2026-12-11T12:03:05-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T20:04:39Z"
   },
@@ -168,31 +167,6 @@
     "freeship:1",
     "freeship:4",
     "last-bottle-credit-awarded"
-   ],
-   "first_seen": "2026-12-11T20:01:35Z"
-  },
-  {
-   "id": 10729722970396,
-   "title": "Une Femme Sparkling The Betty California NV",
-   "handle": "une-femme-sparkling-the-betty-california-nv",
-   "url": "https://lastbottlewines.com/products/une-femme-sparkling-the-betty-california-nv",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 29.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000613",
-   "variant_id": 53681954062620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Une_Femme_Sparkling_The_Betty_California_NV_1000613_BottleShot.jpg?v=1768414445",
-   "published_at": "2026-12-11T12:00:54-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:4"
    ],
    "first_seen": "2026-12-11T20:01:35Z"
   },
@@ -758,6 +732,7 @@
    "tags": [
     "freeship:1",
     "freeship:3",
+    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
