@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10936543117596,
+   "title": "Grape Culture Cabernet Sauvignon Dualridge Vineyard Howell Mountain Napa Valley 2022",
+   "handle": "grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 175.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000376",
+   "variant_id": 54413151338780,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-42.jpg?v=1796092561",
+   "published_at": "2026-12-10T19:35:12-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:35:59Z"
+  },
+  {
    "id": 10934925132060,
    "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
    "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
@@ -116,8 +140,7 @@
    "published_at": "2026-12-10T19:26:38-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-11T03:29:57Z"
   },
@@ -190,33 +213,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T03:26:53Z"
-  },
-  {
-   "id": 10660904370460,
-   "title": "Nellcôte Cabernet Sauvignon Rutherford Reserve Napa Valley 2021",
-   "handle": "nellcote-cabernet-sauvignon-rutherford-reserve-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/nellcote-cabernet-sauvignon-rutherford-reserve-napa-valley-2021",
-   "status": "pdp",
-   "available": true,
-   "price": 49.0,
-   "retail": 150.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007721",
-   "variant_id": 53345805435164,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007721-657981.jpg?v=1763797795",
-   "published_at": "2026-12-10T19:21:04-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:2",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-12-11T03:23:50Z"
   },
   {
    "id": 10756720820508,
@@ -408,7 +404,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
    "published_at": "2026-12-10T15:54:00-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-10T23:55:21Z"
   },
