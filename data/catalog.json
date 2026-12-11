@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660935139612,
+   "title": "Frank Family Vineyards Chardonnay Lewis Vineyard Carneros 2022",
+   "handle": "frank-family-vineyards-chardonnay-lewis-vineyard-carneros-2022",
+   "url": "https://lastbottlewines.com/products/frank-family-vineyards-chardonnay-lewis-vineyard-carneros-2022",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 85.0,
+   "discount": 54,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012633",
+   "variant_id": 53345845412124,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012633-365910.jpg?v=1766041515",
+   "published_at": "2026-12-11T02:00:01-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:01:50Z"
+  },
+  {
    "id": 10931066077468,
    "title": "Pope Valley Winery Proprietary Blend Delavina Napa Valley 2023",
    "handle": "pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
@@ -118,8 +142,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-51.jpg?v=1786165164",
    "published_at": "2026-12-11T01:47:33-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T09:49:48Z"
   },
@@ -145,30 +168,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T09:40:47Z"
-  },
-  {
-   "id": 9659016184092,
-   "title": "Kosich Pinot Noir Family Reserve Sonoma Coast 2020",
-   "handle": "kosich-pinot-noir-family-reserve-sonoma-coast-2020-13342",
-   "url": "https://lastbottlewines.com/products/kosich-pinot-noir-family-reserve-sonoma-coast-2020-13342",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 75.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1009804",
-   "variant_id": 49891467854108,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB7DUNEJT-187931.jpg?v=1726273451",
-   "published_at": "2026-12-11T01:30:26-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-11T09:31:40Z"
   },
   {
    "id": 10800252289308,
