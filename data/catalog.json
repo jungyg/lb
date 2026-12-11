@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10744257020188,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 370.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2010,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012988",
+   "variant_id": 53796680204572,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-81.jpg?v=1786171909",
+   "published_at": "2026-12-11T03:44:35-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:47:08Z"
+  },
+  {
    "id": 10678310928668,
    "title": "Etude Chardonnay Grace Benoist Ranch Carneros 2022",
    "handle": "etude-chardonnay-grace-benoist-ranch-carneros-2022",
@@ -118,8 +143,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MeteorVineyardEstateCabernetSauvignonPerseidNapaValley_Magnum_VintageScrub__LB_Marathon_1.jpg?v=1796920869",
    "published_at": "2026-12-11T03:30:45-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T11:32:13Z"
   },
@@ -146,29 +170,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T11:32:13Z"
-  },
-  {
-   "id": 11054373077276,
-   "title": "Maison Roche de Bellene Gevrey-Chambertin Premier Cru 2020",
-   "handle": "maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 200.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015328",
-   "variant_id": 54898750816540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-36_c1dfe2f8-e6d1-4718-ab18-ae4572cf7a78.jpg?v=1796695384",
-   "published_at": "2026-12-11T03:18:55-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T11:19:58Z"
   },
   {
    "id": 10800252289308,
