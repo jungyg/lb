@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10660899914012,
+   "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
+   "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 65.0,
+   "retail": 175.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "LBT36XM6P",
+   "variant_id": 53345795571996,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBT36XM6P-526243_23c71b88-639e-467d-b591-4b0aa3bd5335.jpg?v=1763797769",
+   "published_at": "2026-12-11T07:26:12-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:27:59Z"
+  },
+  {
+   "id": 11081874702620,
+   "title": "Cordant Grenache Cain Vineyard Willow Creek District of Paso Robles 2022",
+   "handle": "cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
+   "url": "https://lastbottlewines.com/products/cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000977",
+   "variant_id": 54988738625820,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/caingrenache21.jpg?v=1796927069",
+   "published_at": "2026-12-11T07:25:07-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:27:59Z"
+  },
+  {
    "id": 11047185219868,
    "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
    "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
@@ -70,55 +118,6 @@
    "published_at": "2026-12-11T07:17:44-08:00",
    "tags": [
     "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
-   "id": 11018873274652,
-   "title": "Keller Estate Syrah Precioso Petaluma Gap Sonoma County 2022",
-   "handle": "keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
-   "url": "https://lastbottlewines.com/products/keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 70.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000778",
-   "variant_id": 54740704690460,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_425c45f3-9733-4c51-b2b0-d99472d8613b.jpg?v=1796791193",
-   "published_at": "2026-12-11T07:17:03-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
-   "id": 10873394659612,
-   "title": "Podere le Ripi Lupi e Sirene Brunello di Montalcino Riserva 2018",
-   "handle": "podere-le-ripi-lupi-e-sirene-brunello-di-montalcino-riserva-2018",
-   "url": "https://lastbottlewines.com/products/podere-le-ripi-lupi-e-sirene-brunello-di-montalcino-riserva-2018",
-   "status": "other",
-   "available": true,
-   "price": 99.0,
-   "retail": 120.0,
-   "discount": 18,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015542",
-   "variant_id": 54216161624348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Podere_le_Ripi_Lupi_e_Sirene_1015542_LB_BottleShot.jpg?v=1786120937",
-   "published_at": "2026-12-11T07:15:34-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
     "Marathon"
    ],
    "first_seen": "2026-12-11T15:15:50Z"
