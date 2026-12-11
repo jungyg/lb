@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10612124680476,
+   "title": "Mystery Cabernet Sauvignon Napa Valley 2020 (chappellet)",
+   "handle": "mystery-cabernet-sauvignon-napa-valley-2020-chappellet",
+   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-napa-valley-2020-chappellet",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 95.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012098",
+   "variant_id": 53005457293596,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012098-119277.jpg?v=1769209271",
+   "published_at": "2026-12-10T23:10:26-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:13:05Z"
+  },
+  {
    "id": 11047019839772,
    "title": "Chateau de la Bottiere Julienas Vielles Vignes 2019",
    "handle": "chateau-de-la-bottiere-julienas-vielles-vignes-2019-1",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-17_6f470f22-16fc-4806-bde3-e886ced47a89.jpg?v=1796676700",
    "published_at": "2026-12-10T22:51:54-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T06:52:05Z"
   },
