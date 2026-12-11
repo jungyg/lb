@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10979819290908,
+   "title": "Tour Saint Martin Rouge Pommerais Menetou Salon 2022",
+   "handle": "tour-saint-martin-rouge-pommerais-menetou-salon-2022",
+   "url": "https://lastbottlewines.com/products/tour-saint-martin-rouge-pommerais-menetou-salon-2022",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 50.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000315",
+   "variant_id": 54574857748764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-69.jpg?v=1795650963",
+   "published_at": "2026-12-11T07:30:26-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:30:59Z"
+  },
+  {
    "id": 10660899914012,
    "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
    "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
@@ -116,30 +140,6 @@
    "variant_id": 54988332794140,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
    "published_at": "2026-12-11T07:17:44-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
-   "id": 11037371629852,
-   "title": "Broc Cellars Zinfandel Wirth Vineyard Solano County Green Valley 2022",
-   "handle": "broc-cellars-zinfandel-wirth-vineyard-solano-county-green-valley-2022",
-   "url": "https://lastbottlewines.com/products/broc-cellars-zinfandel-wirth-vineyard-solano-county-green-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 32.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000836",
-   "variant_id": 54825432416540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-14.jpg?v=1795574216",
-   "published_at": "2026-12-11T07:13:43-08:00",
    "tags": [
     "freeship:1"
    ],
