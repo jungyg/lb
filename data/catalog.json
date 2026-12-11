@@ -148,52 +148,6 @@
    "first_seen": "2026-12-11T02:08:29Z"
   },
   {
-   "id": 10979815653660,
-   "title": "Seckinger Weiss Zügellos Pfalz 2021",
-   "handle": "seckinger-weiss-zugellos-pfalz-2021",
-   "url": "https://lastbottlewines.com/products/seckinger-weiss-zugellos-pfalz-2021",
-   "status": "other",
-   "available": true,
-   "price": 10.0,
-   "retail": 25.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000365",
-   "variant_id": 54574847721756,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_2.jpg?v=1796156647",
-   "published_at": "2026-12-10T18:02:52-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T02:05:33Z"
-  },
-  {
-   "id": 10962215993628,
-   "title": "Negretti Mirau Barolo 2021",
-   "handle": "negretti-mirau-barolo-2021",
-   "url": "https://lastbottlewines.com/products/negretti-mirau-barolo-2021",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 80.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014046",
-   "variant_id": 54486490808604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014046.jpg?v=1791588094",
-   "published_at": "2026-12-10T18:01:05-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T02:02:23Z"
-  },
-  {
    "id": 10828863766812,
    "title": "Emeritus Vineyards Pinot Noir Hallberg Ranch Vineyard Russian River Valley 2022 (Half Bottle 375mL)",
    "handle": "emeritus-vineyards-pinot-noir-hallberg-ranch-vineyard-russian-river-valley-2022-half-bottle-375ml",
