@@ -55,9 +55,9 @@
    "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
    "status": "other",
    "available": true,
-   "price": 219.0,
+   "price": 199.0,
    "retail": 750.0,
-   "discount": 71,
+   "discount": 73,
    "free_ship": 1,
    "vintage": 2016,
    "is_wine": true,
@@ -115,8 +115,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014045.jpg?v=1791588311",
    "published_at": "2026-12-11T10:30:05-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T18:31:00Z"
   },
@@ -656,6 +655,7 @@
    "tags": [
     "freeship:1",
     "freeship:2",
+    "Marathon",
     "status:pdp"
    ],
    "first_seen": "2026-10-19T23:15:23Z"

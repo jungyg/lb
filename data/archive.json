@@ -1,6 +1,32 @@
 {
- "current": "negretti-barolo-rive-2021",
+ "current": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022",
  "offers": [
+  {
+   "ids": [
+    11005809656092
+   ],
+   "handles": [
+    "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022"
+   ],
+   "first_seen": "2026-12-11T18:37:03Z",
+   "featured": [
+    "2026-12-11T18:49:11Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 19.0,
+   "retail": 48.0,
+   "discount": 60,
+   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8.jpg?v=1795565936",
+   "sku": "2000753",
+   "free_ship": 1,
+   "published_at": "2026-12-11T10:34:14-08:00"
+  },
   {
    "ids": [
     10962215960860
@@ -90,16 +116,28 @@
     "other"
    ],
    "marathon": true,
-   "price": 219.0,
+   "price": 199.0,
    "retail": 750.0,
-   "discount": 71,
+   "discount": 73,
    "title": "Meteor Vineyard Estate Cabernet Sauvignon Family Reserve Coombsville Napa Valley 2016 (Magnum 1.5L)",
    "vintage": 2016,
    "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_7d3f812e-e909-4e5d-a03e-edd01f19700f.jpg?v=1796850005",
    "sku": "1010865",
    "free_ship": 1,
-   "published_at": "2026-12-11T10:37:07-08:00"
+   "published_at": "2026-12-11T10:37:07-08:00",
+   "prices": [
+    {
+     "at": "2026-12-11T18:40:03Z",
+     "price": 219.0,
+     "retail": 750.0
+    },
+    {
+     "at": "2026-12-11T18:49:11Z",
+     "price": 199.0,
+     "retail": 750.0
+    }
+   ]
   },
   {
    "ids": [
@@ -127,30 +165,6 @@
    "sku": "1007991",
    "free_ship": 2,
    "published_at": "2026-12-03T10:00:17-08:00"
-  },
-  {
-   "ids": [
-    11005809656092
-   ],
-   "handles": [
-    "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022"
-   ],
-   "first_seen": "2026-12-11T18:37:03Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 19.0,
-   "retail": 48.0,
-   "discount": 60,
-   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8.jpg?v=1795565936",
-   "sku": "2000753",
-   "free_ship": 1,
-   "published_at": "2026-12-11T10:34:14-08:00"
   },
   {
    "ids": [
@@ -17030,7 +17044,7 @@
     "other",
     "pdp"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 59.0,
    "retail": 111.0,
    "discount": 47,
