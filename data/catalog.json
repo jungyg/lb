@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10873691930908,
+   "title": "Maison Roche de Bellene Vieilles Vignes Meursault 2022",
+   "handle": "maison-roche-de-bellene-vieilles-vignes-meursault-2022",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-vieilles-vignes-meursault-2022",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 100.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015360",
+   "variant_id": 54216794013980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-23.jpg?v=1786143591",
+   "published_at": "2026-12-11T09:43:53-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:45:28Z"
+  },
+  {
    "id": 10979816276252,
    "title": "2 Vite Rosso Campania 2020",
    "handle": "2-vite-rosso-campania-2020",
@@ -97,30 +121,6 @@
    "first_seen": "2026-12-11T17:30:20Z"
   },
   {
-   "id": 10660916592924,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2008",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2008",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2008",
-   "status": "other",
-   "available": true,
-   "price": 109.0,
-   "retail": 370.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2008,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010860",
-   "variant_id": 53345820934428,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-26_7a80f170-d7ba-4dbb-86d5-09c0b8d71b83.jpg?v=1787097649",
-   "published_at": "2026-12-11T09:26:18-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T17:27:20Z"
-  },
-  {
    "id": 10796090786076,
    "title": "Jean-Luc Colombo La Divine Côte-Rôtie 2023",
    "handle": "jean-luc-colombo-la-divine-cote-rotie-2023",
@@ -166,29 +166,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T17:24:18Z"
-  },
-  {
-   "id": 11054378189084,
-   "title": "Tassi Rosso di Montalcino 193 Greppino 2021",
-   "handle": "tassi-rosso-di-montalcino-193-greppino-2021",
-   "url": "https://lastbottlewines.com/products/tassi-rosso-di-montalcino-193-greppino-2021",
-   "status": "other",
-   "available": true,
-   "price": 50.0,
-   "retail": 125.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013304",
-   "variant_id": 54898761498908,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-02_3c0a3433-8863-40f3-8592-495eced0c71f.jpg?v=1796675107",
-   "published_at": "2026-12-11T09:20:50-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T17:21:18Z"
   },
   {
    "id": 10800252289308,
