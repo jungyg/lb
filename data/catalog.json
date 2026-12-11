@@ -1,6 +1,33 @@
 {
  "products": [
   {
+   "id": 10979816210716,
+   "title": "Domaine de l'Accent Accenteur Blanc Mont Baudile 2023",
+   "handle": "domaine-de-l-accent-accenteur-blanc-mont-baudile-2023",
+   "url": "https://lastbottlewines.com/products/domaine-de-l-accent-accenteur-blanc-mont-baudile-2023",
+   "status": "other",
+   "available": true,
+   "price": 13.0,
+   "retail": 30.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013980",
+   "variant_id": 54574849458460,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-38.jpg?v=1795722425",
+   "published_at": "2026-12-11T03:20:43-08:00",
+   "tags": [
+    "collection:vinousvalues",
+    "display:seo",
+    "freeship:1",
+    "Marathon",
+    "wine-searcher"
+   ],
+   "first_seen": "2026-12-11T11:23:01Z"
+  },
+  {
    "id": 11054373077276,
    "title": "Maison Roche de Bellene Gevrey-Chambertin Premier Cru 2020",
    "handle": "maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
@@ -143,8 +170,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_20e61138-a3e3-4896-8827-14c8710ec8b9.jpg?v=1796201505",
    "published_at": "2026-12-11T03:03:04-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T11:04:54Z"
   },
@@ -170,30 +196,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T10:58:54Z"
-  },
-  {
-   "id": 10705891426588,
-   "title": "Hiller Simone Grüner Veltliner I Queen & Pulka Valley 2024",
-   "handle": "hiller-simone-gruner-veltliner-i-queen-pulka-valley-2024",
-   "url": "https://lastbottlewines.com/products/hiller-simone-gruner-veltliner-i-queen-pulka-valley-2024",
-   "status": "other",
-   "available": false,
-   "price": 19.0,
-   "retail": 35.0,
-   "discount": 46,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010007",
-   "variant_id": 53556262207772,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010007-160392.jpg?v=1769209179",
-   "published_at": "2026-12-11T02:53:10-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T10:55:53Z"
   },
   {
    "id": 10800252289308,
