@@ -1,6 +1,57 @@
 {
  "products": [
   {
+   "id": 10979763650844,
+   "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2018",
+   "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
+   "url": "https://lastbottlewines.com/products/breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 80.0,
+   "discount": 70,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000633",
+   "variant_id": 54574716485916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-35_cb5d6e05-885d-4ee7-99b1-6c564953803c.jpg?v=1795573462",
+   "published_at": "2026-12-11T11:48:37-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:49:31Z"
+  },
+  {
+   "id": 10942787715356,
+   "title": "Rudius Cabernet Sauvignon K.E. Oakville Napa Valley 2023",
+   "handle": "rudius-cabernet-sauvignon-k-e-oakville-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/rudius-cabernet-sauvignon-k-e-oakville-napa-valley-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 39.0,
+   "retail": 142.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000244",
+   "variant_id": 54429008331036,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Rudius_CSV23_K_E_Oakville_NV_2000244_LB_BottleShot.jpg?v=1787354234",
+   "published_at": "2026-12-11T11:46:35-08:00",
+   "tags": [
+    "backup",
+    "freeship:1",
+    "freeship:3",
+    "Marathon",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-11T19:49:31Z"
+  },
+  {
    "id": 11074862743836,
    "title": "Bella Union Cabernet Sauvignon Napa Valley 2022",
    "handle": "bella-union-cabernet-sauvignon-napa-valley-2022",
@@ -70,31 +121,6 @@
    "tags": [
     "freeship:1",
     "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:37:25Z"
-  },
-  {
-   "id": 10796522602780,
-   "title": "Grape Culture Cabernet Sauvignon GC22 Napa Valley 2022",
-   "handle": "grape-culture-cabernet-sauvignon-reserve-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-reserve-napa-valley-2022",
-   "status": "pdp",
-   "available": true,
-   "price": 89.0,
-   "retail": 225.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "WineBid",
-   "sku": "1013786",
-   "variant_id": 53990991397148,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013786.jpg?v=1788369708",
-   "published_at": "2026-12-11T11:36:09-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon",
-    "status:pdp"
    ],
    "first_seen": "2026-12-11T19:37:25Z"
   },
@@ -707,7 +733,6 @@
     "backup",
     "freeship:1",
     "freeship:2",
-    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
