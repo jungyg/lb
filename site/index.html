@@ -57,7 +57,16 @@
   .controls input, .controls select { font: inherit; font-size: 0.95rem; color: var(--ink); background: var(--field); border: 1px solid var(--rule); border-radius: 4px; padding: 7px 10px; }
   .controls input { flex: 1 1 220px; }
 
+  /* List sections open and close; each starts open */
   .group { padding: 30px 0 6px; }
+  .group > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; width: fit-content; }
+  .group > summary::-webkit-details-marker { display: none; }
+  .group > summary::before { content: ""; flex: none; width: 7px; height: 7px; margin: 0 2px;
+                             border-right: 2px solid var(--claret); border-bottom: 2px solid var(--claret);
+                             transform: rotate(-45deg); transition: transform 0.15s; }
+  .group[open] > summary::before { transform: rotate(45deg) translate(-2px, -2px); }
+  .group > summary:hover h2 { text-decoration: underline; text-decoration-color: var(--claret); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .group:not([open]) { padding-bottom: 0; }
   .group h2 { font: 500 1.55rem/1.2 var(--serif); margin: 0; }
   .group h2 .count { font: 400 1rem var(--sans); color: var(--muted); margin-left: 6px; }
   .group .note { margin: 4px 0 14px; color: var(--muted); font-size: 0.92rem; }
@@ -133,8 +142,10 @@
     .vint-body { padding: 0 6px 12px; }
   }
   @media (min-width: 1180px) {
-    .wrap { max-width: 1340px; }
-    main.wrap { display: grid; grid-template-columns: minmax(0, 1fr) 390px; column-gap: 48px; align-items: start; }
+    .wrap { max-width: 1480px; }
+    /* The list stops at 920px and any extra width goes to the gap, pushing the chart right */
+    main.wrap { display: grid; grid-template-columns: minmax(0, 920px) 390px; justify-content: space-between;
+                column-gap: 48px; align-items: start; }
     main.wrap > .controls, main.wrap > #list { grid-column: 1; }
     .vintages { grid-column: 2; grid-row: 1 / span 2; align-self: start; position: sticky; top: 16px;
                 max-height: calc(100vh - 32px); overflow-y: auto; margin-top: 28px; }
@@ -209,7 +220,8 @@ const SHOP = STORES[storeKey];
 const STORE = SHOP.origin + "/products/";
 const CDN = "https://cdn.shopify.com/";
 const NEW_FOR_MS = 3 * 24 * 3600e3;
-const state = { data: null, offers: new Set(), view: "orderable", q: "", sort: "newest" };
+// closed: list sections the visitor has collapsed, kept across live re-renders (a reload opens them all again)
+const state = { data: null, offers: new Set(), view: "orderable", q: "", sort: "newest", closed: new Set() };
 const $ = (s) => document.querySelector(s);
 
 function el(tag, props = {}, ...kids) {
@@ -270,7 +282,8 @@ const GROUPS = [
   { key: "extras", title: "Other items", note: "Samples, untagged listings, cool packs, and gift cards." },
   { key: "past", title: "Past offers", note: `Sold out. ${SHOP.name} keeps these pages up as an archive.` },
 ];
-const VIEWS = { orderable: ["pdp", "extras"], past: ["past"], all: ["pdp", "extras", "past"] };
+// Other items first: during a Marathon the featured wines land there.
+const VIEWS = { orderable: ["extras", "pdp"], past: ["past"], all: ["extras", "pdp", "past"] };
 
 const SORTS = {
   newest: (a, b) => (b.published_at || "").localeCompare(a.published_at || ""),
@@ -333,8 +346,8 @@ function renderList() {
     const g = GROUPS.find((x) => x.key === key);
     const items = pool.filter((p) => groupOf(p) === key && (key !== "extras" || p.available)).sort(SORTS[state.sort]);
     if (!items.length) return null;
-    return el("section", { class: "group" },
-      el("h2", {}, g.title, el("span", { class: "count" }, items.length)),
+    const group = el("details", { class: "group", open: !state.closed.has(key) },
+      el("summary", {}, el("h2", {}, g.title, el("span", { class: "count" }, items.length))),
       el("p", { class: "note" }, g.note),
       el("ol", { class: "list" }, items.map((p) =>
         el("li", { class: p.available ? "row" : "row sold" },
@@ -345,6 +358,8 @@ function renderList() {
               el("span", { class: "leader", "aria-hidden": "true" }),
               pricingNode(p)),
             el("div", { class: "meta" }, metaBits(p)))))));
+    group.addEventListener("toggle", () => (group.open ? state.closed.delete(key) : state.closed.add(key)));
+    return group;
   }).filter(Boolean);
 
   if (sections.length) return $("#list").replaceChildren(...sections);
