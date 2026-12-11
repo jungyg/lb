@@ -1,6 +1,32 @@
 {
  "products": [
   {
+   "id": 10776273649948,
+   "title": "Tempus Fugit Cabernet Sauvignon Napa Valley 2024",
+   "handle": "tempus-fugit-cabernet-sauvignon-napa-valley-2024",
+   "url": "https://lastbottlewines.com/products/tempus-fugit-cabernet-sauvignon-napa-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 100.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013508",
+   "variant_id": 53937182540060,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013508_LB_BottleShot.jpg?v=1773245438",
+   "published_at": "2026-12-10T18:38:29-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:38:39Z"
+  },
+  {
    "id": 10941301948700,
    "title": "Modus Operandi Cellars Pinot Noir UV-Laguna Vineyard Sonoma Coast 2022",
    "handle": "modus-operandi-cellars-pinot-noir-uv-laguna-vineyard-sonoma-coast-2022",
@@ -19,8 +45,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-15_1.jpg?v=1786680919",
    "published_at": "2026-12-10T18:31:57-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:32:38Z"
   },
@@ -145,29 +170,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T02:14:32Z"
-  },
-  {
-   "id": 10940402204956,
-   "title": "BOLD Chardonnay Monterey 2023",
-   "handle": "bold-chardonnay-monterey-2023",
-   "url": "https://lastbottlewines.com/products/bold-chardonnay-monterey-2023",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 25.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000105",
-   "variant_id": 54423195975964,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-12_4.jpg?v=1786936487",
-   "published_at": "2026-12-10T18:07:53-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T02:08:29Z"
   },
   {
    "id": 10828863766812,
