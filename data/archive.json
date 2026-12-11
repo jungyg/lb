@@ -165,16 +165,28 @@
     "other"
    ],
    "marathon": true,
-   "price": 49.0,
+   "price": 45.0,
    "retail": 105.0,
-   "discount": 53,
+   "discount": 57,
    "title": "Conn Creek Cabernet Sauvignon AVA Series St. Helena Napa Valley 2021",
    "vintage": 2021,
    "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-st-helena-napa-valley-2021-13181",
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKB7REQ-8429.jpg?v=1769374262",
    "sku": "1000998",
    "free_ship": 1,
-   "published_at": "2026-12-11T12:06:40-08:00"
+   "published_at": "2026-12-11T12:06:40-08:00",
+   "prices": [
+    {
+     "at": "2026-12-11T20:07:47Z",
+     "price": 49.0,
+     "retail": 105.0
+    },
+    {
+     "at": "2026-12-11T20:16:46Z",
+     "price": 45.0,
+     "retail": 105.0
+    }
+   ]
   },
   {
    "ids": [
