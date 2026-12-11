@@ -1,28 +1,53 @@
 {
  "products": [
   {
-   "id": 10983115981084,
-   "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
-   "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
-   "url": "https://lastbottlewines.com/products/bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+   "id": 11074862383388,
+   "title": "Raen Chardonnay Lady Marjorie Cuvee Sonoma Coast 2024",
+   "handle": "raen-chardonnay-lady-marjorie-cuvee-sonoma-coast-2024",
+   "url": "https://lastbottlewines.com/products/raen-chardonnay-lady-marjorie-cuvee-sonoma-coast-2024",
    "status": "other",
    "available": true,
-   "price": 12.0,
-   "retail": 18.0,
-   "discount": 33,
+   "price": 59.0,
+   "retail": 80.0,
+   "discount": 26,
    "free_ship": 1,
    "vintage": 2024,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000706",
-   "variant_id": 54600477311260,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
-   "published_at": "2026-12-10T17:35:15-08:00",
+   "sku": "1013385",
+   "variant_id": 54961885217052,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-097.jpg?v=1796697337",
+   "published_at": "2026-12-10T17:36:58-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T01:17:08Z"
+   "first_seen": "2026-12-11T01:38:17Z"
+  },
+  {
+   "id": 10612575863068,
+   "title": "Ca'Erto Soave Classico 2023",
+   "handle": "caerto-soave-classico-2023",
+   "url": "https://lastbottlewines.com/products/caerto-soave-classico-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 28.0,
+   "discount": 46,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007679",
+   "variant_id": 53006027948316,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007679-820474.jpg?v=1758318702",
+   "published_at": "2026-12-10T17:35:45-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:38:17Z"
   },
   {
    "id": 10846355259676,
@@ -118,8 +143,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
    "published_at": "2026-12-10T17:32:15-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T01:32:24Z"
   },
@@ -191,29 +215,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T01:23:12Z"
-  },
-  {
-   "id": 10964412793116,
-   "title": "Baglio Di Pianetto Bianco ViaFrancia Sicilia 2024",
-   "handle": "baglio-di-pianetto-bianco-viafrancia-sicilia-2024",
-   "url": "https://lastbottlewines.com/products/baglio-di-pianetto-bianco-viafrancia-sicilia-2024",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 60.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014118",
-   "variant_id": 54497570423068,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014118.jpg?v=1791587455",
-   "published_at": "2026-12-10T17:12:30-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T01:14:05Z"
   },
   {
    "id": 11081712075036,
