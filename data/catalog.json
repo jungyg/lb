@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10824219722012,
+   "title": "Nellcôte Cabernet Sauvignon 500 Chevaux Napa Valley 2017",
+   "handle": "nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
+   "url": "https://lastbottlewines.com/products/nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014094",
+   "variant_id": 54066832769308,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Nellcote_Cabernet_Sauvignon_500_Chevaux_Napa_Valley_2017_101409_LB_BottleShot_1.jpg?v=1793914735",
+   "published_at": "2026-12-11T11:33:17-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:34:26Z"
+  },
+  {
    "id": 10776161354012,
    "title": "Beau Vigne Cabernet Sauvignon Old Rutherford Napa Valley 2023",
    "handle": "beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
@@ -122,8 +147,7 @@
    "published_at": "2026-12-11T11:24:35-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T19:25:23Z"
   },
