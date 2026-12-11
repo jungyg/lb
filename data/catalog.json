@@ -1,6 +1,102 @@
 {
  "products": [
   {
+   "id": 9658971881756,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Rancho El Adobe Vineyard Chiles Valley Napa Valley 2014",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 160.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000927",
+   "variant_id": 49891389440284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKXOY2R-924320.jpg?v=1726272797",
+   "published_at": "2026-12-10T22:06:26-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:06:46Z"
+  },
+  {
+   "id": 10940401647900,
+   "title": "Seabold Pinot Blanc Rodnick Farm Vineyard Chalone 2024",
+   "handle": "seabold-pinot-blanc-rodnick-farm-vineyard-chalone-2024",
+   "url": "https://lastbottlewines.com/products/seabold-pinot-blanc-rodnick-farm-vineyard-chalone-2024",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 40.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000118",
+   "variant_id": 54423195320604,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-10_4.jpg?v=1786934023",
+   "published_at": "2026-12-10T22:06:06-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:06:46Z"
+  },
+  {
+   "id": 10660923736348,
+   "title": "Luna Vineyards Prosecco Brut NV",
+   "handle": "luna-vineyards-prosecco-brut-nv",
+   "url": "https://lastbottlewines.com/products/luna-vineyards-prosecco-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 25.0,
+   "discount": 44,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000358",
+   "variant_id": 53345828143388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBYMFOZD-117501.jpg?v=1769406144",
+   "published_at": "2026-12-10T22:04:49-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:06:46Z"
+  },
+  {
+   "id": 10784468893980,
+   "title": "San Filippo Brunello di Montalcino Le Lucere 2017 (Magnum 1.5L)",
+   "handle": "san-filippo-brunello-di-montalcino-le-lucere-2017-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-2017-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 169.0,
+   "retail": 325.0,
+   "discount": 48,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012473",
+   "variant_id": 53955731063068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012473_SKU_LB_BottleShot.jpg?v=1787765678",
+   "published_at": "2026-12-10T22:04:45-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:06:46Z"
+  },
+  {
    "id": 10660918886684,
    "title": "Keenan Zinfandel Napa Valley 2021",
    "handle": "keenan-zinfandel-napa-valley-2021",
@@ -69,56 +165,6 @@
    "published_at": "2026-12-10T21:59:38-08:00",
    "tags": [
     "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:00:38Z"
-  },
-  {
-   "id": 10828863635740,
-   "title": "Emeritus Vineyards Pinot Noir Wesley's Reserve Hallberg Ranch Vineyard Russian River Valley 2022 (Half Bottle 375mL)",
-   "handle": "emeritus-vineyards-pinot-noir-wesleys-reserve-hallberg-ranch-vineyard-russian-river-valley-2022-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/emeritus-vineyards-pinot-noir-wesleys-reserve-hallberg-ranch-vineyard-russian-river-valley-2022-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 40.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014181",
-   "variant_id": 54079734874396,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Emeritus_1014181_LB_BottleShot_2.jpg?v=1782232160",
-   "published_at": "2026-12-10T21:59:36-08:00",
-   "tags": [
-    "freeship:1",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:00:38Z"
-  },
-  {
-   "id": 10660909711644,
-   "title": "Armida Zinfandel Dry Creek Valley 2021",
-   "handle": "armida-zinfandel-dry-creek-valley-2021",
-   "url": "https://lastbottlewines.com/products/armida-zinfandel-dry-creek-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 25.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010220",
-   "variant_id": 53345810776348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010220-839472.jpg?v=1769556342",
-   "published_at": "2026-12-10T21:58:49-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
     "Marathon"
    ],
    "first_seen": "2026-12-11T06:00:38Z"
