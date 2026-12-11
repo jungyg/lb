@@ -91,6 +91,55 @@
   footer { margin-top: 48px; padding-top: 24px; padding-bottom: 48px; color: var(--muted); font-size: 0.85rem; }
   footer p { margin: 0; max-width: 70ch; }
 
+  /* Vintage chart: beside the list on wide screens, a collapsible panel above it otherwise */
+  .vintages { margin-top: 24px; background: var(--field); border: 1px solid var(--rule); border-radius: 6px; }
+  .vintages > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto;
+                        align-items: baseline; gap: 2px 10px; padding: 12px 14px; }
+  .vintages > summary::-webkit-details-marker { display: none; }
+  .vintages > summary h2 { grid-area: 1 / 1; font: 500 1.2rem/1.2 var(--serif); margin: 0; }
+  .vintages > summary .sub { grid-area: 2 / 1 / 3 / 3; color: var(--muted); font-size: 0.85rem; }
+  .vintages > summary::after { grid-area: 1 / 2; content: "Show"; color: var(--claret); font-size: 0.85rem; font-weight: 500; }
+  .vintages[open] > summary::after { content: "Hide"; }
+  .vint-body { padding: 0 10px 14px; }
+  .vint { width: 100%; border-collapse: separate; border-spacing: 2px; table-layout: fixed;
+          font: 500 0.74rem/1.1 var(--sans); font-variant-numeric: lining-nums tabular-nums; }
+  .vint th, .vint td { padding: 0; text-align: center; }
+  .vint col.name { width: 37%; }
+  .vint thead th { color: var(--muted); font-weight: 500; padding-bottom: 2px; }
+  .vint tbody th { text-align: left; font-weight: 400; color: var(--ink); padding: 0 4px 0 2px; }
+  .vint tr.country th { font: 600 0.66rem/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 8px 2px 2px; }
+  .vint td { height: 21px; border-radius: 3px; }
+  .vint td.na { color: var(--rule); }
+  /* One claret hue, light to dark (OKLCH L .93 → .41); dark ink on the light steps, white on the dark */
+  .s1 { background: #F8E1E3; color: var(--ink); }
+  .s2 { background: #F0C4C9; color: var(--ink); }
+  .s3 { background: #E29FA7; color: var(--ink); }
+  .s4 { background: #CE7380; color: var(--ink); }
+  .s5 { background: #B24359; color: #fff; }
+  .s6 { background: #831F37; color: #fff; }
+  .vint-legend { display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px; margin: 10px 2px 0; font: 500 0.7rem/1 var(--sans); }
+  .vint-legend span { text-align: center; padding: 4px 0; border-radius: 3px; }
+  .vint-note { color: var(--muted); font-size: 0.78rem; line-height: 1.45; margin: 10px 2px 0; }
+  .vint-note a { color: var(--muted); }
+  .vint-tip { position: fixed; z-index: 10; pointer-events: none; background: var(--ink); color: var(--paper); border-radius: 4px;
+              padding: 7px 10px; font-size: 0.8rem; line-height: 1.4; box-shadow: 0 4px 14px rgba(42, 22, 33, 0.25); }
+  .vint-tip b { font-weight: 600; }
+  .vint-tip .row-tip { display: flex; justify-content: space-between; gap: 14px; font-variant-numeric: tabular-nums; }
+  .vint-tip .row-tip span:first-child { color: var(--claret-soft); }
+
+  @media (max-width: 560px) {
+    .vint { font-size: 0.68rem; }
+    .vint col.name { width: 32%; }
+    .vint-body { padding: 0 6px 12px; }
+  }
+  @media (min-width: 1180px) {
+    .wrap { max-width: 1340px; }
+    main.wrap { display: grid; grid-template-columns: minmax(0, 1fr) 390px; column-gap: 48px; align-items: start; }
+    main.wrap > .controls, main.wrap > #list { grid-column: 1; }
+    .vintages { grid-column: 2; grid-row: 1 / span 2; align-self: start; position: sticky; top: 16px;
+                max-height: calc(100vh - 32px); overflow-y: auto; margin-top: 28px; }
+  }
+
   @media (max-width: 560px) {
     h1 { font-size: 2.1rem; }
     .offer-item { grid-template-columns: 84px 1fr; gap: 16px; }
@@ -122,6 +171,10 @@
   </section>
 
   <main class="wrap">
+    <details class="vintages" id="vintages" hidden>
+      <summary><h2>Vintage chart</h2><span class="sub" id="vint-span"></span></summary>
+      <div class="vint-body" id="vint-body"></div>
+    </details>
     <div class="controls">
       <div class="views" role="group" aria-label="Show">
         <button type="button" data-view="orderable" aria-pressed="true">Orderable</button>
@@ -498,6 +551,72 @@ document.querySelectorAll(".views button").forEach((btn) => btn.addEventListener
 $("#q").addEventListener("input", (e) => { state.q = e.target.value; if (state.data) renderList(); });
 $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; if (state.data) renderList(); });
 
+// Vintage chart: vintages.json holds one average score per region and year across critics
+// (built by scripts/vintages.py). The panel stays hidden if the file can't be read.
+const BANDS = [[97, "97+"], [95, "95–96"], [93, "93–94"], [91, "91–92"], [89, "89–90"], [0, "≤88"]];
+const band = (score) => 6 - BANDS.findIndex(([min]) => score >= min); // 6 = darkest
+
+async function loadVintages() {
+  const res = await fetch("vintages.json", { cache: "no-cache" });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  renderVintages(await res.json());
+}
+
+function renderVintages(v) {
+  const names = Object.fromEntries(v.sources.map((s) => [s.code, s.name]));
+  const yy = (y) => "’" + String(y).slice(2);
+  $("#vint-span").textContent = `${v.years[v.years.length - 1]}–${v.years[0]}, average of ${v.sources.length} critics`;
+  const table = el("table", { class: "vint" },
+    el("caption", { class: "sr-only" }, `Average vintage scores by region, ${v.years[v.years.length - 1]} to ${v.years[0]}`),
+    el("colgroup", {}, el("col", { class: "name" }), v.years.map(() => el("col"))),
+    el("thead", {}, el("tr", {}, el("th", { scope: "col" }, el("span", { class: "sr-only" }, "Region")),
+      v.years.map((y) => el("th", { scope: "col", "aria-label": String(y) }, yy(y))))),
+    el("tbody", {}, v.countries.flatMap((c) => [
+      el("tr", { class: "country" }, el("th", { scope: "rowgroup", colspan: v.years.length + 1 }, c.name)),
+      ...c.regions.map((r) => el("tr", {},
+        el("th", { scope: "row" }, r.name),
+        v.years.map((y) => {
+          const s = r.scores[y];
+          return s ? el("td", { class: `s${band(s.avg)}`, "data-region": r.name, "data-year": y }, s.avg)
+                   : el("td", { class: "na" }, el("span", { "aria-hidden": "true" }, "·"), el("span", { class: "sr-only" }, "not rated"));
+        }))),
+    ])));
+
+  const lookup = new Map(v.countries.flatMap((c) => c.regions.map((r) => [r.name, r])));
+  const tip = el("div", { class: "vint-tip", role: "tooltip", hidden: true });
+  document.body.append(tip);
+  const hide = () => { tip.hidden = true; };
+  function show(td) {
+    const s = lookup.get(td.dataset.region).scores[td.dataset.year];
+    tip.replaceChildren(
+      el("div", {}, el("b", {}, `${td.dataset.region} ${td.dataset.year}`), ` · average ${s.avg}`),
+      ...Object.entries(s.by).map(([code, score]) =>
+        el("div", { class: "row-tip" }, el("span", {}, names[code] || code), el("span", {}, Math.round(score)))));
+    tip.hidden = false;
+    const box = td.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    const left = Math.min(Math.max(8, box.left + box.width / 2 - w / 2), innerWidth - w - 8);
+    tip.style.left = `${left}px`;
+    tip.style.top = `${box.top - h - 8 < 8 ? box.bottom + 8 : box.top - h - 8}px`;
+  }
+  table.addEventListener("pointerover", (e) => { const td = e.target.closest("td[data-region]"); td ? show(td) : hide(); });
+  table.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && hide());
+  document.addEventListener("pointerdown", (e) => { if (!e.target.closest(".vint td[data-region]")) hide(); });
+  addEventListener("scroll", hide, { passive: true, capture: true });
+
+  const sources = v.sources.flatMap((s, i) => [i ? ", " : "", el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.name)]);
+  $("#vint-body").replaceChildren(table,
+    el("div", { class: "vint-legend", "aria-hidden": "true" },
+      [...BANDS].reverse().map(([min, label]) => el("span", { class: `s${band(min)}` }, label))),
+    el("p", { class: "vint-note" },
+      "Each cell averages the 100-point vintage scores of ", sources,
+      ", with a range counted as its midpoint. Hover or tap a score for each critic’s number. ",
+      "A dot means no critic has rated that vintage yet."));
+  const panel = $("#vintages");
+  panel.open = matchMedia("(min-width: 1180px)").matches;
+  panel.hidden = false;
+}
+
+loadVintages().catch(() => {}); // optional panel; the catalog works without it
 load();
 setInterval(() => document.visibilityState === "visible" && load(), LIVE_EVERY_MS);
 document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && load());

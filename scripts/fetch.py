@@ -5,6 +5,9 @@ Writes two files per store:
   data/<catalog>.json   stable fields only; committed, so git history records every change
   site/<site>.json      same data plus a fetch timestamp and the current offer; deployed to GitHub Pages
 
+Last Bottle's wines are also added to data/archive.json, a permanent de-duplicated record of every
+deal (see archive.py), which is deployed to site/arxiv/ for the unlinked archive page.
+
 When DISCORD_WEBHOOK_URL is set, a change of featured offer is also posted to Discord (see notify.py).
 """
 from __future__ import annotations
@@ -18,6 +21,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+import archive
 import notify
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,6 +30,8 @@ STORES = {
     "bottle": ("https://lastbottlewines.com", ROOT / "data" / "catalog.json", ROOT / "site" / "products.json"),
     "bubbles": ("https://lastbubbles.com", ROOT / "data" / "bubbles.json", ROOT / "site" / "bubbles.json"),
 }
+# Stores whose deals are archived: (committed archive, deployed copy for the archive page)
+ARCHIVES = {"bottle": (ROOT / "data" / "archive.json", ROOT / "site" / "arxiv" / "offers.json")}
 HEADERS = {"User-Agent": "Mozilla/5.0 (lb-catalog; GitHub Actions)", "Accept": "application/json"}
 PAGE_SIZE = 250
 MAX_PAGES = 40
@@ -213,7 +219,24 @@ def update(name: str, store: str, catalog: Path, site_data: Path, now: str) -> b
         counts[p["status"]] = counts.get(p["status"], 0) + 1
     print(f"{name}: {len(products)} products: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
     print(f"{name}: current offer {offer}")
-    notify.announce(name, store, offer, lambda: offer_product(store, offer, products), now)
+
+    found: list = []  # offer_product may need a request, so look it up at most once per run
+    def featured() -> dict | None:
+        if not found:
+            found.append(offer_product(store, offer, products))
+        return found[0]
+
+    if name in ARCHIVES:
+        archived, archive_site = ARCHIVES[name]
+        try:
+            data = archive.record(products, offer, featured, now, archived)
+        except Exception as err:  # noqa: BLE001 - the catalog still deploys; archive.py --backfill can recover from git
+            print(f"{name}: archive not updated ({err!r})", file=sys.stderr)
+            data = archive.load(archived)
+        archive_site.parent.mkdir(parents=True, exist_ok=True)
+        archive_site.write_text(json.dumps({"updated": now, "store": store, "offers": data["offers"]}, ensure_ascii=False))
+        print(f"{name}: {len(data['offers'])} deals archived")
+    notify.announce(name, store, offer, featured, now)
     return True
 
 

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Last Bottle archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #ECEEEA;
+    --field: #F7F8F5;
+    --ink: #2A1621;
+    --claret: #7B1631;
+    --glass: #2E5A43;
+    --muted: #675E6B;
+    --rule: #C9C4C6;
+    --serif: "Spectral", Georgia, serif;
+    --sans: "Public Sans", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body { margin: 0; font: 400 16px/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--claret); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  header.wrap { padding-top: 28px; padding-bottom: 8px; }
+  .back { color: var(--muted); font-size: 0.95rem; text-decoration: none; }
+  .back:hover { color: var(--ink); }
+  h1 { font: 500 2.6rem/1.1 var(--serif); letter-spacing: -0.01em; margin: 18px 0 10px; }
+  .status { margin: 0; color: var(--muted); max-width: 66ch; }
+
+  .controls { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; padding: 24px 0 4px; }
+  .views { display: inline-flex; border: 1px solid var(--ink); border-radius: 999px; overflow: hidden; }
+  .views button { font: 500 0.9rem var(--sans); color: var(--ink); background: none; border: 0; padding: 7px 15px; cursor: pointer; }
+  .views button + button { border-left: 1px solid var(--ink); }
+  .views button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  .controls input, .controls select { font: inherit; font-size: 0.95rem; color: var(--ink); background: var(--field); border: 1px solid var(--rule); border-radius: 4px; padding: 7px 10px; }
+  .controls input { flex: 1 1 220px; }
+  .export { font: 500 0.9rem var(--sans); color: var(--claret); background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+  .group { padding: 26px 0 4px; }
+  .group h2 { font: 500 1.45rem/1.2 var(--serif); margin: 0 0 8px; }
+  .group h2 .count { font: 400 1rem var(--sans); color: var(--muted); margin-left: 6px; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .row { display: grid; grid-template-columns: 56px 1fr; gap: 16px; align-items: center; padding: 7px 0; border-top: 1px solid var(--rule); }
+  .row:first-child { border-top: 0; }
+  .thumb { display: block; width: 56px; height: 68px; background: #fff; border-radius: 3px; overflow: hidden; }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .row-body { min-width: 0; }
+  .line { display: flex; align-items: flex-end; align-items: last baseline; gap: 8px; }
+  .name { font: 400 1.05rem/1.35 var(--serif); max-width: 52ch; }
+  .name a { text-decoration: none; }
+  .name a:hover { text-decoration: underline; text-decoration-color: var(--claret); text-underline-offset: 3px; }
+  .leader { flex: 1 1 24px; min-width: 24px; border-bottom: 2px dotted var(--rule); transform: translateY(-5px); }
+  .pricing { display: grid; grid-template-columns: 4.2em 3.4em 3.6em; column-gap: 0.5em; align-items: baseline; justify-items: end; white-space: nowrap; }
+  .pricing .off { color: var(--claret); font-weight: 600; font-size: 0.86rem; }
+  .pricing .retail { color: var(--muted); font-size: 0.9rem; text-decoration: line-through; font-variant-numeric: tabular-nums; }
+  .pricing .price { font: 500 1.05rem/1.35 var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+  .meta { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 0.84rem; color: var(--muted); margin-top: 2px; }
+  .meta .featured { color: var(--claret); font-weight: 600; }
+  .meta .marathon { color: var(--glass); font-weight: 600; }
+
+  .message { padding: 36px 0; color: var(--muted); max-width: 60ch; }
+  .more { margin: 22px 0 0; }
+  .more button { font: 500 0.95rem var(--sans); color: var(--ink); background: var(--field); border: 1px solid var(--rule); border-radius: 999px; padding: 8px 18px; cursor: pointer; }
+  footer.wrap { margin-top: 40px; padding-bottom: 48px; color: var(--muted); font-size: 0.85rem; }
+  footer p { margin: 0; max-width: 70ch; }
+
+  @media (max-width: 560px) {
+    h1 { font-size: 2.1rem; }
+    .views { width: 100%; }
+    .views button { flex: 1; padding: 7px 8px; }
+    .row { grid-template-columns: 44px 1fr; gap: 12px; }
+    .thumb { width: 44px; height: 54px; }
+    .pricing { grid-template-columns: auto auto; grid-template-areas: "price price" "off retail"; column-gap: 8px; }
+    .pricing .off { grid-area: off; } .pricing .retail { grid-area: retail; } .pricing .price { grid-area: price; }
+  }
+</style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="back" href="../">← Catalog</a>
+    <h1>Last Bottle archive</h1>
+    <p class="status" id="status">Loading the archive…</p>
+  </header>
+
+  <main class="wrap">
+    <div class="controls">
+      <div class="views" role="group" aria-label="Show">
+        <button type="button" data-view="all" aria-pressed="true">All deals</button>
+        <button type="button" data-view="featured" aria-pressed="false">Homepage offers</button>
+        <button type="button" data-view="marathon" aria-pressed="false">Marathon</button>
+      </div>
+      <input id="q" type="search" placeholder="Search by producer, grape, region, or vintage" aria-label="Search the archive">
+      <select id="sort" aria-label="Sort">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="discount">Biggest discount</option>
+        <option value="price_low">Lowest price</option>
+        <option value="price_high">Highest price</option>
+        <option value="vintage">Oldest vintage</option>
+      </select>
+      <button type="button" class="export" id="csv">Download CSV</button>
+    </div>
+    <div id="list"></div>
+  </main>
+
+  <footer class="wrap">
+    <p>Every wine that has appeared in Last Bottle’s public product feed since this tracker started, once per deal: the same wine listed twice at the same price counts once. “Featured” means it was the offer on the store’s homepage at the times shown; “Daily offer” means the store tagged it as one. Prices are what the store listed then. Old product pages may no longer work. Not affiliated with Last Bottle.</p>
+  </footer>
+
+<script>
+const STORE = "https://lastbottlewines.com/products/";
+const CDN = "https://cdn.shopify.com/";
+const PAGE = 150; // rows rendered at a time
+const state = { offers: [], view: "all", q: "", sort: "newest", shown: PAGE };
+const $ = (s) => document.querySelector(s);
+
+function el(tag, props = {}, ...kids) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (v == null || v === false) continue;
+    if (k === "class") node.className = v;
+    else node.setAttribute(k, v === true ? "" : v);
+  }
+  for (const kid of kids.flat()) {
+    if (kid == null || kid === false) continue;
+    node.append(kid instanceof Node ? kid : document.createTextNode(String(kid)));
+  }
+  return node;
+}
+
+const money = (v) => (v == null ? "" : "$" + (Number.isInteger(v) ? v : v.toFixed(2)));
+const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const thumb = (src) => (src && src.startsWith(CDN) ? `${src}${src.includes("?") ? "&" : "?"}width=120` : null);
+const day = (t) => new Date(t).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+const dayTime = (t) => new Date(t).toLocaleString(undefined, { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" });
+const month = (t) => new Date(t).toLocaleDateString(undefined, { month: "long", year: "numeric" });
+
+// When the deal ran: when it was first featured, else the earlier of first sighting and publication.
+function offeredAt(e) {
+  if (e.featured && e.featured.length) return Date.parse(e.featured[0]);
+  return Math.min(...[e.first_seen, e.published_at].filter(Boolean).map(Date.parse));
+}
+
+// Marathon wines and, on Last Bottle, products without a status tag have no working product page.
+const LIVE_STATUSES = ["dailyoffer", "pdp", "pastoffer"];
+function link(e) {
+  if (e.marathon || !(e.statuses || []).some((s) => LIVE_STATUSES.includes(s))) return null;
+  return e.url && e.url.startsWith(STORE) ? e.url : null;
+}
+
+// A homepage offer: seen featured (exact times are only known from Dec 10, 2026), or tagged as a
+// daily offer by the store.
+const wasDaily = (e) => (e.statuses || []).some((s) => s === "dailyoffer" || s === "pastoffer");
+const VIEWS = {
+  all: () => true,
+  featured: (e) => (e.featured && e.featured.length > 0) || wasDaily(e),
+  marathon: (e) => e.marathon,
+};
+const SORTS = {
+  newest: (a, b) => b._at - a._at,
+  oldest: (a, b) => a._at - b._at,
+  discount: (a, b) => (b.discount ?? -1) - (a.discount ?? -1),
+  price_low: (a, b) => (a.price ?? Infinity) - (b.price ?? Infinity),
+  price_high: (a, b) => (b.price ?? -1) - (a.price ?? -1),
+  vintage: (a, b) => (a.vintage ?? 9999) - (b.vintage ?? 9999),
+};
+
+function rowNode(e) {
+  const url = link(e);
+  const src = thumb(e.image);
+  const img = src && el("img", { src, alt: "", loading: "lazy", decoding: "async", width: 56, height: 68 });
+  if (img) img.addEventListener("error", () => img.remove());
+  const prices = e.prices && e.prices.length > 1
+    ? el("span", {}, "Price " + e.prices.map((p) => money(p.price)).filter((p, i, all) => i === 0 || p !== all[i - 1]).join(" → "))
+    : null;
+  const featured = (e.featured || []).length
+    ? el("span", { class: "featured" }, "Featured " + e.featured.map(dayTime).join(", "))
+    : [el("span", {}, day(e._at)), wasDaily(e) && el("span", { class: "featured" }, "Daily offer")];
+  return el("li", { class: "row" },
+    url ? el("a", { class: "thumb", href: url, target: "_blank", rel: "noopener", tabindex: "-1", "aria-hidden": "true" }, img)
+        : el("span", { class: "thumb", "aria-hidden": "true" }, img),
+    el("div", { class: "row-body" },
+      el("div", { class: "line" },
+        el("span", { class: "name" }, url ? el("a", { href: url, target: "_blank", rel: "noopener" }, e.title) : e.title),
+        el("span", { class: "leader", "aria-hidden": "true" }),
+        el("span", { class: "pricing" },
+          el("span", { class: "off" }, e.discount ? `${e.discount}% off` : ""),
+          el("span", { class: "retail" }, e.retail ? [el("span", { class: "sr-only" }, "Retail "), money(e.retail)] : ""),
+          el("span", { class: "price" }, money(e.price)))),
+      el("div", { class: "meta" }, featured, e.marathon && el("span", { class: "marathon" }, "Marathon"), prices)));
+}
+
+function filtered() {
+  const terms = fold(state.q).split(/\s+/).filter(Boolean);
+  return state.offers
+    .filter(VIEWS[state.view])
+    .filter((e) => terms.every((t) => fold(`${e.title} ${e.vintage || ""}`).includes(t)))
+    .sort(SORTS[state.sort]);
+}
+
+function render() {
+  const items = filtered();
+  if (!items.length) {
+    $("#list").replaceChildren(el("p", { class: "message" }, state.q ? `No archived deals match “${state.q}”.` : "Nothing in this view yet."));
+    return;
+  }
+  const visible = items.slice(0, state.shown);
+  let sections;
+  if (state.sort === "newest" || state.sort === "oldest") {
+    const groups = new Map();
+    for (const e of visible) {
+      const key = month(e._at);
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(e);
+    }
+    const totals = new Map();
+    for (const e of items) totals.set(month(e._at), (totals.get(month(e._at)) || 0) + 1);
+    sections = [...groups].map(([name, list]) => el("section", { class: "group" },
+      el("h2", {}, name, el("span", { class: "count" }, totals.get(name))),
+      el("ol", { class: "list" }, list.map(rowNode))));
+  } else {
+    sections = [el("section", { class: "group" }, el("ol", { class: "list" }, visible.map(rowNode)))];
+  }
+  if (items.length > visible.length) {
+    const more = el("button", { type: "button" }, `Show ${Math.min(PAGE, items.length - visible.length)} more of ${items.length - visible.length}`);
+    more.addEventListener("click", () => { state.shown += PAGE; render(); });
+    sections.push(el("p", { class: "more" }, more));
+  }
+  $("#list").replaceChildren(...sections);
+}
+
+function csv() {
+  const cols = ["offered", "title", "vintage", "price", "retail", "discount", "featured", "marathon", "url"];
+  const cell = (v) => (/[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
+  const lines = filtered().map((e) => [new Date(e._at).toISOString(), e.title, e.vintage ?? "", e.price ?? "", e.retail ?? "",
+    e.discount ?? "", (e.featured || []).join(" "), e.marathon ? "yes" : "", e.url || ""].map(cell).join(","));
+  const blob = new Blob([[cols.join(","), ...lines].join("\n") + "\n"], { type: "text/csv" });
+  const a = el("a", { href: URL.createObjectURL(blob), download: `last-bottle-archive-${new Date().toISOString().slice(0, 10)}.csv` });
+  document.body.append(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+
+async function load() {
+  try {
+    const res = await fetch(`offers.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    state.offers = data.offers.map((e) => ({ ...e, _at: offeredAt(e) }));
+    const since = Math.min(...state.offers.map((e) => Date.parse(e.first_seen)));
+    const featured = state.offers.filter(VIEWS.featured).length;
+    $("#status").textContent = `${state.offers.length} deals archived since ${day(since)}, ${featured} of them homepage offers. Updated ${dayTime(data.updated)}.`;
+    render();
+  } catch (err) {
+    $("#status").textContent = `The archive couldn’t be loaded (${err.message}).`;
+  }
+}
+
+document.querySelectorAll(".views button").forEach((btn) => btn.addEventListener("click", () => {
+  state.view = btn.dataset.view;
+  state.shown = PAGE;
+  document.querySelectorAll(".views button").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+  render();
+}));
+$("#q").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; render(); });
+$("#sort").addEventListener("change", (e) => { state.sort = e.target.value; state.shown = PAGE; render(); });
+$("#csv").addEventListener("click", csv);
+load();
+</script>
+</body>
+</html>
