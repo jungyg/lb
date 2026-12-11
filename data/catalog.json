@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660899914012,
+   "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
+   "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 65.0,
+   "retail": 175.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "LBT36XM6P",
+   "variant_id": 53345795571996,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBT36XM6P-526243_23c71b88-639e-467d-b591-4b0aa3bd5335.jpg?v=1763797769",
+   "published_at": "2026-12-10T21:03:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:06:27Z"
+  },
+  {
    "id": 11047185219868,
    "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
    "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
@@ -140,8 +164,7 @@
    "published_at": "2026-12-10T20:48:30-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T04:51:21Z"
   },
@@ -167,30 +190,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T04:48:21Z"
-  },
-  {
-   "id": 10830746485020,
-   "title": "Mystery Red Blend Spring Mountain District Napa Valley 2014",
-   "handle": "mystery-red-blend-spring-mountain-district-napa-valley-2014",
-   "url": "https://lastbottlewines.com/products/mystery-red-blend-spring-mountain-district-napa-valley-2014",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 160.0,
-   "discount": 76,
-   "free_ship": 1,
-   "vintage": 2014,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015440",
-   "variant_id": 54084822794524,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064.jpg?v=1781283637",
-   "published_at": "2026-12-10T20:43:30-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-11T04:45:22Z"
   },
   {
    "id": 10756720820508,
