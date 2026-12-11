@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11074862154012,
+   "title": "Rombauer Cabernet Sauvignon Napa Valley 2021",
+   "handle": "rombauer-cabernet-sauvignon-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/rombauer-cabernet-sauvignon-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 60.0,
+   "retail": 75.0,
+   "discount": 20,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010067",
+   "variant_id": 54961884987676,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-115.jpg?v=1796698375",
+   "published_at": "2026-12-10T18:18:45-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:20:33Z"
+  },
+  {
    "id": 10931066339612,
    "title": "Pope Valley Winery Sauvignon Blanc Parcel 3 Napa Valley 2025",
    "handle": "pope-valley-winery-sauvignon-blanc-parcel-3-napa-valley-2025",
@@ -20,8 +44,7 @@
    "published_at": "2026-12-10T18:17:04-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
-    "Marathon"
+    "freeship:4"
    ],
    "first_seen": "2026-12-11T02:17:33Z"
   },
@@ -68,8 +91,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011549-516420.jpg?v=1763797890",
    "published_at": "2026-12-10T18:14:27-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:14:32Z"
   },
