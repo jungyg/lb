@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 9658990592284,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Mt. Veeder Napa Valley 2021",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176",
+   "status": "other",
+   "available": true,
+   "price": 45.0,
+   "retail": 120.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000993",
+   "variant_id": 49891426140444,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-29_b020a05f-1067-4513-ba03-ca8cd4356a1b.jpg?v=1786144489",
+   "published_at": "2026-12-11T11:24:35-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:25:23Z"
+  },
+  {
    "id": 10936482038044,
    "title": "Stags' Leap Winery Cabernet Sauvignon The Leap Napa Valley 2020",
    "handle": "stags-leap-winery-cabernet-sauvignon-the-leap-napa-valley-2020",
@@ -116,8 +141,7 @@
    "published_at": "2026-12-11T11:10:25-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
-    "Marathon"
+    "freeship:4"
    ],
    "first_seen": "2026-12-11T19:13:25Z"
   },
@@ -144,29 +168,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T19:07:19Z"
-  },
-  {
-   "id": 10936551178524,
-   "title": "Grape Culture Cabernet Sauvignon Veeder Mount Veeder Napa Valley 2023",
-   "handle": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 175.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000041",
-   "variant_id": 54413160415516,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-24.jpg?v=1796093254",
-   "published_at": "2026-12-11T11:03:33-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T19:04:20Z"
   },
   {
    "id": 10660914299164,

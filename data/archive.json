@@ -1,6 +1,68 @@
 {
- "current": "arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
+ "current": "pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023",
  "offers": [
+  {
+   "ids": [
+    10940380741916
+   ],
+   "handles": [
+    "pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023"
+   ],
+   "first_seen": "2026-12-11T19:13:25Z",
+   "featured": [
+    "2026-12-11T19:25:23Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 29.0,
+   "retail": 149.0,
+   "discount": 81,
+   "title": "Pope Valley Winery Cabernet Sauvignon Localloma Napa Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-10_1_97938649-c167-4804-ad48-8129d9bf6824.jpg?v=1787193409",
+   "sku": "2000079",
+   "free_ship": 1,
+   "published_at": "2026-12-11T11:11:00-08:00",
+   "prices": [
+    {
+     "at": "2026-12-11T19:13:25Z",
+     "price": 39.0,
+     "retail": 149.0
+    },
+    {
+     "at": "2026-12-11T19:22:23Z",
+     "price": 29.0,
+     "retail": 149.0
+    }
+   ]
+  },
+  {
+   "ids": [
+    9658990592284
+   ],
+   "handles": [
+    "conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176"
+   ],
+   "first_seen": "2026-12-11T19:25:23Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 45.0,
+   "retail": 120.0,
+   "discount": 62,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Mt. Veeder Napa Valley 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-29_b020a05f-1067-4513-ba03-ca8cd4356a1b.jpg?v=1786144489",
+   "sku": "1000993",
+   "free_ship": 1,
+   "published_at": "2026-12-11T11:24:35-08:00"
+  },
   {
    "ids": [
     10936482038044
@@ -101,42 +163,6 @@
    "sku": "1013575",
    "free_ship": 6,
    "published_at": "2026-10-24T09:56:02-07:00"
-  },
-  {
-   "ids": [
-    10940380741916
-   ],
-   "handles": [
-    "pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023"
-   ],
-   "first_seen": "2026-12-11T19:13:25Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 29.0,
-   "retail": 149.0,
-   "discount": 81,
-   "title": "Pope Valley Winery Cabernet Sauvignon Localloma Napa Valley 2023",
-   "vintage": 2023,
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-10_1_97938649-c167-4804-ad48-8129d9bf6824.jpg?v=1787193409",
-   "sku": "2000079",
-   "free_ship": 1,
-   "published_at": "2026-12-11T11:11:00-08:00",
-   "prices": [
-    {
-     "at": "2026-12-11T19:13:25Z",
-     "price": 39.0,
-     "retail": 149.0
-    },
-    {
-     "at": "2026-12-11T19:22:23Z",
-     "price": 29.0,
-     "retail": 149.0
-    }
-   ]
   },
   {
    "ids": [
