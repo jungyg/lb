@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10942602871068,
+   "title": "Heymann-Löwenstein Riesling Auslese Goldkapsel Uhlen Roth Lay Mosel 2010",
+   "handle": "heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2010",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2010",
+   "status": "other",
+   "available": true,
+   "price": 44.0,
+   "retail": 128.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2010,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000420",
+   "variant_id": 54428589228316,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-74.jpg?v=1796194719",
+   "published_at": "2026-12-11T03:16:34-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:16:58Z"
+  },
+  {
    "id": 10660934615324,
    "title": "Typhon Cabernet Sauvignon Lumen Howell Mountain Napa Valley 2022",
    "handle": "typhon-cabernet-sauvignon-lumen-howell-mountain-napa-valley-2022",
@@ -130,7 +154,7 @@
    "handle": "hiller-simone-gruner-veltliner-i-queen-pulka-valley-2024",
    "url": "https://lastbottlewines.com/products/hiller-simone-gruner-veltliner-i-queen-pulka-valley-2024",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 19.0,
    "retail": 35.0,
    "discount": 46,
