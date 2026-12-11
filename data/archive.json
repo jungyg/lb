@@ -1,6 +1,56 @@
 {
- "current": "e-guigal-vignes-de-l-hospice-saint-joseph-2021",
+ "current": "massimo-rivetti-froi-barbera-dalba-2023",
  "offers": [
+  {
+   "ids": [
+    10942671356188
+   ],
+   "handles": [
+    "angela-vineyards-chardonnay-willamette-valley-2021"
+   ],
+   "first_seen": "2026-12-11T20:04:39Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 15.0,
+   "retail": 38.0,
+   "discount": 61,
+   "title": "Angela Vineyards Chardonnay Willamette Valley 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/angela-vineyards-chardonnay-willamette-valley-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Angela21_CHD_Marathon_2.jpg?v=1795571760",
+   "sku": "2000313",
+   "free_ship": 1,
+   "published_at": "2026-12-11T12:03:05-08:00"
+  },
+  {
+   "ids": [
+    10660923244828
+   ],
+   "handles": [
+    "massimo-rivetti-froi-barbera-dalba-2023"
+   ],
+   "first_seen": "2026-12-11T18:58:14Z",
+   "featured": [
+    "2026-12-11T20:04:39Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 18.0,
+   "retail": 36.0,
+   "discount": 50,
+   "title": "Massimo Rivetti Froi Barbera d'Alba 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/massimo-rivetti-froi-barbera-dalba-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008842-271414.jpg?v=1769374567",
+   "sku": "1008842",
+   "free_ship": 1,
+   "published_at": "2026-12-11T10:55:31-08:00"
+  },
   {
    "ids": [
     11081713025308
@@ -662,30 +712,6 @@
    "sku": "1015430",
    "free_ship": 1,
    "published_at": "2026-12-11T10:39:27-08:00"
-  },
-  {
-   "ids": [
-    10660923244828
-   ],
-   "handles": [
-    "massimo-rivetti-froi-barbera-dalba-2023"
-   ],
-   "first_seen": "2026-12-11T18:58:14Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 18.0,
-   "retail": 36.0,
-   "discount": 50,
-   "title": "Massimo Rivetti Froi Barbera d'Alba 2023",
-   "vintage": 2023,
-   "url": "https://lastbottlewines.com/products/massimo-rivetti-froi-barbera-dalba-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008842-271414.jpg?v=1769374567",
-   "sku": "1008842",
-   "free_ship": 1,
-   "published_at": "2026-12-11T10:55:31-08:00"
   },
   {
    "ids": [

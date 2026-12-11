@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10942671356188,
+   "title": "Angela Vineyards Chardonnay Willamette Valley 2021",
+   "handle": "angela-vineyards-chardonnay-willamette-valley-2021",
+   "url": "https://lastbottlewines.com/products/angela-vineyards-chardonnay-willamette-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 38.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000313",
+   "variant_id": 54428746744092,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Angela21_CHD_Marathon_2.jpg?v=1795571760",
+   "published_at": "2026-12-11T12:03:05-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:04:39Z"
+  },
+  {
    "id": 10807002661148,
    "title": "Poderi Luigi Einaudi Barolo Terlo Vigna Costa Grimaldi 2017",
    "handle": "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2017",
@@ -102,133 +126,6 @@
    "first_seen": "2026-12-11T20:01:35Z"
   },
   {
-   "id": 11081713025308,
-   "title": "E. Guigal Vignes de l'Hospice Saint-Joseph 2021",
-   "handle": "e-guigal-vignes-de-l-hospice-saint-joseph-2021",
-   "url": "https://lastbottlewines.com/products/e-guigal-vignes-de-l-hospice-saint-joseph-2021",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 155.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001027",
-   "variant_id": 54988333580572,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-36.jpg?v=1796700794",
-   "published_at": "2026-12-11T12:00:51-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T20:01:35Z"
-  },
-  {
-   "id": 10837300773148,
-   "title": "Decades 5 Cabernet Sauvignon Napa Valley 2023",
-   "handle": "decades-5-cabernet-sauvignon-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/decades-5-cabernet-sauvignon-napa-valley-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 49.0,
-   "retail": 175.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015436",
-   "variant_id": 54106838761756,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015436_LB_BottleShot.jpg?v=1778695542",
-   "published_at": "2026-12-11T11:59:37-08:00",
-   "tags": [
-    "backup",
-    "freeship:1",
-    "freeship:2",
-    "Marathon",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-12-11T20:01:35Z"
-  },
-  {
-   "id": 10824219722012,
-   "title": "Nellcôte Cabernet Sauvignon 500 Chevaux Napa Valley 2017",
-   "handle": "nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
-   "url": "https://lastbottlewines.com/products/nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 125.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014094",
-   "variant_id": 54066832769308,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Nellcote_Cabernet_Sauvignon_500_Chevaux_Napa_Valley_2017_101409_LB_BottleShot_1.jpg?v=1793914735",
-   "published_at": "2026-12-11T11:57:55-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:58:34Z"
-  },
-  {
-   "id": 10776161354012,
-   "title": "Beau Vigne Cabernet Sauvignon Old Rutherford Napa Valley 2023",
-   "handle": "beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 42.0,
-   "retail": 150.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013465",
-   "variant_id": 53936799252764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013465_FB_BottleShot.jpg?v=1772644197",
-   "published_at": "2026-12-11T11:57:17-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:58:34Z"
-  },
-  {
-   "id": 10936551178524,
-   "title": "Grape Culture Cabernet Sauvignon Veeder Mount Veeder Napa Valley 2023",
-   "handle": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 175.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000041",
-   "variant_id": 54413160415516,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-24.jpg?v=1796093254",
-   "published_at": "2026-12-11T11:52:36-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:55:35Z"
-  },
-  {
    "id": 10979763650844,
    "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2018",
    "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
@@ -274,29 +171,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T19:43:28Z"
-  },
-  {
-   "id": 10830747271452,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2009",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
-   "status": "other",
-   "available": true,
-   "price": 109.0,
-   "retail": 380.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2009,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012923",
-   "variant_id": 54084823580956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Vineyard_Cabernet_Sauvignon_Special_Family_Reserve_Napa_Valley_2009_1012923_LB_BottleShot.jpg?v=1796423764",
-   "published_at": "2026-12-11T11:37:01-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T19:37:25Z"
   },
   {
    "id": 10660914299164,
