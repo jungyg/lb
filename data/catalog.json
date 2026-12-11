@@ -1,6 +1,33 @@
 {
  "products": [
   {
+   "id": 10846355652892,
+   "title": "Stags' Leap Winery Chardonnay Napa Valley 2022 (Half Bottle 375mL)",
+   "handle": "stags-leap-winery-chardonnay-napa-valley-2022-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/stags-leap-winery-chardonnay-napa-valley-2022-half-bottle-375ml",
+   "status": "pdp",
+   "available": true,
+   "price": 10.0,
+   "retail": 20.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015241",
+   "variant_id": 54134637953308,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/StagsLeap_1015241_LB_BottleShot_2.jpg?v=1782227822",
+   "published_at": "2026-12-11T07:55:41-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon",
+    "product:welcome_flow",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-11T15:58:13Z"
+  },
+  {
    "id": 11081712795932,
    "title": "E. Guigal La Landonne Côte-Rôtie 2021",
    "handle": "e-guigal-la-landonne-cote-rotie-2021",
@@ -71,53 +98,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T15:55:13Z"
-  },
-  {
-   "id": 10940401713436,
-   "title": "Seabold Mourvèdre Rodnick Farm Vineyard Chalone 2020",
-   "handle": "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
-   "url": "https://lastbottlewines.com/products/seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 40.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000116",
-   "variant_id": 54423195386140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_3.jpg?v=1786732337",
-   "published_at": "2026-12-11T07:53:34-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:55:13Z"
-  },
-  {
-   "id": 10988740739356,
-   "title": "Mullan Road Cabernet Franc Royal Slope 2022",
-   "handle": "mullan-road-cabernet-franc-royal-slope-2022",
-   "url": "https://lastbottlewines.com/products/mullan-road-cabernet-franc-royal-slope-2022",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 55.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000630",
-   "variant_id": 54623794331932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_38e8fbb1-268d-42dd-a9b4-3fd031dc889e.jpg?v=1796169478",
-   "published_at": "2026-12-11T07:35:49-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T15:37:03Z"
   },
   {
    "id": 10660929044764,
