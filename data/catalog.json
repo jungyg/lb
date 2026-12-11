@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 11047185219868,
+   "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
+   "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
+   "url": "https://lastbottlewines.com/products/sinnet-extended-tirage-brut-nature-north-coast-2018",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013990",
+   "variant_id": 54862004683036,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SinnetExtendedTirageBrutNatureNorthCoast2018_1013990_LB_BottleShot-22.jpg?v=1795816814",
+   "published_at": "2026-12-10T21:00:55-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:03:24Z"
+  },
+  {
    "id": 11081874702620,
    "title": "Cordant Grenache Cain Vineyard Willow Creek District of Paso Robles 2022",
    "handle": "cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
@@ -91,8 +116,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-53.jpg?v=1796094081",
    "published_at": "2026-12-10T20:52:02-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:54:21Z"
   },
@@ -165,29 +189,6 @@
    "tags": [
     "freeship:1",
     "freeship:2"
-   ],
-   "first_seen": "2026-12-11T04:45:22Z"
-  },
-  {
-   "id": 10988740739356,
-   "title": "Mullan Road Cabernet Franc Royal Slope 2022",
-   "handle": "mullan-road-cabernet-franc-royal-slope-2022",
-   "url": "https://lastbottlewines.com/products/mullan-road-cabernet-franc-royal-slope-2022",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 55.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000630",
-   "variant_id": 54623794331932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_38e8fbb1-268d-42dd-a9b4-3fd031dc889e.jpg?v=1796169478",
-   "published_at": "2026-12-10T20:43:15-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:45:22Z"
   },
