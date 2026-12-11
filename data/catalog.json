@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10937320767772,
+   "title": "Benovia Chardonnay Three Sisters Fort Ross-Seaview 2022",
+   "handle": "benovia-chardonnay-three-sisters-fort-ross-seaview-2022",
+   "url": "https://lastbottlewines.com/products/benovia-chardonnay-three-sisters-fort-ross-seaview-2022",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 65.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000216",
+   "variant_id": 54415112962332,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-2_2.jpg?v=1786661772",
+   "published_at": "2026-12-10T22:15:11-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:15:44Z"
+  },
+  {
+   "id": 11047020003612,
+   "title": "Martellotto Cabernet Sauvignon Bar None Stag's Leap Napa Valley 2023",
+   "handle": "martellotto-cabernet-sauvignon-bar-none-stag-s-leap-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/martellotto-cabernet-sauvignon-bar-none-stag-s-leap-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 45.0,
+   "retail": 150.0,
+   "discount": 70,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013481",
+   "variant_id": 54861612843292,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-28.jpg?v=1796687020",
+   "published_at": "2026-12-10T22:14:38-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:15:44Z"
+  },
+  {
    "id": 10906710606108,
    "title": "Benoit Chauveau Sainte Clélie Pouilly Fumé 2023",
    "handle": "benoit-chauveau-sainte-clelie-pouilly-fume-2023",
@@ -74,36 +122,12 @@
    "first_seen": "2026-12-11T06:06:46Z"
   },
   {
-   "id": 10940401647900,
-   "title": "Seabold Pinot Blanc Rodnick Farm Vineyard Chalone 2024",
-   "handle": "seabold-pinot-blanc-rodnick-farm-vineyard-chalone-2024",
-   "url": "https://lastbottlewines.com/products/seabold-pinot-blanc-rodnick-farm-vineyard-chalone-2024",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 40.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000118",
-   "variant_id": 54423195320604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-10_4.jpg?v=1786934023",
-   "published_at": "2026-12-10T22:06:06-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:06:46Z"
-  },
-  {
    "id": 10784468893980,
    "title": "San Filippo Brunello di Montalcino Le Lucere 2017 (Magnum 1.5L)",
    "handle": "san-filippo-brunello-di-montalcino-le-lucere-2017-magnum-1-5l",
    "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-2017-magnum-1-5l",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 169.0,
    "retail": 325.0,
    "discount": 48,
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012473_SKU_LB_BottleShot.jpg?v=1787765678",
    "published_at": "2026-12-10T22:04:45-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T06:06:46Z"
   },
