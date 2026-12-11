@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11074862678300,
+   "title": "Ca Rome Barbaresco Rio Sordo 2020",
+   "handle": "ca-rome-barbaresco-rio-sordo-2020",
+   "url": "https://lastbottlewines.com/products/ca-rome-barbaresco-rio-sordo-2020",
+   "status": "other",
+   "available": true,
+   "price": 41.0,
+   "retail": 65.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010260",
+   "variant_id": 54961885511964,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-108-2.jpg?v=1796697964",
+   "published_at": "2026-12-10T20:33:23-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:33:24Z"
+  },
+  {
    "id": 11074862579996,
    "title": "Fisher Vineyards Cabernet Sauvignon Unity North Coast 2022",
    "handle": "fisher-vineyards-cabernet-sauvignon-unity-north-coast-2022",
@@ -147,29 +171,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T04:24:28Z"
-  },
-  {
-   "id": 10660923965724,
-   "title": "Terra Valentine Cabernet Sauvignon Fountain Grove Sonoma County 2018",
-   "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2018",
-   "url": "https://lastbottlewines.com/products/terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2018",
-   "status": "other",
-   "available": false,
-   "price": 35.0,
-   "retail": 95.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011713",
-   "variant_id": 53345828372764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011713-561730.jpg?v=1769374762",
-   "published_at": "2026-12-10T20:13:34-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:15:21Z"
   },
   {
    "id": 9659041284380,
