@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10795646189852,
+   "title": "Skinner Vineyards Mourvèdre El Dorado 2020",
+   "handle": "skinner-vineyards-mourvedre-el-dorado-2020",
+   "url": "https://lastbottlewines.com/products/skinner-vineyards-mourvedre-el-dorado-2020",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 38.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Skinner Vineyards",
+   "sku": "1013511",
+   "variant_id": 53987434955036,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Skinner_1013511_LB_BottleShot.jpg?v=1781456473",
+   "published_at": "2026-12-11T01:51:57-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:52:49Z"
+  },
+  {
    "id": 10784448577820,
    "title": "Nicolas Girard Graves Sableuses Quincy Blanc 2024",
    "handle": "nicolas-girard-terres-blanche-quincy-blanc-2024",
@@ -118,8 +143,7 @@
    "published_at": "2026-12-11T01:30:26-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T09:31:40Z"
   },
@@ -171,31 +195,6 @@
     "freeship:2"
    ],
    "first_seen": "2026-12-11T09:28:43Z"
-  },
-  {
-   "id": 10824218378524,
-   "title": "Marqués de Riscal Rosado Rioja 2024",
-   "handle": "marques-de-riscal-rosado-rioja-2024",
-   "url": "https://lastbottlewines.com/products/marques-de-riscal-rosado-rioja-2024",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 25.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013994",
-   "variant_id": 54066828542236,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013994_LB_BottleShot.jpg?v=1778022222",
-   "published_at": "2026-12-11T01:22:16-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "last-bottle-credit-awarded"
-   ],
-   "first_seen": "2026-12-11T09:22:36Z"
   },
   {
    "id": 10800252289308,
