@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11105362379036,
+   "title": "North Valley Vineyards Pinot Noir Thoma Vineyard Dundee Hills Willamette Valley 2021",
+   "handle": "north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
+   "url": "https://lastbottlewines.com/products/north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 65.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001082",
+   "variant_id": 55050092085532,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_c86d3360-ab42-4714-8f0e-3a0e9b461480.jpg?v=1796702000",
+   "published_at": "2026-12-11T09:21:34-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:24:18Z"
+  },
+  {
    "id": 11054378189084,
    "title": "Tassi Rosso di Montalcino 193 Greppino 2021",
    "handle": "tassi-rosso-di-montalcino-193-greppino-2021",
@@ -99,31 +123,6 @@
    "first_seen": "2026-12-11T17:15:12Z"
   },
   {
-   "id": 11047185678620,
-   "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV",
-   "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-1",
-   "url": "https://lastbottlewines.com/products/champagne-paul-berthelot-eminence-brut-premier-cru-nv-1",
-   "status": "other",
-   "available": true,
-   "price": 36.0,
-   "retail": 70.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000691-002",
-   "variant_id": 54862005141788,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_1000691-002_LB_BottleShot-13.jpg?v=1795665163",
-   "published_at": "2026-12-11T09:01:23-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T17:02:02Z"
-  },
-  {
    "id": 10981330419996,
    "title": "Broccardo Bianco Langhe 2025",
    "handle": "broccardo-bianco-langhe-2025",
@@ -188,29 +187,6 @@
    "variant_id": 54740704657692,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_3e2c9a65-4b4b-4358-b453-03464347ef12.jpg?v=1796791382",
    "published_at": "2026-12-11T09:01:18-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T17:02:02Z"
-  },
-  {
-   "id": 11045324063004,
-   "title": "Beringer Vineyards Cabernet Sauvignon Knights Valley 2018 (Magnum 1.5L)",
-   "handle": "beringer-vineyards-cabernet-sauvignon-knights-valley-2018-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/beringer-vineyards-cabernet-sauvignon-knights-valley-2018-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 36.0,
-   "retail": 100.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000943",
-   "variant_id": 54855851278620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_9209bee4-59e7-4d0d-b82f-ea01f4eb1615.jpg?v=1796703654",
-   "published_at": "2026-12-11T09:01:11-08:00",
    "tags": [
     "freeship:1"
    ],
