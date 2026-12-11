@@ -122,52 +122,6 @@
    "first_seen": "2026-12-11T06:52:05Z"
   },
   {
-   "id": 10942601953564,
-   "title": "Heymann-Löwenstein Riesling Uhlen Blaufüsser Lay Mosel 2016 (Magnum 1.5L)",
-   "handle": "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 135.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000433",
-   "variant_id": 54428587950364,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8_06ba4a6a-8fa7-42f7-879d-f249a9ffd143.jpg?v=1796435670",
-   "published_at": "2026-12-10T22:45:28-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:46:03Z"
-  },
-  {
-   "id": 10660909383964,
-   "title": "Domaine Jean Chauvenet Nuits-Saint-Georges Les Vaucrains Premier Cru 2021",
-   "handle": "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
-   "url": "https://lastbottlewines.com/products/domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
-   "status": "other",
-   "available": true,
-   "price": 149.0,
-   "retail": 183.0,
-   "discount": 19,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010173",
-   "variant_id": 53345810448668,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010173-398219.jpg?v=1769374337",
-   "published_at": "2026-12-10T22:43:36-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:46:03Z"
-  },
-  {
    "id": 10800252289308,
    "title": "Edge Hill Red Blend Mixed Blacks Napa Valley 2018 (Double Magnum 3L)",
    "handle": "edge-hill-red-blend-mixed-blacks-napa-valley-2018-double-magnum-3l",
