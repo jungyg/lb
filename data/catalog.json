@@ -49,30 +49,6 @@
    "first_seen": "2026-12-11T05:36:35Z"
   },
   {
-   "id": 10979819094300,
-   "title": "Domaine de Marcoux Vieilles Vignes Chateauneuf-du-Pape 2021 (Magnum 1.5L)",
-   "handle": "domaine-de-marcoux-vieilles-vignes-chateauneuf-du-pape-2021-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/domaine-de-marcoux-vieilles-vignes-chateauneuf-du-pape-2021-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 175.0,
-   "retail": 350.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000332",
-   "variant_id": 54574857519388,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6_6190502e-c967-47ef-a018-cc51940eb2cb.jpg?v=1796240704",
-   "published_at": "2026-12-10T21:33:29-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:33:35Z"
-  },
-  {
    "id": 10873394725148,
    "title": "Mongioia Moscato d’Asti 2023",
    "handle": "mongioia-moscato-d-asti-2023",
@@ -197,31 +173,6 @@
    "first_seen": "2026-12-11T05:33:35Z"
   },
   {
-   "id": 10705891885340,
-   "title": "Bouchaine Vineyards Chardonnay Unoaked Carneros 2022",
-   "handle": "bouchaine-vineyards-chardonnay-unoaked-carneros-2022",
-   "url": "https://lastbottlewines.com/products/bouchaine-vineyards-chardonnay-unoaked-carneros-2022",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 40.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012850",
-   "variant_id": 53556262764828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012850-964063.jpg?v=1769209001",
-   "published_at": "2026-12-10T21:28:06-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:30:36Z"
-  },
-  {
    "id": 10744257151260,
    "title": "Meteor Vineyard Cabernet Sauvignon Perseid Napa Valley 2010 (Double Magnum 3L)",
    "handle": "meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2010-double-magnum-3l",
@@ -244,31 +195,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T05:30:36Z"
-  },
-  {
-   "id": 9659045118236,
-   "title": "San Filippo Brunello di Montalcino Le Lucére 2018",
-   "handle": "san-filippo-brunello-di-montalcino-le-lucere-2018-13489",
-   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-2018-13489",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 135.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1009452",
-   "variant_id": 49891527000348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBSFBDMLL18-142715.jpg?v=1726273883",
-   "published_at": "2026-12-10T21:27:14-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:27:37Z"
   },
   {
    "id": 10879344574748,
