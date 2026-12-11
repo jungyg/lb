@@ -151,54 +151,6 @@
    "first_seen": "2026-12-11T09:04:30Z"
   },
   {
-   "id": 10830746681628,
-   "title": "Meteor Vineyard Cabernet Sauvignon Clone Project 337 Coombsville Napa Valley 2018",
-   "handle": "meteor-vineyard-cabernet-sauvignon-clone-project-337-coombsville-napa-valley-2018",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-clone-project-337-coombsville-napa-valley-2018",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 150.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014000",
-   "variant_id": 54084822958364,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-48.jpg?v=1786164379",
-   "published_at": "2026-12-11T01:02:17-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T09:04:30Z"
-  },
-  {
-   "id": 10795671224604,
-   "title": "Armida Pinot Noir Parmelee-Hill Vineyard Sonoma Coast 2019",
-   "handle": "armida-pinot-noir-parmelee-hill-vineyard-sonoma-coast-2019",
-   "url": "https://lastbottlewines.com/products/armida-pinot-noir-parmelee-hill-vineyard-sonoma-coast-2019",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 55.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Wines by Volume",
-   "sku": "1013582",
-   "variant_id": 53987581002012,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013582_LB_BottleShot.jpg?v=1787869986",
-   "published_at": "2026-12-11T01:01:36-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T09:04:30Z"
-  },
-  {
    "id": 10660924424476,
    "title": "Terra Valentine Cabernet Sauvignon Fountain Grove Sonoma County 2017",
    "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
