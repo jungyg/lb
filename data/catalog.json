@@ -1,6 +1,80 @@
 {
  "products": [
   {
+   "id": 10941470277916,
+   "title": "Martin Ray Pinot Noir Mardikian Vineyard Sonoma Coast 2023",
+   "handle": "martin-ray-pinot-noir-mardikian-vineyard-sonoma-coast-2023",
+   "url": "https://lastbottlewines.com/products/martin-ray-pinot-noir-mardikian-vineyard-sonoma-coast-2023",
+   "status": "other",
+   "available": true,
+   "price": 32.0,
+   "retail": 75.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012860",
+   "variant_id": 54425090588956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_13.jpg?v=1786939354",
+   "published_at": "2026-12-11T12:12:51-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:13:45Z"
+  },
+  {
+   "id": 10800812458268,
+   "title": "Mystery Cabernet Sauvignon Happy Canyon 2022",
+   "handle": "mystery-cabernet-sauvignon-crown-point-vineyard-happy-canyon-2022",
+   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-crown-point-vineyard-happy-canyon-2022",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 180.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013955",
+   "variant_id": 54000138354972,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011143-681429_2_6de8c48e-37d9-4981-bb50-c30f35ee3651.jpg?v=1778103015",
+   "published_at": "2026-12-11T12:11:16-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:13:45Z"
+  },
+  {
+   "id": 10660913709340,
+   "title": "Tarlao Sauvignon Giona Aquileia 2023",
+   "handle": "tarlao-sauvignon-giona-aquileia-2023",
+   "url": "https://lastbottlewines.com/products/tarlao-sauvignon-giona-aquileia-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 40.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007651",
+   "variant_id": 53345814774044,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007651-371867.jpg?v=1769374752",
+   "published_at": "2026-12-11T12:10:31-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:13:45Z"
+  },
+  {
    "id": 9658991509788,
    "title": "Conn Creek Cabernet Sauvignon AVA Series St. Helena Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-st-helena-napa-valley-2021-13181",
@@ -55,7 +129,7 @@
    "handle": "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2017",
    "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2017",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 39.0,
    "retail": 80.0,
    "discount": 51,
@@ -70,32 +144,7 @@
    "tags": [
     "freeship:1",
     "freeship:4",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T20:01:35Z"
-  },
-  {
-   "id": 11054373306652,
-   "title": "Domaine de Bellene Cote de Nuits-Villages 2021",
-   "handle": "domaine-de-bellene-cote-de-nuits-villages-2021",
-   "url": "https://lastbottlewines.com/products/domaine-de-bellene-cote-de-nuits-villages-2021",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 65.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015358",
-   "variant_id": 54898751045916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-12_956050ce-562d-4dcc-80fd-99d72af541ff.jpg?v=1796676141",
-   "published_at": "2026-12-11T12:00:55-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
+    "last-bottle-credit-awarded"
    ],
    "first_seen": "2026-12-11T20:01:35Z"
   },
@@ -123,29 +172,6 @@
     "freeship:4"
    ],
    "first_seen": "2026-12-11T20:01:35Z"
-  },
-  {
-   "id": 10979763650844,
-   "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2018",
-   "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
-   "url": "https://lastbottlewines.com/products/breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 80.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000633",
-   "variant_id": 54574716485916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-35_cb5d6e05-885d-4ee7-99b1-6c564953803c.jpg?v=1795573462",
-   "published_at": "2026-12-11T11:48:37-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T19:49:31Z"
   },
   {
    "id": 10660914299164,
