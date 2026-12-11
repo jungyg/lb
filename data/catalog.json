@@ -190,8 +190,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-67_1.jpg?v=1796262072",
    "published_at": "2026-12-11T00:53:25-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T08:55:28Z"
   },
@@ -217,29 +216,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T08:52:29Z"
-  },
-  {
-   "id": 11054373699868,
-   "title": "Cobb Pinot Noir Sonoma Coast 2022",
-   "handle": "cobb-pinot-noir-sonoma-coast-2022",
-   "url": "https://lastbottlewines.com/products/cobb-pinot-noir-sonoma-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 36.0,
-   "retail": 70.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008637",
-   "variant_id": 54898751602972,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-06_3a439711-05d3-49bf-8e0a-92bd8c084891.jpg?v=1796675797",
-   "published_at": "2026-12-11T00:47:18-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T08:49:29Z"
   },
   {
    "id": 10800252289308,
