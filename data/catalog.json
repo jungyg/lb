@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10940380741916,
+   "title": "Pope Valley Winery Cabernet Sauvignon Localloma Napa Valley 2023",
+   "handle": "pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 149.0,
+   "discount": 74,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000079",
+   "variant_id": 54423171399964,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-10_1_97938649-c167-4804-ad48-8129d9bf6824.jpg?v=1787193409",
+   "published_at": "2026-12-11T11:11:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:13:25Z"
+  },
+  {
+   "id": 10820831281436,
+   "title": "Arrivé Cellars Cabernet Sauvignon Reserve Stags Leap Wine District Napa Valley 2023",
+   "handle": "arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 160.0,
+   "discount": 78,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013872",
+   "variant_id": 54055823212828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Arrive_1013872_LB_BottleShot_2.jpg?v=1785776148",
+   "published_at": "2026-12-11T11:10:25-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:13:25Z"
+  },
+  {
    "id": 10795670798620,
    "title": "Smith Devereux Cabernet Sauvignon Single Vineyard Oak Knoll District Napa Valley 2023",
    "handle": "smith-devereux-cabernet-sauvignon-single-vineyard-oak-knoll-district-napa-valley-2023",
@@ -75,30 +124,6 @@
    "first_seen": "2026-12-11T19:04:20Z"
   },
   {
-   "id": 11077862392092,
-   "title": "Cardinale Cabernet Sauvignon Napa Valley 2018",
-   "handle": "cardinale-cabernet-sauvignon-napa-valley-2018",
-   "url": "https://lastbottlewines.com/products/cardinale-cabernet-sauvignon-napa-valley-2018",
-   "status": "other",
-   "available": true,
-   "price": 189.0,
-   "retail": 370.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000818",
-   "variant_id": 54975001362716,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-01.jpg?v=1796430102",
-   "published_at": "2026-12-11T11:01:56-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:04:20Z"
-  },
-  {
    "id": 10979763650844,
    "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2018",
    "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
@@ -117,8 +142,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-35_cb5d6e05-885d-4ee7-99b1-6c564953803c.jpg?v=1795573462",
    "published_at": "2026-12-11T11:01:54-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T19:04:20Z"
   },
