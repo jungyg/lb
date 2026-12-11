@@ -1,6 +1,78 @@
 {
  "products": [
   {
+   "id": 9658975748380,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Probst Vineyard Atlas Peak Napa Valley 2015",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2015-13108",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2015-13108",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 145.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000942",
+   "variant_id": 49891397271836,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKI6REM-543955.jpg?v=1726272855",
+   "published_at": "2026-12-10T23:20:19-08:00",
+   "tags": [
+    "freeship:1"
+   ],
+   "first_seen": "2026-12-11T07:22:15Z"
+  },
+  {
+   "id": 10660933173532,
+   "title": "Iris Vineyards Brut Willamette Valley NV",
+   "handle": "iris-vineyards-brut-willamette-valley-nv",
+   "url": "https://lastbottlewines.com/products/iris-vineyards-brut-willamette-valley-nv",
+   "status": "other",
+   "available": true,
+   "price": 16.0,
+   "retail": 30.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012362",
+   "variant_id": 53345843446044,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012362_LB_BottleShot-4-2.jpg?v=1787771311",
+   "published_at": "2026-12-10T23:20:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:22:15Z"
+  },
+  {
+   "id": 10861550666012,
+   "title": "Delectus Sauvignon Blanc Oakville Napa Valley 2025",
+   "handle": "delectus-sauvignon-blanc-oakville-napa-valley-2025",
+   "url": "https://lastbottlewines.com/products/delectus-sauvignon-blanc-oakville-napa-valley-2025",
+   "status": "other",
+   "available": true,
+   "price": 18.0,
+   "retail": 55.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015536",
+   "variant_id": 54174540595484,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Delectus_1015536_LB_BottleShot.jpg?v=1781628820",
+   "published_at": "2026-12-10T23:19:53-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:22:15Z"
+  },
+  {
    "id": 10898919489820,
    "title": "Ruth Lewandowski Sangiovese L. Stone Fox Hill Vineyard Mendocino County 2021",
    "handle": "ruth-lewandowski-sangiovese-l-stone-fox-hill-vineyard-mendocino-county-2021",
@@ -73,30 +145,6 @@
    "first_seen": "2026-12-11T07:16:11Z"
   },
   {
-   "id": 10612124680476,
-   "title": "Mystery Cabernet Sauvignon Napa Valley 2020 (chappellet)",
-   "handle": "mystery-cabernet-sauvignon-napa-valley-2020-chappellet",
-   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-napa-valley-2020-chappellet",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 95.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012098",
-   "variant_id": 53005457293596,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012098-119277.jpg?v=1769209271",
-   "published_at": "2026-12-10T23:10:26-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:13:05Z"
-  },
-  {
    "id": 11047019839772,
    "title": "Chateau de la Bottiere Julienas Vielles Vignes 2019",
    "handle": "chateau-de-la-bottiere-julienas-vielles-vignes-2019-1",
@@ -115,33 +163,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-38_333bc4f6-83d8-4d13-9235-89819945f0ab.jpg?v=1796689483",
    "published_at": "2026-12-10T23:04:26-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:07:09Z"
-  },
-  {
-   "id": 11054378058012,
-   "title": "Romain & Vincent Papilloud Petite Arvine Cave du Vieux-Moulin Vétroz 2020",
-   "handle": "romain-vincent-papilloud-petite-arvine-cave-du-vieux-moulin-vetroz-2020",
-   "url": "https://lastbottlewines.com/products/romain-vincent-papilloud-petite-arvine-cave-du-vieux-moulin-vetroz-2020",
-   "status": "other",
-   "available": true,
-   "price": 30.0,
-   "retail": 56.0,
-   "discount": 46,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015696",
-   "variant_id": 54898761367836,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-17_6f470f22-16fc-4806-bde3-e886ced47a89.jpg?v=1796676700",
-   "published_at": "2026-12-10T22:51:54-08:00",
-   "tags": [
     "freeship:1"
    ],
-   "first_seen": "2026-12-11T06:52:05Z"
+   "first_seen": "2026-12-11T07:07:09Z"
   },
   {
    "id": 10800252289308,
