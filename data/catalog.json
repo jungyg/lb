@@ -1,6 +1,56 @@
 {
  "products": [
   {
+   "id": 10660923408668,
+   "title": "Massimo Rivetti Barbaresco 2021",
+   "handle": "massimo-rivetti-barbaresco-2021",
+   "url": "https://lastbottlewines.com/products/massimo-rivetti-barbaresco-2021",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 65.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008844",
+   "variant_id": 53345827815708,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008844_SKU_LB_BottleShot.jpg?v=1787770648",
+   "published_at": "2026-12-10T20:05:32-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:06:13Z"
+  },
+  {
+   "id": 10873394659612,
+   "title": "Podere le Ripi Lupi e Sirene Brunello di Montalcino Riserva 2018",
+   "handle": "podere-le-ripi-lupi-e-sirene-brunello-di-montalcino-riserva-2018",
+   "url": "https://lastbottlewines.com/products/podere-le-ripi-lupi-e-sirene-brunello-di-montalcino-riserva-2018",
+   "status": "other",
+   "available": true,
+   "price": 99.0,
+   "retail": 120.0,
+   "discount": 18,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015542",
+   "variant_id": 54216161624348,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Podere_le_Ripi_Lupi_e_Sirene_1015542_LB_BottleShot.jpg?v=1786120937",
+   "published_at": "2026-12-10T20:04:27-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:06:13Z"
+  },
+  {
    "id": 11081873719580,
    "title": "Cordant Red Blend Pandemonium Central Coast 2020 (Magnum 1.5L)",
    "handle": "cordant-red-blend-pandemonium-central-coast-2020-magnum-1-5l",
@@ -30,7 +80,7 @@
    "handle": "nottingham-petit-verdot-oakview-vineyard-oakville-napa-valley-2022",
    "url": "https://lastbottlewines.com/products/nottingham-petit-verdot-oakview-vineyard-oakville-napa-valley-2022",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 21.0,
    "retail": 65.0,
    "discount": 68,
@@ -43,8 +93,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000031.jpg?v=1788381305",
    "published_at": "2026-12-10T19:59:11-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:00:12Z"
   },
@@ -67,8 +116,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25.jpg?v=1796160788",
    "published_at": "2026-12-10T19:59:07-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:00:12Z"
   },
@@ -121,53 +169,6 @@
    "first_seen": "2026-12-11T03:57:17Z"
   },
   {
-   "id": 10980510302492,
-   "title": "Meteor Vineyard Estate Cabernet Sauvignon Perseid Napa Valley 2021 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2021-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2021-magnum-1-5l",
-   "status": "other",
-   "available": false,
-   "price": 119.0,
-   "retail": 300.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012919",
-   "variant_id": 54577310138652,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Mag_123.jpg?v=1796779189",
-   "published_at": "2026-12-10T19:48:21-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:51:08Z"
-  },
-  {
-   "id": 10980374806812,
-   "title": "Cedar Knoll Vineyard Cabernet Sauvignon Napa Valley 2022",
-   "handle": "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 75.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000462",
-   "variant_id": 54576897032476,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CedarKnollVineyardCabernetSauvignonNapaValley2022_2000462_LB_BottleShot.jpg?v=1794961827",
-   "published_at": "2026-12-10T19:46:23-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-11T03:48:05Z"
-  },
-  {
    "id": 10976368951580,
    "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
    "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
@@ -190,29 +191,6 @@
     "freeship:3"
    ],
    "first_seen": "2026-12-11T03:45:06Z"
-  },
-  {
-   "id": 11074861596956,
-   "title": "Mon Trajet Chardonnay Sta. Rita Hilla 2022",
-   "handle": "mon-trajet-chardonnay-sta-rita-hilla-2022",
-   "url": "https://lastbottlewines.com/products/mon-trajet-chardonnay-sta-rita-hilla-2022",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010213",
-   "variant_id": 54961884397852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-099.jpg?v=1796697430",
-   "published_at": "2026-12-10T19:41:33-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:42:08Z"
   },
   {
    "id": 10756720820508,
@@ -887,7 +865,6 @@
    "tags": [
     "freeship:1",
     "freeship:2",
-    "Marathon",
     "pdp",
     "product:welcome_flow",
     "status:pdp"
