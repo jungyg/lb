@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660934615324,
+   "title": "Typhon Cabernet Sauvignon Lumen Howell Mountain Napa Valley 2022",
+   "handle": "typhon-cabernet-sauvignon-lumen-howell-mountain-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/typhon-cabernet-sauvignon-lumen-howell-mountain-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 110.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012521",
+   "variant_id": 53345844887836,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012521-564952.jpg?v=1766041512",
+   "published_at": "2026-12-11T03:13:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:13:59Z"
+  },
+  {
    "id": 11074862776604,
    "title": "Ca Rome Barolo Rapet 2017",
    "handle": "ca-rome-barolo-rapet-2017",
@@ -120,8 +144,7 @@
    "published_at": "2026-12-11T02:53:10-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T10:55:53Z"
   },
@@ -147,29 +170,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T10:46:57Z"
-  },
-  {
-   "id": 9658998063388,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2018",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2018-13202",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2018-13202",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 130.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000785",
-   "variant_id": 49891435086108,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKLYLL4-2-778627.jpg?v=1726273169",
-   "published_at": "2026-12-11T02:40:41-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T10:40:58Z"
   },
   {
    "id": 10800252289308,
