@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10980406591772,
+   "title": "Crescere Chardonnay Sonoma Coast 2018",
+   "handle": "crescere-chardonnay-sonoma-coast-2018",
+   "url": "https://lastbottlewines.com/products/crescere-chardonnay-sonoma-coast-2018",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 80.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000580",
+   "variant_id": 54576957456668,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
+   "published_at": "2026-12-11T03:58:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:59:08Z"
+  },
+  {
    "id": 10800252092700,
    "title": "Iris Vineyards Sauvignon Blanc Rogue Valley 2024",
    "handle": "iris-vineyards-sauvignon-blanc-rogue-valley-2024",
@@ -116,8 +140,7 @@
    "published_at": "2026-12-11T03:44:35-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T11:47:08Z"
   },
@@ -143,30 +166,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T11:41:08Z"
-  },
-  {
-   "id": 10660922786076,
-   "title": "Ochota Barrels Gamay Price of Silence Adelaide Hills 2023",
-   "handle": "ochota-barrels-gamay-price-of-silence-adelaide-hills-2023",
-   "url": "https://lastbottlewines.com/products/ochota-barrels-gamay-price-of-silence-adelaide-hills-2023",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 65.0,
-   "discount": 25,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011554",
-   "variant_id": 53345827193116,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-52_419568e8-5389-4faf-835e-4e3cace4bd67.jpg?v=1787193702",
-   "published_at": "2026-12-11T03:32:03-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T11:32:13Z"
   },
   {
    "id": 10800252289308,
