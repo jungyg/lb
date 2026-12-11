@@ -214,8 +214,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-12.jpg?v=1786054839",
    "published_at": "2026-12-11T00:51:45-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T08:52:29Z"
   },
@@ -241,30 +240,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T08:49:29Z"
-  },
-  {
-   "id": 10824217919772,
-   "title": "Joseph Paget Pouilly-Fuissé 2023",
-   "handle": "joseph-paget-pouilly-fuisse-2023",
-   "url": "https://lastbottlewines.com/products/joseph-paget-pouilly-fuisse-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 40.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013988",
-   "variant_id": 54066828017948,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/JosephPaget_1013988_LB_BottleShot_2.jpg?v=1782508060",
-   "published_at": "2026-12-11T00:43:19-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T08:43:24Z"
   },
   {
    "id": 10800252289308,
