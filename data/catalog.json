@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660919279900,
+   "title": "Keenan Cabernet Sauvignon Reserve Spring Mountain District Napa Valley 2020",
+   "handle": "keenan-cabernet-sauvignon-reserve-spring-mountain-district-napa-valley-2020",
+   "url": "https://lastbottlewines.com/products/keenan-cabernet-sauvignon-reserve-spring-mountain-district-napa-valley-2020",
+   "status": "other",
+   "available": true,
+   "price": 45.0,
+   "retail": 130.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011447",
+   "variant_id": 53345823686940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011447-540048.jpg?v=1763797873",
+   "published_at": "2026-12-11T00:31:33-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:34:21Z"
+  },
+  {
    "id": 10784465387804,
    "title": "Les Vignerons Corsicans Rosé Terra Nostra Corse 2024",
    "handle": "les-vignerons-corsicans-rose-terra-nostra-corse-2024",
@@ -98,30 +122,6 @@
    "first_seen": "2026-12-11T08:16:17Z"
   },
   {
-   "id": 10660934025500,
-   "title": "Gary Farrell Pinot Noir Zio Tony Ranch Vineyard Russian River Valley 2023",
-   "handle": "gary-farrell-pinot-noir-zio-tony-ranch-vineyard-russian-river-valley-2023",
-   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-zio-tony-ranch-vineyard-russian-river-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 75.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012430",
-   "variant_id": 53345844298012,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012430-517710.jpg?v=1766041505",
-   "published_at": "2026-12-11T00:10:40-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T08:13:17Z"
-  },
-  {
    "id": 10660915085596,
    "title": "The Vice Cabernet Sauvignon Pizza Oven Yountville Napa Valley 2019",
    "handle": "the-vice-cabernet-sauvignon-pizza-oven-yountville-napa-valley-2019",
@@ -144,29 +144,6 @@
     "NCD"
    ],
    "first_seen": "2026-12-11T08:13:17Z"
-  },
-  {
-   "id": 10942602477852,
-   "title": "Heymann-Löwenstein Riesling Uhlen Laubach Mosel 2014 (Magnum 1.5L)",
-   "handle": "heymann-lowenstein-riesling-uhlen-laubach-mosel-2014-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-laubach-mosel-2014-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 140.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2014,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000432",
-   "variant_id": 54428588605724,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-67_4393e427-fc74-40b8-aa5e-52f977d4b673.jpg?v=1796442279",
-   "published_at": "2026-12-11T00:06:50-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T08:07:18Z"
   },
   {
    "id": 10800252289308,
