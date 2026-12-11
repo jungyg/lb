@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10824218312988,
+   "title": "No Love Lost Cabernet Sauvignon Napa Valley 2023",
+   "handle": "no-love-lost-cabernet-sauvignon-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/no-love-lost-cabernet-sauvignon-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 60.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "No Love Lost Wine Co.",
+   "sku": "1013779",
+   "variant_id": 54066828443932,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NoLoveLost_1013779_LB_BottleShot.jpg?v=1781542459",
+   "published_at": "2026-12-11T09:58:08-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:00:30Z"
+  },
+  {
    "id": 11077861671196,
    "title": "Château Clinet Pomerol 2020",
    "handle": "chateau-clinet-pomerol-2020",
@@ -116,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-23.jpg?v=1786143591",
    "published_at": "2026-12-11T09:43:53-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T17:45:28Z"
   },
