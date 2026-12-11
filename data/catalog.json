@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660935237916,
+   "title": "Romuald Valot Chassagne Montrachet Rouge Morgeot Premier Cru 2022",
+   "handle": "romuald-valot-chassagne-montrachet-rouge-morgeot-premier-cru-2022",
+   "url": "https://lastbottlewines.com/products/romuald-valot-chassagne-montrachet-rouge-morgeot-premier-cru-2022",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 150.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010011",
+   "variant_id": 53345845510428,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010011-166243.jpg?v=1769374683",
+   "published_at": "2026-12-10T16:16:06-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:16:46Z"
+  },
+  {
    "id": 10660899094812,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Veloqx Vineyard Atlas Peak Napa Valley 2017",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-veloqx-vineyard-atlas-peak-napa-valley-2017",
@@ -115,8 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-21_bf83116b-cd84-48b7-9b59-dbef7ed689f6.jpg?v=1796162147",
    "published_at": "2026-12-10T16:04:46-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T00:07:33Z"
   },
