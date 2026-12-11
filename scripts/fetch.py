@@ -2,8 +2,12 @@
 """Fetch the public Shopify product feeds of Last Bottle and Last Bubbles.
 
 Writes two files per store:
-  data/<catalog>.json   stable fields only; committed, so git history records every change
-  site/<site>.json      same data plus a fetch timestamp and the current offer; deployed to GitHub Pages
+  data/<catalog>.json   the products plus when they were fetched and the current offer; committed,
+                        so git history records every change
+  site/<site>.json      the same data, deployed to GitHub Pages
+
+If a store can't be read (its bot protection has blocked this script before), the site files are written from
+the last committed data instead, so the page and the archive still deploy, and the run exits 1.
 
 Last Bottle's wines are also added to data/archive.json, a permanent de-duplicated record of every
 deal (see archive.py), which is deployed to site/arxiv/ for the unlinked archive page.
@@ -208,10 +212,10 @@ def update(name: str, store: str, catalog: Path, site_data: Path, now: str) -> b
         products.append(item)
     products.sort(key=lambda p: (p["published_at"] or "", p["id"]), reverse=True)
 
-    catalog.parent.mkdir(parents=True, exist_ok=True)
-    catalog.write_text(json.dumps({"products": products}, indent=1, ensure_ascii=False) + "\n")
-    site_data.parent.mkdir(parents=True, exist_ok=True)
     offer = fetch_offer(store)
+    catalog.parent.mkdir(parents=True, exist_ok=True)
+    catalog.write_text(json.dumps({"updated": now, "offer": offer, "products": products}, indent=1, ensure_ascii=False) + "\n")
+    site_data.parent.mkdir(parents=True, exist_ok=True)
     site_data.write_text(json.dumps({"updated": now, "offer": offer, "products": products}, ensure_ascii=False))
 
     counts: dict[str, int] = {}
@@ -233,17 +237,43 @@ def update(name: str, store: str, catalog: Path, site_data: Path, now: str) -> b
         except Exception as err:  # noqa: BLE001 - the catalog still deploys; archive.py --backfill can recover from git
             print(f"{name}: archive not updated ({err!r})", file=sys.stderr)
             data = archive.load(archived)
-        archive_site.parent.mkdir(parents=True, exist_ok=True)
-        archive_site.write_text(json.dumps({"updated": now, "store": store, "offers": data["offers"]}, ensure_ascii=False))
+        publish_archive(name, store, data, now)
         print(f"{name}: {len(data['offers'])} deals archived")
     notify.announce(name, store, offer, featured, now)
     return True
 
 
+def publish_archive(name: str, store: str, data: dict, updated: str | None) -> None:
+    archive_site = ARCHIVES[name][1]
+    archive_site.parent.mkdir(parents=True, exist_ok=True)
+    archive_site.write_text(json.dumps({"updated": updated, "store": store, "offers": data["offers"]}, ensure_ascii=False))
+
+
+def fall_back(name: str, store: str, catalog: Path, site_data: Path) -> None:
+    """Write the site files from the last committed data, which keeps its own fetch time and offer.
+
+    The page still reads the store live from each visitor's browser and shows that when it's newer.
+    """
+    saved = json.loads(catalog.read_text()) if catalog.exists() else {"products": []}
+    site_data.parent.mkdir(parents=True, exist_ok=True)
+    site_data.write_text(json.dumps({"updated": saved.get("updated"), "offer": saved.get("offer"),
+                                     "products": saved["products"]}, ensure_ascii=False))
+    if name in ARCHIVES:
+        publish_archive(name, store, archive.load(ARCHIVES[name][0]), saved.get("updated"))
+    print(f"{name}: deployed the data saved at {saved.get('updated')}")
+
+
 def main() -> int:
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
-    # Every store must succeed: a partial deploy would drop the failed store's page data.
-    ok = [update(name, *paths, now) for name, paths in STORES.items()]
+    ok = []
+    for name, (store, catalog, site_data) in STORES.items():
+        try:
+            ok.append(update(name, store, catalog, site_data, now))
+        except Exception as err:  # noqa: BLE001 - one store failing shouldn't keep the other, or the page, from deploying
+            print(f"::warning::{name}: couldn't update ({err!r})", file=sys.stderr)
+            ok.append(False)
+        if not ok[-1]:
+            fall_back(name, store, catalog, site_data)
     return 0 if all(ok) else 1
 
 

@@ -45,10 +45,17 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch products
+      # If a store can't be read, fetch.py writes the site files from the last committed data and
+      # exits 1; the page still deploys, and the last step marks the run failed.
+      - id: fetch
+        name: Fetch products
         run: python scripts/fetch.py
+        continue-on-error: true
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}   # optional; posts each new offer to Discord
+
+      - name: Check the site data exists
+        run: ls -l site/products.json site/bubbles.json site/arxiv/offers.json
 
       - name: Commit catalog changes
         run: |
@@ -82,6 +89,12 @@ jobs:
       - id: deploy_retry
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+      - name: Report a failed fetch
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::A store couldn't be read, so the last saved data was deployed. See the Fetch products step."
+          exit 1
 
   # A separate job without the github-pages environment, so each Pages deployment is marked
   # finished as soon as it's live instead of staying open through the wait below.
