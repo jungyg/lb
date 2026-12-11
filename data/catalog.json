@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-11T21:47:34Z",
+ "updated": "2026-12-11T21:50:46Z",
  "offer": {
-  "handle": "edmond-cornu-fils-vieilles-vignes-aloxe-corton-2020",
+  "handle": "chateau-lafleur-pomerol-2015",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10940359934236,
+   "title": "Louis Jadot Clos de la Roche Grand Cru 2019",
+   "handle": "maison-louis-latour-clos-de-la-roche-grand-cru-2019",
+   "url": "https://lastbottlewines.com/products/maison-louis-latour-clos-de-la-roche-grand-cru-2019",
+   "status": "other",
+   "available": true,
+   "price": 249.0,
+   "retail": 360.0,
+   "discount": 31,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014813",
+   "variant_id": 54423145283868,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-17_9078d2b8-3ade-4673-9a4d-01d1a84ec0c4.jpg?v=1794945584",
+   "published_at": "2026-12-11T13:48:57-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T21:50:46Z"
+  },
   {
    "id": 10784471351580,
    "title": "San Filippo Brunello di Montalcino Le Lucere 2020 (Magnum 1.5L)",
@@ -97,30 +121,6 @@
    "variant_id": 54577310630172,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-7_a8958723-e6e4-4df3-8217-69c7c949eb0e.jpg?v=1796778156",
    "published_at": "2026-12-11T13:44:29-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T21:44:32Z"
-  },
-  {
-   "id": 11054377959708,
-   "title": "Edmond Cornu & Fils Vieilles Vignes Aloxe-Corton 2020",
-   "handle": "edmond-cornu-fils-vieilles-vignes-aloxe-corton-2020",
-   "url": "https://lastbottlewines.com/products/edmond-cornu-fils-vieilles-vignes-aloxe-corton-2020",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 102.0,
-   "discount": 42,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015691",
-   "variant_id": 54898761269532,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-32_39fc50fe-a110-429e-8bb9-f3f98d1a432b.jpg?v=1796694898",
-   "published_at": "2026-12-11T13:43:26-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
