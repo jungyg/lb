@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10837256306972,
+   "title": "Domaine Besson Chablis Les Clos Grand Cru 2023",
+   "handle": "domaine-besson-chablis-les-clos-grand-cru-2023",
+   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-les-clos-grand-cru-2023",
+   "status": "other",
+   "available": true,
+   "price": 65.0,
+   "retail": 130.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Domaine Besson",
+   "sku": "1013708",
+   "variant_id": 54106726990108,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DomaineBesson_1013708_LB_BottleShot.jpg?v=1784754187",
+   "published_at": "2026-12-11T09:53:53-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:54:29Z"
+  },
+  {
    "id": 11054373994780,
    "title": "Cobb Pinot Noir Emmaline Ann Vineyard Sonoma Coast 2022",
    "handle": "cobb-pinot-noir-emmaline-ann-vineyard-sonoma-coast-2022",
@@ -115,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_6e4f8138-aa7a-4366-809f-d0e11917448b.jpg?v=1796092809",
    "published_at": "2026-12-11T09:36:27-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T17:39:25Z"
   },

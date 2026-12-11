@@ -1,6 +1,6 @@
 {
  "bottle": {
-  "handle": "grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2023",
+  "handle": "2-vite-rosso-campania-2020",
   "sent": {
    "conn-creek-cabernet-sauvignon-veloqx-vineyard-atlas-peak-napa-valley-2018-13146": "2026-12-10T20:22:45Z",
    "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022": "2026-12-11T16:40:54Z",
@@ -280,13 +280,15 @@
    "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2008": "2026-12-11T17:39:25Z",
    "domaine-amelie-charles-sparr-riesling-altenbourg-alsace-2021": "2026-12-11T17:45:28Z",
    "crescere-syrah-alexander-valley-2018": "2026-12-11T17:48:28Z",
-   "grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2023": "2026-12-11T17:51:29Z"
+   "grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2023": "2026-12-11T17:51:29Z",
+   "2-vite-rosso-campania-2020": "2026-12-11T17:54:29Z"
   }
  },
  "bubbles": {
-  "handle": "champagne-georges-laval-cumieres-brut-nature-premier-cru-nv",
+  "handle": "jean-bailly-cremant-d-alsace-la-grande-cuvee-brut-nv",
   "sent": {
-   "champagne-georges-laval-cumieres-brut-nature-premier-cru-nv": "2026-12-10T20:22:45Z"
+   "champagne-georges-laval-cumieres-brut-nature-premier-cru-nv": "2026-12-10T20:22:45Z",
+   "jean-bailly-cremant-d-alsace-la-grande-cuvee-brut-nv": "2026-12-11T17:54:29Z"
   }
  }
 }
