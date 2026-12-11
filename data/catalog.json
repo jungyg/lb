@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 11047020331292,
+   "title": "D'Angelo Aglianico Canneto Basilicata 2016",
+   "handle": "d-angelo-aglianico-canneto-basilicata-2016",
+   "url": "https://lastbottlewines.com/products/d-angelo-aglianico-canneto-basilicata-2016",
+   "status": "other",
+   "available": true,
+   "price": 16.0,
+   "retail": 40.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013427",
+   "variant_id": 54861613170972,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-25_2c210ef5-53a5-4112-8e7f-d744a51e00a2.jpg?v=1796686516",
+   "published_at": "2026-12-10T21:48:23-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:48:34Z"
+  },
+  {
+   "id": 10744256626972,
+   "title": "Champagne LeClerc Briant Blanc de Blancs Extra Brut 2018",
+   "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
+   "url": "https://lastbottlewines.com/products/champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
+   "status": "other",
+   "available": true,
+   "price": 89.0,
+   "retail": 145.0,
+   "discount": 39,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008011",
+   "variant_id": 53796679778588,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneLeClercBriantBlancdeBlancsExtraBrut2018_1008011_LB_BottleShot-04.jpg?v=1795665112",
+   "published_at": "2026-12-10T21:48:22-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:48:34Z"
+  },
+  {
    "id": 10936558780700,
    "title": "Nottingham Syrah Mogambo Vineyard Oak Knoll District of Napa Valley 2023",
    "handle": "nottingham-syrah-mogambo-vineyard-oak-knoll-district-of-napa-valley-2023",
@@ -115,8 +164,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-09_4e8a306c-f89a-4182-bb18-fd8545eb7de9.jpg?v=1796684933",
    "published_at": "2026-12-10T21:33:33-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T05:36:35Z"
   },
