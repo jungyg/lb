@@ -1,76 +1,77 @@
 {
  "products": [
   {
-   "id": 11054378058012,
-   "title": "Romain & Vincent Papilloud Petite Arvine Cave du Vieux-Moulin Vétroz 2020",
-   "handle": "romain-vincent-papilloud-petite-arvine-cave-du-vieux-moulin-vetroz-2020",
-   "url": "https://lastbottlewines.com/products/romain-vincent-papilloud-petite-arvine-cave-du-vieux-moulin-vetroz-2020",
+   "id": 10980374806812,
+   "title": "Cedar Knoll Vineyard Cabernet Sauvignon Napa Valley 2022",
+   "handle": "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
    "status": "other",
    "available": true,
-   "price": 30.0,
-   "retail": 56.0,
-   "discount": 46,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015696",
-   "variant_id": 54898761367836,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-17_6f470f22-16fc-4806-bde3-e886ced47a89.jpg?v=1796676700",
-   "published_at": "2026-12-11T05:48:59-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T13:51:00Z"
-  },
-  {
-   "id": 10979815948572,
-   "title": "Seckinger Riesling Tal Pfalz 2021",
-   "handle": "seckinger-riesling-tal-pfalz-2021",
-   "url": "https://lastbottlewines.com/products/seckinger-riesling-tal-pfalz-2021",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 60.0,
-   "discount": 42,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000357",
-   "variant_id": 54574849196316,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23_dfb89c4e-9cc5-4182-bdef-21a11e3fd748.jpg?v=1796443789",
-   "published_at": "2026-12-11T05:48:52-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T13:51:00Z"
-  },
-  {
-   "id": 10937320767772,
-   "title": "Benovia Chardonnay Three Sisters Fort Ross-Seaview 2022",
-   "handle": "benovia-chardonnay-three-sisters-fort-ross-seaview-2022",
-   "url": "https://lastbottlewines.com/products/benovia-chardonnay-three-sisters-fort-ross-seaview-2022",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 65.0,
-   "discount": 63,
+   "price": 29.0,
+   "retail": 75.0,
+   "discount": 61,
    "free_ship": 1,
    "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000216",
-   "variant_id": 54415112962332,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-2_2.jpg?v=1786661772",
-   "published_at": "2026-12-11T05:46:07-08:00",
+   "sku": "2000462",
+   "variant_id": 54576897032476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CedarKnollVineyardCabernetSauvignonNapaValley2022_2000462_LB_BottleShot.jpg?v=1794961827",
+   "published_at": "2026-12-11T05:53:52-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T13:54:01Z"
+  },
+  {
+   "id": 11074861924636,
+   "title": "Paul Hobbs Pinot Noir Goldrock Estate West Sonoma Coast Sonoma County 2022",
+   "handle": "paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022",
+   "url": "https://lastbottlewines.com/products/paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022",
+   "status": "other",
+   "available": true,
+   "price": 70.0,
+   "retail": 90.0,
+   "discount": 22,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012230",
+   "variant_id": 54961884758300,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-102-2.jpg?v=1796697615",
+   "published_at": "2026-12-11T05:52:03-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T13:48:01Z"
+   "first_seen": "2026-12-11T13:54:01Z"
+  },
+  {
+   "id": 10798292074780,
+   "title": "Iris Vineyards Chardonnay Willamette Valley 2021",
+   "handle": "iris-vineyards-chardonnay-willamette-valley-2021",
+   "url": "https://lastbottlewines.com/products/iris-vineyards-chardonnay-willamette-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 30.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "WineBid",
+   "sku": "1012364",
+   "variant_id": 53994496819484,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8214.jpg?v=1774545110",
+   "published_at": "2026-12-11T05:51:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T13:54:01Z"
   },
   {
    "id": 10798292533532,
@@ -212,29 +213,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T13:45:00Z"
-  },
-  {
-   "id": 9658971881756,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Rancho El Adobe Vineyard Chiles Valley Napa Valley 2014",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 160.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2014,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000927",
-   "variant_id": 49891389440284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKXOY2R-924320.jpg?v=1726272797",
-   "published_at": "2026-12-11T05:23:09-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T13:23:47Z"
   },
   {
    "id": 10800252289308,
