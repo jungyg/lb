@@ -110,11 +110,14 @@
   .vintages > summary::after { grid-area: 1 / 2; content: "Show"; color: var(--claret); font-size: 0.85rem; font-weight: 500; }
   .vintages[open] > summary::after { content: "Hide"; }
   .vint-body { padding: 0 10px 14px; }
-  .vint { width: 100%; border-collapse: separate; border-spacing: 2px; table-layout: fixed;
+  /* Too narrow for every year (phones), the table scrolls sideways with the region names pinned */
+  .vint-scroll { overflow-x: auto; }
+  .vint { width: 100%; min-width: 450px; border-collapse: separate; border-spacing: 2px; table-layout: fixed;
           font: 500 0.74rem/1.1 var(--sans); font-variant-numeric: lining-nums tabular-nums; }
   .vint th, .vint td { padding: 0; text-align: center; }
-  .vint col.name { width: 37%; }
+  .vint col.name { width: 132px; }
   .vint tbody th { text-align: left; font-weight: 400; color: var(--ink); padding: 0 4px 0 2px; }
+  .vint tbody th:first-child { position: sticky; left: 0; z-index: 1; background: var(--field); box-shadow: 2px 0 0 var(--field); }
   .vint tr.country th { font: 600 0.66rem/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
                         padding: 3px 2px; vertical-align: bottom; }
   .vint tr.country th:first-child { font: 600 0.95rem/1.15 var(--serif); letter-spacing: 0; text-transform: none; color: var(--ink);
@@ -142,15 +145,15 @@
   .vint-tip .row-tip span:first-child { color: var(--claret-soft); }
 
   @media (max-width: 560px) {
-    .vint { font-size: 0.68rem; }
-    .vint col.name { width: 34%; }
-    .vint tr.country th:first-child { font-size: min(0.86rem, 3.4vw); padding-left: 5px; white-space: nowrap; }
+    .vint { font-size: 0.68rem; min-width: 440px; }
+    .vint col.name { width: 104px; }
+    .vint tr.country th:first-child { font-size: 0.84rem; padding-left: 5px; white-space: nowrap; }
     .vint-body { padding: 0 6px 12px; }
   }
-  @media (min-width: 1180px) {
+  @media (min-width: 1280px) {
     .wrap { max-width: 1480px; }
     /* The list stops at 920px and any extra width goes to the gap, pushing the chart right */
-    main.wrap { display: grid; grid-template-columns: minmax(0, 920px) 390px; justify-content: space-between;
+    main.wrap { display: grid; grid-template-columns: minmax(690px, 920px) minmax(480px, 540px); justify-content: space-between;
                 column-gap: 48px; align-items: start; }
     main.wrap > .controls, main.wrap > #list { grid-column: 1; }
     .vintages { grid-column: 2; grid-row: 1 / span 2; align-self: start; position: sticky; top: 16px;
@@ -626,15 +629,16 @@ function renderVintages(v) {
   addEventListener("scroll", hide, { passive: true, capture: true });
 
   const sources = v.sources.flatMap((s, i) => [i ? ", " : "", el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.name)]);
-  $("#vint-body").replaceChildren(table,
+  $("#vint-body").replaceChildren(el("div", { class: "vint-scroll" }, table),
     el("div", { class: "vint-legend", "aria-hidden": "true" },
       [...BANDS].reverse().map(([min, label]) => el("span", { class: `s${band(min)}` }, label))),
     el("p", { class: "vint-note" },
       "Each cell averages the 100-point vintage scores of ", sources,
-      ", with a range counted as its midpoint. Hover or tap a score for each critic’s number. ",
+      ", with a range counted as its midpoint. Wine Spectator’s current chart covers only recent vintages, ",
+      "so most older cells average the other two. Hover or tap a score for each critic’s number. ",
       "A dot means no critic has rated that vintage yet."));
   const panel = $("#vintages");
-  panel.open = matchMedia("(min-width: 1180px)").matches;
+  panel.open = matchMedia("(min-width: 1280px)").matches;
   panel.hidden = false;
 }
 

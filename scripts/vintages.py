@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "vintages.json"
-YEARS_SHOWN = 10
+OLDEST_YEAR = 2007  # the chart runs from the newest widely rated vintage back to this one
 
 SOURCES = {
     "WA": {"name": "Wine Advocate", "edition": "Vintage Chart 1970–2023 (Oct 2024)",
@@ -307,10 +307,10 @@ def build(charts: dict[str, dict[str, dict[int, str]]]) -> dict:
                     years.setdefault(year, {})[org] = round(sum(scores) / len(scores), 1)
         regions.append({"country": country, "region": name, "years": years})
 
-    # Show the latest YEARS_SHOWN vintages, ending at the newest one that most regions have a score for.
+    # Show every vintage from the newest one that most regions have a score for back to OLDEST_YEAR.
     coverage = Counter(y for r in regions for y in r["years"])
     last = max(y for y, n in coverage.items() if n >= len(regions) / 2)
-    shown = list(range(last, last - YEARS_SHOWN, -1))
+    shown = list(range(last, OLDEST_YEAR - 1, -1))
 
     countries: list[dict] = []
     for r in regions:
