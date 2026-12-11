@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10942601953564,
+   "title": "Heymann-Löwenstein Riesling Uhlen Blaufüsser Lay Mosel 2016 (Magnum 1.5L)",
+   "handle": "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 135.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000433",
+   "variant_id": 54428587950364,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8_06ba4a6a-8fa7-42f7-879d-f249a9ffd143.jpg?v=1796435670",
+   "published_at": "2026-12-10T22:45:28-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:46:03Z"
+  },
+  {
+   "id": 10660909383964,
+   "title": "Domaine Jean Chauvenet Nuits-Saint-Georges Les Vaucrains Premier Cru 2021",
+   "handle": "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
+   "url": "https://lastbottlewines.com/products/domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
+   "status": "other",
+   "available": true,
+   "price": 149.0,
+   "retail": 183.0,
+   "discount": 19,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010173",
+   "variant_id": 53345810448668,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010173-398219.jpg?v=1769374337",
+   "published_at": "2026-12-10T22:43:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:46:03Z"
+  },
+  {
    "id": 10660932059420,
    "title": "Sekthaus Raumland Pinot Kirchenstück Sekt Réserve Brut Nature 2014",
    "handle": "sekthaus-raumland-kirchenstuck-sekt-reserve-brut-nature-2014",
@@ -74,30 +122,6 @@
    "first_seen": "2026-12-11T06:40:00Z"
   },
   {
-   "id": 10941470310684,
-   "title": "Typicite Pinot Noir Dutton Ranch Russian River Valley 2021",
-   "handle": "typicite-pinot-noir-dutton-ranch-russian-river-valley-2021",
-   "url": "https://lastbottlewines.com/products/typicite-pinot-noir-dutton-ranch-russian-river-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 75.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000267",
-   "variant_id": 54425090621724,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_3.jpg?v=1786937670",
-   "published_at": "2026-12-10T22:36:46-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:36:50Z"
-  },
-  {
    "id": 10800252289308,
    "title": "Edge Hill Red Blend Mixed Blacks Napa Valley 2018 (Double Magnum 3L)",
    "handle": "edge-hill-red-blend-mixed-blacks-napa-valley-2018-double-magnum-3l",
@@ -119,30 +143,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T06:36:50Z"
-  },
-  {
-   "id": 10940402368796,
-   "title": "BOLD Carignan Redwood Valley 2021",
-   "handle": "bold-carignan-redwood-valley-2021",
-   "url": "https://lastbottlewines.com/products/bold-carignan-redwood-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 30.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000101",
-   "variant_id": 54423196205340,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-7_4.jpg?v=1786936070",
-   "published_at": "2026-12-10T22:33:21-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:33:46Z"
   },
   {
    "id": 10979815948572,
@@ -212,29 +212,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T06:21:52Z"
-  },
-  {
-   "id": 10937320767772,
-   "title": "Benovia Chardonnay Three Sisters Fort Ross-Seaview 2022",
-   "handle": "benovia-chardonnay-three-sisters-fort-ross-seaview-2022",
-   "url": "https://lastbottlewines.com/products/benovia-chardonnay-three-sisters-fort-ross-seaview-2022",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 65.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000216",
-   "variant_id": 54415112962332,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-2_2.jpg?v=1786661772",
-   "published_at": "2026-12-10T22:15:11-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:15:44Z"
   },
   {
    "id": 10744257151260,
