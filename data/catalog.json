@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10979816112412,
+   "title": "Seckinger Chardonnay Pur Pfalz 2021",
+   "handle": "seckinger-chardonnay-pur-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-pur-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 36.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000353",
+   "variant_id": 54574849360156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_d3ef5972-45ec-460e-8d81-26c010a78fc0.jpg?v=1796162454",
+   "published_at": "2026-12-10T17:25:45-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:26:12Z"
+  },
+  {
+   "id": 10660919345436,
+   "title": "Domaine Besson Chablis Vaudésir Grand Cru 2022",
+   "handle": "domaine-besson-chablis-vaudesir-grand-cru-2022",
+   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-vaudesir-grand-cru-2022",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 120.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Domaine Besson",
+   "sku": "1008996",
+   "variant_id": 53345823752476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008996-419930.jpg?v=1763797873",
+   "published_at": "2026-12-10T17:23:54-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:26:12Z"
+  },
+  {
    "id": 11054374093084,
    "title": "Cobb Chardonnay H. Klopp Vineyard Sonoma Coast 2022",
    "handle": "cobb-chardonnay-h-klopp-vineyard-sonoma-coast-2022",
@@ -19,8 +68,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-24_de05cced-9692-4c43-bd86-dd56f5307847.jpg?v=1796692732",
    "published_at": "2026-12-10T17:22:57-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T01:23:12Z"
   },
@@ -116,8 +164,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014118.jpg?v=1791587455",
    "published_at": "2026-12-10T17:12:30-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T01:14:05Z"
   },
