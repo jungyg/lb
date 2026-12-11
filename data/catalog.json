@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10937320866076,
+   "title": "Benovia Chardonnay La Pommeraie Russian River Valley 2023",
+   "handle": "benovia-chardonnay-la-pommeraie-russian-river-valley-2023",
+   "url": "https://lastbottlewines.com/products/benovia-chardonnay-la-pommeraie-russian-river-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 65.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000219",
+   "variant_id": 54415113060636,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-7_2_96cf99f7-4784-4772-92a0-6dffd4b1010c.jpg?v=1786725281",
+   "published_at": "2026-12-11T12:25:21-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:25:51Z"
+  },
+  {
    "id": 11081714467100,
    "title": "Masciarelli Rosato Abruzzo 2022",
    "handle": "masciarelli-rosato-abruzzo-2022",
@@ -117,8 +141,7 @@
    "published_at": "2026-12-11T12:06:40-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T20:07:47Z"
   },

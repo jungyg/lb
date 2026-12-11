@@ -1,6 +1,56 @@
 {
- "current": "conn-creek-cabernet-sauvignon-ava-series-st-helena-napa-valley-2021-13181",
+ "current": "tarlao-sauvignon-giona-aquileia-2023",
  "offers": [
+  {
+   "ids": [
+    10937320866076
+   ],
+   "handles": [
+    "benovia-chardonnay-la-pommeraie-russian-river-valley-2023"
+   ],
+   "first_seen": "2026-12-11T20:25:51Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 24.0,
+   "retail": 65.0,
+   "discount": 63,
+   "title": "Benovia Chardonnay La Pommeraie Russian River Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/benovia-chardonnay-la-pommeraie-russian-river-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-7_2_96cf99f7-4784-4772-92a0-6dffd4b1010c.jpg?v=1786725281",
+   "sku": "2000219",
+   "free_ship": 1,
+   "published_at": "2026-12-11T12:25:21-08:00"
+  },
+  {
+   "ids": [
+    10660913709340
+   ],
+   "handles": [
+    "tarlao-sauvignon-giona-aquileia-2023"
+   ],
+   "first_seen": "2026-12-11T20:13:45Z",
+   "featured": [
+    "2026-12-11T20:25:51Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 19.0,
+   "retail": 40.0,
+   "discount": 52,
+   "title": "Tarlao Sauvignon Giona Aquileia 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/tarlao-sauvignon-giona-aquileia-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007651-371867.jpg?v=1769374752",
+   "sku": "1007651",
+   "free_ship": 1,
+   "published_at": "2026-12-11T12:10:31-08:00"
+  },
   {
    "ids": [
     11081714467100
@@ -136,30 +186,6 @@
    "sku": "1013955",
    "free_ship": 1,
    "published_at": "2026-12-11T12:11:16-08:00"
-  },
-  {
-   "ids": [
-    10660913709340
-   ],
-   "handles": [
-    "tarlao-sauvignon-giona-aquileia-2023"
-   ],
-   "first_seen": "2026-12-11T20:13:45Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 19.0,
-   "retail": 40.0,
-   "discount": 52,
-   "title": "Tarlao Sauvignon Giona Aquileia 2023",
-   "vintage": 2023,
-   "url": "https://lastbottlewines.com/products/tarlao-sauvignon-giona-aquileia-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007651-371867.jpg?v=1769374752",
-   "sku": "1007651",
-   "free_ship": 1,
-   "published_at": "2026-12-11T12:10:31-08:00"
   },
   {
    "ids": [
