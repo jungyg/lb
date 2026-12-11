@@ -1,6 +1,78 @@
 {
  "products": [
   {
+   "id": 10898919489820,
+   "title": "Ruth Lewandowski Sangiovese L. Stone Fox Hill Vineyard Mendocino County 2021",
+   "handle": "ruth-lewandowski-sangiovese-l-stone-fox-hill-vineyard-mendocino-county-2021",
+   "url": "https://lastbottlewines.com/products/ruth-lewandowski-sangiovese-l-stone-fox-hill-vineyard-mendocino-county-2021",
+   "status": "other",
+   "available": true,
+   "price": 13.0,
+   "retail": 45.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000016",
+   "variant_id": 54303900893468,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000016.jpg?v=1788374609",
+   "published_at": "2026-12-10T23:14:47-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:16:11Z"
+  },
+  {
+   "id": 10873691668764,
+   "title": "Domaine de Bellene Hommage à Françoise Potel Vieilles Vignes Beaune Premier Cru 2022",
+   "handle": "domaine-de-bellene-hommage-a-francoise-potel-vieilles-vignes-beaune-premier-cru-2022",
+   "url": "https://lastbottlewines.com/products/domaine-de-bellene-hommage-a-francoise-potel-vieilles-vignes-beaune-premier-cru-2022",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 140.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015354",
+   "variant_id": 54216793784604,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-57.jpg?v=1786166317",
+   "published_at": "2026-12-10T23:13:55-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:16:11Z"
+  },
+  {
+   "id": 10898919391516,
+   "title": "Ruth Lewandowski Rosé Cuvée Zero Fox Hill Vineyard Mendocino County 2022",
+   "handle": "ruth-lewandowski-rose-cuvee-zero-fox-hill-vineyard-mendocino-county-2022",
+   "url": "https://lastbottlewines.com/products/ruth-lewandowski-rose-cuvee-zero-fox-hill-vineyard-mendocino-county-2022",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 29.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000015",
+   "variant_id": 54303900762396,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000015.jpg?v=1788374289",
+   "published_at": "2026-12-10T23:13:12-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:16:11Z"
+  },
+  {
    "id": 10612124680476,
    "title": "Mystery Cabernet Sauvignon Napa Valley 2020 (chappellet)",
    "handle": "mystery-cabernet-sauvignon-napa-valley-2020-chappellet",
@@ -47,79 +119,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T07:07:09Z"
-  },
-  {
-   "id": 10705892999452,
-   "title": "Langlois-Château Crémant de Loire Réserve Brut NV",
-   "handle": "langlois-chateau-cremant-de-loire-reserve-brut-nv",
-   "url": "https://lastbottlewines.com/products/langlois-chateau-cremant-de-loire-reserve-brut-nv",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 30.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010406",
-   "variant_id": 53556264108316,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010406_LB_BottleShot.jpg?v=1787771061",
-   "published_at": "2026-12-10T23:03:24-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:04:03Z"
-  },
-  {
-   "id": 10705891721500,
-   "title": "Quench + Temper Chapter III Bas Vineyard Paso Robles 2018",
-   "handle": "quench-temper-chapter-iii-bas-vineyard-paso-robles-2018",
-   "url": "https://lastbottlewines.com/products/quench-temper-chapter-iii-bas-vineyard-paso-robles-2018",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 65.0,
-   "discount": 40,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1005345",
-   "variant_id": 53556262568220,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7542.jpg?v=1772650892",
-   "published_at": "2026-12-10T23:02:01-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:04:03Z"
-  },
-  {
-   "id": 11047020560668,
-   "title": "Stonestreet Estate Vineyards Cabernet Sauvignon Rockfall Vineyard Alexander Valley 2019",
-   "handle": "stonestreet-estate-vineyards-cabernet-sauvignon-rockfall-vineyard-alexander-valley-2019",
-   "url": "https://lastbottlewines.com/products/stonestreet-estate-vineyards-cabernet-sauvignon-rockfall-vineyard-alexander-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 180.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007315",
-   "variant_id": 54861613433116,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-22_3770e499-3f44-4576-9e90-d90c0270f661.jpg?v=1796686324",
-   "published_at": "2026-12-10T23:01:01-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:01:03Z"
   },
   {
    "id": 11054378058012,
