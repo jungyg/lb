@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10847014027548,
+   "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
+   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
+   "url": "https://lastbottlewines.com/products/clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
+   "status": "other",
+   "available": true,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014057",
+   "variant_id": 54137760186652,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
+   "published_at": "2026-12-10T19:28:11-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:29:57Z"
+  },
+  {
+   "id": 10824282603804,
+   "title": "Cascina Adelaide Barolo Baudana 2020",
+   "handle": "cascina-adelaide-barolo-baudana-2020",
+   "url": "https://lastbottlewines.com/products/cascina-adelaide-barolo-baudana-2020",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012928",
+   "variant_id": 54067013222684,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012928_LB_BottleShot.jpg?v=1777929702",
+   "published_at": "2026-12-10T19:26:38-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:29:57Z"
+  },
+  {
    "id": 10660899094812,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Veloqx Vineyard Atlas Peak Napa Valley 2017",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-veloqx-vineyard-atlas-peak-napa-valley-2017",
@@ -68,8 +117,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GraniteProjectPaisGranitoItataValley2022_2000319_LB_Marathon.jpg?v=1796163038",
    "published_at": "2026-12-10T19:24:22-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:26:53Z"
   },
@@ -92,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_425c45f3-9733-4c51-b2b0-d99472d8613b.jpg?v=1796791193",
    "published_at": "2026-12-10T19:23:53-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:26:53Z"
   },
@@ -155,7 +202,7 @@
    "handle": "alberto-voerzio-la-serra-barolo-2021",
    "url": "https://lastbottlewines.com/products/alberto-voerzio-la-serra-barolo-2021",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 59.0,
    "retail": 140.0,
    "discount": 58,
@@ -170,8 +217,7 @@
    "tags": [
     "display:no-seo",
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-11T03:20:47Z"
   },
@@ -221,29 +267,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T03:11:41Z"
-  },
-  {
-   "id": 10660918657308,
-   "title": "Mommenpop Blood Orange Aperitif",
-   "handle": "mommenpop-blood-orange-aperitif",
-   "url": "https://lastbottlewines.com/products/mommenpop-blood-orange-aperitif",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 35.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011261",
-   "variant_id": 53345823064348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011261-856801.jpg?v=1763797870",
-   "published_at": "2026-12-10T18:29:19-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T02:29:40Z"
   },
   {
    "id": 10660922425628,
