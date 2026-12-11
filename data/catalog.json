@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081873686812,
+   "title": "Cordant Pinot Noir Central Coast 2021",
+   "handle": "cordant-pinot-noir-central-coast-2021-1",
+   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-central-coast-2021-1",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000969",
+   "variant_id": 54988731744540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010195-789524_12dec6f1-c2ff-441f-987c-7d07a8d4b840.jpg?v=1796950103",
+   "published_at": "2026-12-10T21:39:39-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:42:35Z"
+  },
+  {
    "id": 10786970108188,
    "title": "Bodegas Los Astrales Ribera del Duero Astrales 2019",
    "handle": "bodegas-los-astrales-ribera-del-duero-astrales-2020",
@@ -125,54 +149,6 @@
    "first_seen": "2026-12-11T05:33:35Z"
   },
   {
-   "id": 10660934811932,
-   "title": "Gary Farrell Pinot Noir Klopp Ranch Vineyard Russian River Valley 2021",
-   "handle": "gary-farrell-pinot-noir-klopp-ranch-vineyard-russian-river-valley-2021",
-   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-klopp-ranch-vineyard-russian-river-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 75.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012428",
-   "variant_id": 53345845084444,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7594_28a2d092-efc5-404f-ab56-e8c6d5868210.jpg?v=1785384485",
-   "published_at": "2026-12-10T21:31:24-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:33:35Z"
-  },
-  {
-   "id": 11081713254684,
-   "title": "Château d'Estoublon Rosé 1489 Coteaux d'Aix-en-Provence 2024 (Magnum 1.5L)",
-   "handle": "chateau-d-estoublon-rose-1489-coteaux-d-aix-en-provence-2024-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/chateau-d-estoublon-rose-1489-coteaux-d-aix-en-provence-2024-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 87.0,
-   "retail": 200.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001053",
-   "variant_id": 54988333809948,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-03_129f1827-d649-4745-873e-633b025a01df.jpg?v=1796699271",
-   "published_at": "2026-12-10T21:30:34-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:33:35Z"
-  },
-  {
    "id": 10744257151260,
    "title": "Meteor Vineyard Cabernet Sauvignon Perseid Napa Valley 2010 (Double Magnum 3L)",
    "handle": "meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2010-double-magnum-3l",
@@ -195,29 +171,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T05:30:36Z"
-  },
-  {
-   "id": 10879344574748,
-   "title": "Las Jaras Pinot Noir High Elevation Mendocino 2023",
-   "handle": "las-jaras-pinot-noir-high-elevation-mendocino-2023",
-   "url": "https://lastbottlewines.com/products/las-jaras-pinot-noir-high-elevation-mendocino-2023",
-   "status": "other",
-   "available": true,
-   "price": 42.0,
-   "retail": 53.0,
-   "discount": 21,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012640",
-   "variant_id": 54238881480988,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-64_4a992ff1-001c-40ac-aba9-f617a512543f.jpg?v=1787191534",
-   "published_at": "2026-12-10T21:20:32-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T05:21:39Z"
   },
   {
    "id": 10756720820508,
