@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10798292861212,
+   "title": "Harrow Cellars Merlot Ravenswood Vineyard Moon Mountain District 2020",
+   "handle": "harrow-cellars-merlot-ravenswood-vineyard-moon-mountain-district-2020",
+   "url": "https://lastbottlewines.com/products/harrow-cellars-merlot-ravenswood-vineyard-moon-mountain-district-2020",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 75.0,
+   "discount": 81,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "WineBid",
+   "sku": "1012085",
+   "variant_id": 53994497605916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8221.jpg?v=1774286577",
+   "published_at": "2026-12-11T00:35:31-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:37:24Z"
+  },
+  {
    "id": 10660919279900,
    "title": "Keenan Cabernet Sauvignon Reserve Spring Mountain District Napa Valley 2020",
    "handle": "keenan-cabernet-sauvignon-reserve-spring-mountain-district-napa-valley-2020",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-59_dd5a4d71-a3ac-42b2-975b-ffd050f7324e.jpg?v=1787191830",
    "published_at": "2026-12-11T00:13:50-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T08:16:17Z"
   },
