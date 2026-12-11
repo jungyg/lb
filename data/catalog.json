@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 9658991509788,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series St. Helena Napa Valley 2021",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-st-helena-napa-valley-2021-13181",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-st-helena-napa-valley-2021-13181",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 105.0,
+   "discount": 53,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000998",
+   "variant_id": 49891428303132,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKB7REQ-8429.jpg?v=1769374262",
+   "published_at": "2026-12-11T12:06:40-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:07:47Z"
+  },
+  {
    "id": 10942671356188,
    "title": "Angela Vineyards Chardonnay Willamette Valley 2021",
    "handle": "angela-vineyards-chardonnay-willamette-valley-2021",
@@ -101,31 +126,6 @@
    "first_seen": "2026-12-11T20:01:35Z"
   },
   {
-   "id": 10660923244828,
-   "title": "Massimo Rivetti Froi Barbera d'Alba 2023",
-   "handle": "massimo-rivetti-froi-barbera-dalba-2023",
-   "url": "https://lastbottlewines.com/products/massimo-rivetti-froi-barbera-dalba-2023",
-   "status": "other",
-   "available": true,
-   "price": 18.0,
-   "retail": 36.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008842",
-   "variant_id": 53345827651868,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008842-271414.jpg?v=1769374567",
-   "published_at": "2026-12-11T12:00:52-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T20:01:35Z"
-  },
-  {
    "id": 10979763650844,
    "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2018",
    "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
@@ -147,30 +147,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T19:49:31Z"
-  },
-  {
-   "id": 10795623547164,
-   "title": "Beringer Cabernet Sauvignon Pauli Vineyard Howell Mountain Napa Valley 2019",
-   "handle": "beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2019",
-   "url": "https://lastbottlewines.com/products/beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 150.0,
-   "discount": 54,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013855",
-   "variant_id": 53987308634396,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Beringer_CSV19_SKU_LB_BottleShot.jpg?v=1781039051",
-   "published_at": "2026-12-11T11:41:08-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T19:43:28Z"
   },
   {
    "id": 10660914299164,
