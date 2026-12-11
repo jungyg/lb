@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10847014453532,
+   "title": "Keplinger Cabernet Sauvignon Oakville Ranch Oakville Napa Valley 2022",
+   "handle": "keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 169.0,
+   "retail": 250.0,
+   "discount": 32,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011144",
+   "variant_id": 54137760612636,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011144_LB_BottleShot.jpg?v=1779954812",
+   "published_at": "2026-12-11T07:01:16-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon",
+    "NCD"
+   ],
+   "first_seen": "2026-12-11T15:03:47Z"
+  },
+  {
    "id": 10873691963676,
    "title": "Domaine de Bellene Les Quartiers de Nuits Vosne-Romanée 2022",
    "handle": "domaine-de-bellene-les-quartiers-de-nuits-vosne-romanee-2022",
@@ -75,30 +100,6 @@
    "first_seen": "2026-12-11T14:57:39Z"
   },
   {
-   "id": 10660935139612,
-   "title": "Frank Family Vineyards Chardonnay Lewis Vineyard Carneros 2022",
-   "handle": "frank-family-vineyards-chardonnay-lewis-vineyard-carneros-2022",
-   "url": "https://lastbottlewines.com/products/frank-family-vineyards-chardonnay-lewis-vineyard-carneros-2022",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 85.0,
-   "discount": 54,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012633",
-   "variant_id": 53345845412124,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012633-365910.jpg?v=1766041515",
-   "published_at": "2026-12-11T06:56:13-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T14:57:39Z"
-  },
-  {
    "id": 10744257020188,
    "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
    "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
@@ -121,29 +122,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T14:21:20Z"
-  },
-  {
-   "id": 10941445144860,
-   "title": "Alphonse Mellot Les Romains Sancerre 2025",
-   "handle": "alphonse-mellot-les-romains-sancerre-2025",
-   "url": "https://lastbottlewines.com/products/alphonse-mellot-les-romains-sancerre-2025",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 90.0,
-   "discount": 34,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013880",
-   "variant_id": 54425023643932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
-   "published_at": "2026-12-11T05:44:30-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T13:45:00Z"
   },
   {
    "id": 10824217919772,
