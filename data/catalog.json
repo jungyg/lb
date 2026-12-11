@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10735239659804,
+   "title": "Red Car Rosé of Pinot Noir Sonoma Coast 2024",
+   "handle": "red-car-rose-of-pinot-noir-sonoma-coast-2024",
+   "url": "https://lastbottlewines.com/products/red-car-rose-of-pinot-noir-sonoma-coast-2024",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 30.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012970",
+   "variant_id": 53726048354588,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012970-731999.jpg?v=1768438063",
+   "published_at": "2026-12-11T06:45:44-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T14:48:44Z"
+  },
+  {
    "id": 10936558977308,
    "title": "Grape Culture Cabernet Sauvignon Nosotros Vineyard Napa Valley 2022",
    "handle": "grape-culture-cabernet-sauvignon-nosotros-vineyard-napa-valley-2022",
@@ -139,8 +163,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
    "published_at": "2026-12-11T05:44:28-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T13:45:00Z"
   },
