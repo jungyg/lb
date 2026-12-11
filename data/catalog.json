@@ -1,12 +1,85 @@
 {
  "products": [
   {
+   "id": 11054372684060,
+   "title": "Maison Roche de Bellene Vieilles Vignes Gevrey-Chambertin 2022",
+   "handle": "maison-roche-de-bellene-vieilles-vignes-gevrey-chambertin-2022-1",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-vieilles-vignes-gevrey-chambertin-2022-1",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 115.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015340",
+   "variant_id": 54898750423324,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-29_23db4b80-25b3-4151-9746-15fa2df002f5.jpg?v=1796694156",
+   "published_at": "2026-12-10T19:56:55-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:57:17Z"
+  },
+  {
+   "id": 11054377926940,
+   "title": "Conti Boca Il Rosso delle Donne Boca 2019",
+   "handle": "conti-boca-il-rosso-delle-donne-boca-2019",
+   "url": "https://lastbottlewines.com/products/conti-boca-il-rosso-delle-donne-boca-2019",
+   "status": "other",
+   "available": true,
+   "price": 33.0,
+   "retail": 83.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015698",
+   "variant_id": 54898761236764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-33_fc1135fe-4c97-4f02-b3b6-22a3e10d47da.jpg?v=1796694977",
+   "published_at": "2026-12-10T19:55:58-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:57:17Z"
+  },
+  {
+   "id": 10830903935260,
+   "title": "Furioso Vineyards Pinot Noir Willamette Valley 2023",
+   "handle": "furioso-vineyards-pinot-noir-willamette-valley-2023",
+   "url": "https://lastbottlewines.com/products/furioso-vineyards-pinot-noir-willamette-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 40.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015230",
+   "variant_id": 54085720473884,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015230_LB_BottleShot.jpg?v=1778254620",
+   "published_at": "2026-12-10T19:55:14-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:57:17Z"
+  },
+  {
    "id": 10980510302492,
    "title": "Meteor Vineyard Estate Cabernet Sauvignon Perseid Napa Valley 2021 (Magnum 1.5L)",
    "handle": "meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2021-magnum-1-5l",
    "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2021-magnum-1-5l",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 119.0,
    "retail": 300.0,
    "discount": 60,
@@ -19,8 +92,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Mag_123.jpg?v=1796779189",
    "published_at": "2026-12-10T19:48:21-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:51:08Z"
   },
@@ -44,8 +116,7 @@
    "published_at": "2026-12-10T19:46:23-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-11T03:48:05Z"
   },
@@ -122,52 +193,6 @@
    "first_seen": "2026-12-11T03:42:08Z"
   },
   {
-   "id": 10934925132060,
-   "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
-   "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
-   "url": "https://lastbottlewines.com/products/famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 60.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014122",
-   "variant_id": 54410141040924,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_17d4706b-71f9-4467-bc59-aeb97508c8fd.jpg?v=1795828432",
-   "published_at": "2026-12-10T19:32:33-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:32:59Z"
-  },
-  {
-   "id": 10980516102428,
-   "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
-   "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
-   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-willamette-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 70.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000695",
-   "variant_id": 54577355718940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
-   "published_at": "2026-12-10T19:31:33-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:32:59Z"
-  },
-  {
    "id": 10756720820508,
    "title": "Beaulieu Vineyards BV Cabernet Sauvignon Napa Valley 2022",
    "handle": "beaulieu-vineyards-bv-cabernet-sauvignon-napa-valley-2022",
@@ -191,31 +216,6 @@
     "freeship:2"
    ],
    "first_seen": "2026-12-11T03:20:47Z"
-  },
-  {
-   "id": 10660927242524,
-   "title": "Chronister Family Wines Grenache Them Bones Jemrose Vineyard Sonoma County 2018",
-   "handle": "chronister-family-wines-grenache-them-bones-jemrose-vineyard-sonoma-county-2018",
-   "url": "https://lastbottlewines.com/products/chronister-family-wines-grenache-them-bones-jemrose-vineyard-sonoma-county-2018",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 36.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011384",
-   "variant_id": 53345831649564,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011384-802524.jpg?v=1769374233",
-   "published_at": "2026-12-10T19:15:04-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T03:17:46Z"
   },
   {
    "id": 10660922425628,
