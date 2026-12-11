@@ -92,8 +92,7 @@
    "published_at": "2026-12-11T05:53:52-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-11T13:54:01Z"
   },
@@ -209,7 +208,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
    "published_at": "2026-12-11T05:44:28-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T13:45:00Z"
   },
