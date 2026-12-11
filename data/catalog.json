@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10660918067484,
+   "title": "Due Fontane Cabernet Sauvignon Alexander Valley 2022",
+   "handle": "due-fontane-cabernet-sauvignon-alexander-valley-2022",
+   "url": "https://lastbottlewines.com/products/due-fontane-cabernet-sauvignon-alexander-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 85.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011242",
+   "variant_id": 53345822474524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011242-253719.jpg?v=1763797865",
+   "published_at": "2026-12-10T23:28:15-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:31:11Z"
+  },
+  {
    "id": 10795670634780,
    "title": "Armida Zinfandel Tina's Block Maple Vineyards Dry Creek Valley 2021",
    "handle": "armida-zinfandel-tinas-block-maple-vineyards-dry-creek-valley-2021",
@@ -124,30 +149,6 @@
    "first_seen": "2026-12-11T07:22:15Z"
   },
   {
-   "id": 10660933173532,
-   "title": "Iris Vineyards Brut Willamette Valley NV",
-   "handle": "iris-vineyards-brut-willamette-valley-nv",
-   "url": "https://lastbottlewines.com/products/iris-vineyards-brut-willamette-valley-nv",
-   "status": "other",
-   "available": true,
-   "price": 16.0,
-   "retail": 30.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012362",
-   "variant_id": 53345843446044,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012362_LB_BottleShot-4-2.jpg?v=1787771311",
-   "published_at": "2026-12-10T23:20:14-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:22:15Z"
-  },
-  {
    "id": 10898919391516,
    "title": "Ruth Lewandowski Rosé Cuvée Zero Fox Hill Vineyard Mendocino County 2022",
    "handle": "ruth-lewandowski-rose-cuvee-zero-fox-hill-vineyard-mendocino-county-2022",
@@ -169,29 +170,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T07:16:11Z"
-  },
-  {
-   "id": 11047019839772,
-   "title": "Chateau de la Bottiere Julienas Vielles Vignes 2019",
-   "handle": "chateau-de-la-bottiere-julienas-vielles-vignes-2019-1",
-   "url": "https://lastbottlewines.com/products/chateau-de-la-bottiere-julienas-vielles-vignes-2019-1",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 40.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013429",
-   "variant_id": 54861612679452,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-38_333bc4f6-83d8-4d13-9235-89819945f0ab.jpg?v=1796689483",
-   "published_at": "2026-12-10T23:04:26-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T07:07:09Z"
   },
   {
    "id": 10800252289308,
