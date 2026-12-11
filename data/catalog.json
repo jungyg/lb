@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10940402204956,
+   "title": "BOLD Chardonnay Monterey 2023",
+   "handle": "bold-chardonnay-monterey-2023",
+   "url": "https://lastbottlewines.com/products/bold-chardonnay-monterey-2023",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 25.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000105",
+   "variant_id": 54423195975964,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-12_4.jpg?v=1786936487",
+   "published_at": "2026-12-10T18:07:53-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:08:29Z"
+  },
+  {
+   "id": 10809258475804,
+   "title": "Domaine Bernard Fleuriet et Fils Pinot Noir France 2024",
+   "handle": "domaine-bernard-fleuriet-et-fils-pinot-noir-france-2024",
+   "url": "https://lastbottlewines.com/products/domaine-bernard-fleuriet-et-fils-pinot-noir-france-2024",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 35.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Viname",
+   "sku": "1011215",
+   "variant_id": 54024460665116,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011215_LB_BottleShot_2.jpg?v=1777912252",
+   "published_at": "2026-12-10T18:05:54-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:08:29Z"
+  },
+  {
    "id": 10979815653660,
    "title": "Seckinger Weiss Zügellos Pfalz 2021",
    "handle": "seckinger-weiss-zugellos-pfalz-2021",
@@ -49,36 +98,12 @@
    "first_seen": "2026-12-11T02:02:23Z"
   },
   {
-   "id": 10980510728476,
-   "title": "Meteor Vineyard Estate Cabernet Sauvignon Special Family Reserve Coombsville Napa Valley 2015 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2015-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2015-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 219.0,
-   "retail": 750.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2015,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000533",
-   "variant_id": 54577310564636,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_a6a62975-d801-40ff-ab70-99dce55e9538.jpg?v=1796778892",
-   "published_at": "2026-12-10T18:01:02-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T02:02:23Z"
-  },
-  {
    "id": 10828863766812,
    "title": "Emeritus Vineyards Pinot Noir Hallberg Ranch Vineyard Russian River Valley 2022 (Half Bottle 375mL)",
    "handle": "emeritus-vineyards-pinot-noir-hallberg-ranch-vineyard-russian-river-valley-2022-half-bottle-375ml",
    "url": "https://lastbottlewines.com/products/emeritus-vineyards-pinot-noir-hallberg-ranch-vineyard-russian-river-valley-2022-half-bottle-375ml",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 12.0,
    "retail": 25.0,
    "discount": 52,
@@ -169,29 +194,6 @@
    "first_seen": "2026-12-11T01:56:22Z"
   },
   {
-   "id": 11081818407196,
-   "title": "Thomas Fogarty Chardonnay Langley Hill Vineyard Santa Cruz Mountains 2022",
-   "handle": "thomas-fogarty-chardonnay-langley-hill-vineyard-santa-cruz-mountains-2022",
-   "url": "https://lastbottlewines.com/products/thomas-fogarty-chardonnay-langley-hill-vineyard-santa-cruz-mountains-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 60.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001070",
-   "variant_id": 54988579733788,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_0d68ba84-7bf1-4a94-acf2-f65d8723119e.jpg?v=1796699690",
-   "published_at": "2026-12-10T17:51:32-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T01:53:21Z"
-  },
-  {
    "id": 11081712075036,
    "title": "Petrolo Trebbiano Bòggina B Toscana 2022",
    "handle": "petrolo-trebbiano-boggina-b-toscana-2022",
@@ -234,8 +236,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-42_1a8d37d8-f87a-4be8-b0ee-6d3cb6e85b9d.jpg?v=1796696415",
    "published_at": "2026-12-10T16:52:00-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T00:53:03Z"
   },
