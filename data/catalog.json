@@ -124,34 +124,6 @@
    "first_seen": "2026-12-11T11:10:56Z"
   },
   {
-   "id": 10660930519324,
-   "title": "Meteor Vineyard Perseid Cabernet Sauvignon Napa Valley 2019",
-   "handle": "meteor-vineyard-perseid-cabernet-sauvignon-napa-valley-2019",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-perseid-cabernet-sauvignon-napa-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 150.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012101",
-   "variant_id": 53345840759068,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012101-275517.jpg?v=1763797932",
-   "published_at": "2026-12-11T03:08:11-08:00",
-   "tags": [
-    "display:seo",
-    "freeship:1",
-    "freeship:2",
-    "last-bottle-credit-awarded",
-    "Marathon",
-    "NCD"
-   ],
-   "first_seen": "2026-12-11T11:10:56Z"
-  },
-  {
    "id": 10942602150172,
    "title": "Heymann-Löwenstein Riesling Röttgen Mosel 2015 (Magnum 1.5L)",
    "handle": "heymann-lowenstein-riesling-rottgen-mosel-2015-magnum-1-5l",
