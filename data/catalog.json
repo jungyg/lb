@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 9658992066844,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Stags Leap District Napa Valley 2021",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2021-13182",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2021-13182",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 110.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000999",
+   "variant_id": 49891428892956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-65.jpg?v=1786168235",
+   "published_at": "2026-12-10T16:47:33-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:50:04Z"
+  },
+  {
    "id": 11047185252636,
    "title": "No Love Lost Sparkling Riesling Seeing Stars Sonoma County 2025",
    "handle": "no-love-lost-sparkling-riesling-seeing-stars-sonoma-county-2025",
@@ -97,30 +122,6 @@
    "first_seen": "2026-12-11T00:37:50Z"
   },
   {
-   "id": 11081874637084,
-   "title": "Cordant Grenache Cain Vineyard Willow Creek District of Paso Robles 2023",
-   "handle": "cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2023",
-   "url": "https://lastbottlewines.com/products/cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 60.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000978",
-   "variant_id": 54988738560284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/caingrenache23.jpg?v=1796927046",
-   "published_at": "2026-12-10T16:35:14-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:37:50Z"
-  },
-  {
    "id": 11047185219868,
    "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
    "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
@@ -143,29 +144,6 @@
     "freeship:2"
    ],
    "first_seen": "2026-12-11T00:34:46Z"
-  },
-  {
-   "id": 11081714401564,
-   "title": "Masciarelli Rosato Abruzzo 2023",
-   "handle": "masciarelli-rosato-abruzzo-2023",
-   "url": "https://lastbottlewines.com/products/masciarelli-rosato-abruzzo-2023",
-   "status": "other",
-   "available": true,
-   "price": 10.0,
-   "retail": 20.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001074",
-   "variant_id": 54988335022364,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_8ff11dab-fdcf-482b-b9d5-17f04ad9d6bd.jpg?v=1796699372",
-   "published_at": "2026-12-10T16:26:53-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T00:28:46Z"
   },
   {
    "id": 11047185645852,
