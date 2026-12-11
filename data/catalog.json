@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 11081873457436,
+   "title": "Cordant Pinot Noir Hyperbole Central Coast 2022",
+   "handle": "cordant-pinot-noir-hyperbole-central-coast-2022",
+   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-hyperbole-central-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000973",
+   "variant_id": 54988731318556,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-1_1bda5437-1e09-4a4b-aace-54056e6e8efb.jpg?v=1797009934",
+   "published_at": "2026-12-11T10:18:30-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:18:43Z"
+  },
+  {
+   "id": 11047185842460,
+   "title": "Champagne Carole Haudot Blanc de Blancs Selection Parcellaire La Cul Crut Extra Brut NV",
+   "handle": "champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 64.0,
+   "retail": 85.0,
+   "discount": 25,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007991",
+   "variant_id": 54862005305628,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneCaroleHaudotBlancdeBlancsSelectionParcellaireLaCulCrutExtraBrutNV_1007991_LB_BottleShot-15.jpg?v=1795664630",
+   "published_at": "2026-12-11T10:16:03-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:18:43Z"
+  },
+  {
    "id": 10612484800796,
    "title": "World's End Proprietary Red Rocksteady Reserve Napa Valley 2016",
    "handle": "worlds-end-proprietary-red-rocksteady-reserve-napa-valley-2016",
@@ -75,54 +124,6 @@
    "first_seen": "2026-12-11T18:09:35Z"
   },
   {
-   "id": 11081712042268,
-   "title": "Petrolo Trebbiano Bòggina B Toscana 2023",
-   "handle": "petrolo-trebbiano-boggina-b-toscana-2023",
-   "url": "https://lastbottlewines.com/products/petrolo-trebbiano-boggina-b-toscana-2023",
-   "status": "other",
-   "available": true,
-   "price": 47.0,
-   "retail": 95.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001036",
-   "variant_id": 54988332499228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_7d3f15fa-591e-405c-917e-7c092e83d610.jpg?v=1796699822",
-   "published_at": "2026-12-11T10:08:00-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T18:09:35Z"
-  },
-  {
-   "id": 11077861703964,
-   "title": "Quintessa Proprietary Red Napa Valley 2018",
-   "handle": "quintessa-proprietary-red-napa-valley-2018",
-   "url": "https://lastbottlewines.com/products/quintessa-proprietary-red-napa-valley-2018",
-   "status": "other",
-   "available": false,
-   "price": 169.0,
-   "retail": 300.0,
-   "discount": 44,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014704",
-   "variant_id": 54974999691548,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-46_75f0ec17-a032-43af-84e6-168037c65717.jpg?v=1796442815",
-   "published_at": "2026-12-11T10:06:07-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T18:06:35Z"
-  },
-  {
    "id": 10979820503324,
    "title": "Brave & Maiden Merlot Limited Santa Ynez Valley 2022",
    "handle": "brave-maiden-merlot-limited-santa-ynez-valley-2022",
@@ -142,8 +143,7 @@
    "published_at": "2026-12-11T10:03:35-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
-    "Marathon"
+    "freeship:4"
    ],
    "first_seen": "2026-12-11T18:06:35Z"
   },
