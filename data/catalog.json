@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11074862743836,
+   "title": "Bella Union Cabernet Sauvignon Napa Valley 2022",
+   "handle": "bella-union-cabernet-sauvignon-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/bella-union-cabernet-sauvignon-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 46.0,
+   "retail": 70.0,
+   "discount": 34,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008657",
+   "variant_id": 54961885577500,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-107.jpg?v=1796697880",
+   "published_at": "2026-12-11T11:43:37-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:46:29Z"
+  },
+  {
    "id": 10795623547164,
    "title": "Beringer Cabernet Sauvignon Pauli Vineyard Howell Mountain Napa Valley 2019",
    "handle": "beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2019",
@@ -94,8 +118,7 @@
    "published_at": "2026-12-11T11:33:17-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T19:34:26Z"
   },
