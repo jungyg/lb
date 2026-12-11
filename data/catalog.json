@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10660909383964,
+   "title": "Domaine Jean Chauvenet Nuits-Saint-Georges Les Vaucrains Premier Cru 2021",
+   "handle": "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
+   "url": "https://lastbottlewines.com/products/domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
+   "status": "other",
+   "available": true,
+   "price": 149.0,
+   "retail": 183.0,
+   "discount": 19,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010173",
+   "variant_id": 53345810448668,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010173-398219.jpg?v=1769374337",
+   "published_at": "2026-12-11T07:07:44-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:09:46Z"
+  },
+  {
+   "id": 10660906959132,
+   "title": "Byrd Vineyard Cabernet Sauvignon Reserve Mendocino County 2019",
+   "handle": "byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
+   "url": "https://lastbottlewines.com/products/byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 65.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008447",
+   "variant_id": 53345808023836,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008447-530038.jpg?v=1763797805",
+   "published_at": "2026-12-11T07:07:02-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:09:46Z"
+  },
+  {
    "id": 10956457017628,
    "title": "Chateau Les Gravieres Saint-Émilion Grand Cru 2022",
    "handle": "chateau-les-gravieres-saint-emilion-grand-cru-2022",
@@ -49,55 +97,6 @@
     "NCD"
    ],
    "first_seen": "2026-12-11T15:03:47Z"
-  },
-  {
-   "id": 10873691963676,
-   "title": "Domaine de Bellene Les Quartiers de Nuits Vosne-Romanée 2022",
-   "handle": "domaine-de-bellene-les-quartiers-de-nuits-vosne-romanee-2022",
-   "url": "https://lastbottlewines.com/products/domaine-de-bellene-les-quartiers-de-nuits-vosne-romanee-2022",
-   "status": "other",
-   "available": true,
-   "price": 99.0,
-   "retail": 182.0,
-   "discount": 46,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015364",
-   "variant_id": 54216793981212,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-51.jpg?v=1786165164",
-   "published_at": "2026-12-11T06:59:10-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:00:41Z"
-  },
-  {
-   "id": 10660906205468,
-   "title": "Erickson & Caradin Cabernet Sauvignon Reserve Diamond Mountain District Napa Valley 2022",
-   "handle": "erickson-caradin-cabernet-sauvignon-reserve-diamond-mountain-district-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/erickson-caradin-cabernet-sauvignon-reserve-diamond-mountain-district-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 45.0,
-   "retail": 140.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008361",
-   "variant_id": 53345807270172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008361-438189.jpg?v=1763797799",
-   "published_at": "2026-12-11T06:58:31-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:00:41Z"
   },
   {
    "id": 10976368951580,
