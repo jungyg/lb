@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10962215960860,
+   "title": "Negretti Barolo Rive 2021",
+   "handle": "negretti-barolo-rive-2021",
+   "url": "https://lastbottlewines.com/products/negretti-barolo-rive-2021",
+   "status": "other",
+   "available": true,
+   "price": 42.0,
+   "retail": 90.0,
+   "discount": 53,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014045",
+   "variant_id": 54486490775836,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014045.jpg?v=1791588311",
+   "published_at": "2026-12-11T10:30:05-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:31:00Z"
+  },
+  {
    "id": 11081873457436,
    "title": "Cordant Pinot Noir Hyperbole Central Coast 2022",
    "handle": "cordant-pinot-noir-hyperbole-central-coast-2022",
@@ -94,8 +118,7 @@
    "published_at": "2026-12-11T10:10:45-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-11T18:12:35Z"
   },
