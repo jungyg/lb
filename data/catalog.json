@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10956457017628,
+   "title": "Chateau Les Gravieres Saint-Émilion Grand Cru 2022",
+   "handle": "chateau-les-gravieres-saint-emilion-grand-cru-2022",
+   "url": "https://lastbottlewines.com/products/chateau-les-gravieres-saint-emilion-grand-cru-2022",
+   "status": "other",
+   "available": true,
+   "price": 23.0,
+   "retail": 45.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013813",
+   "variant_id": 54468800413980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013813.jpg?v=1791584859",
+   "published_at": "2026-12-11T00:26:13-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:28:20Z"
+  },
+  {
    "id": 10660933337372,
    "title": "Caymus Vineyards Cabernet Sauvignon Napa Valley 2023 (1-Liter)",
    "handle": "caymus-vineyards-cabernet-sauvignon-napa-valley-2023-1-liter",
@@ -98,30 +123,6 @@
    "first_seen": "2026-12-11T08:13:17Z"
   },
   {
-   "id": 10795670864156,
-   "title": "Armida Pinot Noir Castelli-Knight Ranch Russian River Valley 2019",
-   "handle": "armida-pinot-noir-castelli-knight-ranch-russian-river-valley-2019",
-   "url": "https://lastbottlewines.com/products/armida-pinot-noir-castelli-knight-ranch-russian-river-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 55.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Wines by Volume",
-   "sku": "1013576",
-   "variant_id": 53987580674332,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013576_SKU_LB_BottleShot.jpg?v=1787869701",
-   "published_at": "2026-12-11T00:10:37-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T08:13:17Z"
-  },
-  {
    "id": 10942602477852,
    "title": "Heymann-Löwenstein Riesling Uhlen Laubach Mosel 2014 (Magnum 1.5L)",
    "handle": "heymann-lowenstein-riesling-uhlen-laubach-mosel-2014-magnum-1-5l",
@@ -143,30 +144,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T08:07:18Z"
-  },
-  {
-   "id": 9658814136604,
-   "title": "The Vice American Paradox Cabernet Sauvignon Napa Valley 2017",
-   "handle": "the-vice-american-paradox-cabernet-sauvignon-napa-valley-2017-10978",
-   "url": "https://lastbottlewines.com/products/the-vice-american-paradox-cabernet-sauvignon-napa-valley-2017-10978",
-   "status": "other",
-   "available": true,
-   "price": 55.0,
-   "retail": 95.0,
-   "discount": 42,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1006206",
-   "variant_id": 49891046162716,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB2QE0PG-656817.jpg?v=1726270123",
-   "published_at": "2026-12-11T00:02:55-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-11T08:04:16Z"
   },
   {
    "id": 10800252289308,
