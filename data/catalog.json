@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11054373994780,
+   "title": "Cobb Pinot Noir Emmaline Ann Vineyard Sonoma Coast 2022",
+   "handle": "cobb-pinot-noir-emmaline-ann-vineyard-sonoma-coast-2022",
+   "url": "https://lastbottlewines.com/products/cobb-pinot-noir-emmaline-ann-vineyard-sonoma-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 51.0,
+   "retail": 85.0,
+   "discount": 40,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008638",
+   "variant_id": 54898751963420,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-09_0ca2e809-8480-459f-b5d1-1d715ed5ed26.jpg?v=1796675956",
+   "published_at": "2026-12-11T09:49:22-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:51:29Z"
+  },
+  {
    "id": 11054378025244,
    "title": "Beau Vigne Cabernet Sauvignon Guest Cottage Napa Valley 2023",
    "handle": "beau-vigne-cabernet-sauvignon-guest-cottage-napa-valley-2023",
@@ -95,54 +119,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T17:39:25Z"
-  },
-  {
-   "id": 10980406984988,
-   "title": "Crescere Syrah Alexander Valley 2018",
-   "handle": "crescere-syrah-alexander-valley-2018",
-   "url": "https://lastbottlewines.com/products/crescere-syrah-alexander-valley-2018",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 100.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000584",
-   "variant_id": 54576958505244,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23_b41d62c9-4fb9-4068-a67d-a71e660f7b9a.jpg?v=1796779559",
-   "published_at": "2026-12-11T09:32:25-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T17:33:19Z"
-  },
-  {
-   "id": 10796090786076,
-   "title": "Jean-Luc Colombo La Divine Côte-Rôtie 2023",
-   "handle": "jean-luc-colombo-la-divine-cote-rotie-2023",
-   "url": "https://lastbottlewines.com/products/jean-luc-colombo-la-divine-cote-rotie-2023",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Vin DiVino LLC dba Gonzalez Byass USA",
-   "sku": "1013736",
-   "variant_id": 53989720195356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013736_LB_BottleShot.jpg?v=1775580539",
-   "published_at": "2026-12-11T09:25:27-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-11T17:27:20Z"
   },
   {
    "id": 10800252289308,
