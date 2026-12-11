@@ -1,6 +1,80 @@
 {
  "products": [
   {
+   "id": 10830903935260,
+   "title": "Furioso Vineyards Pinot Noir Willamette Valley 2023",
+   "handle": "furioso-vineyards-pinot-noir-willamette-valley-2023",
+   "url": "https://lastbottlewines.com/products/furioso-vineyards-pinot-noir-willamette-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 40.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015230",
+   "variant_id": 54085720473884,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015230_LB_BottleShot.jpg?v=1778254620",
+   "published_at": "2026-12-10T20:20:19-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:21:20Z"
+  },
+  {
+   "id": 11047020200220,
+   "title": "Adelaide Thomas Sauvignon Blanc Russian River Valley 2022",
+   "handle": "adelaide-thomas-sauvignon-blanc-russian-river-valley-2022",
+   "url": "https://lastbottlewines.com/products/adelaide-thomas-sauvignon-blanc-russian-river-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 38.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013939",
+   "variant_id": 54861613039900,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-04_4a690e7a-4f8f-4108-8224-e134d92fc807.jpg?v=1796684069",
+   "published_at": "2026-12-10T20:19:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:21:20Z"
+  },
+  {
+   "id": 10784446906652,
+   "title": "Nicolas Girard Sancerre Rouge 2023",
+   "handle": "nicholas-girard-sancerre-rouge-2023",
+   "url": "https://lastbottlewines.com/products/nicholas-girard-sancerre-rouge-2023",
+   "status": "other",
+   "available": true,
+   "price": 27.0,
+   "retail": 55.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010024",
+   "variant_id": 53955667525916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Nicolas_Girard_Sancerre_Rouge_1010024_LB_BottleShot.jpg?v=1784004603",
+   "published_at": "2026-12-10T20:18:20-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:21:20Z"
+  },
+  {
    "id": 10744257347868,
    "title": "Trattore Farms Red Blend Gratitude Dry Creek Valley 2022",
    "handle": "trattore-farms-red-blend-gratitude-dry-creek-valley-2022",
@@ -57,7 +131,7 @@
    "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2018",
    "url": "https://lastbottlewines.com/products/terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2018",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 35.0,
    "retail": 95.0,
    "discount": 63,
@@ -70,8 +144,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011713-561730.jpg?v=1769374762",
    "published_at": "2026-12-10T20:13:34-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:15:21Z"
   },
@@ -117,8 +190,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013806.jpg?v=1788305365",
    "published_at": "2026-12-10T20:11:05-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:12:14Z"
   },
@@ -128,7 +200,7 @@
    "handle": "ponzi-pinot-noir-tavola-willamette-valley-2022",
    "url": "https://lastbottlewines.com/products/ponzi-pinot-noir-tavola-willamette-valley-2022",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 16.0,
    "retail": 28.0,
    "discount": 43,
@@ -141,8 +213,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012950_LB_BottleShot.jpg?v=1787863363",
    "published_at": "2026-12-10T20:10:57-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:12:14Z"
   },
@@ -193,52 +264,6 @@
     "freeship:2"
    ],
    "first_seen": "2026-12-11T04:06:13Z"
-  },
-  {
-   "id": 11054372684060,
-   "title": "Maison Roche de Bellene Vieilles Vignes Gevrey-Chambertin 2022",
-   "handle": "maison-roche-de-bellene-vieilles-vignes-gevrey-chambertin-2022-1",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-vieilles-vignes-gevrey-chambertin-2022-1",
-   "status": "other",
-   "available": false,
-   "price": 59.0,
-   "retail": 115.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015340",
-   "variant_id": 54898750423324,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-29_23db4b80-25b3-4151-9746-15fa2df002f5.jpg?v=1796694156",
-   "published_at": "2026-12-10T19:56:55-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:57:17Z"
-  },
-  {
-   "id": 11054377926940,
-   "title": "Conti Boca Il Rosso delle Donne Boca 2019",
-   "handle": "conti-boca-il-rosso-delle-donne-boca-2019",
-   "url": "https://lastbottlewines.com/products/conti-boca-il-rosso-delle-donne-boca-2019",
-   "status": "other",
-   "available": false,
-   "price": 33.0,
-   "retail": 83.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015698",
-   "variant_id": 54898761236764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-33_fc1135fe-4c97-4f02-b3b6-22a3e10d47da.jpg?v=1796694977",
-   "published_at": "2026-12-10T19:55:58-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:57:17Z"
   },
   {
    "id": 10756720820508,
