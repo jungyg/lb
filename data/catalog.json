@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081714467100,
+   "title": "Masciarelli Rosato Abruzzo 2022",
+   "handle": "masciarelli-rosato-abruzzo-2022",
+   "url": "https://lastbottlewines.com/products/masciarelli-rosato-abruzzo-2022",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 20.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001075",
+   "variant_id": 54988335087900,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_61fec72e-bead-4cd5-b5c4-829c46674c72.jpg?v=1796699531",
+   "published_at": "2026-12-11T12:17:59-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:19:47Z"
+  },
+  {
    "id": 10941470277916,
    "title": "Martin Ray Pinot Noir Mardikian Vineyard Sonoma Coast 2023",
    "handle": "martin-ray-pinot-noir-mardikian-vineyard-sonoma-coast-2023",
@@ -30,7 +54,7 @@
    "handle": "mystery-cabernet-sauvignon-crown-point-vineyard-happy-canyon-2022",
    "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-crown-point-vineyard-happy-canyon-2022",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 69.0,
    "retail": 180.0,
    "discount": 62,
@@ -44,8 +68,7 @@
    "published_at": "2026-12-11T12:11:16-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T20:13:45Z"
   },
