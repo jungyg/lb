@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10744257020188,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 370.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2010,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012988",
+   "variant_id": 53796680204572,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-81.jpg?v=1786171909",
+   "published_at": "2026-12-10T21:14:40-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:15:32Z"
+  },
+  {
    "id": 10873692029212,
    "title": "Maison Roche de Bellene Clos de Vougeot Grand Cru 2020",
    "handle": "maison-roche-de-bellene-clos-de-vougeot-grand-cru-2020",
@@ -119,8 +144,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-49_e29d6f54-5667-4ca5-9e54-e44c5fc926f1.jpg?v=1795830934",
    "published_at": "2026-12-10T21:06:37-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T05:09:28Z"
   },
@@ -169,30 +193,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T04:57:21Z"
-  },
-  {
-   "id": 10705890738460,
-   "title": "Cupano Sant'Antimo Ombrone Tuscany 2018",
-   "handle": "cupano-ombrone-santantimo-2018",
-   "url": "https://lastbottlewines.com/products/cupano-ombrone-santantimo-2018",
-   "status": "other",
-   "available": true,
-   "price": 73.0,
-   "retail": 150.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011491",
-   "variant_id": 53556261290268,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-52.jpg?v=1796444970",
-   "published_at": "2026-12-10T20:48:30-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T04:51:21Z"
   },
   {
    "id": 10756720820508,
