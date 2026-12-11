@@ -39,6 +39,7 @@ SOURCES = {
 }
 
 # (country, region, {critic: [row labels as printed on that critic's chart]})
+# Countries are shown in the order they first appear here (France, USA, Italy and Spain lead).
 REGIONS = [
     ("France", "Bordeaux Left Bank", {
         "WA": ["BORDEAUX: ST JULIEN/PAUILLAC/ST ESTEPHE", "BORDEAUX: MARGAUX", "BORDEAUX: GRAVES/PESSAC LEOGNAN"],
@@ -68,6 +69,17 @@ REGIONS = [
         "WE": ["Loire / Dry Whites"]}),
     ("France", "Alsace", {
         "WA": ["ALSACE"], "WS": ["FRANCE • Alsace"], "WE": ["Alsace"]}),
+    ("USA", "Napa Cabernet", {
+        "WA": ["NORTH COAST CABERNET SAUVIGNON"], "WS": ["CALIFORNIA • Cabernet / Napa"],
+        "WE": ["Napa / Cabernet Sauvignon"]}),
+    ("USA", "Sonoma Pinot Noir", {
+        "WA": ["NORTH COAST PINOT NOIR"], "WS": ["CALIFORNIA • Pinot Noir / Sonoma"], "WE": ["Sonoma / Pinot Noir"]}),
+    ("USA", "Oregon Pinot Noir", {
+        "WA": ["WILLAMETTE VALLEY PINOT NOIR AND CHARDONNAY"], "WS": ["OREGON • Pinot Noir"],
+        "WE": ["Willamette Valley / Pinot Noir"]}),
+    ("USA", "Washington", {
+        "WA": ["CABERNET SAUVIGNON / SYRAH"], "WS": ["WASHINGTON • Cabernet, Syrah & Merlot"],
+        "WE": ["Columbia Valley / Cabernet, Merlot"]}),
     ("Italy", "Barolo", {
         "WA": ["PIEDMONT: BAROLO"], "WS": ["ITALY • Piedmont / Barolo"], "WE": ["Piedmont / Barolo"]}),
     ("Italy", "Brunello", {
@@ -88,17 +100,6 @@ REGIONS = [
     ("Austria", "Austria White", {
         "WA": ["AUSTRIA: NIEDERÖSTERREICH / WIEN / BURGENLAND WHITE"], "WS": ["AUSTRIA • White"],
         "WE": ["Danube Regions / Whites"]}),
-    ("USA", "Napa Cabernet", {
-        "WA": ["NORTH COAST CABERNET SAUVIGNON"], "WS": ["CALIFORNIA • Cabernet / Napa"],
-        "WE": ["Napa / Cabernet Sauvignon"]}),
-    ("USA", "Sonoma Pinot Noir", {
-        "WA": ["NORTH COAST PINOT NOIR"], "WS": ["CALIFORNIA • Pinot Noir / Sonoma"], "WE": ["Sonoma / Pinot Noir"]}),
-    ("USA", "Oregon Pinot Noir", {
-        "WA": ["WILLAMETTE VALLEY PINOT NOIR AND CHARDONNAY"], "WS": ["OREGON • Pinot Noir"],
-        "WE": ["Willamette Valley / Pinot Noir"]}),
-    ("USA", "Washington", {
-        "WA": ["CABERNET SAUVIGNON / SYRAH"], "WS": ["WASHINGTON • Cabernet, Syrah & Merlot"],
-        "WE": ["Columbia Valley / Cabernet, Merlot"]}),
     ("Australia", "Barossa Shiraz", {
         "WA": ["SOUTH AUSTRALIA: BAROSSA / MCLAREN VALE"], "WS": ["AUSTRALIA • Barossa & McLaren Vale Shiraz"],
         "WE": ["Barossa/McLaren Vale / Shiraz"]}),

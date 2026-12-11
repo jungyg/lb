@@ -116,9 +116,12 @@
   .vint col.name { width: 37%; }
   .vint tbody th { text-align: left; font-weight: 400; color: var(--ink); padding: 0 4px 0 2px; }
   .vint tr.country th { font: 600 0.66rem/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
-                        padding: 10px 2px 3px; vertical-align: bottom; }
+                        padding: 3px 2px; vertical-align: bottom; }
+  .vint tr.country th:first-child { font: 600 0.95rem/1.15 var(--serif); letter-spacing: 0; text-transform: none; color: var(--ink);
+                                    border-left: 3px solid var(--claret); padding: 2px 2px 2px 7px; }
   .vint tr.country th.yr { text-align: center; font: 500 0.68rem/1 var(--sans); letter-spacing: 0; text-transform: none; padding-left: 0; padding-right: 0; }
-  .vint tbody tr.country:first-child th { padding-top: 2px; }
+  /* A spacer row with a hairline between countries; one cell spans the row so the line is unbroken */
+  .vint tr.gap td { height: 19px; border-radius: 0; background: linear-gradient(var(--rule), var(--rule)) center / 100% 1px no-repeat; }
   .vint td { height: 21px; border-radius: 3px; }
   .vint td.na { color: var(--rule); }
   /* One claret hue, light to dark (OKLCH L .93 → .41); dark ink on the light steps, white on the dark */
@@ -140,7 +143,8 @@
 
   @media (max-width: 560px) {
     .vint { font-size: 0.68rem; }
-    .vint col.name { width: 32%; }
+    .vint col.name { width: 34%; }
+    .vint tr.country th:first-child { font-size: min(0.86rem, 3.4vw); padding-left: 5px; white-space: nowrap; }
     .vint-body { padding: 0 6px 12px; }
   }
   @media (min-width: 1180px) {
@@ -587,7 +591,8 @@ function renderVintages(v) {
     el("caption", { class: "sr-only" }, `Average vintage scores by region, ${v.years[v.years.length - 1]} to ${v.years[0]}`),
     el("colgroup", {}, el("col", { class: "name" }), v.years.map(() => el("col"))),
     // Each country's heading row repeats the years, so they stay close to every group in a long chart.
-    el("tbody", {}, v.countries.flatMap((c) => [
+    el("tbody", {}, v.countries.flatMap((c, i) => [
+      i > 0 && el("tr", { class: "gap", "aria-hidden": "true" }, el("td", { colspan: v.years.length + 1 })),
       el("tr", { class: "country" }, el("th", { scope: "rowgroup" }, c.name),
         v.years.map((y) => el("th", { scope: "col", class: "yr", "aria-label": String(y) }, yy(y)))),
       ...c.regions.map((r) => el("tr", {},
