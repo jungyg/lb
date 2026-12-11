@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10936482038044,
+   "title": "Stags' Leap Winery Cabernet Sauvignon The Leap Napa Valley 2020",
+   "handle": "stags-leap-winery-cabernet-sauvignon-the-leap-napa-valley-2020",
+   "url": "https://lastbottlewines.com/products/stags-leap-winery-cabernet-sauvignon-the-leap-napa-valley-2020",
+   "status": "other",
+   "available": true,
+   "price": 75.0,
+   "retail": 120.0,
+   "discount": 38,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012968",
+   "variant_id": 54413047988508,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012968_1.jpg?v=1791583898",
+   "published_at": "2026-12-11T11:19:59-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:22:23Z"
+  },
+  {
    "id": 10660934320412,
    "title": "On Q Cabernet Sauvignon Appassionata Oakville Napa Valley 2022",
    "handle": "on-q-cabernet-sauvignon-appassionata-oakville-napa-valley-2022",
@@ -55,9 +79,9 @@
    "url": "https://lastbottlewines.com/products/pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023",
    "status": "other",
    "available": true,
-   "price": 39.0,
+   "price": 29.0,
    "retail": 149.0,
-   "discount": 74,
+   "discount": 81,
    "free_ship": 1,
    "vintage": 2023,
    "is_wine": true,
@@ -117,8 +141,7 @@
    "published_at": "2026-12-11T11:06:21-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T19:07:19Z"
   },
@@ -140,29 +163,6 @@
    "variant_id": 54413160415516,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-24.jpg?v=1796093254",
    "published_at": "2026-12-11T11:03:33-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T19:04:20Z"
-  },
-  {
-   "id": 10979763650844,
-   "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2018",
-   "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
-   "url": "https://lastbottlewines.com/products/breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 80.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000633",
-   "variant_id": 54574716485916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-35_cb5d6e05-885d-4ee7-99b1-6c564953803c.jpg?v=1795573462",
-   "published_at": "2026-12-11T11:01:54-08:00",
    "tags": [
     "freeship:1"
    ],

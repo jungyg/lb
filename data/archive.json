@@ -1,6 +1,56 @@
 {
- "current": "smith-devereux-cabernet-sauvignon-single-vineyard-oak-knoll-district-napa-valley-2023",
+ "current": "arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
  "offers": [
+  {
+   "ids": [
+    10936482038044
+   ],
+   "handles": [
+    "stags-leap-winery-cabernet-sauvignon-the-leap-napa-valley-2020"
+   ],
+   "first_seen": "2026-12-11T19:22:23Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 75.0,
+   "retail": 120.0,
+   "discount": 38,
+   "title": "Stags' Leap Winery Cabernet Sauvignon The Leap Napa Valley 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/stags-leap-winery-cabernet-sauvignon-the-leap-napa-valley-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012968_1.jpg?v=1791583898",
+   "sku": "1012968",
+   "free_ship": 1,
+   "published_at": "2026-12-11T11:19:59-08:00"
+  },
+  {
+   "ids": [
+    10820831281436
+   ],
+   "handles": [
+    "arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023"
+   ],
+   "first_seen": "2026-12-11T19:13:25Z",
+   "featured": [
+    "2026-12-11T19:22:23Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 35.0,
+   "retail": 160.0,
+   "discount": 78,
+   "title": "Arrivé Cellars Cabernet Sauvignon Reserve Stags Leap Wine District Napa Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Arrive_1013872_LB_BottleShot_2.jpg?v=1785776148",
+   "sku": "1013872",
+   "free_ship": 1,
+   "published_at": "2026-12-11T11:10:25-08:00"
+  },
   {
    "ids": [
     11074862088476
@@ -65,16 +115,28 @@
     "other"
    ],
    "marathon": true,
-   "price": 39.0,
+   "price": 29.0,
    "retail": 149.0,
-   "discount": 74,
+   "discount": 81,
    "title": "Pope Valley Winery Cabernet Sauvignon Localloma Napa Valley 2023",
    "vintage": 2023,
    "url": "https://lastbottlewines.com/products/pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023",
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-10_1_97938649-c167-4804-ad48-8129d9bf6824.jpg?v=1787193409",
    "sku": "2000079",
    "free_ship": 1,
-   "published_at": "2026-12-11T11:11:00-08:00"
+   "published_at": "2026-12-11T11:11:00-08:00",
+   "prices": [
+    {
+     "at": "2026-12-11T19:13:25Z",
+     "price": 39.0,
+     "retail": 149.0
+    },
+    {
+     "at": "2026-12-11T19:22:23Z",
+     "price": 29.0,
+     "retail": 149.0
+    }
+   ]
   },
   {
    "ids": [
@@ -101,30 +163,6 @@
    "sku": "2000041",
    "free_ship": 1,
    "published_at": "2026-12-11T11:03:33-08:00"
-  },
-  {
-   "ids": [
-    10820831281436
-   ],
-   "handles": [
-    "arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023"
-   ],
-   "first_seen": "2026-12-11T19:13:25Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 35.0,
-   "retail": 160.0,
-   "discount": 78,
-   "title": "Arrivé Cellars Cabernet Sauvignon Reserve Stags Leap Wine District Napa Valley 2023",
-   "vintage": 2023,
-   "url": "https://lastbottlewines.com/products/arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Arrive_1013872_LB_BottleShot_2.jpg?v=1785776148",
-   "sku": "1013872",
-   "free_ship": 1,
-   "published_at": "2026-12-11T11:10:25-08:00"
   },
   {
    "ids": [
