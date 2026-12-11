@@ -1,6 +1,102 @@
 {
  "products": [
   {
+   "id": 10942602576156,
+   "title": "Heymann-Löwenstein Riesling Uhlen Laubach Mosel 2019",
+   "handle": "heymann-lowenstein-riesling-uhlen-laubach-mosel-2019",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-laubach-mosel-2019",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 120.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000426",
+   "variant_id": 54428588704028,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-63_5f0401fc-516e-493d-85cf-5808c8d444a0.jpg?v=1796441842",
+   "published_at": "2026-12-10T17:02:21-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:05:02Z"
+  },
+  {
+   "id": 11074861826332,
+   "title": "Keplinger Chardonnay Zio Tony Vineyard Russian River Valley 2022",
+   "handle": "keplinger-chardonnay-zio-tony-vineyard-russian-river-valley-2022",
+   "url": "https://lastbottlewines.com/products/keplinger-chardonnay-zio-tony-vineyard-russian-river-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 95.0,
+   "discount": 27,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000999",
+   "variant_id": 54961884659996,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-101.jpg?v=1796697519",
+   "published_at": "2026-12-10T17:02:19-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:05:02Z"
+  },
+  {
+   "id": 10931066405148,
+   "title": "Pope Valley Winery Sauvignon Blanc Reserve Napa Valley 2024",
+   "handle": "pope-valley-winery-sauvignon-blanc-reserve-napa-valley-2024",
+   "url": "https://lastbottlewines.com/products/pope-valley-winery-sauvignon-blanc-reserve-napa-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 36.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000065",
+   "variant_id": 54400515146012,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-45_17fd5635-c284-4d70-98a3-9487eea29ba4.jpg?v=1787194451",
+   "published_at": "2026-12-10T17:02:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:05:02Z"
+  },
+  {
+   "id": 10940401811740,
+   "title": "Seabold Aligoté Siletto Estate Vineyard San Benito 2023",
+   "handle": "seabold-aligote-siletto-estate-vineyard-san-benito-2023",
+   "url": "https://lastbottlewines.com/products/seabold-aligote-siletto-estate-vineyard-san-benito-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 40.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000109",
+   "variant_id": 54423195484444,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1.jpg?v=1786658343",
+   "published_at": "2026-12-10T17:02:16-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:05:02Z"
+  },
+  {
    "id": 10980516266268,
    "title": "Prince Hill Vineyards Chardonnay Willamette Valley 2022",
    "handle": "prince-hill-vineyards-chardonnay-willamette-valley-2022",
@@ -18,30 +114,6 @@
    "variant_id": 54577355948316,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_a608c9d6-5874-4735-b9c2-6bf7880ff34e.jpg?v=1796240987",
    "published_at": "2026-12-10T17:01:52-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:02:00Z"
-  },
-  {
-   "id": 10962215993628,
-   "title": "Negretti Mirau Barolo 2021",
-   "handle": "negretti-mirau-barolo-2021",
-   "url": "https://lastbottlewines.com/products/negretti-mirau-barolo-2021",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 80.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014046",
-   "variant_id": 54486490808604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014046.jpg?v=1791588094",
-   "published_at": "2026-12-10T17:01:49-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
@@ -67,34 +139,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-22_dfd9be71-c21d-4b29-8c7c-d79cd3a0cf51.jpg?v=1796700113",
    "published_at": "2026-12-10T16:57:21-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T00:59:02Z"
-  },
-  {
-   "id": 10980510728476,
-   "title": "Meteor Vineyard Estate Cabernet Sauvignon Special Family Reserve Coombsville Napa Valley 2015 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2015-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2015-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 219.0,
-   "retail": 750.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2015,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000533",
-   "variant_id": 54577310564636,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_a6a62975-d801-40ff-ab70-99dce55e9538.jpg?v=1796778892",
-   "published_at": "2026-12-10T16:54:44-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:56:01Z"
   },
   {
    "id": 11081712238876,
@@ -138,8 +185,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-42_1a8d37d8-f87a-4be8-b0ee-6d3cb6e85b9d.jpg?v=1796696415",
    "published_at": "2026-12-10T16:52:00-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T00:53:03Z"
   },
@@ -189,29 +235,6 @@
     "last-bottle-credit-awarded"
    ],
    "first_seen": "2026-12-11T00:53:03Z"
-  },
-  {
-   "id": 11047185252636,
-   "title": "No Love Lost Sparkling Riesling Seeing Stars Sonoma County 2025",
-   "handle": "no-love-lost-sparkling-riesling-seeing-stars-sonoma-county-2025",
-   "url": "https://lastbottlewines.com/products/no-love-lost-sparkling-riesling-seeing-stars-sonoma-county-2025",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 60.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014156",
-   "variant_id": 54862004715804,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-03_bd934d1c-3449-4ca8-babb-6c3d14ceabd4.jpg?v=1796799204",
-   "published_at": "2026-12-10T16:42:39-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T00:43:53Z"
   },
   {
    "id": 11047185645852,
