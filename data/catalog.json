@@ -1,78 +1,30 @@
 {
  "products": [
   {
-   "id": 10800251666716,
-   "title": "Edge Hill Port Napa Valley 2009 (500mL)",
-   "handle": "edge-hill-port-napa-valley-2009-500ml",
-   "url": "https://lastbottlewines.com/products/edge-hill-port-napa-valley-2009-500ml",
+   "id": 10739325534492,
+   "title": "Adroit Ribolla Gialla Basalacchi Vineyard Lodi 2022",
+   "handle": "adroit-ribolla-gialla-basalacchi-vineyard-lodi-2022",
+   "url": "https://lastbottlewines.com/products/adroit-ribolla-gialla-basalacchi-vineyard-lodi-2022",
    "status": "other",
    "available": true,
-   "price": 29.0,
-   "retail": 100.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2009,
-   "is_wine": true,
-   "vendor": "Joel Gott Wines LLC",
-   "sku": "1013665",
-   "variant_id": 53998398767388,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-47.jpg?v=1786164216",
-   "published_at": "2026-12-10T21:50:54-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:51:35Z"
-  },
-  {
-   "id": 10612488339740,
-   "title": "School House Pinot Noir Spring Mountain 2017",
-   "handle": "school-house-pinot-noir-spring-mountain-2017",
-   "url": "https://lastbottlewines.com/products/school-house-pinot-noir-spring-mountain-2017",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 70.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1005784",
-   "variant_id": 53005911261468,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBPK2HFP-4966.jpg?v=1769374702",
-   "published_at": "2026-12-10T21:50:45-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:51:35Z"
-  },
-  {
-   "id": 10795670700316,
-   "title": "Schrader Double Diamond Cabernet Sauvignon Oakville Napa Valley 2022",
-   "handle": "schrader-double-diamond-cabernet-sauvignon-oakville-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/schrader-double-diamond-cabernet-sauvignon-oakville-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 66.0,
-   "retail": 90.0,
-   "discount": 27,
+   "price": 12.0,
+   "retail": 25.0,
+   "discount": 52,
    "free_ship": 1,
    "vintage": 2022,
    "is_wine": true,
-   "vendor": "Matt Meyers Wine",
-   "sku": "1008887",
-   "variant_id": 53987580477724,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008887_LB_BottleShot.jpg?v=1779957109",
-   "published_at": "2026-12-10T21:50:42-08:00",
+   "vendor": "Last Bottle Wines",
+   "sku": "1012935",
+   "variant_id": 53763459612956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012935_LB_BottleShot.jpg?v=1769960392",
+   "published_at": "2026-12-10T21:54:00-08:00",
    "tags": [
+    "display:no-seo",
     "freeship:1",
-    "Marathon",
-    "NCD"
+    "last-bottle-credit-awarded",
+    "Marathon"
    ],
-   "first_seen": "2026-12-11T05:51:35Z"
+   "first_seen": "2026-12-11T05:54:35Z"
   },
   {
    "id": 10772224803100,
@@ -91,7 +43,7 @@
    "sku": "1013467",
    "variant_id": 53926882574620,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013467_LB_BottleShot.jpg?v=1771435275",
-   "published_at": "2026-12-10T21:49:56-08:00",
+   "published_at": "2026-12-10T21:53:23-08:00",
    "tags": [
     "display:no-seo",
     "freeship:1",
