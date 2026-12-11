@@ -1,6 +1,56 @@
 {
  "products": [
   {
+   "id": 10830903935260,
+   "title": "Furioso Vineyards Pinot Noir Willamette Valley 2023",
+   "handle": "furioso-vineyards-pinot-noir-willamette-valley-2023",
+   "url": "https://lastbottlewines.com/products/furioso-vineyards-pinot-noir-willamette-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 40.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015230",
+   "variant_id": 54085720473884,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015230_LB_BottleShot.jpg?v=1778254620",
+   "published_at": "2026-12-10T20:09:12-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:09:14Z"
+  },
+  {
+   "id": 10784446906652,
+   "title": "Nicolas Girard Sancerre Rouge 2023",
+   "handle": "nicholas-girard-sancerre-rouge-2023",
+   "url": "https://lastbottlewines.com/products/nicholas-girard-sancerre-rouge-2023",
+   "status": "other",
+   "available": true,
+   "price": 27.0,
+   "retail": 55.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010024",
+   "variant_id": 53955667525916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Nicolas_Girard_Sancerre_Rouge_1010024_LB_BottleShot.jpg?v=1784004603",
+   "published_at": "2026-12-10T20:07:40-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:09:14Z"
+  },
+  {
    "id": 10660923408668,
    "title": "Massimo Rivetti Barbaresco 2021",
    "handle": "massimo-rivetti-barbaresco-2021",
@@ -56,7 +106,7 @@
    "handle": "cordant-red-blend-pandemonium-central-coast-2020-magnum-1-5l",
    "url": "https://lastbottlewines.com/products/cordant-red-blend-pandemonium-central-coast-2020-magnum-1-5l",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 29.0,
    "retail": 84.0,
    "discount": 65,
@@ -69,8 +119,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_792ceae4-4d07-41a0-ba77-c2233294857a.jpg?v=1796703606",
    "published_at": "2026-12-10T19:59:15-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:00:12Z"
   },
@@ -103,7 +152,7 @@
    "handle": "seckinger-riesling-gottsacker-pfalz-2021",
    "url": "https://lastbottlewines.com/products/seckinger-riesling-gottsacker-pfalz-2021",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 15.0,
    "retail": 40.0,
    "discount": 62,
