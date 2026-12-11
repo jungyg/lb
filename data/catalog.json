@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10705892966684,
+   "title": "Casisano Brunello di Montalcino 2020",
+   "handle": "casisano-brunello-di-montalcino-2020",
+   "url": "https://lastbottlewines.com/products/casisano-brunello-di-montalcino-2020",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 80.0,
+   "discount": 39,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012902",
+   "variant_id": 53556264075548,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012902_LB_BottleShot.jpg?v=1787859948",
+   "published_at": "2026-12-11T08:03:05-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T16:04:19Z"
+  },
+  {
    "id": 10940401713436,
    "title": "Seabold Mourvèdre Rodnick Farm Vineyard Chalone 2020",
    "handle": "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
@@ -23,33 +47,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T16:01:15Z"
-  },
-  {
-   "id": 10846355652892,
-   "title": "Stags' Leap Winery Chardonnay Napa Valley 2022 (Half Bottle 375mL)",
-   "handle": "stags-leap-winery-chardonnay-napa-valley-2022-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/stags-leap-winery-chardonnay-napa-valley-2022-half-bottle-375ml",
-   "status": "pdp",
-   "available": true,
-   "price": 10.0,
-   "retail": 20.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015241",
-   "variant_id": 54134637953308,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/StagsLeap_1015241_LB_BottleShot_2.jpg?v=1782227822",
-   "published_at": "2026-12-11T07:55:41-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon",
-    "product:welcome_flow",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-11T15:58:13Z"
   },
   {
    "id": 11081712795932,
@@ -122,31 +119,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T15:55:13Z"
-  },
-  {
-   "id": 10660929044764,
-   "title": "Conn Creek Cabernet Sauvignon Cuvee Collins Napa Valley 2021",
-   "handle": "conn-creek-cabernet-sauvignon-cuvee-collins-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-cuvee-collins-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 130.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1006922",
-   "variant_id": 53345838596380,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1006922-864603.jpg?v=1769405897",
-   "published_at": "2026-12-11T07:35:41-08:00",
-   "tags": [
-    "backup",
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-11T15:37:03Z"
   },
   {
    "id": 10763757420828,
