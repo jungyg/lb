@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10942601724188,
+   "title": "Domaine de La Maison Carrée Savagnin Auvernier Neuchâtel 2020",
+   "handle": "domaine-de-la-maison-carree-savagnin-auvernier-neuchatel-2020",
+   "url": "https://lastbottlewines.com/products/domaine-de-la-maison-carree-savagnin-auvernier-neuchatel-2020",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 40.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000428",
+   "variant_id": 54428587655452,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_de687a46-a87c-40e8-90ff-cb2949604e6a.jpg?v=1795723093",
+   "published_at": "2026-12-10T17:47:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:47:21Z"
+  },
+  {
    "id": 11081873817884,
    "title": "Cordant White Blend Resolution Paso Robles 2023",
    "handle": "cordant-white-blend-resolution-paso-robles-2023",
@@ -94,7 +118,6 @@
    "tags": [
     "freeship:1",
     "freeship:4",
-    "Marathon",
     "status:pdp"
    ],
    "first_seen": "2026-12-11T01:35:18Z"
@@ -117,29 +140,6 @@
    "variant_id": 54576957456668,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
    "published_at": "2026-12-10T17:32:15-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T01:32:24Z"
-  },
-  {
-   "id": 10941445144860,
-   "title": "Alphonse Mellot Les Romains Sancerre 2025",
-   "handle": "alphonse-mellot-les-romains-sancerre-2025",
-   "url": "https://lastbottlewines.com/products/alphonse-mellot-les-romains-sancerre-2025",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 90.0,
-   "discount": 34,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013880",
-   "variant_id": 54425023643932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
-   "published_at": "2026-12-10T17:30:57-08:00",
    "tags": [
     "freeship:1"
    ],
