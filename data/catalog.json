@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11054378418460,
+   "title": "Maison Roche de Bellene Volnay Les Caillerets Premier Cru 2020",
+   "handle": "maison-roche-de-bellene-volnay-les-caillerets-premier-cru-2020",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-volnay-les-caillerets-premier-cru-2020",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 130.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1006776",
+   "variant_id": 54898761761052,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-19_f9149f99-49ae-497a-aa8f-8952ccde7f56.jpg?v=1796676860",
+   "published_at": "2026-12-10T23:45:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:46:12Z"
+  },
+  {
    "id": 10958666531100,
    "title": "Jessie's Grove Winery Steel Chardonnay Lodi 2024",
    "handle": "jessie-s-grove-winery-steel-chardonnay-lodi-2024",
@@ -102,7 +126,7 @@
    "handle": "domaine-besson-chablis-vaillons-premier-cru-2024",
    "url": "https://lastbottlewines.com/products/domaine-besson-chablis-vaillons-premier-cru-2024",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 34.0,
    "retail": 70.0,
    "discount": 51,
@@ -115,8 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_LB_1013704_Bottleshot_83147d68-25e5-44c6-aefb-4d7ff3801625.jpg?v=1785268133",
    "published_at": "2026-12-10T23:33:21-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T07:34:12Z"
   },
