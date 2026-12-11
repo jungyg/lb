@@ -125,30 +125,6 @@
    "first_seen": "2026-12-11T07:28:13Z"
   },
   {
-   "id": 10942602445084,
-   "title": "Heymann-Löwenstein Riesling Uhlen Blaufüsser Lay Mosel 2014 (Magnum 1.5L)",
-   "handle": "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2014-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2014-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 160.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2014,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000435",
-   "variant_id": 54428588572956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-59_1.jpg?v=1796261434",
-   "published_at": "2026-12-10T23:25:09-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:25:11Z"
-  },
-  {
    "id": 9658975748380,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Probst Vineyard Atlas Peak Napa Valley 2015",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2015-13108",
@@ -171,29 +147,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T07:22:15Z"
-  },
-  {
-   "id": 10898919391516,
-   "title": "Ruth Lewandowski Rosé Cuvée Zero Fox Hill Vineyard Mendocino County 2022",
-   "handle": "ruth-lewandowski-rose-cuvee-zero-fox-hill-vineyard-mendocino-county-2022",
-   "url": "https://lastbottlewines.com/products/ruth-lewandowski-rose-cuvee-zero-fox-hill-vineyard-mendocino-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 29.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000015",
-   "variant_id": 54303900762396,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000015.jpg?v=1788374289",
-   "published_at": "2026-12-10T23:13:12-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T07:16:11Z"
   },
   {
    "id": 10800252289308,
