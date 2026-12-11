@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10942602477852,
+   "title": "Heymann-Löwenstein Riesling Uhlen Laubach Mosel 2014 (Magnum 1.5L)",
+   "handle": "heymann-lowenstein-riesling-uhlen-laubach-mosel-2014-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-laubach-mosel-2014-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 140.0,
+   "discount": 58,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000432",
+   "variant_id": 54428588605724,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-67_4393e427-fc74-40b8-aa5e-52f977d4b673.jpg?v=1796442279",
+   "published_at": "2026-12-11T00:06:50-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:07:18Z"
+  },
+  {
+   "id": 10830746845468,
+   "title": "Tassi Brunello di Montalcino Giuseppe 2021",
+   "handle": "tassi-brunello-di-montalcino-giuseppe-2021",
+   "url": "https://lastbottlewines.com/products/tassi-brunello-di-montalcino-giuseppe-2021",
+   "status": "other",
+   "available": true,
+   "price": 139.0,
+   "retail": 180.0,
+   "discount": 23,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Tassi",
+   "sku": "1013306",
+   "variant_id": 54084823122204,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-8.jpg?v=1786054116",
+   "published_at": "2026-12-11T00:06:30-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:07:18Z"
+  },
+  {
    "id": 11047020757276,
    "title": "Emmolo Sparkling N3 California NV",
    "handle": "emmolo-sparkling-n3-california-nv",
@@ -123,31 +171,6 @@
    "first_seen": "2026-12-11T07:52:16Z"
   },
   {
-   "id": 10660931633436,
-   "title": "J. Wilkes Cabernet Sauvignon Highlands District Paso Robles 2021",
-   "handle": "j-wilkes-cabernet-sauvignon-highlands-district-paso-robles-2021",
-   "url": "https://lastbottlewines.com/products/j-wilkes-cabernet-sauvignon-highlands-district-paso-robles-2021",
-   "status": "other",
-   "available": true,
-   "price": 13.0,
-   "retail": 40.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012138",
-   "variant_id": 53345841905948,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012138-427709.jpg?v=1763797939",
-   "published_at": "2026-12-10T23:48:27-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:49:13Z"
-  },
-  {
    "id": 10958666531100,
    "title": "Jessie's Grove Winery Steel Chardonnay Lodi 2024",
    "handle": "jessie-s-grove-winery-steel-chardonnay-lodi-2024",
@@ -165,29 +188,6 @@
    "variant_id": 54475725144348,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-55.jpg?v=1795829191",
    "published_at": "2026-12-10T23:42:09-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T07:43:14Z"
-  },
-  {
-   "id": 10735239692572,
-   "title": "Sélection Laurence Féraud Lirac 2020",
-   "handle": "selection-laurence-feraud-lirac-2020",
-   "url": "https://lastbottlewines.com/products/selection-laurence-feraud-lirac-2020",
-   "status": "other",
-   "available": true,
-   "price": 20.0,
-   "retail": 42.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012924",
-   "variant_id": 53726048420124,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012924-687940.jpg?v=1768438062",
-   "published_at": "2026-12-10T23:41:29-08:00",
    "tags": [
     "freeship:1"
    ],
