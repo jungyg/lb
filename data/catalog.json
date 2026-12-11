@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10940418162972,
+   "title": "Domaine Lionnet Carignan Rien Que du Carignan France 2022",
+   "handle": "domaine-lionnet-carignan-rien-que-du-carignan-france-2022",
+   "url": "https://lastbottlewines.com/products/domaine-lionnet-carignan-rien-que-du-carignan-france-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 40.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015686",
+   "variant_id": 54423214653724,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-72_0cbeee8f-d20b-48d0-bfca-c18967911af5.jpg?v=1787101545",
+   "published_at": "2026-12-10T22:27:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:27:46Z"
+  },
+  {
    "id": 10660935008540,
    "title": "Champagne Gardet Cuvée Charles Gardet Prestige Brut 2008",
    "handle": "champagne-gardet-cuvee-charles-gardet-prestige-brut-2008",
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-28.jpg?v=1796687020",
    "published_at": "2026-12-10T22:14:38-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T06:15:44Z"
   },
