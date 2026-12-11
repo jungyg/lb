@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10940402073884,
+   "title": "Bold Wine Co. Pinot Noir Monterey 2023",
+   "handle": "bold-pinot-noir-monterey-2023",
+   "url": "https://lastbottlewines.com/products/bold-pinot-noir-monterey-2023",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 30.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000107",
+   "variant_id": 54423195779356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Bold_PNR23_Monterey_2000107_LB_BottleShot.jpg?v=1789401276",
+   "published_at": "2026-12-11T08:24:29-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T16:25:30Z"
+  },
+  {
+   "id": 10660899914012,
+   "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
+   "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 65.0,
+   "retail": 175.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "LBT36XM6P",
+   "variant_id": 53345795571996,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBT36XM6P-526243_23c71b88-639e-467d-b591-4b0aa3bd5335.jpg?v=1763797769",
+   "published_at": "2026-12-11T08:23:06-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T16:25:30Z"
+  },
+  {
    "id": 11081874702620,
    "title": "Cordant Grenache Cain Vineyard Willow Creek District of Paso Robles 2022",
    "handle": "cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
@@ -121,8 +170,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012902_LB_BottleShot.jpg?v=1787859948",
    "published_at": "2026-12-11T08:03:05-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T16:04:19Z"
   },
@@ -148,52 +196,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T16:01:15Z"
-  },
-  {
-   "id": 11081712795932,
-   "title": "E. Guigal La Landonne Côte-Rôtie 2021",
-   "handle": "e-guigal-la-landonne-cote-rotie-2021",
-   "url": "https://lastbottlewines.com/products/e-guigal-la-landonne-cote-rotie-2021",
-   "status": "other",
-   "available": true,
-   "price": 390.0,
-   "retail": 622.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001039",
-   "variant_id": 54988333351196,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-34_50705531-727d-4fc4-85c7-56338b50256a.jpg?v=1796700715",
-   "published_at": "2026-12-11T07:54:01-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T15:55:13Z"
-  },
-  {
-   "id": 11005809721628,
-   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2023",
-   "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
-   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 18.0,
-   "retail": 48.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000754",
-   "variant_id": 54681687589148,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-7.jpg?v=1795566223",
-   "published_at": "2026-12-11T07:53:38-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T15:55:13Z"
   },
   {
    "id": 10979819290908,
