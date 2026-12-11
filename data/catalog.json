@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10824218181916,
+   "title": "Joseph Paget Les Champimonts Beaune Premier Cru 2023",
+   "handle": "joseph-paget-les-champimonts-beaune-premier-cru-2023",
+   "url": "https://lastbottlewines.com/products/joseph-paget-les-champimonts-beaune-premier-cru-2023",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 110.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013987",
+   "variant_id": 54066828312860,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Joseph_Paget_1013987_LB_BottleShot.jpg?v=1785345103",
+   "published_at": "2026-12-11T02:12:28-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:13:51Z"
+  },
+  {
    "id": 9658773012764,
    "title": "Nicolette Christopher Cabernet Sauvignon Napa Valley 2017",
    "handle": "nicolette-christopher-cabernet-sauvignon-napa-valley-2017-10063",
@@ -116,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000075.jpg?v=1788377805",
    "published_at": "2026-12-11T01:57:03-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T09:58:50Z"
   },
