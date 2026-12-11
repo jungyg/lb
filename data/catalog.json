@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047019839772,
+   "title": "Chateau de la Bottiere Julienas Vielles Vignes 2019",
+   "handle": "chateau-de-la-bottiere-julienas-vielles-vignes-2019-1",
+   "url": "https://lastbottlewines.com/products/chateau-de-la-bottiere-julienas-vielles-vignes-2019-1",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 40.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013429",
+   "variant_id": 54861612679452,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-38_333bc4f6-83d8-4d13-9235-89819945f0ab.jpg?v=1796689483",
+   "published_at": "2026-12-10T23:04:26-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:07:09Z"
+  },
+  {
    "id": 10705892999452,
    "title": "Langlois-Château Crémant de Loire Réserve Brut NV",
    "handle": "langlois-chateau-cremant-de-loire-reserve-brut-nv",
@@ -93,31 +117,6 @@
    "published_at": "2026-12-10T22:51:54-08:00",
    "tags": [
     "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:52:05Z"
-  },
-  {
-   "id": 10795671126300,
-   "title": "Gary Farrell Pinot Noir Terra de Promissio Vineyard Petaluma Gap 2022",
-   "handle": "gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2022",
-   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2022",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 85.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Gary Farrell",
-   "sku": "1013714",
-   "variant_id": 53987580903708,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013714_LB_BottleShot_2.jpg?v=1777648298",
-   "published_at": "2026-12-10T22:51:52-08:00",
-   "tags": [
-    "freeship:1",
-    "last-bottle-credit-awarded",
     "Marathon"
    ],
    "first_seen": "2026-12-11T06:52:05Z"
