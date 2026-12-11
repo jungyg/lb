@@ -1,6 +1,78 @@
 {
  "products": [
   {
+   "id": 9658975748380,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Probst Vineyard Atlas Peak Napa Valley 2015",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2015-13108",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2015-13108",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 145.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000942",
+   "variant_id": 49891397271836,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKI6REM-543955.jpg?v=1726272855",
+   "published_at": "2026-12-11T07:12:16-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:12:47Z"
+  },
+  {
+   "id": 10898919391516,
+   "title": "Ruth Lewandowski Rosé Cuvée Zero Fox Hill Vineyard Mendocino County 2022",
+   "handle": "ruth-lewandowski-rose-cuvee-zero-fox-hill-vineyard-mendocino-county-2022",
+   "url": "https://lastbottlewines.com/products/ruth-lewandowski-rose-cuvee-zero-fox-hill-vineyard-mendocino-county-2022",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 29.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000015",
+   "variant_id": 54303900762396,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000015.jpg?v=1788374289",
+   "published_at": "2026-12-11T07:10:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:12:47Z"
+  },
+  {
+   "id": 10942601953564,
+   "title": "Heymann-Löwenstein Riesling Uhlen Blaufüsser Lay Mosel 2016 (Magnum 1.5L)",
+   "handle": "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 135.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000433",
+   "variant_id": 54428587950364,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8_06ba4a6a-8fa7-42f7-879d-f249a9ffd143.jpg?v=1796435670",
+   "published_at": "2026-12-11T07:10:19-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:12:47Z"
+  },
+  {
    "id": 10660909383964,
    "title": "Domaine Jean Chauvenet Nuits-Saint-Georges Les Vaucrains Premier Cru 2021",
    "handle": "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
@@ -49,56 +121,6 @@
    "first_seen": "2026-12-11T15:09:46Z"
   },
   {
-   "id": 10956457017628,
-   "title": "Chateau Les Gravieres Saint-Émilion Grand Cru 2022",
-   "handle": "chateau-les-gravieres-saint-emilion-grand-cru-2022",
-   "url": "https://lastbottlewines.com/products/chateau-les-gravieres-saint-emilion-grand-cru-2022",
-   "status": "other",
-   "available": true,
-   "price": 23.0,
-   "retail": 45.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013813",
-   "variant_id": 54468800413980,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013813.jpg?v=1791584859",
-   "published_at": "2026-12-11T07:06:15-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:06:46Z"
-  },
-  {
-   "id": 10847014453532,
-   "title": "Keplinger Cabernet Sauvignon Oakville Ranch Oakville Napa Valley 2022",
-   "handle": "keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 169.0,
-   "retail": 250.0,
-   "discount": 32,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011144",
-   "variant_id": 54137760612636,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011144_LB_BottleShot.jpg?v=1779954812",
-   "published_at": "2026-12-11T07:01:16-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon",
-    "NCD"
-   ],
-   "first_seen": "2026-12-11T15:03:47Z"
-  },
-  {
    "id": 10976368951580,
    "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
    "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
@@ -121,31 +143,6 @@
     "freeship:3"
    ],
    "first_seen": "2026-12-11T14:57:39Z"
-  },
-  {
-   "id": 10824217919772,
-   "title": "Joseph Paget Pouilly-Fuissé 2023",
-   "handle": "joseph-paget-pouilly-fuisse-2023",
-   "url": "https://lastbottlewines.com/products/joseph-paget-pouilly-fuisse-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 40.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013988",
-   "variant_id": 54066828017948,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/JosephPaget_1013988_LB_BottleShot_2.jpg?v=1782508060",
-   "published_at": "2026-12-11T05:43:38-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T13:45:00Z"
   },
   {
    "id": 10800252289308,
