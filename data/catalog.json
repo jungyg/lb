@@ -1,28 +1,103 @@
 {
  "products": [
   {
-   "id": 10940401811740,
-   "title": "Seabold Aligoté Siletto Estate Vineyard San Benito 2023",
-   "handle": "seabold-aligote-siletto-estate-vineyard-san-benito-2023",
-   "url": "https://lastbottlewines.com/products/seabold-aligote-siletto-estate-vineyard-san-benito-2023",
+   "id": 10830747271452,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2009",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
    "status": "other",
    "available": true,
-   "price": 15.0,
-   "retail": 40.0,
-   "discount": 62,
+   "price": 109.0,
+   "retail": 380.0,
+   "discount": 71,
    "free_ship": 1,
-   "vintage": 2023,
+   "vintage": 2009,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000109",
-   "variant_id": 54423195484444,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1.jpg?v=1786658343",
-   "published_at": "2026-12-10T18:39:26-08:00",
+   "sku": "1012923",
+   "variant_id": 54084823580956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Vineyard_Cabernet_Sauvignon_Special_Family_Reserve_Napa_Valley_2009_1012923_LB_BottleShot.jpg?v=1796423764",
+   "published_at": "2026-12-10T18:43:43-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T02:41:38Z"
+   "first_seen": "2026-12-11T02:44:39Z"
+  },
+  {
+   "id": 10660931830044,
+   "title": "Beau Vigne Cabernet Sauvignon Cult Napa Valley 2023",
+   "handle": "beau-vigne-cabernet-sauvignon-cult-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-cult-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 125.0,
+   "discount": 77,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012270",
+   "variant_id": 53345842102556,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012270-997113.jpg?v=1763797937",
+   "published_at": "2026-12-10T18:42:42-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:44:39Z"
+  },
+  {
+   "id": 10979815784732,
+   "title": "Seckinger Riesling Ölberg Pfalz 2021",
+   "handle": "seckinger-riesling-olberg-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-riesling-olberg-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 18.0,
+   "retail": 50.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000361",
+   "variant_id": 54574849065244,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-19_fc819dc6-e568-4adf-a0af-2533fb5a70e4.jpg?v=1796854196",
+   "published_at": "2026-12-10T18:42:41-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:44:39Z"
+  },
+  {
+   "id": 10776273649948,
+   "title": "Tempus Fugit Cabernet Sauvignon Napa Valley 2024",
+   "handle": "tempus-fugit-cabernet-sauvignon-napa-valley-2024",
+   "url": "https://lastbottlewines.com/products/tempus-fugit-cabernet-sauvignon-napa-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 100.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013508",
+   "variant_id": 53937182540060,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013508_LB_BottleShot.jpg?v=1773245438",
+   "published_at": "2026-12-10T18:41:51-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:44:39Z"
   },
   {
    "id": 10941301948700,
@@ -67,7 +142,6 @@
    "published_at": "2026-12-10T18:31:53-08:00",
    "tags": [
     "freeship:1",
-    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
@@ -92,8 +166,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011261-856801.jpg?v=1763797870",
    "published_at": "2026-12-10T18:29:19-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:29:40Z"
   },
@@ -120,31 +193,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T02:29:40Z"
-  },
-  {
-   "id": 10786947105052,
-   "title": "Roberto Voerzio Barolo 2021",
-   "handle": "roberto-voerzio-barolo-2021",
-   "url": "https://lastbottlewines.com/products/roberto-voerzio-barolo-2021",
-   "status": "pastoffer",
-   "available": true,
-   "price": 59.0,
-   "retail": 170.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012260",
-   "variant_id": 53962167058716,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012260_LB_BottleShot.jpg?v=1775146966",
-   "published_at": "2026-12-10T18:23:11-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon",
-    "status:pastoffer"
-   ],
-   "first_seen": "2026-12-11T02:23:33Z"
   },
   {
    "id": 10660922425628,
