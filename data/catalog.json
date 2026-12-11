@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10964412793116,
+   "title": "Baglio Di Pianetto Bianco ViaFrancia Sicilia 2024",
+   "handle": "baglio-di-pianetto-bianco-viafrancia-sicilia-2024",
+   "url": "https://lastbottlewines.com/products/baglio-di-pianetto-bianco-viafrancia-sicilia-2024",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014118",
+   "variant_id": 54497570423068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014118.jpg?v=1791587455",
+   "published_at": "2026-12-10T17:12:30-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:14:05Z"
+  },
+  {
    "id": 11047186071836,
    "title": "Artesa Sparkling Grand Reserve Baricca Brut Carneros Napa Valley 2016",
    "handle": "artesa-sparkling-grand-reserve-baricca-brut-carneros-napa-valley-2016",
@@ -99,30 +123,6 @@
    "first_seen": "2026-12-11T01:05:02Z"
   },
   {
-   "id": 10931066405148,
-   "title": "Pope Valley Winery Sauvignon Blanc Reserve Napa Valley 2024",
-   "handle": "pope-valley-winery-sauvignon-blanc-reserve-napa-valley-2024",
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-sauvignon-blanc-reserve-napa-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 36.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000065",
-   "variant_id": 54400515146012,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-45_17fd5635-c284-4d70-98a3-9487eea29ba4.jpg?v=1787194451",
-   "published_at": "2026-12-10T17:02:18-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:05:02Z"
-  },
-  {
    "id": 10940401811740,
    "title": "Seabold Aligoté Siletto Estate Vineyard San Benito 2023",
    "handle": "seabold-aligote-siletto-estate-vineyard-san-benito-2023",
@@ -209,29 +209,6 @@
    "variant_id": 54898761531676,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-42_1a8d37d8-f87a-4be8-b0ee-6d3cb6e85b9d.jpg?v=1796696415",
    "published_at": "2026-12-10T16:52:00-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T00:53:03Z"
-  },
-  {
-   "id": 10940401320220,
-   "title": "Adroît Aglianico Tres Pinos Creek Vineyard San Benito County 2020",
-   "handle": "adroit-aglianico-tres-pinos-creek-vineyard-san-benito-county-2020",
-   "url": "https://lastbottlewines.com/products/adroit-aglianico-tres-pinos-creek-vineyard-san-benito-county-2020",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 32.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000096",
-   "variant_id": 54423194927388,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-15_2.jpg?v=1786731558",
-   "published_at": "2026-12-10T16:51:58-08:00",
    "tags": [
     "freeship:1"
    ],
