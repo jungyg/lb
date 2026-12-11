@@ -1,6 +1,79 @@
 {
  "products": [
   {
+   "id": 10660922589468,
+   "title": "Medlock Ames Cabernet Sauvignon Special Select Bell Mountain Vineyard Alexander Valley 2023",
+   "handle": "medlock-ames-cabernet-sauvignon-special-select-bell-mountain-vineyard-alexander-valley-2023",
+   "url": "https://lastbottlewines.com/products/medlock-ames-cabernet-sauvignon-special-select-bell-mountain-vineyard-alexander-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 30.0,
+   "retail": 40.0,
+   "discount": 25,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011158",
+   "variant_id": 53345826996508,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011158-947727.jpg?v=1763797894",
+   "published_at": "2026-12-10T19:02:07-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:59:38Z"
+  },
+  {
+   "id": 11081818308892,
+   "title": "Thomas Fogarty Pinot Noir La Vida Bella Vineyard Santa Cruz Mountains 2022",
+   "handle": "thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
+   "url": "https://lastbottlewines.com/products/thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
+   "status": "other",
+   "available": true,
+   "price": 27.0,
+   "retail": 85.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001072",
+   "variant_id": 54988579635484,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_aebffb93-36d9-4dce-9b88-a8d2996cfa0c.jpg?v=1796699735",
+   "published_at": "2026-12-10T18:59:44-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:02:37Z"
+  },
+  {
+   "id": 10660902502684,
+   "title": "Castello di Montepò by Jacopo Biondi BBS11 Santi Poggio Ferro Toscana 2020",
+   "handle": "castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
+   "url": "https://lastbottlewines.com/products/castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
+   "status": "other",
+   "available": true,
+   "price": 119.0,
+   "retail": 275.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "LBTARGPF",
+   "variant_id": 53345802617116,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBTARGPF-600464.jpg?v=1763797785",
+   "published_at": "2026-12-10T18:59:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:02:37Z"
+  },
+  {
    "id": 11081712828700,
    "title": "E. Guigal La Turque Côte-Rôtie 2021",
    "handle": "e-guigal-la-turque-cote-rotie-2021",
@@ -67,33 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-16_bea415c3-ecf3-4282-830b-011215d17ca5.jpg?v=1786680801",
    "published_at": "2026-12-10T18:58:34-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T02:59:38Z"
-  },
-  {
-   "id": 10660922589468,
-   "title": "Medlock Ames Cabernet Sauvignon Special Select Bell Mountain Vineyard Alexander Valley 2023",
-   "handle": "medlock-ames-cabernet-sauvignon-special-select-bell-mountain-vineyard-alexander-valley-2023",
-   "url": "https://lastbottlewines.com/products/medlock-ames-cabernet-sauvignon-special-select-bell-mountain-vineyard-alexander-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 30.0,
-   "retail": 40.0,
-   "discount": 25,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011158",
-   "variant_id": 53345826996508,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011158-947727.jpg?v=1763797894",
-   "published_at": "2026-12-10T18:57:46-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:59:38Z"
   },
@@ -186,8 +233,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011261-856801.jpg?v=1763797870",
    "published_at": "2026-12-10T18:29:19-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:29:40Z"
   },
