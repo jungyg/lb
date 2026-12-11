@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10847014453532,
+   "title": "Keplinger Cabernet Sauvignon Oakville Ranch Oakville Napa Valley 2022",
+   "handle": "keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 169.0,
+   "retail": 250.0,
+   "discount": 32,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011144",
+   "variant_id": 54137760612636,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011144_LB_BottleShot.jpg?v=1779954812",
+   "published_at": "2026-12-11T00:38:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon",
+    "NCD"
+   ],
+   "first_seen": "2026-12-11T08:40:23Z"
+  },
+  {
    "id": 10798292861212,
    "title": "Harrow Cellars Merlot Ravenswood Vineyard Moon Mountain District 2020",
    "handle": "harrow-cellars-merlot-ravenswood-vineyard-moon-mountain-district-2020",
@@ -116,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012423_LB_BottleShot-5.jpg?v=1787863811",
    "published_at": "2026-12-11T00:25:15-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T08:25:19Z"
   },
@@ -143,30 +167,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T08:16:17Z"
-  },
-  {
-   "id": 10660915085596,
-   "title": "The Vice Cabernet Sauvignon Pizza Oven Yountville Napa Valley 2019",
-   "handle": "the-vice-cabernet-sauvignon-pizza-oven-yountville-napa-valley-2019",
-   "url": "https://lastbottlewines.com/products/the-vice-cabernet-sauvignon-pizza-oven-yountville-napa-valley-2019",
-   "status": "other",
-   "available": false,
-   "price": 25.0,
-   "retail": 88.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011225",
-   "variant_id": 53345816150300,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011225_LB_BottleShot.jpg?v=1779955512",
-   "published_at": "2026-12-11T00:10:39-08:00",
-   "tags": [
-    "freeship:1",
-    "NCD"
-   ],
-   "first_seen": "2026-12-11T08:13:17Z"
   },
   {
    "id": 10800252289308,
