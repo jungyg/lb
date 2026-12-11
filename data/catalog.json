@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10744257020188,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 370.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2010,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012988",
+   "variant_id": 53796680204572,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-81.jpg?v=1786171909",
+   "published_at": "2026-12-11T06:19:00-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T14:21:20Z"
+  },
+  {
    "id": 10980516102428,
    "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
    "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
@@ -49,30 +74,6 @@
    "first_seen": "2026-12-11T14:03:07Z"
   },
   {
-   "id": 11054373699868,
-   "title": "Cobb Pinot Noir Sonoma Coast 2022",
-   "handle": "cobb-pinot-noir-sonoma-coast-2022",
-   "url": "https://lastbottlewines.com/products/cobb-pinot-noir-sonoma-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 36.0,
-   "retail": 70.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008637",
-   "variant_id": 54898751602972,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-06_3a439711-05d3-49bf-8e0a-92bd8c084891.jpg?v=1796675797",
-   "published_at": "2026-12-11T05:58:44-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T14:00:06Z"
-  },
-  {
    "id": 10980374806812,
    "title": "Cedar Knoll Vineyard Cabernet Sauvignon Napa Valley 2022",
    "handle": "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
@@ -115,8 +116,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
    "published_at": "2026-12-11T05:44:48-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T13:45:00Z"
   },
@@ -139,7 +139,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
    "published_at": "2026-12-11T05:44:30-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T13:45:00Z"
   },
