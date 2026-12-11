@@ -96,6 +96,9 @@ REGIONS = [
         "WA": ["RIOJA"], "WS": ["SPAIN • Rioja"], "WE": ["Rioja / Reds"]}),
     ("Spain", "Ribera del Duero", {
         "WA": ["CASTILLA LEÓN: RIBERA DEL DUERO"], "WS": ["SPAIN • Ribera del Duero"], "WE": ["Ribera del Duero / Reds"]}),
+    ("Australia", "Barossa Shiraz", {
+        "WA": ["SOUTH AUSTRALIA: BAROSSA / MCLAREN VALE"], "WS": ["AUSTRALIA • Barossa & McLaren Vale Shiraz"],
+        "WE": ["Barossa/McLaren Vale / Shiraz"]}),
     ("Portugal", "Vintage Port", {
         "WA": ["PORTUGAL (VINTAGE PORT)"], "WS": ["PORTUGAL • Vintage Port"], "WE": ["Port"]}),
     ("Germany", "Mosel Riesling", {
@@ -103,9 +106,6 @@ REGIONS = [
     ("Austria", "Austria White", {
         "WA": ["AUSTRIA: NIEDERÖSTERREICH / WIEN / BURGENLAND WHITE"], "WS": ["AUSTRIA • White"],
         "WE": ["Danube Regions / Whites"]}),
-    ("Australia", "Barossa Shiraz", {
-        "WA": ["SOUTH AUSTRALIA: BAROSSA / MCLAREN VALE"], "WS": ["AUSTRALIA • Barossa & McLaren Vale Shiraz"],
-        "WE": ["Barossa/McLaren Vale / Shiraz"]}),
     ("New Zealand", "New Zealand", {
         "WA": ["NEW ZEALAND"], "WS": ["NEW ZEALAND • Pinot Noir"],
         "WE": ["Marlborough / Sauvignon Blanc", "Central Otago / Pinot Noir"]}),
