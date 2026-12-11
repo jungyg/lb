@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10705892999452,
+   "title": "Langlois-Château Crémant de Loire Réserve Brut NV",
+   "handle": "langlois-chateau-cremant-de-loire-reserve-brut-nv",
+   "url": "https://lastbottlewines.com/products/langlois-chateau-cremant-de-loire-reserve-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 30.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010406",
+   "variant_id": 53556264108316,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010406_LB_BottleShot.jpg?v=1787771061",
+   "published_at": "2026-12-10T23:03:24-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:04:03Z"
+  },
+  {
+   "id": 10705891721500,
+   "title": "Quench + Temper Chapter III Bas Vineyard Paso Robles 2018",
+   "handle": "quench-temper-chapter-iii-bas-vineyard-paso-robles-2018",
+   "url": "https://lastbottlewines.com/products/quench-temper-chapter-iii-bas-vineyard-paso-robles-2018",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 65.0,
+   "discount": 40,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1005345",
+   "variant_id": 53556262568220,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7542.jpg?v=1772650892",
+   "published_at": "2026-12-10T23:02:01-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:04:03Z"
+  },
+  {
    "id": 11047020560668,
    "title": "Stonestreet Estate Vineyards Cabernet Sauvignon Rockfall Vineyard Alexander Valley 2019",
    "handle": "stonestreet-estate-vineyards-cabernet-sauvignon-rockfall-vineyard-alexander-valley-2019",
@@ -19,7 +68,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-22_3770e499-3f44-4576-9e90-d90c0270f661.jpg?v=1796686324",
    "published_at": "2026-12-10T23:01:01-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T07:01:03Z"
   },
@@ -73,54 +123,6 @@
    "first_seen": "2026-12-11T06:52:05Z"
   },
   {
-   "id": 10612126777628,
-   "title": "Tilth Red Blend Old Vine Sonoma Valley 2023",
-   "handle": "tilth-red-blend-old-vine-sonoma-valley-2023",
-   "url": "https://lastbottlewines.com/products/tilth-red-blend-old-vine-sonoma-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011244",
-   "variant_id": 53005459390748,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011244-180612.jpg?v=1769556341",
-   "published_at": "2026-12-10T22:51:51-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:52:05Z"
-  },
-  {
-   "id": 10744257282332,
-   "title": "Il Poggiolo Sassello Rosso di Montalcino 2022",
-   "handle": "il-poggiolo-sassello-rosso-di-montalcino-2022",
-   "url": "https://lastbottlewines.com/products/il-poggiolo-sassello-rosso-di-montalcino-2022",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 40.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013300",
-   "variant_id": 53796680466716,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013300_LB_BottleShot.jpg?v=1787864017",
-   "published_at": "2026-12-10T22:51:50-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:52:05Z"
-  },
-  {
    "id": 10942601953564,
    "title": "Heymann-Löwenstein Riesling Uhlen Blaufüsser Lay Mosel 2016 (Magnum 1.5L)",
    "handle": "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
@@ -165,29 +167,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T06:46:03Z"
-  },
-  {
-   "id": 10798292533532,
-   "title": "ShunYi Cellars Pinot Noir Sta. Rita Hills 2021",
-   "handle": "shunyi-cellars-pinot-noir-sta-rita-hills-2021",
-   "url": "https://lastbottlewines.com/products/shunyi-cellars-pinot-noir-sta-rita-hills-2021",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "WineBid",
-   "sku": "1012672",
-   "variant_id": 53994497343772,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8269.jpg?v=1774393878",
-   "published_at": "2026-12-10T22:40:56-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:43:03Z"
   },
   {
    "id": 10800252289308,
