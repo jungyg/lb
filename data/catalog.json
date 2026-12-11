@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 9658998063388,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2018",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2018-13202",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2018-13202",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 130.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000785",
+   "variant_id": 49891435086108,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKLYLL4-2-778627.jpg?v=1726273169",
+   "published_at": "2026-12-11T02:40:41-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:40:58Z"
+  },
+  {
+   "id": 11047020265756,
+   "title": "Massimo Rivetti Via Rivetti 22 Langhe Rosato 2022",
+   "handle": "massimo-rivetti-via-rivetti-22-langhe-rosato-2022-1",
+   "url": "https://lastbottlewines.com/products/massimo-rivetti-via-rivetti-22-langhe-rosato-2022-1",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 30.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012340",
+   "variant_id": 54861613105436,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012340_LB_Marathon-16.jpg?v=1796916440",
+   "published_at": "2026-12-11T02:40:39-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:40:58Z"
+  },
+  {
    "id": 10660910858524,
    "title": "La Massa La Massa Toscana 2021",
    "handle": "la-massa-la-massa-toscana-2021",
@@ -141,8 +189,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000035-9_1.jpg?v=1788464797",
    "published_at": "2026-12-11T02:17:29-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T10:19:51Z"
   },
@@ -191,30 +238,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T10:16:52Z"
-  },
-  {
-   "id": 10824218181916,
-   "title": "Joseph Paget Les Champimonts Beaune Premier Cru 2023",
-   "handle": "joseph-paget-les-champimonts-beaune-premier-cru-2023",
-   "url": "https://lastbottlewines.com/products/joseph-paget-les-champimonts-beaune-premier-cru-2023",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 110.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013987",
-   "variant_id": 54066828312860,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Joseph_Paget_1013987_LB_BottleShot.jpg?v=1785345103",
-   "published_at": "2026-12-11T02:12:28-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4"
-   ],
-   "first_seen": "2026-12-11T10:13:51Z"
   },
   {
    "id": 10800252289308,
