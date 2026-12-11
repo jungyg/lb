@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10983115981084,
+   "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
+   "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+   "url": "https://lastbottlewines.com/products/bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 18.0,
+   "discount": 33,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000706",
+   "variant_id": 54600477311260,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
+   "published_at": "2026-12-10T17:15:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:17:08Z"
+  },
+  {
+   "id": 11045324259612,
+   "title": "Beringer Vineyards Chardonnay Private Reserve Napa Valley 2020",
+   "handle": "beringer-vineyards-chardonnay-private-reserve-napa-valley-2020",
+   "url": "https://lastbottlewines.com/products/beringer-vineyards-chardonnay-private-reserve-napa-valley-2020",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000948",
+   "variant_id": 54855851475228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_add5be10-96cd-441d-a070-fdc689cf36b2.jpg?v=1796703430",
+   "published_at": "2026-12-10T17:14:53-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:17:08Z"
+  },
+  {
    "id": 10964412793116,
    "title": "Baglio Di Pianetto Bianco ViaFrancia Sicilia 2024",
    "handle": "baglio-di-pianetto-bianco-viafrancia-sicilia-2024",
@@ -73,54 +121,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T01:08:02Z"
-  },
-  {
-   "id": 10942602576156,
-   "title": "Heymann-Löwenstein Riesling Uhlen Laubach Mosel 2019",
-   "handle": "heymann-lowenstein-riesling-uhlen-laubach-mosel-2019",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-laubach-mosel-2019",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 120.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000426",
-   "variant_id": 54428588704028,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-63_5f0401fc-516e-493d-85cf-5808c8d444a0.jpg?v=1796441842",
-   "published_at": "2026-12-10T17:02:21-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:05:02Z"
-  },
-  {
-   "id": 11074861826332,
-   "title": "Keplinger Chardonnay Zio Tony Vineyard Russian River Valley 2022",
-   "handle": "keplinger-chardonnay-zio-tony-vineyard-russian-river-valley-2022",
-   "url": "https://lastbottlewines.com/products/keplinger-chardonnay-zio-tony-vineyard-russian-river-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 95.0,
-   "discount": 27,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000999",
-   "variant_id": 54961884659996,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-101.jpg?v=1796697519",
-   "published_at": "2026-12-10T17:02:19-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:05:02Z"
   },
   {
    "id": 10940401811740,
