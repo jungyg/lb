@@ -1,31 +1,6 @@
 {
  "products": [
   {
-   "id": 10660922589468,
-   "title": "Medlock Ames Cabernet Sauvignon Special Select Bell Mountain Vineyard Alexander Valley 2023",
-   "handle": "medlock-ames-cabernet-sauvignon-special-select-bell-mountain-vineyard-alexander-valley-2023",
-   "url": "https://lastbottlewines.com/products/medlock-ames-cabernet-sauvignon-special-select-bell-mountain-vineyard-alexander-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 30.0,
-   "retail": 40.0,
-   "discount": 25,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011158",
-   "variant_id": 53345826996508,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011158-947727.jpg?v=1763797894",
-   "published_at": "2026-12-10T19:02:07-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T02:59:38Z"
-  },
-  {
    "id": 11081818308892,
    "title": "Thomas Fogarty Pinot Noir La Vida Bella Vineyard Santa Cruz Mountains 2022",
    "handle": "thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022",
@@ -116,8 +91,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
    "published_at": "2026-12-10T18:59:25-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:59:38Z"
   },
@@ -192,29 +166,6 @@
    "first_seen": "2026-12-11T02:53:42Z"
   },
   {
-   "id": 11047186071836,
-   "title": "Artesa Sparkling Grand Reserve Baricca Brut Carneros Napa Valley 2016",
-   "handle": "artesa-sparkling-grand-reserve-baricca-brut-carneros-napa-valley-2016",
-   "url": "https://lastbottlewines.com/products/artesa-sparkling-grand-reserve-baricca-brut-carneros-napa-valley-2016",
-   "status": "other",
-   "available": false,
-   "price": 29.0,
-   "retail": 80.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013742",
-   "variant_id": 54862005535004,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-06.jpg?v=1795660637",
-   "published_at": "2026-12-10T18:48:09-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T02:50:37Z"
-  },
-  {
    "id": 10660918657308,
    "title": "Mommenpop Blood Orange Aperitif",
    "handle": "mommenpop-blood-orange-aperitif",
@@ -233,7 +184,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011261-856801.jpg?v=1763797870",
    "published_at": "2026-12-10T18:29:19-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T02:29:40Z"
   },
