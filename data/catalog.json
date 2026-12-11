@@ -1,23 +1,47 @@
 {
  "products": [
   {
-   "id": 11074862579996,
-   "title": "Fisher Vineyards Cabernet Sauvignon Unity North Coast 2022",
-   "handle": "fisher-vineyards-cabernet-sauvignon-unity-north-coast-2022",
-   "url": "https://lastbottlewines.com/products/fisher-vineyards-cabernet-sauvignon-unity-north-coast-2022",
+   "id": 11081712238876,
+   "title": "Petrolo Torrione Toscana 2023",
+   "handle": "petrolo-torrione-toscana-2023",
+   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2023",
    "status": "other",
    "available": true,
-   "price": 39.0,
-   "retail": 60.0,
-   "discount": 35,
+   "price": 28.0,
+   "retail": 45.0,
+   "discount": 38,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001025",
+   "variant_id": 54988332794140,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
+   "published_at": "2026-12-11T07:17:44-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T15:15:50Z"
+  },
+  {
+   "id": 11018873274652,
+   "title": "Keller Estate Syrah Precioso Petaluma Gap Sonoma County 2022",
+   "handle": "keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
+   "url": "https://lastbottlewines.com/products/keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 70.0,
+   "discount": 69,
    "free_ship": 1,
    "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000992",
-   "variant_id": 54961885413660,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-092.jpg?v=1796696702",
-   "published_at": "2026-12-11T07:15:43-08:00",
+   "sku": "2000778",
+   "variant_id": 54740704690460,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_425c45f3-9733-4c51-b2b0-d99472d8613b.jpg?v=1796791193",
+   "published_at": "2026-12-11T07:17:03-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
@@ -69,7 +93,8 @@
    "published_at": "2026-12-11T07:15:34-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2"
+    "freeship:2",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T15:15:50Z"
   },
@@ -98,152 +123,6 @@
    "first_seen": "2026-12-11T15:15:50Z"
   },
   {
-   "id": 11018873274652,
-   "title": "Keller Estate Syrah Precioso Petaluma Gap Sonoma County 2022",
-   "handle": "keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
-   "url": "https://lastbottlewines.com/products/keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 70.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000778",
-   "variant_id": 54740704690460,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_425c45f3-9733-4c51-b2b0-d99472d8613b.jpg?v=1796791193",
-   "published_at": "2026-12-11T07:15:19-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
-   "id": 11081712238876,
-   "title": "Petrolo Torrione Toscana 2023",
-   "handle": "petrolo-torrione-toscana-2023",
-   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2023",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 45.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001025",
-   "variant_id": 54988332794140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
-   "published_at": "2026-12-11T07:15:02-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
-   "id": 10962871189788,
-   "title": "La Fortuna Brunello di Montalcino 2021",
-   "handle": "la-fortuna-brunello-di-montalcino-2021",
-   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-2021",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 80.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013761",
-   "variant_id": 54490396557596,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013761_1.jpg?v=1788377609",
-   "published_at": "2026-12-11T07:14:27-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
-   "id": 10660899914012,
-   "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
-   "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 65.0,
-   "retail": 175.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBT36XM6P",
-   "variant_id": 53345795571996,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBT36XM6P-526243_23c71b88-639e-467d-b591-4b0aa3bd5335.jpg?v=1763797769",
-   "published_at": "2026-12-11T07:13:54-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
-   "id": 11047185219868,
-   "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
-   "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
-   "url": "https://lastbottlewines.com/products/sinnet-extended-tirage-brut-nature-north-coast-2018",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013990",
-   "variant_id": 54862004683036,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SinnetExtendedTirageBrutNatureNorthCoast2018_1013990_LB_BottleShot-22.jpg?v=1795816814",
-   "published_at": "2026-12-11T07:13:53-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
-   "id": 11081874702620,
-   "title": "Cordant Grenache Cain Vineyard Willow Creek District of Paso Robles 2022",
-   "handle": "cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
-   "url": "https://lastbottlewines.com/products/cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 60.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000977",
-   "variant_id": 54988738625820,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/caingrenache21.jpg?v=1796927069",
-   "published_at": "2026-12-11T07:13:51-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T15:15:50Z"
-  },
-  {
    "id": 11037371629852,
    "title": "Broc Cellars Zinfandel Wirth Vineyard Solano County Green Valley 2022",
    "handle": "broc-cellars-zinfandel-wirth-vineyard-solano-county-green-valley-2022",
@@ -262,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-14.jpg?v=1795574216",
    "published_at": "2026-12-11T07:13:43-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T15:15:50Z"
   },
@@ -289,30 +167,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T15:09:46Z"
-  },
-  {
-   "id": 10976368951580,
-   "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
-   "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
-   "url": "https://lastbottlewines.com/products/rose-arrow-pinot-noir-red-label-willamette-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 70.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000482",
-   "variant_id": 54564002726172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/RoseArrow_PNR24_RedLabelWillametteValley2024_2000482_LB_BottleShot.jpg?v=1790031315",
-   "published_at": "2026-12-11T06:57:06-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-11T14:57:39Z"
   },
   {
    "id": 10800252289308,
