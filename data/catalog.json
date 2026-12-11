@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10980516266268,
+   "title": "Prince Hill Vineyards Chardonnay Willamette Valley 2022",
+   "handle": "prince-hill-vineyards-chardonnay-willamette-valley-2022",
+   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-chardonnay-willamette-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 75.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000691",
+   "variant_id": 54577355948316,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_a608c9d6-5874-4735-b9c2-6bf7880ff34e.jpg?v=1796240987",
+   "published_at": "2026-12-10T17:01:52-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:02:00Z"
+  },
+  {
+   "id": 10962215993628,
+   "title": "Negretti Mirau Barolo 2021",
+   "handle": "negretti-mirau-barolo-2021",
+   "url": "https://lastbottlewines.com/products/negretti-mirau-barolo-2021",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 80.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014046",
+   "variant_id": 54486490808604,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014046.jpg?v=1791588094",
+   "published_at": "2026-12-10T17:01:49-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:02:00Z"
+  },
+  {
    "id": 11081712075036,
    "title": "Petrolo Trebbiano Bòggina B Toscana 2022",
    "handle": "petrolo-trebbiano-boggina-b-toscana-2022",
@@ -114,8 +162,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-15_2.jpg?v=1786731558",
    "published_at": "2026-12-10T16:51:58-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T00:53:03Z"
   },
@@ -144,31 +191,6 @@
    "first_seen": "2026-12-11T00:53:03Z"
   },
   {
-   "id": 9658992066844,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Stags Leap District Napa Valley 2021",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2021-13182",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-stags-leap-district-napa-valley-2021-13182",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 110.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000999",
-   "variant_id": 49891428892956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-65.jpg?v=1786168235",
-   "published_at": "2026-12-10T16:47:33-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:50:04Z"
-  },
-  {
    "id": 11047185252636,
    "title": "No Love Lost Sparkling Riesling Seeing Stars Sonoma County 2025",
    "handle": "no-love-lost-sparkling-riesling-seeing-stars-sonoma-county-2025",
@@ -190,29 +212,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T00:43:53Z"
-  },
-  {
-   "id": 10988728254748,
-   "title": "Mullan Road Red Blend Winemaker Selection Royal Slope 2021",
-   "handle": "mullan-road-red-blend-winemaker-selection-royal-slope-2021",
-   "url": "https://lastbottlewines.com/products/mullan-road-red-blend-winemaker-selection-royal-slope-2021",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000626",
-   "variant_id": 54623748489500,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26.jpg?v=1796186577",
-   "published_at": "2026-12-10T16:37:36-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T00:37:50Z"
   },
   {
    "id": 11047185645852,
