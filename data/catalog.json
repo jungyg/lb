@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 11054378189084,
+   "title": "Tassi Rosso di Montalcino 193 Greppino 2021",
+   "handle": "tassi-rosso-di-montalcino-193-greppino-2021",
+   "url": "https://lastbottlewines.com/products/tassi-rosso-di-montalcino-193-greppino-2021",
+   "status": "other",
+   "available": true,
+   "price": 50.0,
+   "retail": 125.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013304",
+   "variant_id": 54898761498908,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-02_3c0a3433-8863-40f3-8592-495eced0c71f.jpg?v=1796675107",
+   "published_at": "2026-12-11T09:20:50-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:21:18Z"
+  },
+  {
+   "id": 10795671453980,
+   "title": "Skinner Vineyards Syrah El Dorado 2020",
+   "handle": "skinner-vineyards-syrah-el-dorado-2020",
+   "url": "https://lastbottlewines.com/products/skinner-vineyards-syrah-el-dorado-2020",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 38.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Skinner Vineyards",
+   "sku": "1013512",
+   "variant_id": 53987581231388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Skinner_1013512_LB_BottleShot.jpg?v=1781457210",
+   "published_at": "2026-12-11T09:18:50-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:21:18Z"
+  },
+  {
    "id": 11077861605660,
    "title": "Château La Fleur-Pétrus Pomerol 2020",
    "handle": "chateau-la-fleur-petrus-pomerol-2020",
@@ -93,8 +142,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_ebd3a545-2a66-45ba-bc21-046eb578b5c8.jpg?v=1795661465",
    "published_at": "2026-12-11T09:01:21-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T17:02:02Z"
   },
@@ -118,8 +166,7 @@
    "published_at": "2026-12-11T09:01:20-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T17:02:02Z"
   },
