@@ -1,6 +1,32 @@
 {
  "products": [
   {
+   "id": 10744256889116,
+   "title": "Alma Rosa Pinot Noir Radian Vineyard Sta. Rita Hills 2022",
+   "handle": "alma-rosa-pinot-noir-radian-vineyard-sta-rita-hills-2022",
+   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-radian-vineyard-sta-rita-hills-2022",
+   "status": "other",
+   "available": true,
+   "price": 42.0,
+   "retail": 110.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012893",
+   "variant_id": 53796680073500,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012893_LB_BottleShot.jpg?v=1776009489",
+   "published_at": "2026-12-10T18:09:58-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:11:31Z"
+  },
+  {
    "id": 10940402204956,
    "title": "BOLD Chardonnay Monterey 2023",
    "handle": "bold-chardonnay-monterey-2023",
@@ -146,76 +172,6 @@
     "last-bottle-credit-awarded"
    ],
    "first_seen": "2026-12-11T02:02:23Z"
-  },
-  {
-   "id": 10940131344668,
-   "title": "Westwood Estate Rosé Estate Vineyard Sonoma Valley 2020",
-   "handle": "westwood-estate-rose-estate-vineyard-sonoma-valley-2020",
-   "url": "https://lastbottlewines.com/products/westwood-estate-rose-estate-vineyard-sonoma-valley-2020",
-   "status": "other",
-   "available": false,
-   "price": 12.0,
-   "retail": 32.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000188",
-   "variant_id": 54422524330268,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-17_1.jpg?v=1786928489",
-   "published_at": "2026-12-10T18:00:21-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T02:02:23Z"
-  },
-  {
-   "id": 10800252092700,
-   "title": "Iris Vineyards Sauvignon Blanc Rogue Valley 2024",
-   "handle": "iris-vineyards-sauvignon-blanc-rogue-valley-2024",
-   "url": "https://lastbottlewines.com/products/iris-vineyards-sauvignon-blanc-rogue-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 30.0,
-   "discount": 53,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "SARL Benoit Chauveau",
-   "sku": "1012368",
-   "variant_id": 53998399160604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8212.jpg?v=1785396802",
-   "published_at": "2026-12-10T17:55:58-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T01:56:22Z"
-  },
-  {
-   "id": 11081712075036,
-   "title": "Petrolo Trebbiano Bòggina B Toscana 2022",
-   "handle": "petrolo-trebbiano-boggina-b-toscana-2022",
-   "url": "https://lastbottlewines.com/products/petrolo-trebbiano-boggina-b-toscana-2022",
-   "status": "other",
-   "available": true,
-   "price": 44.0,
-   "retail": 93.0,
-   "discount": 53,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001034",
-   "variant_id": 54988332531996,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-22_dfd9be71-c21d-4b29-8c7c-d79cd3a0cf51.jpg?v=1796700113",
-   "published_at": "2026-12-10T16:57:21-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:59:02Z"
   },
   {
    "id": 11054378221852,
