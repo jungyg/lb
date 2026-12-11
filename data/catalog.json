@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047186071836,
+   "title": "Artesa Sparkling Grand Reserve Baricca Brut Carneros Napa Valley 2016",
+   "handle": "artesa-sparkling-grand-reserve-baricca-brut-carneros-napa-valley-2016",
+   "url": "https://lastbottlewines.com/products/artesa-sparkling-grand-reserve-baricca-brut-carneros-napa-valley-2016",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 80.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013742",
+   "variant_id": 54862005535004,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-06.jpg?v=1795660637",
+   "published_at": "2026-12-10T17:10:37-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:11:05Z"
+  },
+  {
    "id": 10934925099292,
    "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
    "handle": "famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1.jpg?v=1786658343",
    "published_at": "2026-12-10T17:02:16-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T01:05:02Z"
   },
@@ -167,29 +190,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T00:59:02Z"
-  },
-  {
-   "id": 11081712238876,
-   "title": "Petrolo Torrione Toscana 2023",
-   "handle": "petrolo-torrione-toscana-2023",
-   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2023",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 45.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001025",
-   "variant_id": 54988332794140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
-   "published_at": "2026-12-10T16:53:27-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T00:56:01Z"
   },
   {
    "id": 11054378221852,
