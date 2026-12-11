@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11054373110044,
+   "title": "Maison Roche de Bellene Clos Saint-Jean Chassagne-Montrachet Premier Cru 2020",
+   "handle": "maison-roche-de-bellene-clos-saint-jean-chassagne-montrachet-premier-cru-2020",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-clos-saint-jean-chassagne-montrachet-premier-cru-2020",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 135.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015285",
+   "variant_id": 54898750849308,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-08_e90e5326-e59b-494f-b9e4-26824cb6291d.jpg?v=1796675863",
+   "published_at": "2026-12-10T21:55:15-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:57:37Z"
+  },
+  {
    "id": 10739325534492,
    "title": "Adroit Ribolla Gialla Basalacchi Vineyard Lodi 2022",
    "handle": "adroit-ribolla-gialla-basalacchi-vineyard-lodi-2022",
@@ -100,30 +124,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T05:48:34Z"
-  },
-  {
-   "id": 10936558780700,
-   "title": "Nottingham Syrah Mogambo Vineyard Oak Knoll District of Napa Valley 2023",
-   "handle": "nottingham-syrah-mogambo-vineyard-oak-knoll-district-of-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/nottingham-syrah-mogambo-vineyard-oak-knoll-district-of-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 70.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000033",
-   "variant_id": 54413169557788,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000033.jpg?v=1788381145",
-   "published_at": "2026-12-10T21:45:12-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:45:34Z"
   },
   {
    "id": 10786970108188,
