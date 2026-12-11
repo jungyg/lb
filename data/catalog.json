@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 11047185219868,
+   "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
+   "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
+   "url": "https://lastbottlewines.com/products/sinnet-extended-tirage-brut-nature-north-coast-2018",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013990",
+   "variant_id": 54862004683036,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SinnetExtendedTirageBrutNatureNorthCoast2018_1013990_LB_BottleShot-22.jpg?v=1795816814",
+   "published_at": "2026-12-10T16:32:10-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:34:46Z"
+  },
+  {
    "id": 10776094671132,
    "title": "Amor Fati Syrah Santa Maria Valley 2023",
    "handle": "amor-fati-syrah-santa-maria-valley-2023",
@@ -98,53 +123,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T00:19:48Z"
-  },
-  {
-   "id": 10660935237916,
-   "title": "Romuald Valot Chassagne Montrachet Rouge Morgeot Premier Cru 2022",
-   "handle": "romuald-valot-chassagne-montrachet-rouge-morgeot-premier-cru-2022",
-   "url": "https://lastbottlewines.com/products/romuald-valot-chassagne-montrachet-rouge-morgeot-premier-cru-2022",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 150.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010011",
-   "variant_id": 53345845510428,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010011-166243.jpg?v=1769374683",
-   "published_at": "2026-12-10T16:16:06-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:16:46Z"
-  },
-  {
-   "id": 10660899094812,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Veloqx Vineyard Atlas Peak Napa Valley 2017",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-veloqx-vineyard-atlas-peak-napa-valley-2017",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-veloqx-vineyard-atlas-peak-napa-valley-2017",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 135.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBCCKATIYT",
-   "variant_id": 53345794752796,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKATIYT-4104.jpg?v=1769374261",
-   "published_at": "2026-12-10T16:13:18-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T00:13:38Z"
   },
   {
    "id": 11047185645852,
