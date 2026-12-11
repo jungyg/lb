@@ -1,6 +1,56 @@
 {
  "products": [
   {
+   "id": 10795670798620,
+   "title": "Smith Devereux Cabernet Sauvignon Single Vineyard Oak Knoll District Napa Valley 2023",
+   "handle": "smith-devereux-cabernet-sauvignon-single-vineyard-oak-knoll-district-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/smith-devereux-cabernet-sauvignon-single-vineyard-oak-knoll-district-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 85.0,
+   "discount": 74,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Wines by Volume",
+   "sku": "1013575",
+   "variant_id": 53987580576028,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Smith_Devereux_Cabernet_Sauvignon_Single_Vineyard_Oak_Knoll_District_Napa_Valley_2023_1013575_LB_BottleShot.jpg?v=1792620304",
+   "published_at": "2026-12-11T11:06:21-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:07:19Z"
+  },
+  {
+   "id": 10776094343452,
+   "title": "Kapcsándy Cabernet Sauvignon Grand Vin State Lane Vineyard Yountville Napa Valley 2021",
+   "handle": "kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 229.0,
+   "retail": 375.0,
+   "discount": 39,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013491",
+   "variant_id": 53936559980828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7567.jpg?v=1772651313",
+   "published_at": "2026-12-11T11:04:21-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:07:19Z"
+  },
+  {
    "id": 10936551178524,
    "title": "Grape Culture Cabernet Sauvignon Veeder Mount Veeder Napa Valley 2023",
    "handle": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
@@ -73,30 +123,6 @@
    "first_seen": "2026-12-11T19:04:20Z"
   },
   {
-   "id": 11109339005212,
-   "title": "Stag's Leap Wine Cellars Cabernet Sauvignon Armillary Napa Valley 2017",
-   "handle": "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2017",
-   "url": "https://lastbottlewines.com/products/stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2017",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 185.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001111",
-   "variant_id": 55069070688540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_49d5659d-bf19-4fbc-b3f4-45e4c38c4092.jpg?v=1796852980",
-   "published_at": "2026-12-11T11:01:52-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:04:20Z"
-  },
-  {
    "id": 10660914299164,
    "title": "Mystery Red Reserve Paso Robles 2021",
    "handle": "mystery-red-reserve-paso-robles-2021",
@@ -161,29 +187,6 @@
    "variant_id": 54597752815900,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23.jpg?v=1796094332",
    "published_at": "2026-12-11T10:39:27-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T18:40:03Z"
-  },
-  {
-   "id": 10980510662940,
-   "title": "Meteor Vineyard Estate Cabernet Sauvignon Family Reserve Coombsville Napa Valley 2016 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 199.0,
-   "retail": 750.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010865",
-   "variant_id": 54577310499100,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_7d3f812e-e909-4e5d-a03e-edd01f19700f.jpg?v=1796850005",
-   "published_at": "2026-12-11T10:37:07-08:00",
    "tags": [
     "freeship:1"
    ],
