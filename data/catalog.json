@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10830747271452,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2009",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 380.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2009,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012923",
+   "variant_id": 54084823580956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Vineyard_Cabernet_Sauvignon_Special_Family_Reserve_Napa_Valley_2009_1012923_LB_BottleShot.jpg?v=1796423764",
+   "published_at": "2026-12-11T11:37:01-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:37:25Z"
+  },
+  {
+   "id": 10796522602780,
+   "title": "Grape Culture Cabernet Sauvignon GC22 Napa Valley 2022",
+   "handle": "grape-culture-cabernet-sauvignon-reserve-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-reserve-napa-valley-2022",
+   "status": "pdp",
+   "available": true,
+   "price": 89.0,
+   "retail": 225.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "WineBid",
+   "sku": "1013786",
+   "variant_id": 53990991397148,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013786.jpg?v=1788369708",
+   "published_at": "2026-12-11T11:36:09-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-11T19:37:25Z"
+  },
+  {
    "id": 10824219722012,
    "title": "Nellcôte Cabernet Sauvignon 500 Chevaux Napa Valley 2017",
    "handle": "nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
@@ -52,88 +101,12 @@
    "first_seen": "2026-12-11T19:28:23Z"
   },
   {
-   "id": 10612594868508,
-   "title": "Sleeper Cabernet Sauvignon Reserve Napa Valley 2019",
-   "handle": "sleeper-cabernet-sauvignon-reserve-napa-valley-2019",
-   "url": "https://lastbottlewines.com/products/sleeper-cabernet-sauvignon-reserve-napa-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 175.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LB09OWND",
-   "variant_id": 53006048330012,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB09OWND_LB_BottleShot.jpg?v=1779920966",
-   "published_at": "2026-12-11T11:27:22-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:28:23Z"
-  },
-  {
-   "id": 10776271421724,
-   "title": "Phantomir Ridge Cabernet Sauvignon Napa Valley 2024",
-   "handle": "phantomir-ridge-cabernet-sauvignon-napa-valley-2024",
-   "url": "https://lastbottlewines.com/products/phantomir-ridge-cabernet-sauvignon-napa-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 100.0,
-   "discount": 74,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013507",
-   "variant_id": 53937170219292,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013507_LB_BottleShot.jpg?v=1778022328",
-   "published_at": "2026-12-11T11:26:53-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:28:23Z"
-  },
-  {
-   "id": 10828863734044,
-   "title": "Dylan's Ghost Cabernet Sauvignon Napa Valley 2023",
-   "handle": "dylans-ghost-cabernet-sauvignon-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/dylans-ghost-cabernet-sauvignon-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 98.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015240",
-   "variant_id": 54079735071004,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Dylans_Ghost_1015240_LB_BottleShot_1.jpg?v=1781028351",
-   "published_at": "2026-12-11T11:25:47-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:28:23Z"
-  },
-  {
    "id": 9658990592284,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Mt. Veeder Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176",
    "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 45.0,
    "retail": 120.0,
    "discount": 62,
@@ -150,30 +123,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T19:25:23Z"
-  },
-  {
-   "id": 10820831281436,
-   "title": "Arrivé Cellars Cabernet Sauvignon Reserve Stags Leap Wine District Napa Valley 2023",
-   "handle": "arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 160.0,
-   "discount": 78,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013872",
-   "variant_id": 54055823212828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Arrive_1013872_LB_BottleShot_2.jpg?v=1785776148",
-   "published_at": "2026-12-11T11:10:25-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4"
-   ],
-   "first_seen": "2026-12-11T19:13:25Z"
   },
   {
    "id": 10660914299164,
@@ -735,6 +684,7 @@
     "backup",
     "freeship:1",
     "freeship:2",
+    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
