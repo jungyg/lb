@@ -1,6 +1,159 @@
 {
  "products": [
   {
+   "id": 10807002661148,
+   "title": "Poderi Luigi Einaudi Barolo Terlo Vigna Costa Grimaldi 2017",
+   "handle": "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2017",
+   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2017",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 80.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Labels S.r.l.",
+   "sku": "1012863",
+   "variant_id": 54017888354588,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012863_LB_BottleShot.jpg?v=1776183862",
+   "published_at": "2026-12-11T12:00:58-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:01:35Z"
+  },
+  {
+   "id": 11054373306652,
+   "title": "Domaine de Bellene Cote de Nuits-Villages 2021",
+   "handle": "domaine-de-bellene-cote-de-nuits-villages-2021",
+   "url": "https://lastbottlewines.com/products/domaine-de-bellene-cote-de-nuits-villages-2021",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 65.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015358",
+   "variant_id": 54898751045916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-12_956050ce-562d-4dcc-80fd-99d72af541ff.jpg?v=1796676141",
+   "published_at": "2026-12-11T12:00:55-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:01:35Z"
+  },
+  {
+   "id": 10729722970396,
+   "title": "Une Femme Sparkling The Betty California NV",
+   "handle": "une-femme-sparkling-the-betty-california-nv",
+   "url": "https://lastbottlewines.com/products/une-femme-sparkling-the-betty-california-nv",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 29.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000613",
+   "variant_id": 53681954062620,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Une_Femme_Sparkling_The_Betty_California_NV_1000613_BottleShot.jpg?v=1768414445",
+   "published_at": "2026-12-11T12:00:54-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:01:35Z"
+  },
+  {
+   "id": 10660923244828,
+   "title": "Massimo Rivetti Froi Barbera d'Alba 2023",
+   "handle": "massimo-rivetti-froi-barbera-dalba-2023",
+   "url": "https://lastbottlewines.com/products/massimo-rivetti-froi-barbera-dalba-2023",
+   "status": "other",
+   "available": true,
+   "price": 18.0,
+   "retail": 36.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008842",
+   "variant_id": 53345827651868,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008842-271414.jpg?v=1769374567",
+   "published_at": "2026-12-11T12:00:52-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:01:35Z"
+  },
+  {
+   "id": 11081713025308,
+   "title": "E. Guigal Vignes de l'Hospice Saint-Joseph 2021",
+   "handle": "e-guigal-vignes-de-l-hospice-saint-joseph-2021",
+   "url": "https://lastbottlewines.com/products/e-guigal-vignes-de-l-hospice-saint-joseph-2021",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 155.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001027",
+   "variant_id": 54988333580572,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-36.jpg?v=1796700794",
+   "published_at": "2026-12-11T12:00:51-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:01:35Z"
+  },
+  {
+   "id": 10837300773148,
+   "title": "Decades 5 Cabernet Sauvignon Napa Valley 2023",
+   "handle": "decades-5-cabernet-sauvignon-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/decades-5-cabernet-sauvignon-napa-valley-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 49.0,
+   "retail": 175.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015436",
+   "variant_id": 54106838761756,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015436_LB_BottleShot.jpg?v=1778695542",
+   "published_at": "2026-12-11T11:59:37-08:00",
+   "tags": [
+    "backup",
+    "freeship:1",
+    "freeship:2",
+    "Marathon",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-11T20:01:35Z"
+  },
+  {
    "id": 10824219722012,
    "title": "Nellcôte Cabernet Sauvignon 500 Chevaux Napa Valley 2017",
    "handle": "nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
@@ -52,31 +205,6 @@
    "first_seen": "2026-12-11T19:58:34Z"
   },
   {
-   "id": 10820831281436,
-   "title": "Arrivé Cellars Cabernet Sauvignon Reserve Stags Leap Wine District Napa Valley 2023",
-   "handle": "arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/arrive-cabernet-sauvignon-reserve-stags-leap-wine-district-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 160.0,
-   "discount": 78,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013872",
-   "variant_id": 54055823212828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Arrive_1013872_LB_BottleShot_2.jpg?v=1785776148",
-   "published_at": "2026-12-11T11:56:21-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:58:34Z"
-  },
-  {
    "id": 10936551178524,
    "title": "Grape Culture Cabernet Sauvignon Veeder Mount Veeder Napa Valley 2023",
    "handle": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
@@ -119,8 +247,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-35_cb5d6e05-885d-4ee7-99b1-6c564953803c.jpg?v=1795573462",
    "published_at": "2026-12-11T11:48:37-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T19:49:31Z"
   },
@@ -194,29 +321,6 @@
     "freeship:3"
    ],
    "first_seen": "2026-12-11T18:58:14Z"
-  },
-  {
-   "id": 11020209029404,
-   "title": "Halloween 12-bottle Mystery Case",
-   "handle": "halloween-12-bottle-mystery-case",
-   "url": "https://lastbottlewines.com/products/halloween-12-bottle-mystery-case",
-   "status": "other",
-   "available": true,
-   "price": 199.0,
-   "retail": 836.0,
-   "discount": 76,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000835",
-   "variant_id": 54746653360412,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/6ee7d297-12e3-448b-a2b4-77da20de6cc3.jpg?v=1793379306",
-   "published_at": "2026-12-11T10:43:16-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T18:46:08Z"
   },
   {
    "id": 10800252289308,
