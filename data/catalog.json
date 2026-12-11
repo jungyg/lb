@@ -1,6 +1,103 @@
 {
  "products": [
   {
+   "id": 10906711195932,
+   "title": "Benoit Chauveau Calcaire Coteaux du Giennois Blanc 2025",
+   "handle": "benoit-chauveau-calcaire-coteaux-du-giennois-blanc-2025",
+   "url": "https://lastbottlewines.com/products/benoit-chauveau-calcaire-coteaux-du-giennois-blanc-2025",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 28.0,
+   "discount": 39,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013807",
+   "variant_id": 54326422798620,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-24_ddac05d7-bc1c-4a00-80c1-7bc3b5ed47fa.jpg?v=1787195174",
+   "published_at": "2026-12-10T17:32:22-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:32:24Z"
+  },
+  {
+   "id": 10980406591772,
+   "title": "Crescere Chardonnay Sonoma Coast 2018",
+   "handle": "crescere-chardonnay-sonoma-coast-2018",
+   "url": "https://lastbottlewines.com/products/crescere-chardonnay-sonoma-coast-2018",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 80.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000580",
+   "variant_id": 54576957456668,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
+   "published_at": "2026-12-10T17:32:15-08:00",
+   "tags": [
+    "freeship:1"
+   ],
+   "first_seen": "2026-12-11T01:32:24Z"
+  },
+  {
+   "id": 10658600550684,
+   "title": "Etude Pinot Gris Grace Benoist Ranch Carneros 2022",
+   "handle": "etude-pinot-gris-grace-benoist-ranch-carneros-2022",
+   "url": "https://lastbottlewines.com/products/etude-pinot-gris-grace-benoist-ranch-carneros-2022",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 35.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012432",
+   "variant_id": 53339311800604,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012432-856210.jpg?v=1766041499",
+   "published_at": "2026-12-10T17:31:25-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:32:24Z"
+  },
+  {
+   "id": 10941445144860,
+   "title": "Alphonse Mellot Les Romains Sancerre 2025",
+   "handle": "alphonse-mellot-les-romains-sancerre-2025",
+   "url": "https://lastbottlewines.com/products/alphonse-mellot-les-romains-sancerre-2025",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 90.0,
+   "discount": 34,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013880",
+   "variant_id": 54425023643932,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
+   "published_at": "2026-12-10T17:30:57-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:32:24Z"
+  },
+  {
    "id": 10979816112412,
    "title": "Seckinger Chardonnay Pur Pfalz 2021",
    "handle": "seckinger-chardonnay-pur-pfalz-2021",
@@ -19,8 +116,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_d3ef5972-45ec-460e-8d81-26c010a78fc0.jpg?v=1796162454",
    "published_at": "2026-12-10T17:25:45-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T01:26:12Z"
   },
@@ -143,29 +239,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T01:14:05Z"
-  },
-  {
-   "id": 11047186071836,
-   "title": "Artesa Sparkling Grand Reserve Baricca Brut Carneros Napa Valley 2016",
-   "handle": "artesa-sparkling-grand-reserve-baricca-brut-carneros-napa-valley-2016",
-   "url": "https://lastbottlewines.com/products/artesa-sparkling-grand-reserve-baricca-brut-carneros-napa-valley-2016",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 80.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013742",
-   "variant_id": 54862005535004,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-06.jpg?v=1795660637",
-   "published_at": "2026-12-10T17:10:37-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T01:11:05Z"
   },
   {
    "id": 11081712075036,
