@@ -1,6 +1,56 @@
 {
- "current": "hundred-acre-vineyard-cabernet-sauvignon-kayli-morgan-vineyard-napa-valley-2018",
+ "current": "edmond-cornu-fils-vieilles-vignes-aloxe-corton-2020",
  "offers": [
+  {
+   "ids": [
+    11077863080220
+   ],
+   "handles": [
+    "chateau-lafleur-pomerol-2015"
+   ],
+   "first_seen": "2026-12-11T21:47:34Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 1299.0,
+   "retail": 1800.0,
+   "discount": 28,
+   "title": "Château Lafleur Pomerol 2015",
+   "vintage": 2015,
+   "url": "https://lastbottlewines.com/products/chateau-lafleur-pomerol-2015",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-51_de7cef0a-67db-4037-9ca4-7c15de8994e9.jpg?v=1796443076",
+   "sku": "2000829",
+   "free_ship": 1,
+   "published_at": "2026-12-11T13:45:37-08:00"
+  },
+  {
+   "ids": [
+    11054377959708
+   ],
+   "handles": [
+    "edmond-cornu-fils-vieilles-vignes-aloxe-corton-2020"
+   ],
+   "first_seen": "2026-12-11T21:44:32Z",
+   "featured": [
+    "2026-12-11T21:47:34Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 59.0,
+   "retail": 102.0,
+   "discount": 42,
+   "title": "Edmond Cornu & Fils Vieilles Vignes Aloxe-Corton 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/edmond-cornu-fils-vieilles-vignes-aloxe-corton-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-32_39fc50fe-a110-429e-8bb9-f3f98d1a432b.jpg?v=1796694898",
+   "sku": "1015691",
+   "free_ship": 1,
+   "published_at": "2026-12-11T13:43:26-08:00"
+  },
   {
    "ids": [
     11081714270492
@@ -74,30 +124,6 @@
    "sku": "1011423",
    "free_ship": 1,
    "published_at": "2026-12-11T13:37:24-08:00"
-  },
-  {
-   "ids": [
-    11054377959708
-   ],
-   "handles": [
-    "edmond-cornu-fils-vieilles-vignes-aloxe-corton-2020"
-   ],
-   "first_seen": "2026-12-11T21:44:32Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 59.0,
-   "retail": 102.0,
-   "discount": 42,
-   "title": "Edmond Cornu & Fils Vieilles Vignes Aloxe-Corton 2020",
-   "vintage": 2020,
-   "url": "https://lastbottlewines.com/products/edmond-cornu-fils-vieilles-vignes-aloxe-corton-2020",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-32_39fc50fe-a110-429e-8bb9-f3f98d1a432b.jpg?v=1796694898",
-   "sku": "1015691",
-   "free_ship": 1,
-   "published_at": "2026-12-11T13:43:26-08:00"
   },
   {
    "ids": [
@@ -16139,9 +16165,10 @@
    "first_seen": "2026-10-27T20:55:40Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 169.0,
    "retail": 325.0,
    "discount": 48,
@@ -19905,9 +19932,10 @@
    "first_seen": "2026-09-11T20:07:26Z",
    "featured": [],
    "statuses": [
-    "pdp"
+    "pdp",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 79.0,
    "retail": 170.0,
    "discount": 54,
