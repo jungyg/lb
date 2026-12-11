@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660921868572,
+   "title": "Verdon Estate Proprietary Red Reserve No. 3 Napa Valley 2023",
+   "handle": "verdon-estate-proprietary-red-reserve-no-3-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/verdon-estate-proprietary-red-reserve-no-3-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 88.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011450",
+   "variant_id": 53345826275612,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011450-891837.jpg?v=1763797887",
+   "published_at": "2026-12-11T01:53:44-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:55:48Z"
+  },
+  {
    "id": 10795646189852,
    "title": "Skinner Vineyards Mourvèdre El Dorado 2020",
    "handle": "skinner-vineyards-mourvedre-el-dorado-2020",
@@ -100,30 +124,6 @@
    "first_seen": "2026-12-11T09:40:47Z"
   },
   {
-   "id": 10800250945820,
-   "title": "Edge Hill Red Blend Mixed Blacks Napa Valley 2013",
-   "handle": "edge-hill-red-blend-mixed-blacks-napa-valley-2013",
-   "url": "https://lastbottlewines.com/products/edge-hill-red-blend-mixed-blacks-napa-valley-2013",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 150.0,
-   "discount": 74,
-   "free_ship": 1,
-   "vintage": 2013,
-   "is_wine": true,
-   "vendor": "Joel Gott Wines LLC",
-   "sku": "1013632",
-   "variant_id": 53998398046492,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-03_edd945d2-5d72-4660-96a8-ef39d37eb0cc.jpg?v=1796682338",
-   "published_at": "2026-12-11T01:35:25-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T09:37:44Z"
-  },
-  {
    "id": 9659016184092,
    "title": "Kosich Pinot Noir Family Reserve Sonoma Coast 2020",
    "handle": "kosich-pinot-noir-family-reserve-sonoma-coast-2020-13342",
@@ -169,30 +169,6 @@
     "backup",
     "freeship:1",
     "freeship:6"
-   ],
-   "first_seen": "2026-12-11T09:28:43Z"
-  },
-  {
-   "id": 10660906205468,
-   "title": "Erickson & Caradin Cabernet Sauvignon Reserve Diamond Mountain District Napa Valley 2022",
-   "handle": "erickson-caradin-cabernet-sauvignon-reserve-diamond-mountain-district-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/erickson-caradin-cabernet-sauvignon-reserve-diamond-mountain-district-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 45.0,
-   "retail": 140.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008361",
-   "variant_id": 53345807270172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008361-438189.jpg?v=1763797799",
-   "published_at": "2026-12-11T01:26:40-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
    ],
    "first_seen": "2026-12-11T09:28:43Z"
   },
