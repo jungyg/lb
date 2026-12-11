@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10660918886684,
+   "title": "Keenan Zinfandel Napa Valley 2021",
+   "handle": "keenan-zinfandel-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/keenan-zinfandel-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 50.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011448",
+   "variant_id": 53345823293724,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011448-316640.jpg?v=1763797869",
+   "published_at": "2026-12-10T22:02:32-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:03:39Z"
+  },
+  {
+   "id": 11047020364060,
+   "title": "Chapter 24 Pinot Noir The Flood Willamette Valley 2014",
+   "handle": "chapter-24-pinot-noir-the-flood-willamette-valley-2014",
+   "url": "https://lastbottlewines.com/products/chapter-24-pinot-noir-the-flood-willamette-valley-2014",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 60.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011906",
+   "variant_id": 54861613236508,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-39_NEW.jpg?v=1796689648",
+   "published_at": "2026-12-10T22:01:48-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:03:39Z"
+  },
+  {
    "id": 11074862317852,
    "title": "Vasse Felix Chardonnay Heytesbury Margaret River 2023",
    "handle": "vasse-felix-chardonnay-heytesbury-margaret-river-2023",
@@ -73,56 +122,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T06:00:38Z"
-  },
-  {
-   "id": 11054373110044,
-   "title": "Maison Roche de Bellene Clos Saint-Jean Chassagne-Montrachet Premier Cru 2020",
-   "handle": "maison-roche-de-bellene-clos-saint-jean-chassagne-montrachet-premier-cru-2020",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-clos-saint-jean-chassagne-montrachet-premier-cru-2020",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 135.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015285",
-   "variant_id": 54898750849308,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-08_e90e5326-e59b-494f-b9e4-26824cb6291d.jpg?v=1796675863",
-   "published_at": "2026-12-10T21:55:15-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:57:37Z"
-  },
-  {
-   "id": 10739325534492,
-   "title": "Adroit Ribolla Gialla Basalacchi Vineyard Lodi 2022",
-   "handle": "adroit-ribolla-gialla-basalacchi-vineyard-lodi-2022",
-   "url": "https://lastbottlewines.com/products/adroit-ribolla-gialla-basalacchi-vineyard-lodi-2022",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 25.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012935",
-   "variant_id": 53763459612956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012935_LB_BottleShot.jpg?v=1769960392",
-   "published_at": "2026-12-10T21:54:00-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:54:35Z"
   },
   {
    "id": 10744256626972,
