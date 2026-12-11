@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 11074861596956,
+   "title": "Mon Trajet Chardonnay Sta. Rita Hilla 2022",
+   "handle": "mon-trajet-chardonnay-sta-rita-hilla-2022",
+   "url": "https://lastbottlewines.com/products/mon-trajet-chardonnay-sta-rita-hilla-2022",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010213",
+   "variant_id": 54961884397852,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-099.jpg?v=1796697430",
+   "published_at": "2026-12-10T19:41:33-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:42:08Z"
+  },
+  {
+   "id": 10751095243036,
+   "title": "Castello Romitorio Brunello di Montalcino Riserva 2019",
+   "handle": "castello-di-romitorio-brunello-di-montalcino-riserva-2019",
+   "url": "https://lastbottlewines.com/products/castello-di-romitorio-brunello-di-montalcino-riserva-2019",
+   "status": "other",
+   "available": true,
+   "price": 199.0,
+   "retail": 314.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012444",
+   "variant_id": 53854457757980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012444_LB_BottleShot.jpg?v=1778103102",
+   "published_at": "2026-12-10T19:39:33-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:42:08Z"
+  },
+  {
    "id": 10936543117596,
    "title": "Grape Culture Cabernet Sauvignon Dualridge Vineyard Howell Mountain Napa Valley 2022",
    "handle": "grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2022",
@@ -19,8 +68,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-42.jpg?v=1796092561",
    "published_at": "2026-12-10T19:35:12-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:35:59Z"
   },
@@ -91,8 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
    "published_at": "2026-12-10T19:29:59-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:32:59Z"
   },
@@ -142,53 +189,6 @@
     "freeship:3"
    ],
    "first_seen": "2026-12-11T03:29:57Z"
-  },
-  {
-   "id": 10660931502364,
-   "title": "Champagne André Robert Blanc de Blancs Terre du Mesnil Brut Grand Cru 2017",
-   "handle": "champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
-   "url": "https://lastbottlewines.com/products/champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
-   "status": "other",
-   "available": true,
-   "price": 99.0,
-   "retail": 140.0,
-   "discount": 29,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000145",
-   "variant_id": 53345841774876,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1000145-839093.jpg?v=1763797938",
-   "published_at": "2026-12-10T19:24:35-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-11T03:26:53Z"
-  },
-  {
-   "id": 10979819225372,
-   "title": "Granite Project Pais Granito Itata Valley 2023",
-   "handle": "granite-project-pais-granito-itata-valley-2023",
-   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000319",
-   "variant_id": 54574857683228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GraniteProjectPaisGranitoItataValley2022_2000319_LB_Marathon.jpg?v=1796163038",
-   "published_at": "2026-12-10T19:24:22-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:26:53Z"
   },
   {
    "id": 10756720820508,
