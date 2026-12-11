@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10800252092700,
+   "title": "Iris Vineyards Sauvignon Blanc Rogue Valley 2024",
+   "handle": "iris-vineyards-sauvignon-blanc-rogue-valley-2024",
+   "url": "https://lastbottlewines.com/products/iris-vineyards-sauvignon-blanc-rogue-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 30.0,
+   "discount": 53,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "SARL Benoit Chauveau",
+   "sku": "1012368",
+   "variant_id": 53998399160604,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8212.jpg?v=1785396802",
+   "published_at": "2026-12-11T03:54:45-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:56:08Z"
+  },
+  {
    "id": 10941445144860,
    "title": "Alphonse Mellot Les Romains Sancerre 2025",
    "handle": "alphonse-mellot-les-romains-sancerre-2025",
@@ -98,32 +122,6 @@
    "first_seen": "2026-12-11T11:47:08Z"
   },
   {
-   "id": 10678310928668,
-   "title": "Etude Chardonnay Grace Benoist Ranch Carneros 2022",
-   "handle": "etude-chardonnay-grace-benoist-ranch-carneros-2022",
-   "url": "https://lastbottlewines.com/products/etude-chardonnay-grace-benoist-ranch-carneros-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 40.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012821",
-   "variant_id": 53441886191900,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012821-393597.jpg?v=1764816592",
-   "published_at": "2026-12-11T03:41:19-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T11:44:07Z"
-  },
-  {
    "id": 11047020429596,
    "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
    "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
@@ -167,29 +165,6 @@
    "tags": [
     "freeship:1",
     "freeship:6"
-   ],
-   "first_seen": "2026-12-11T11:32:13Z"
-  },
-  {
-   "id": 10980510400796,
-   "title": "Meteor Vineyard Estate Cabernet Sauvignon Perseid Napa Valley 2022 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2022-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2022-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 119.0,
-   "retail": 300.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000527",
-   "variant_id": 54577310236956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MeteorVineyardEstateCabernetSauvignonPerseidNapaValley_Magnum_VintageScrub__LB_Marathon_1.jpg?v=1796920869",
-   "published_at": "2026-12-11T03:30:45-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-11T11:32:13Z"
   },
