@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11074862547228,
+   "title": "Domaine Chanson Les Grèves Beaune Premier Cru 2021",
+   "handle": "domaine-chanson-les-greves-beaune-premier-cru-2021",
+   "url": "https://lastbottlewines.com/products/domaine-chanson-les-greves-beaune-premier-cru-2021",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 110.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014029",
+   "variant_id": 54961885380892,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-089.jpg?v=1796693468",
+   "published_at": "2026-12-11T03:35:21-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:38:13Z"
+  },
+  {
    "id": 10660922786076,
    "title": "Ochota Barrels Gamay Price of Silence Adelaide Hills 2023",
    "handle": "ochota-barrels-gamay-price-of-silence-adelaide-hills-2023",
@@ -75,33 +99,6 @@
    "first_seen": "2026-12-11T11:32:13Z"
   },
   {
-   "id": 10979816210716,
-   "title": "Domaine de l'Accent Accenteur Blanc Mont Baudile 2023",
-   "handle": "domaine-de-l-accent-accenteur-blanc-mont-baudile-2023",
-   "url": "https://lastbottlewines.com/products/domaine-de-l-accent-accenteur-blanc-mont-baudile-2023",
-   "status": "other",
-   "available": true,
-   "price": 13.0,
-   "retail": 30.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013980",
-   "variant_id": 54574849458460,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-38.jpg?v=1795722425",
-   "published_at": "2026-12-11T03:20:43-08:00",
-   "tags": [
-    "collection:vinousvalues",
-    "display:seo",
-    "freeship:1",
-    "Marathon",
-    "wine-searcher"
-   ],
-   "first_seen": "2026-12-11T11:23:01Z"
-  },
-  {
    "id": 11054373077276,
    "title": "Maison Roche de Bellene Gevrey-Chambertin Premier Cru 2020",
    "handle": "maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
@@ -120,8 +117,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-36_c1dfe2f8-e6d1-4718-ab18-ae4572cf7a78.jpg?v=1796695384",
    "published_at": "2026-12-11T03:18:55-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T11:19:58Z"
   },
