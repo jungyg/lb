@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10936558977308,
+   "title": "Grape Culture Cabernet Sauvignon Nosotros Vineyard Napa Valley 2022",
+   "handle": "grape-culture-cabernet-sauvignon-nosotros-vineyard-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-nosotros-vineyard-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 45.0,
+   "retail": 150.0,
+   "discount": 70,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000035",
+   "variant_id": 54413169754396,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000035-9_1.jpg?v=1788464797",
+   "published_at": "2026-12-11T02:17:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:19:51Z"
+  },
+  {
    "id": 10942602117404,
    "title": "Heymann-Löwenstein Riesling Röttgen Mosel 2014 (Magnum 1.5L)",
    "handle": "heymann-lowenstein-riesling-rottgen-mosel-2014-magnum-1-5l",
@@ -168,8 +192,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-27_5b1ae387-f522-49a3-a302-b8282810dda8.jpg?v=1796686738",
    "published_at": "2026-12-11T02:04:00-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T10:04:54Z"
   },
@@ -218,30 +241,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T09:58:50Z"
-  },
-  {
-   "id": 10795646189852,
-   "title": "Skinner Vineyards Mourvèdre El Dorado 2020",
-   "handle": "skinner-vineyards-mourvedre-el-dorado-2020",
-   "url": "https://lastbottlewines.com/products/skinner-vineyards-mourvedre-el-dorado-2020",
-   "status": "other",
-   "available": false,
-   "price": 14.0,
-   "retail": 38.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Skinner Vineyards",
-   "sku": "1013511",
-   "variant_id": 53987434955036,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Skinner_1013511_LB_BottleShot.jpg?v=1781456473",
-   "published_at": "2026-12-11T01:51:57-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T09:52:49Z"
   },
   {
    "id": 10800252289308,
