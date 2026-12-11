@@ -168,30 +168,6 @@
    "first_seen": "2026-12-11T12:50:22Z"
   },
   {
-   "id": 10940402073884,
-   "title": "Bold Wine Co. Pinot Noir Monterey 2023",
-   "handle": "bold-pinot-noir-monterey-2023",
-   "url": "https://lastbottlewines.com/products/bold-pinot-noir-monterey-2023",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 30.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000107",
-   "variant_id": 54423195779356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Bold_PNR23_Monterey_2000107_LB_BottleShot.jpg?v=1789401276",
-   "published_at": "2026-12-11T04:44:13-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T12:44:23Z"
-  },
-  {
    "id": 10800252289308,
    "title": "Edge Hill Red Blend Mixed Blacks Napa Valley 2018 (Double Magnum 3L)",
    "handle": "edge-hill-red-blend-mixed-blacks-napa-valley-2018-double-magnum-3l",
