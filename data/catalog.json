@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10980510302492,
+   "title": "Meteor Vineyard Estate Cabernet Sauvignon Perseid Napa Valley 2021 (Magnum 1.5L)",
+   "handle": "meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2021-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2021-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 119.0,
+   "retail": 300.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012919",
+   "variant_id": 54577310138652,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Mag_123.jpg?v=1796779189",
+   "published_at": "2026-12-10T19:48:21-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:51:08Z"
+  },
+  {
    "id": 10980374806812,
    "title": "Cedar Knoll Vineyard Cabernet Sauvignon Napa Valley 2022",
    "handle": "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
@@ -94,8 +118,7 @@
    "published_at": "2026-12-10T19:39:33-08:00",
    "tags": [
     "display:no-seo",
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:42:08Z"
   },
@@ -169,29 +192,6 @@
    "first_seen": "2026-12-11T03:32:59Z"
   },
   {
-   "id": 10988728287516,
-   "title": "Mullan Road Chardonnay Royal Slope 2023",
-   "handle": "mullan-road-chardonnay-royal-slope-2023",
-   "url": "https://lastbottlewines.com/products/mullan-road-chardonnay-royal-slope-2023",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 35.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000625",
-   "variant_id": 54623748522268,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
-   "published_at": "2026-12-10T19:29:59-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:32:59Z"
-  },
-  {
    "id": 10756720820508,
    "title": "Beaulieu Vineyards BV Cabernet Sauvignon Napa Valley 2022",
    "handle": "beaulieu-vineyards-bv-cabernet-sauvignon-napa-valley-2022",
@@ -236,7 +236,8 @@
    "published_at": "2026-12-10T19:15:04-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6"
+    "freeship:6",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T03:17:46Z"
   },
@@ -356,8 +357,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
    "published_at": "2026-12-10T15:54:00-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-10T23:55:21Z"
   },
