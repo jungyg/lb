@@ -1,6 +1,154 @@
 {
  "products": [
   {
+   "id": 10979819094300,
+   "title": "Domaine de Marcoux Vieilles Vignes Chateauneuf-du-Pape 2021 (Magnum 1.5L)",
+   "handle": "domaine-de-marcoux-vieilles-vignes-chateauneuf-du-pape-2021-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/domaine-de-marcoux-vieilles-vignes-chateauneuf-du-pape-2021-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 175.0,
+   "retail": 350.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000332",
+   "variant_id": 54574857519388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6_6190502e-c967-47ef-a018-cc51940eb2cb.jpg?v=1796240704",
+   "published_at": "2026-12-10T21:33:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:33:35Z"
+  },
+  {
+   "id": 10873394725148,
+   "title": "Mongioia Moscato d’Asti 2023",
+   "handle": "mongioia-moscato-d-asti-2023",
+   "url": "https://lastbottlewines.com/products/mongioia-moscato-d-asti-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 13.0,
+   "retail": 30.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015543",
+   "variant_id": 54216161657116,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015543.jpg?v=1788305147",
+   "published_at": "2026-12-10T21:33:27-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-11T05:33:35Z"
+  },
+  {
+   "id": 10784456835356,
+   "title": "Domaine Agnes et Didier Dauvissat Petit Chablis 2023",
+   "handle": "domaine-agnes-et-didier-dauvissat-petit-chablis-2023",
+   "url": "https://lastbottlewines.com/products/domaine-agnes-et-didier-dauvissat-petit-chablis-2023",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 45.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012058",
+   "variant_id": 53955693281564,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012058_LB_BottleShot.jpg?v=1774196871",
+   "published_at": "2026-12-10T21:33:20-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:33:35Z"
+  },
+  {
+   "id": 9658971848988,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Probst Vineyard Atlas Peak Napa Valley 2014",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2014-13092",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2014-13092",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 150.0,
+   "discount": 54,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000926",
+   "variant_id": 49891388948764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKTCQUA-490975.jpg?v=1726272791",
+   "published_at": "2026-12-10T21:31:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:33:35Z"
+  },
+  {
+   "id": 10660934811932,
+   "title": "Gary Farrell Pinot Noir Klopp Ranch Vineyard Russian River Valley 2021",
+   "handle": "gary-farrell-pinot-noir-klopp-ranch-vineyard-russian-river-valley-2021",
+   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-klopp-ranch-vineyard-russian-river-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 75.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012428",
+   "variant_id": 53345845084444,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7594_28a2d092-efc5-404f-ab56-e8c6d5868210.jpg?v=1785384485",
+   "published_at": "2026-12-10T21:31:24-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:33:35Z"
+  },
+  {
+   "id": 11081713254684,
+   "title": "Château d'Estoublon Rosé 1489 Coteaux d'Aix-en-Provence 2024 (Magnum 1.5L)",
+   "handle": "chateau-d-estoublon-rose-1489-coteaux-d-aix-en-provence-2024-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/chateau-d-estoublon-rose-1489-coteaux-d-aix-en-provence-2024-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 87.0,
+   "retail": 200.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001053",
+   "variant_id": 54988333809948,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-03_129f1827-d649-4745-873e-633b025a01df.jpg?v=1796699271",
+   "published_at": "2026-12-10T21:30:34-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:33:35Z"
+  },
+  {
    "id": 10705891885340,
    "title": "Bouchaine Vineyards Chardonnay Unoaked Carneros 2022",
    "handle": "bouchaine-vineyards-chardonnay-unoaked-carneros-2022",
@@ -151,55 +299,6 @@
    "first_seen": "2026-12-11T05:27:37Z"
   },
   {
-   "id": 10931066044700,
-   "title": "Pope Valley Winery Petit Verdot Napa Valley Napa Valley 2022",
-   "handle": "pope-valley-winery-petit-verdot-napa-valley-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-petit-verdot-napa-valley-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 69.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000081",
-   "variant_id": 54400514785564,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000081.jpg?v=1788895004",
-   "published_at": "2026-12-10T21:22:59-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:24:43Z"
-  },
-  {
-   "id": 10784448119068,
-   "title": "Nicolas Girard Terres Blanche Menetou-Salon Blanc 2024",
-   "handle": "nicolas-girard-terres-blanche-menetou-salon-blanc-2024",
-   "url": "https://lastbottlewines.com/products/nicolas-girard-terres-blanche-menetou-salon-blanc-2024",
-   "status": "other",
-   "available": true,
-   "price": 20.0,
-   "retail": 38.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010026",
-   "variant_id": 53955673030940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010026_LB_BottleShot.jpg?v=1772984136",
-   "published_at": "2026-12-10T21:21:58-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:24:43Z"
-  },
-  {
    "id": 10879344574748,
    "title": "Las Jaras Pinot Noir High Elevation Mendocino 2023",
    "handle": "las-jaras-pinot-noir-high-elevation-mendocino-2023",
@@ -218,34 +317,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-64_4a992ff1-001c-40ac-aba9-f617a512543f.jpg?v=1787191534",
    "published_at": "2026-12-10T21:20:32-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T05:21:39Z"
-  },
-  {
-   "id": 10744257020188,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
-   "status": "other",
-   "available": true,
-   "price": 109.0,
-   "retail": 370.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2010,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012988",
-   "variant_id": 53796680204572,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-81.jpg?v=1786171909",
-   "published_at": "2026-12-10T21:14:40-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T05:15:32Z"
   },
   {
    "id": 10756720820508,
