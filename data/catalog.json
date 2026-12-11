@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11101191209244,
+   "title": "Hundred Acre Cabernet Sauvignon Wraith Napa Valley 2017",
+   "handle": "hundred-acre-cabernet-sauvignon-wraith-napa-valley-2017-1",
+   "url": "https://lastbottlewines.com/products/hundred-acre-cabernet-sauvignon-wraith-napa-valley-2017-1",
+   "status": "other",
+   "available": true,
+   "price": 479.0,
+   "retail": 750.0,
+   "discount": 36,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1004199",
+   "variant_id": 55040343277852,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-62_1cad6fa6-de38-428d-b635-70a44047ad89.jpg?v=1796443903",
+   "published_at": "2026-12-10T16:39:55-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:40:50Z"
+  },
+  {
    "id": 10988728254748,
    "title": "Mullan Road Red Blend Winemaker Selection Royal Slope 2021",
    "handle": "mullan-road-red-blend-winemaker-selection-royal-slope-2021",
@@ -74,56 +98,6 @@
    "first_seen": "2026-12-11T00:34:46Z"
   },
   {
-   "id": 10776094671132,
-   "title": "Amor Fati Syrah Santa Maria Valley 2023",
-   "handle": "amor-fati-syrah-santa-maria-valley-2023",
-   "url": "https://lastbottlewines.com/products/amor-fati-syrah-santa-maria-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 69.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013531",
-   "variant_id": 53936560767260,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013531_LB_BottleShot.jpg?v=1772470485",
-   "published_at": "2026-12-10T16:30:35-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:31:46Z"
-  },
-  {
-   "id": 10660914987292,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2005",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2005",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2005",
-   "status": "other",
-   "available": true,
-   "price": 129.0,
-   "retail": 350.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2005,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010872",
-   "variant_id": 53345816051996,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010872-956655.jpg?v=1763797847",
-   "published_at": "2026-12-10T16:27:56-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:28:46Z"
-  },
-  {
    "id": 11081714401564,
    "title": "Masciarelli Rosato Abruzzo 2023",
    "handle": "masciarelli-rosato-abruzzo-2023",
@@ -142,8 +116,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_8ff11dab-fdcf-482b-b9d5-17f04ad9d6bd.jpg?v=1796699372",
    "published_at": "2026-12-10T16:26:53-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T00:28:46Z"
   },
