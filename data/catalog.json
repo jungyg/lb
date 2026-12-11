@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10958666531100,
+   "title": "Jessie's Grove Winery Steel Chardonnay Lodi 2024",
+   "handle": "jessie-s-grove-winery-steel-chardonnay-lodi-2024",
+   "url": "https://lastbottlewines.com/products/jessie-s-grove-winery-steel-chardonnay-lodi-2024",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 28.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013451",
+   "variant_id": 54475725144348,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-55.jpg?v=1795829191",
+   "published_at": "2026-12-10T23:42:09-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:43:14Z"
+  },
+  {
+   "id": 10735239692572,
+   "title": "Sélection Laurence Féraud Lirac 2020",
+   "handle": "selection-laurence-feraud-lirac-2020",
+   "url": "https://lastbottlewines.com/products/selection-laurence-feraud-lirac-2020",
+   "status": "other",
+   "available": true,
+   "price": 20.0,
+   "retail": 42.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012924",
+   "variant_id": 53726048420124,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012924-687940.jpg?v=1768438062",
+   "published_at": "2026-12-10T23:41:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:43:14Z"
+  },
+  {
    "id": 9658798342428,
    "title": "Champagne Paul Dethune Brut Grand Cru NV",
    "handle": "champagne-paul-dethune-brut-grand-cru-nv-10810",
@@ -71,55 +119,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T07:34:12Z"
-  },
-  {
-   "id": 10660933402908,
-   "title": "Gary Farrell Pinot Noir Hallberg Vineyard Russian River Valley 2022",
-   "handle": "gary-farrell-pinot-noir-hallberg-vineyard-russian-river-valley-2022",
-   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-hallberg-vineyard-russian-river-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 65.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012429",
-   "variant_id": 53345843675420,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012429-175232.jpg?v=1763797950",
-   "published_at": "2026-12-10T23:32:23-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:34:12Z"
-  },
-  {
-   "id": 10660918067484,
-   "title": "Due Fontane Cabernet Sauvignon Alexander Valley 2022",
-   "handle": "due-fontane-cabernet-sauvignon-alexander-valley-2022",
-   "url": "https://lastbottlewines.com/products/due-fontane-cabernet-sauvignon-alexander-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 85.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011242",
-   "variant_id": 53345822474524,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011242-253719.jpg?v=1763797865",
-   "published_at": "2026-12-10T23:28:15-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:31:11Z"
   },
   {
    "id": 9658975748380,
