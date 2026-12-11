@@ -1,6 +1,103 @@
 {
  "products": [
   {
+   "id": 11081712828700,
+   "title": "E. Guigal La Turque Côte-Rôtie 2021",
+   "handle": "e-guigal-la-turque-cote-rotie-2021",
+   "url": "https://lastbottlewines.com/products/e-guigal-la-turque-cote-rotie-2021",
+   "status": "other",
+   "available": true,
+   "price": 400.0,
+   "retail": 430.0,
+   "discount": 7,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001041",
+   "variant_id": 54988333383964,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40_ab05fdc5-78ae-42ba-b49c-a16fb66e72c7.jpg?v=1796700925",
+   "published_at": "2026-12-10T18:59:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:59:38Z"
+  },
+  {
+   "id": 10941575299356,
+   "title": "Domaine Philippe Livera Les Évocelles Gevrey-Chambertin 2023",
+   "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
+   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 110.0,
+   "discount": 28,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000442",
+   "variant_id": 54426763264284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
+   "published_at": "2026-12-10T18:59:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:59:38Z"
+  },
+  {
+   "id": 10916675649820,
+   "title": "Skylark Syrah Rodgers Creek Vineyard Sonoma Coast 2021",
+   "handle": "skylark-syrah-rodgers-creek-vineyard-sonoma-coast-2021",
+   "url": "https://lastbottlewines.com/products/skylark-syrah-rodgers-creek-vineyard-sonoma-coast-2021",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 38.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000233",
+   "variant_id": 54355902464284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-16_bea415c3-ecf3-4282-830b-011215d17ca5.jpg?v=1786680801",
+   "published_at": "2026-12-10T18:58:34-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:59:38Z"
+  },
+  {
+   "id": 10660922589468,
+   "title": "Medlock Ames Cabernet Sauvignon Special Select Bell Mountain Vineyard Alexander Valley 2023",
+   "handle": "medlock-ames-cabernet-sauvignon-special-select-bell-mountain-vineyard-alexander-valley-2023",
+   "url": "https://lastbottlewines.com/products/medlock-ames-cabernet-sauvignon-special-select-bell-mountain-vineyard-alexander-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 30.0,
+   "retail": 40.0,
+   "discount": 25,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011158",
+   "variant_id": 53345826996508,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011158-947727.jpg?v=1763797894",
+   "published_at": "2026-12-10T18:57:46-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:59:38Z"
+  },
+  {
    "id": 10798292926748,
    "title": "Kochana Pinot Noir Edna Valley 2022",
    "handle": "kochana-pinot-noir-edna-valley-2022",
@@ -25,55 +122,6 @@
    "first_seen": "2026-12-11T02:56:38Z"
   },
   {
-   "id": 11081712533788,
-   "title": "E. Guigal Blanc Châteauneuf-du-Pape 2020",
-   "handle": "e-guigal-blanc-chateauneuf-du-pape-2020",
-   "url": "https://lastbottlewines.com/products/e-guigal-blanc-chateauneuf-du-pape-2020",
-   "status": "other",
-   "available": true,
-   "price": 30.0,
-   "retail": 62.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001029",
-   "variant_id": 54988333089052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-39_205bf3e2-2533-47d5-90e4-61b19e270c83.jpg?v=1796700895",
-   "published_at": "2026-12-10T18:54:59-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T02:56:38Z"
-  },
-  {
-   "id": 10739325829404,
-   "title": "Alma Rosa Pinot Noir Rancho La Viña Vineyard Sta. Rita Hills 2022",
-   "handle": "alma-rosa-pinot-noir-rancho-la-vina-vineyard-sta-rita-hills-2022",
-   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-rancho-la-vina-vineyard-sta-rita-hills-2022",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 85.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012894",
-   "variant_id": 53763460202780,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012894_LB_BottleShot.jpg?v=1771002861",
-   "published_at": "2026-12-10T18:53:57-08:00",
-   "tags": [
-    "freeship:1",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T02:56:38Z"
-  },
-  {
    "id": 10940402237724,
    "title": "Bold Chardonnay Monterey 2021",
    "handle": "bold-chardonnay-monterey-2021",
@@ -92,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-6_2.jpg?v=1786935965",
    "published_at": "2026-12-10T18:52:11-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:53:42Z"
   },
@@ -141,29 +188,6 @@
    "tags": [
     "freeship:1",
     "Marathon"
-   ],
-   "first_seen": "2026-12-11T02:29:40Z"
-  },
-  {
-   "id": 10612086636828,
-   "title": "Champagne Taittinger Blanc de Blancs Comtes De Champagne Brut Grand Cru 2007 (6 Liter)",
-   "handle": "champagne-taittinger-blanc-de-blancs-comtes-de-champagne-brut-grand-cru-2007-6-liter",
-   "url": "https://lastbottlewines.com/products/champagne-taittinger-blanc-de-blancs-comtes-de-champagne-brut-grand-cru-2007-6-liter",
-   "status": "other",
-   "available": true,
-   "price": 2199.0,
-   "retail": 3000.0,
-   "discount": 27,
-   "free_ship": 1,
-   "vintage": 2007,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBYEXZ1X",
-   "variant_id": 53005418627356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBYEXZ1X-938363_03a7a2d7-6ab0-4d62-a2d1-9885993beb51.jpg?v=1758316961",
-   "published_at": "2026-12-10T18:28:08-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:29:40Z"
   },
