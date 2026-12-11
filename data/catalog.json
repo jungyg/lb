@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10824282603804,
+   "title": "Cascina Adelaide Barolo Baudana 2020",
+   "handle": "cascina-adelaide-barolo-baudana-2020",
+   "url": "https://lastbottlewines.com/products/cascina-adelaide-barolo-baudana-2020",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012928",
+   "variant_id": 54067013222684,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012928_LB_BottleShot.jpg?v=1777929702",
+   "published_at": "2026-12-10T16:17:25-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:19:48Z"
+  },
+  {
    "id": 10660935237916,
    "title": "Romuald Valot Chassagne Montrachet Rouge Morgeot Premier Cru 2022",
    "handle": "romuald-valot-chassagne-montrachet-rouge-morgeot-premier-cru-2022",
@@ -97,30 +122,6 @@
    "first_seen": "2026-12-11T00:10:35Z"
   },
   {
-   "id": 10660919935260,
-   "title": "Beringer Vineyards Cabernet Sauvignon Bancroft Ranch Vineyard Howell Mountain Napa Valley Vertical Multi Vintage (3-Pack)",
-   "handle": "beringer-vineyards-cabernet-sauvignon-bancroft-ranch-vineyard-howell-mountain-napa-valley-vertical-multi-vintage-3-pack",
-   "url": "https://lastbottlewines.com/products/beringer-vineyards-cabernet-sauvignon-bancroft-ranch-vineyard-howell-mountain-napa-valley-vertical-multi-vintage-3-pack",
-   "status": "other",
-   "available": true,
-   "price": 299.0,
-   "retail": 470.0,
-   "discount": 36,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011522",
-   "variant_id": 53345824342300,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011522-584827.jpg?v=1763797878",
-   "published_at": "2026-12-10T16:07:14-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:07:33Z"
-  },
-  {
    "id": 10979816079644,
    "title": "Seckinger Grauburgunder Vom Kalkstein Pfalz 2021",
    "handle": "seckinger-grauburgunder-vom-kalkstein-pfalz-2021",
@@ -165,30 +166,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T00:04:39Z"
-  },
-  {
-   "id": 10660931502364,
-   "title": "Champagne André Robert Blanc de Blancs Terre du Mesnil Brut Grand Cru 2017",
-   "handle": "champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
-   "url": "https://lastbottlewines.com/products/champagne-andre-robert-blanc-de-blancs-terre-du-mesnil-brut-grand-cru-2017",
-   "status": "other",
-   "available": true,
-   "price": 99.0,
-   "retail": 140.0,
-   "discount": 29,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000145",
-   "variant_id": 53345841774876,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1000145-839093.jpg?v=1763797938",
-   "published_at": "2026-12-10T16:00:39-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-11T00:01:31Z"
   },
   {
    "id": 11047185645852,
