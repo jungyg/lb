@@ -1,6 +1,58 @@
 {
  "products": [
   {
+   "id": 10824218378524,
+   "title": "Marqués de Riscal Rosado Rioja 2024",
+   "handle": "marques-de-riscal-rosado-rioja-2024",
+   "url": "https://lastbottlewines.com/products/marques-de-riscal-rosado-rioja-2024",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 25.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013994",
+   "variant_id": 54066828542236,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013994_LB_BottleShot.jpg?v=1778022222",
+   "published_at": "2026-12-11T01:22:16-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:22:36Z"
+  },
+  {
+   "id": 10784460374300,
+   "title": "Campo alle Comete Stupore Bolgheri Rosso 2023",
+   "handle": "campo-alle-comete-stupore-bolgheri-rosso-2023",
+   "url": "https://lastbottlewines.com/products/campo-alle-comete-stupore-bolgheri-rosso-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 50.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012465",
+   "variant_id": 53955703832860,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012465_LB_BottleShot.jpg?v=1774109337",
+   "published_at": "2026-12-11T01:21:15-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:22:36Z"
+  },
+  {
    "id": 10912049332508,
    "title": "Champagne Domaine Bauchet Origine Brut NV",
    "handle": "champagne-domaine-bauchet-origine-brut-nv",
@@ -166,8 +218,7 @@
    "published_at": "2026-12-11T00:57:04-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T08:58:32Z"
   },
@@ -193,29 +244,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T08:58:32Z"
-  },
-  {
-   "id": 10942602707228,
-   "title": "Heymann-Löwenstein Riesling Uhlen Roth Lay Mosel 2014 (Magnum 1.5L)",
-   "handle": "heymann-lowenstein-riesling-uhlen-roth-lay-mosel-2014-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-roth-lay-mosel-2014-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 160.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2014,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000405",
-   "variant_id": 54428588998940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-67_1.jpg?v=1796262072",
-   "published_at": "2026-12-11T00:53:25-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T08:55:28Z"
   },
   {
    "id": 10800252289308,
