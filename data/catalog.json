@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10873692029212,
+   "title": "Maison Roche de Bellene Clos de Vougeot Grand Cru 2020",
+   "handle": "maison-roche-de-bellene-clos-de-vougeot-grand-cru-2020",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-clos-de-vougeot-grand-cru-2020",
+   "status": "other",
+   "available": true,
+   "price": 189.0,
+   "retail": 445.0,
+   "discount": 58,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015308",
+   "variant_id": 54216794079516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MaisonRochedeBellene_1015308_LB_BottleShot.jpg?v=1783993560",
+   "published_at": "2026-12-10T21:11:29-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:12:33Z"
+  },
+  {
+   "id": 10660933959964,
+   "title": "Brij Mourvèdre San Luis Obispo Coast 2023",
+   "handle": "brij-mourvedre-san-luis-obispo-coast-2023",
+   "url": "https://lastbottlewines.com/products/brij-mourvedre-san-luis-obispo-coast-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 45.0,
+   "discount": 58,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012398",
+   "variant_id": 53345844232476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012398-970202.jpg?v=1769374122",
+   "published_at": "2026-12-10T21:10:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:12:33Z"
+  },
+  {
    "id": 10847014093084,
    "title": "Shattercane Cabernet Sauvignon Napa Valley 2021",
    "handle": "shattercane-cabernet-sauvignon-napa-valley-2021",
@@ -76,30 +125,6 @@
    "first_seen": "2026-12-11T05:09:28Z"
   },
   {
-   "id": 11081873490204,
-   "title": "Cordant White Blend Resolution Paso Robles 2022",
-   "handle": "cordant-white-blend-resolution-paso-robles-2024",
-   "url": "https://lastbottlewines.com/products/cordant-white-blend-resolution-paso-robles-2024",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 38.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000972",
-   "variant_id": 54988731351324,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-20_28cdd480-166e-4b72-bc10-9bc62fd14406.jpg?v=1796854222",
-   "published_at": "2026-12-10T21:06:35-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:09:28Z"
-  },
-  {
    "id": 11074862547228,
    "title": "Domaine Chanson Les Grèves Beaune Premier Cru 2021",
    "handle": "domaine-chanson-les-greves-beaune-premier-cru-2021",
@@ -118,8 +143,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-089.jpg?v=1796693468",
    "published_at": "2026-12-10T21:06:34-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T05:09:28Z"
   },
@@ -145,29 +169,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T04:57:21Z"
-  },
-  {
-   "id": 10958666563868,
-   "title": "High Pass Winery Pinot Noir Union School Vineyard Lower Long Tom Willamette Valley Oregon 2023",
-   "handle": "high-pass-winery-pinot-noir-union-school-vineyard-lower-long-tom-willamette-valley-oregon-2023",
-   "url": "https://lastbottlewines.com/products/high-pass-winery-pinot-noir-union-school-vineyard-lower-long-tom-willamette-valley-oregon-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 45.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012842",
-   "variant_id": 54475725177116,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-53.jpg?v=1796094081",
-   "published_at": "2026-12-10T20:52:02-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:54:21Z"
   },
   {
    "id": 10705890738460,
