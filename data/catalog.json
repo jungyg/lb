@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10660910858524,
+   "title": "La Massa La Massa Toscana 2021",
+   "handle": "la-massa-la-massa-toscana-2021",
+   "url": "https://lastbottlewines.com/products/la-massa-la-massa-toscana-2021",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 60.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008442",
+   "variant_id": 53345811923228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008442-878126.jpg?v=1763797827",
+   "published_at": "2026-12-11T02:37:32-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:37:54Z"
+  },
+  {
+   "id": 10879344509212,
+   "title": "Domaine des Ardoisières Cuvée Rhodonite Rosé Vin des Allobroges 2023",
+   "handle": "domaine-des-ardoisieres-cuvee-rhodonite-rose-vin-des-allobroges-2023",
+   "url": "https://lastbottlewines.com/products/domaine-des-ardoisieres-cuvee-rhodonite-rose-vin-des-allobroges-2023",
+   "status": "other",
+   "available": true,
+   "price": 42.0,
+   "retail": 60.0,
+   "discount": 30,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012095",
+   "variant_id": 54238881415452,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-33_a8ba6e06-3853-497f-bb34-8c7588420269.jpg?v=1787195482",
+   "published_at": "2026-12-11T02:36:02-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:37:54Z"
+  },
+  {
    "id": 10612114555164,
    "title": "Arrivé Cellars Cabernet Sauvignon Napa Valley 2023",
    "handle": "arrive-cellars-cabernet-sauvignon-napa-valley-2023",
@@ -116,8 +165,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-58.jpg?v=1791845821",
    "published_at": "2026-12-11T02:16:12-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T10:16:52Z"
   },
