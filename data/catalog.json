@@ -171,8 +171,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-38_d9aebb4b-dd76-47a7-b922-46dc5a824ddb.jpg?v=1787098399",
    "published_at": "2026-12-11T01:19:31-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T09:19:34Z"
   },
@@ -198,30 +197,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T09:04:30Z"
-  },
-  {
-   "id": 10660924424476,
-   "title": "Terra Valentine Cabernet Sauvignon Fountain Grove Sonoma County 2017",
-   "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
-   "url": "https://lastbottlewines.com/products/terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 95.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011712",
-   "variant_id": 53345828831516,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011712-772249.jpg?v=1769374762",
-   "published_at": "2026-12-11T00:57:04-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T08:58:32Z"
   },
   {
    "id": 10800252289308,
