@@ -1,6 +1,33 @@
 {
  "products": [
   {
+   "id": 10846355652892,
+   "title": "Stags' Leap Winery Chardonnay Napa Valley 2022 (Half Bottle 375mL)",
+   "handle": "stags-leap-winery-chardonnay-napa-valley-2022-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/stags-leap-winery-chardonnay-napa-valley-2022-half-bottle-375ml",
+   "status": "pdp",
+   "available": true,
+   "price": 10.0,
+   "retail": 20.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015241",
+   "variant_id": 54134637953308,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/StagsLeap_1015241_LB_BottleShot_2.jpg?v=1782227822",
+   "published_at": "2026-12-11T04:25:05-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon",
+    "product:welcome_flow",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-11T12:26:12Z"
+  },
+  {
    "id": 10934925132060,
    "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
    "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
@@ -95,32 +122,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T12:08:09Z"
-  },
-  {
-   "id": 10936559042844,
-   "title": "Grape Culture Chardonnay Sangiacomo Roberts Road Vineyard Sonoma Coast 2023",
-   "handle": "grape-culture-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
-   "url": "https://lastbottlewines.com/products/grape-culture-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000036",
-   "variant_id": 54413169819932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000036.jpg?v=1788378590",
-   "published_at": "2026-12-11T04:03:21-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-11T12:05:09Z"
   },
   {
    "id": 10980406591772,
