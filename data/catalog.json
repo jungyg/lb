@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10942602150172,
+   "title": "Heymann-Löwenstein Riesling Röttgen Mosel 2015 (Magnum 1.5L)",
+   "handle": "heymann-lowenstein-riesling-rottgen-mosel-2015-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-rottgen-mosel-2015-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 135.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000397",
+   "variant_id": 54428588310812,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_20e61138-a3e3-4896-8827-14c8710ec8b9.jpg?v=1796201505",
+   "published_at": "2026-12-11T03:03:04-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:04:54Z"
+  },
+  {
    "id": 11074862448924,
    "title": "Romuald Valot En Largillière Pommard Premier Cru 2022",
    "handle": "romuald-valot-en-largilliere-pommard-premier-cru-2022",
@@ -116,34 +140,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKLYLL4-2-778627.jpg?v=1726273169",
    "published_at": "2026-12-11T02:40:41-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T10:40:58Z"
-  },
-  {
-   "id": 10660910858524,
-   "title": "La Massa La Massa Toscana 2021",
-   "handle": "la-massa-la-massa-toscana-2021",
-   "url": "https://lastbottlewines.com/products/la-massa-la-massa-toscana-2021",
-   "status": "other",
-   "available": false,
-   "price": 24.0,
-   "retail": 60.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008442",
-   "variant_id": 53345811923228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008442-878126.jpg?v=1763797827",
-   "published_at": "2026-12-11T02:37:32-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T10:37:54Z"
   },
   {
    "id": 10800252289308,
