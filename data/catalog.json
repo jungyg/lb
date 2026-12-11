@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660906959132,
+   "title": "Byrd Vineyard Cabernet Sauvignon Reserve Mendocino County 2019",
+   "handle": "byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
+   "url": "https://lastbottlewines.com/products/byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 65.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008447",
+   "variant_id": 53345808023836,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008447-530038.jpg?v=1763797805",
+   "published_at": "2026-12-10T22:20:06-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:21:52Z"
+  },
+  {
    "id": 10660931436828,
    "title": "Vineyard 29 Cabernet Sauvignon Ceanda Napa Valley 2022",
    "handle": "vineyard-29-cabernet-sauvignon-ceanda-napa-valley-2022",
@@ -97,31 +121,6 @@
    "first_seen": "2026-12-11T06:12:44Z"
   },
   {
-   "id": 10796522963228,
-   "title": "D'Angelo Aglianico del Vulture 2022",
-   "handle": "dangelo-aglianico-del-vulture-2022",
-   "url": "https://lastbottlewines.com/products/dangelo-aglianico-del-vulture-2022",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 30.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Labels SRL",
-   "sku": "1012464",
-   "variant_id": 53990991724828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012464_LB_BottleShot.jpg?v=1775402216",
-   "published_at": "2026-12-10T22:10:31-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T06:12:44Z"
-  },
-  {
    "id": 9658971881756,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Rancho El Adobe Vineyard Chiles Valley Napa Valley 2014",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
@@ -166,29 +165,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T06:06:46Z"
-  },
-  {
-   "id": 11074862317852,
-   "title": "Vasse Felix Chardonnay Heytesbury Margaret River 2023",
-   "handle": "vasse-felix-chardonnay-heytesbury-margaret-river-2023",
-   "url": "https://lastbottlewines.com/products/vasse-felix-chardonnay-heytesbury-margaret-river-2023",
-   "status": "other",
-   "available": false,
-   "price": 64.0,
-   "retail": 100.0,
-   "discount": 36,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000995",
-   "variant_id": 54961885151516,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-113.jpg?v=1796698251",
-   "published_at": "2026-12-10T21:59:38-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:00:38Z"
   },
   {
    "id": 10744257151260,
