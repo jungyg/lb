@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10940402073884,
+   "title": "Bold Wine Co. Pinot Noir Monterey 2023",
+   "handle": "bold-pinot-noir-monterey-2023",
+   "url": "https://lastbottlewines.com/products/bold-pinot-noir-monterey-2023",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 30.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000107",
+   "variant_id": 54423195779356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Bold_PNR23_Monterey_2000107_LB_BottleShot.jpg?v=1789401276",
+   "published_at": "2026-12-11T04:44:13-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T12:44:23Z"
+  },
+  {
    "id": 10976368951580,
    "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
    "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
@@ -120,8 +145,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_17d4706b-71f9-4467-bc59-aeb97508c8fd.jpg?v=1795828432",
    "published_at": "2026-12-11T04:20:47-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T12:23:13Z"
   },
@@ -147,29 +171,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T12:17:10Z"
-  },
-  {
-   "id": 10988728287516,
-   "title": "Mullan Road Chardonnay Royal Slope 2023",
-   "handle": "mullan-road-chardonnay-royal-slope-2023",
-   "url": "https://lastbottlewines.com/products/mullan-road-chardonnay-royal-slope-2023",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 35.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000625",
-   "variant_id": 54623748522268,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
-   "published_at": "2026-12-11T04:11:10-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T12:11:15Z"
   },
   {
    "id": 10800252289308,
