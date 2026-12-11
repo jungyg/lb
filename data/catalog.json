@@ -1,6 +1,56 @@
 {
  "products": [
   {
+   "id": 11047185219868,
+   "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
+   "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
+   "url": "https://lastbottlewines.com/products/sinnet-extended-tirage-brut-nature-north-coast-2018",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013990",
+   "variant_id": 54862004683036,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SinnetExtendedTirageBrutNatureNorthCoast2018_1013990_LB_BottleShot-22.jpg?v=1795816814",
+   "published_at": "2026-12-11T08:14:45-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T16:16:25Z"
+  },
+  {
+   "id": 10824282603804,
+   "title": "Cascina Adelaide Barolo Baudana 2020",
+   "handle": "cascina-adelaide-barolo-baudana-2020",
+   "url": "https://lastbottlewines.com/products/cascina-adelaide-barolo-baudana-2020",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012928",
+   "variant_id": 54067013222684,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012928_LB_BottleShot.jpg?v=1777929702",
+   "published_at": "2026-12-11T08:13:52-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T16:16:25Z"
+  },
+  {
    "id": 10660904370460,
    "title": "Nellcôte Cabernet Sauvignon Rutherford Reserve Napa Valley 2021",
    "handle": "nellcote-cabernet-sauvignon-rutherford-reserve-napa-valley-2021",
@@ -95,8 +145,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-34_50705531-727d-4fc4-85c7-56338b50256a.jpg?v=1796700715",
    "published_at": "2026-12-11T07:54:01-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T15:55:13Z"
   },
@@ -142,8 +191,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-7.jpg?v=1795566223",
    "published_at": "2026-12-11T07:53:38-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T15:55:13Z"
   },
