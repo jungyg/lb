@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11054374093084,
+   "title": "Cobb Chardonnay H. Klopp Vineyard Sonoma Coast 2022",
+   "handle": "cobb-chardonnay-h-klopp-vineyard-sonoma-coast-2022",
+   "url": "https://lastbottlewines.com/products/cobb-chardonnay-h-klopp-vineyard-sonoma-coast-2022",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 60.0,
+   "discount": 35,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008689",
+   "variant_id": 54898752487708,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-24_de05cced-9692-4c43-bd86-dd56f5307847.jpg?v=1796692732",
+   "published_at": "2026-12-10T17:22:57-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:23:12Z"
+  },
+  {
+   "id": 11081873817884,
+   "title": "Cordant White Blend Resolution Paso Robles 2023",
+   "handle": "cordant-white-blend-resolution-paso-robles-2023",
+   "url": "https://lastbottlewines.com/products/cordant-white-blend-resolution-paso-robles-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 38.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000966",
+   "variant_id": 54988731875612,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/resolution2023.jpg?v=1796927788",
+   "published_at": "2026-12-10T17:22:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:23:12Z"
+  },
+  {
    "id": 10612575863068,
    "title": "Ca'Erto Soave Classico 2023",
    "handle": "caerto-soave-classico-2023",
@@ -50,30 +98,6 @@
    "first_seen": "2026-12-11T01:17:08Z"
   },
   {
-   "id": 11045324259612,
-   "title": "Beringer Vineyards Chardonnay Private Reserve Napa Valley 2020",
-   "handle": "beringer-vineyards-chardonnay-private-reserve-napa-valley-2020",
-   "url": "https://lastbottlewines.com/products/beringer-vineyards-chardonnay-private-reserve-napa-valley-2020",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000948",
-   "variant_id": 54855851475228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_add5be10-96cd-441d-a070-fdc689cf36b2.jpg?v=1796703430",
-   "published_at": "2026-12-10T17:14:53-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:17:08Z"
-  },
-  {
    "id": 10964412793116,
    "title": "Baglio Di Pianetto Bianco ViaFrancia Sicilia 2024",
    "handle": "baglio-di-pianetto-bianco-viafrancia-sicilia-2024",
@@ -116,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-06.jpg?v=1795660637",
    "published_at": "2026-12-10T17:10:37-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T01:11:05Z"
   },
@@ -145,29 +168,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T01:08:02Z"
-  },
-  {
-   "id": 10940401811740,
-   "title": "Seabold Aligoté Siletto Estate Vineyard San Benito 2023",
-   "handle": "seabold-aligote-siletto-estate-vineyard-san-benito-2023",
-   "url": "https://lastbottlewines.com/products/seabold-aligote-siletto-estate-vineyard-san-benito-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 40.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000109",
-   "variant_id": 54423195484444,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1.jpg?v=1786658343",
-   "published_at": "2026-12-10T17:02:16-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T01:05:02Z"
   },
   {
    "id": 11081712075036,
