@@ -1,6 +1,32 @@
 {
  "products": [
   {
+   "id": 10820831314204,
+   "title": "Isola del Cinghiale Brunello di Montalcino 2019",
+   "handle": "isola-del-cinghiale-brunello-di-montalcino-2019",
+   "url": "https://lastbottlewines.com/products/isola-del-cinghiale-brunello-di-montalcino-2019",
+   "status": "other",
+   "available": true,
+   "price": 32.0,
+   "retail": 80.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "ASSETING S.R.L.",
+   "sku": "1012489",
+   "variant_id": 54055823245596,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IsoladelCinghiale_1012489_LB_BottleShot.jpg?v=1784825805",
+   "published_at": "2026-12-11T00:09:02-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:10:15Z"
+  },
+  {
    "id": 10942602477852,
    "title": "Heymann-Löwenstein Riesling Uhlen Laubach Mosel 2014 (Magnum 1.5L)",
    "handle": "heymann-lowenstein-riesling-uhlen-laubach-mosel-2014-magnum-1-5l",
@@ -144,31 +170,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T07:58:16Z"
-  },
-  {
-   "id": 10861550698780,
-   "title": "Dancing Wind Cellars Pinot Noir Kendric Vineyard Petaluma Gap 2024",
-   "handle": "dancing-wind-cellars-pinot-noir-kendric-vineyard-petaluma-gap-2024",
-   "url": "https://lastbottlewines.com/products/dancing-wind-cellars-pinot-noir-kendric-vineyard-petaluma-gap-2024",
-   "status": "other",
-   "available": true,
-   "price": 23.0,
-   "retail": 75.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015570",
-   "variant_id": 54174540628252,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015570.jpg?v=1788375212",
-   "published_at": "2026-12-10T23:51:29-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:52:16Z"
   },
   {
    "id": 10958666531100,
