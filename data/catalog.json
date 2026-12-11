@@ -150,30 +150,6 @@
    "first_seen": "2026-12-11T10:10:52Z"
   },
   {
-   "id": 10705895555356,
-   "title": "E. Guigal Côtes du Rhône Blanc 2020",
-   "handle": "e-guigal-cotes-du-rhone-blanc-2020",
-   "url": "https://lastbottlewines.com/products/e-guigal-cotes-du-rhone-blanc-2020",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 20.0,
-   "discount": 40,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013002",
-   "variant_id": 53556267450652,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7765_04c26968-b553-46d2-b4d2-b99583a61e28.jpg?v=1785387774",
-   "published_at": "2026-12-11T02:08:22-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T10:10:52Z"
-  },
-  {
    "id": 11047020232988,
    "title": "Le Cecche Barolo Bricco San Pietro 2018",
    "handle": "le-cecche-barolo-bricco-san-pietro-2018-1",
@@ -218,29 +194,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T10:01:50Z"
-  },
-  {
-   "id": 10931066077468,
-   "title": "Pope Valley Winery Proprietary Blend Delavina Napa Valley 2023",
-   "handle": "pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 79.0,
-   "discount": 76,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000075",
-   "variant_id": 54400514818332,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000075.jpg?v=1788377805",
-   "published_at": "2026-12-11T01:57:03-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T09:58:50Z"
   },
   {
    "id": 10800252289308,
