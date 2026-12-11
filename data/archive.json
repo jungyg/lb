@@ -1,6 +1,104 @@
 {
- "current": "pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023",
+ "current": "conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176",
  "offers": [
+  {
+   "ids": [
+    10776271421724
+   ],
+   "handles": [
+    "phantomir-ridge-cabernet-sauvignon-napa-valley-2024"
+   ],
+   "first_seen": "2026-12-11T19:28:23Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 26.0,
+   "retail": 100.0,
+   "discount": 74,
+   "title": "Phantomir Ridge Cabernet Sauvignon Napa Valley 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/phantomir-ridge-cabernet-sauvignon-napa-valley-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013507_LB_BottleShot.jpg?v=1778022328",
+   "sku": "1013507",
+   "free_ship": 1,
+   "published_at": "2026-12-11T11:26:53-08:00"
+  },
+  {
+   "ids": [
+    10776161354012
+   ],
+   "handles": [
+    "beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023"
+   ],
+   "first_seen": "2026-12-11T19:28:23Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 42.0,
+   "retail": 150.0,
+   "discount": 72,
+   "title": "Beau Vigne Cabernet Sauvignon Old Rutherford Napa Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013465_FB_BottleShot.jpg?v=1772644197",
+   "sku": "1013465",
+   "free_ship": 1,
+   "published_at": "2026-12-11T11:27:49-08:00"
+  },
+  {
+   "ids": [
+    10612594868508
+   ],
+   "handles": [
+    "sleeper-cabernet-sauvignon-reserve-napa-valley-2019"
+   ],
+   "first_seen": "2026-12-11T19:28:23Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 59.0,
+   "retail": 175.0,
+   "discount": 66,
+   "title": "Sleeper Cabernet Sauvignon Reserve Napa Valley 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/sleeper-cabernet-sauvignon-reserve-napa-valley-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB09OWND_LB_BottleShot.jpg?v=1779920966",
+   "sku": "LB09OWND",
+   "free_ship": 1,
+   "published_at": "2026-12-11T11:27:22-08:00"
+  },
+  {
+   "ids": [
+    9658990592284
+   ],
+   "handles": [
+    "conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176"
+   ],
+   "first_seen": "2026-12-11T19:25:23Z",
+   "featured": [
+    "2026-12-11T19:28:23Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 45.0,
+   "retail": 120.0,
+   "discount": 62,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Mt. Veeder Napa Valley 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-29_b020a05f-1067-4513-ba03-ca8cd4356a1b.jpg?v=1786144489",
+   "sku": "1000993",
+   "free_ship": 1,
+   "published_at": "2026-12-11T11:24:35-08:00"
+  },
   {
    "ids": [
     10940380741916
@@ -38,30 +136,6 @@
      "retail": 149.0
     }
    ]
-  },
-  {
-   "ids": [
-    9658990592284
-   ],
-   "handles": [
-    "conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176"
-   ],
-   "first_seen": "2026-12-11T19:25:23Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 45.0,
-   "retail": 120.0,
-   "discount": 62,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Mt. Veeder Napa Valley 2021",
-   "vintage": 2021,
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-mt-veeder-napa-valley-2021-13176",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-29_b020a05f-1067-4513-ba03-ca8cd4356a1b.jpg?v=1786144489",
-   "sku": "1000993",
-   "free_ship": 1,
-   "published_at": "2026-12-11T11:24:35-08:00"
   },
   {
    "ids": [
@@ -15276,9 +15350,10 @@
    "first_seen": "2026-10-31T17:00:20Z",
    "featured": [],
    "statuses": [
-    "pdp"
+    "pdp",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 35.0,
    "retail": 98.0,
    "discount": 64,
