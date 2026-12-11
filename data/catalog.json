@@ -1,6 +1,57 @@
 {
  "products": [
   {
+   "id": 10795670634780,
+   "title": "Armida Zinfandel Tina's Block Maple Vineyards Dry Creek Valley 2021",
+   "handle": "armida-zinfandel-tinas-block-maple-vineyards-dry-creek-valley-2021",
+   "url": "https://lastbottlewines.com/products/armida-zinfandel-tinas-block-maple-vineyards-dry-creek-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 55.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Wines by Volume",
+   "sku": "1013580",
+   "variant_id": 53987580412188,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013580_LB_BottleShot.jpg?v=1787869765",
+   "published_at": "2026-12-10T23:27:23-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:28:13Z"
+  },
+  {
+   "id": 10796522537244,
+   "title": "Villa Poggio Salvi Brunello di Montalcino 2020",
+   "handle": "villa-poggio-salvi-brunello-di-montalcino-2020",
+   "url": "https://lastbottlewines.com/products/villa-poggio-salvi-brunello-di-montalcino-2020",
+   "status": "other",
+   "available": true,
+   "price": 30.0,
+   "retail": 60.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Labels SRL",
+   "sku": "1012457",
+   "variant_id": 53990991364380,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012457_LB_BottleShot.jpg?v=1775751817",
+   "published_at": "2026-12-10T23:25:42-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:28:13Z"
+  },
+  {
    "id": 10942602445084,
    "title": "Heymann-Löwenstein Riesling Uhlen Blaufüsser Lay Mosel 2014 (Magnum 1.5L)",
    "handle": "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2014-magnum-1-5l",
@@ -67,7 +118,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKI6REM-543955.jpg?v=1726272855",
    "published_at": "2026-12-10T23:20:19-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T07:22:15Z"
   },
@@ -94,79 +146,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T07:22:15Z"
-  },
-  {
-   "id": 10861550666012,
-   "title": "Delectus Sauvignon Blanc Oakville Napa Valley 2025",
-   "handle": "delectus-sauvignon-blanc-oakville-napa-valley-2025",
-   "url": "https://lastbottlewines.com/products/delectus-sauvignon-blanc-oakville-napa-valley-2025",
-   "status": "other",
-   "available": true,
-   "price": 18.0,
-   "retail": 55.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015536",
-   "variant_id": 54174540595484,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Delectus_1015536_LB_BottleShot.jpg?v=1781628820",
-   "published_at": "2026-12-10T23:19:53-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:22:15Z"
-  },
-  {
-   "id": 10898919489820,
-   "title": "Ruth Lewandowski Sangiovese L. Stone Fox Hill Vineyard Mendocino County 2021",
-   "handle": "ruth-lewandowski-sangiovese-l-stone-fox-hill-vineyard-mendocino-county-2021",
-   "url": "https://lastbottlewines.com/products/ruth-lewandowski-sangiovese-l-stone-fox-hill-vineyard-mendocino-county-2021",
-   "status": "other",
-   "available": true,
-   "price": 13.0,
-   "retail": 45.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000016",
-   "variant_id": 54303900893468,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000016.jpg?v=1788374609",
-   "published_at": "2026-12-10T23:14:47-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:16:11Z"
-  },
-  {
-   "id": 10873691668764,
-   "title": "Domaine de Bellene Hommage à Françoise Potel Vieilles Vignes Beaune Premier Cru 2022",
-   "handle": "domaine-de-bellene-hommage-a-francoise-potel-vieilles-vignes-beaune-premier-cru-2022",
-   "url": "https://lastbottlewines.com/products/domaine-de-bellene-hommage-a-francoise-potel-vieilles-vignes-beaune-premier-cru-2022",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 140.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015354",
-   "variant_id": 54216793784604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-57.jpg?v=1786166317",
-   "published_at": "2026-12-10T23:13:55-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:16:11Z"
   },
   {
    "id": 10898919391516,
