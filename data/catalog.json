@@ -1,28 +1,29 @@
 {
  "products": [
   {
-   "id": 11074862154012,
-   "title": "Rombauer Cabernet Sauvignon Napa Valley 2021",
-   "handle": "rombauer-cabernet-sauvignon-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/rombauer-cabernet-sauvignon-napa-valley-2021",
-   "status": "other",
+   "id": 10786947105052,
+   "title": "Roberto Voerzio Barolo 2021",
+   "handle": "roberto-voerzio-barolo-2021",
+   "url": "https://lastbottlewines.com/products/roberto-voerzio-barolo-2021",
+   "status": "pastoffer",
    "available": true,
-   "price": 60.0,
-   "retail": 75.0,
-   "discount": 20,
+   "price": 59.0,
+   "retail": 170.0,
+   "discount": 65,
    "free_ship": 1,
    "vintage": 2021,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1010067",
-   "variant_id": 54961884987676,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-115.jpg?v=1796698375",
-   "published_at": "2026-12-10T18:18:45-08:00",
+   "sku": "1012260",
+   "variant_id": 53962167058716,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012260_LB_BottleShot.jpg?v=1775146966",
+   "published_at": "2026-12-10T18:23:11-08:00",
    "tags": [
     "freeship:1",
-    "Marathon"
+    "Marathon",
+    "status:pastoffer"
    ],
-   "first_seen": "2026-12-11T02:20:33Z"
+   "first_seen": "2026-12-11T02:23:33Z"
   },
   {
    "id": 10931066339612,
@@ -44,7 +45,8 @@
    "published_at": "2026-12-10T18:17:04-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4"
+    "freeship:4",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T02:17:33Z"
   },
@@ -141,31 +143,6 @@
    "published_at": "2026-12-10T18:07:53-08:00",
    "tags": [
     "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T02:08:29Z"
-  },
-  {
-   "id": 10809258475804,
-   "title": "Domaine Bernard Fleuriet et Fils Pinot Noir France 2024",
-   "handle": "domaine-bernard-fleuriet-et-fils-pinot-noir-france-2024",
-   "url": "https://lastbottlewines.com/products/domaine-bernard-fleuriet-et-fils-pinot-noir-france-2024",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 35.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Viname",
-   "sku": "1011215",
-   "variant_id": 54024460665116,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011215_LB_BottleShot_2.jpg?v=1777912252",
-   "published_at": "2026-12-10T18:05:54-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
     "Marathon"
    ],
    "first_seen": "2026-12-11T02:08:29Z"
