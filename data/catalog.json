@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10705891426588,
+   "title": "Hiller Simone Grüner Veltliner I Queen & Pulka Valley 2024",
+   "handle": "hiller-simone-gruner-veltliner-i-queen-pulka-valley-2024",
+   "url": "https://lastbottlewines.com/products/hiller-simone-gruner-veltliner-i-queen-pulka-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 35.0,
+   "discount": 46,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010007",
+   "variant_id": 53556262207772,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010007-160392.jpg?v=1769209179",
+   "published_at": "2026-12-11T02:53:10-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:55:53Z"
+  },
+  {
    "id": 10830746747164,
    "title": "Meteor Vineyard Cabernet Sauvignon Perseid Napa Valley 2019 (Magnum 1.5L)",
    "handle": "meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2019-magnum-1-5l",
@@ -102,7 +127,7 @@
    "handle": "la-massa-la-massa-toscana-2021",
    "url": "https://lastbottlewines.com/products/la-massa-la-massa-toscana-2021",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 24.0,
    "retail": 60.0,
    "discount": 60,
@@ -116,8 +141,7 @@
    "published_at": "2026-12-11T02:37:32-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T10:37:54Z"
   },
@@ -143,29 +167,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T10:37:54Z"
-  },
-  {
-   "id": 10735239659804,
-   "title": "Red Car Rosé of Pinot Noir Sonoma Coast 2024",
-   "handle": "red-car-rose-of-pinot-noir-sonoma-coast-2024",
-   "url": "https://lastbottlewines.com/products/red-car-rose-of-pinot-noir-sonoma-coast-2024",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 30.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012970",
-   "variant_id": 53726048354588,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012970-731999.jpg?v=1768438063",
-   "published_at": "2026-12-11T02:24:58-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T10:25:53Z"
   },
   {
    "id": 10800252289308,
