@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 9658798342428,
+   "title": "Champagne Paul Dethune Brut Grand Cru NV",
+   "handle": "champagne-paul-dethune-brut-grand-cru-nv-10810",
+   "url": "https://lastbottlewines.com/products/champagne-paul-dethune-brut-grand-cru-nv-10810",
+   "status": "other",
+   "available": true,
+   "price": 48.0,
+   "retail": 70.0,
+   "discount": 31,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000442",
+   "variant_id": 49891010838812,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB34RED2-175933.jpg?v=1726269851",
+   "published_at": "2026-12-10T23:39:09-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:40:14Z"
+  },
+  {
+   "id": 11074861924636,
+   "title": "Paul Hobbs Pinot Noir Goldrock Estate West Sonoma Coast Sonoma County 2022",
+   "handle": "paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022",
+   "url": "https://lastbottlewines.com/products/paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022",
+   "status": "other",
+   "available": true,
+   "price": 70.0,
+   "retail": 90.0,
+   "discount": 22,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012230",
+   "variant_id": 54961884758300,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-102-2.jpg?v=1796697615",
+   "published_at": "2026-12-10T23:37:46-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:40:14Z"
+  },
+  {
    "id": 10837256372508,
    "title": "Domaine Besson Chablis Vaillons Premier Cru 2024",
    "handle": "domaine-besson-chablis-vaillons-premier-cru-2024",
@@ -74,57 +122,6 @@
    "first_seen": "2026-12-11T07:31:11Z"
   },
   {
-   "id": 10795670634780,
-   "title": "Armida Zinfandel Tina's Block Maple Vineyards Dry Creek Valley 2021",
-   "handle": "armida-zinfandel-tinas-block-maple-vineyards-dry-creek-valley-2021",
-   "url": "https://lastbottlewines.com/products/armida-zinfandel-tinas-block-maple-vineyards-dry-creek-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 55.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Wines by Volume",
-   "sku": "1013580",
-   "variant_id": 53987580412188,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013580_LB_BottleShot.jpg?v=1787869765",
-   "published_at": "2026-12-10T23:27:23-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:28:13Z"
-  },
-  {
-   "id": 10796522537244,
-   "title": "Villa Poggio Salvi Brunello di Montalcino 2020",
-   "handle": "villa-poggio-salvi-brunello-di-montalcino-2020",
-   "url": "https://lastbottlewines.com/products/villa-poggio-salvi-brunello-di-montalcino-2020",
-   "status": "other",
-   "available": true,
-   "price": 30.0,
-   "retail": 60.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Labels SRL",
-   "sku": "1012457",
-   "variant_id": 53990991364380,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012457_LB_BottleShot.jpg?v=1775751817",
-   "published_at": "2026-12-10T23:25:42-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T07:28:13Z"
-  },
-  {
    "id": 9658975748380,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Probst Vineyard Atlas Peak Napa Valley 2015",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2015-13108",
@@ -143,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKI6REM-543955.jpg?v=1726272855",
    "published_at": "2026-12-10T23:20:19-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T07:22:15Z"
   },
