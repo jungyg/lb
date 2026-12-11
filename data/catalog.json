@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 11074862121244,
+   "title": "Romuald Valot Aloxe-Corton 2023",
+   "handle": "romuald-valot-aloxe-corton-2023",
+   "url": "https://lastbottlewines.com/products/romuald-valot-aloxe-corton-2023",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 90.0,
+   "discount": 46,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010016",
+   "variant_id": 54961884954908,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-118-2.jpg?v=1796698653",
+   "published_at": "2026-12-10T20:36:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:36:24Z"
+  },
+  {
+   "id": 11081874309404,
+   "title": "Cordant Red Blend Maniacal Central Coast 2021",
+   "handle": "cordant-red-blend-maniacal-central-coast-2021",
+   "url": "https://lastbottlewines.com/products/cordant-red-blend-maniacal-central-coast-2021",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 43.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000962",
+   "variant_id": 54988737380636,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_2361-Duplicate-Edit-Edit.jpg?v=1796925530",
+   "published_at": "2026-12-10T20:35:04-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:36:24Z"
+  },
+  {
    "id": 11074862678300,
    "title": "Ca Rome Barbaresco Rio Sordo 2020",
    "handle": "ca-rome-barbaresco-rio-sordo-2020",
@@ -79,7 +127,7 @@
    "handle": "nicholas-girard-sancerre-rouge-2023",
    "url": "https://lastbottlewines.com/products/nicholas-girard-sancerre-rouge-2023",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 27.0,
    "retail": 55.0,
    "discount": 51,
@@ -93,8 +141,7 @@
    "published_at": "2026-12-10T20:25:29-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
-    "Marathon"
+    "freeship:4"
    ],
    "first_seen": "2026-12-11T04:21:20Z"
   },
@@ -124,29 +171,6 @@
    "first_seen": "2026-12-11T04:24:28Z"
   },
   {
-   "id": 10824217854236,
-   "title": "Joseph Paget Volnay 2023",
-   "handle": "joseph-paget-volnay-2023",
-   "url": "https://lastbottlewines.com/products/joseph-paget-volnay-2023",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013986",
-   "variant_id": 54066827985180,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013986_1.jpg?v=1788304697",
-   "published_at": "2026-12-10T20:22:13-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:24:28Z"
-  },
-  {
    "id": 10660929044764,
    "title": "Conn Creek Cabernet Sauvignon Cuvee Collins Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-cuvee-collins-napa-valley-2021",
@@ -167,8 +191,7 @@
    "tags": [
     "backup",
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T04:24:28Z"
   },
