@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081714401564,
+   "title": "Masciarelli Rosato Abruzzo 2023",
+   "handle": "masciarelli-rosato-abruzzo-2023",
+   "url": "https://lastbottlewines.com/products/masciarelli-rosato-abruzzo-2023",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 20.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001074",
+   "variant_id": 54988335022364,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_8ff11dab-fdcf-482b-b9d5-17f04ad9d6bd.jpg?v=1796699372",
+   "published_at": "2026-12-10T16:22:37-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:22:48Z"
+  },
+  {
    "id": 10824282603804,
    "title": "Cascina Adelaide Barolo Baudana 2020",
    "handle": "cascina-adelaide-barolo-baudana-2020",
@@ -2243,6 +2267,30 @@
     "status:buyable"
    ],
    "first_seen": null
+  },
+  {
+   "id": 10784467026204,
+   "title": "Mystery Red Blend Spring Mountain District Napa Valley 2017",
+   "handle": "mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2017",
+   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2017",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 180.0,
+   "discount": 78,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013764",
+   "variant_id": 53955726016796,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011143-681429.jpg?v=1776452727",
+   "published_at": null,
+   "tags": [
+    "freeship:1",
+    "freeship:3"
+   ],
+   "first_seen": "2026-12-11T00:22:48Z"
   }
  ]
 }
