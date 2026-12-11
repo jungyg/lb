@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10660899094812,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Veloqx Vineyard Atlas Peak Napa Valley 2017",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-veloqx-vineyard-atlas-peak-napa-valley-2017",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-veloqx-vineyard-atlas-peak-napa-valley-2017",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 135.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "LBCCKATIYT",
+   "variant_id": 53345794752796,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKATIYT-4104.jpg?v=1769374261",
+   "published_at": "2026-12-10T16:13:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:13:38Z"
+  },
+  {
+   "id": 10795671027996,
+   "title": "Armida Zinfandel Maple Vineyards Dry Creek Valley 2019",
+   "handle": "armida-zinfandel-maple-vineyards-dry-creek-valley-2019",
+   "url": "https://lastbottlewines.com/products/armida-zinfandel-maple-vineyards-dry-creek-valley-2019",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 52.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Wines by Volume",
+   "sku": "1013585",
+   "variant_id": 53987580870940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013585_LB_BottleShot.jpg?v=1787870171",
+   "published_at": "2026-12-10T16:10:43-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T00:13:38Z"
+  },
+  {
    "id": 11081713451292,
    "title": "Chateau de La Chaize Chapelle des Bois Lieu-dit Fleurie 2022",
    "handle": "chateau-de-la-chaize-chapelle-des-bois-lieu-dit-fleurie-2022",
@@ -91,32 +139,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-4.jpg?v=1795561939",
    "published_at": "2026-12-10T16:04:36-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T00:04:39Z"
-  },
-  {
-   "id": 10942603067676,
-   "title": "Heymann-Löwenstein Riesling Trockenbeerenauslese Uhlen Laubach Mosel 2019 (Half Bottle 375mL)",
-   "handle": "heymann-lowenstein-riesling-trockenbeerenauslese-uhlen-laubach-mosel-2019-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-trockenbeerenauslese-uhlen-laubach-mosel-2019-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 295.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000416",
-   "variant_id": 54428589424924,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-83_c869c4a0-7ae6-4043-a626-dd4747596706.jpg?v=1796699263",
-   "published_at": "2026-12-10T16:03:10-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T00:04:39Z"
   },
@@ -145,29 +168,6 @@
    "first_seen": "2026-12-11T00:01:31Z"
   },
   {
-   "id": 10979815719196,
-   "title": "Seckinger Riesling Vom Löss Pfalz 2021",
-   "handle": "seckinger-riesling-vom-loss-pfalz-2021",
-   "url": "https://lastbottlewines.com/products/seckinger-riesling-vom-loss-pfalz-2021",
-   "status": "other",
-   "available": true,
-   "price": 10.0,
-   "retail": 20.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000363",
-   "variant_id": 54574847787292,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-11_7e5042ba-2fe6-4b10-abe4-8f86d4254c54.jpg?v=1796435449",
-   "published_at": "2026-12-10T16:00:01-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T00:01:31Z"
-  },
-  {
    "id": 11047185645852,
    "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
    "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
@@ -189,30 +189,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-10T23:55:21Z"
-  },
-  {
-   "id": 10976368951580,
-   "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
-   "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
-   "url": "https://lastbottlewines.com/products/rose-arrow-pinot-noir-red-label-willamette-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 70.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000482",
-   "variant_id": 54564002726172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/RoseArrow_PNR24_RedLabelWillametteValley2024_2000482_LB_BottleShot.jpg?v=1790031315",
-   "published_at": "2026-12-10T15:41:12-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-10T23:43:24Z"
   },
   {
    "id": 10980516069660,
