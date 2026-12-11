@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10980516266268,
+   "title": "Prince Hill Vineyards Chardonnay Willamette Valley 2022",
+   "handle": "prince-hill-vineyards-chardonnay-willamette-valley-2022",
+   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-chardonnay-willamette-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 75.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000691",
+   "variant_id": 54577355948316,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_a608c9d6-5874-4735-b9c2-6bf7880ff34e.jpg?v=1796240987",
+   "published_at": "2026-12-10T17:57:55-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:59:23Z"
+  },
+  {
    "id": 10800252092700,
    "title": "Iris Vineyards Sauvignon Blanc Rogue Valley 2024",
    "handle": "iris-vineyards-sauvignon-blanc-rogue-valley-2024",
@@ -46,30 +70,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T01:53:21Z"
-  },
-  {
-   "id": 10958666367260,
-   "title": "Lasseter Family Winery “Voilà” Sauvignon Blanc/Sémillon Sonoma Valley CA 2022",
-   "handle": "lasseter-family-winery-voila-sauvignon-blanc-semillon-sonoma-valley-ca-2022",
-   "url": "https://lastbottlewines.com/products/lasseter-family-winery-voila-sauvignon-blanc-semillon-sonoma-valley-ca-2022",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 36.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012874",
-   "variant_id": 54475724980508,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-60.jpg?v=1796168344",
-   "published_at": "2026-12-10T17:49:15-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T01:50:21Z"
   },
   {
    "id": 10958674133276,
@@ -165,31 +165,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T01:41:23Z"
-  },
-  {
-   "id": 10936559042844,
-   "title": "Grape Culture Chardonnay Sangiacomo Roberts Road Vineyard Sonoma Coast 2023",
-   "handle": "grape-culture-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
-   "url": "https://lastbottlewines.com/products/grape-culture-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000036",
-   "variant_id": 54413169819932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000036.jpg?v=1788378590",
-   "published_at": "2026-12-10T17:32:44-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-11T01:35:18Z"
   },
   {
    "id": 11081712075036,
