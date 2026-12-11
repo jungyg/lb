@@ -1,6 +1,57 @@
 {
- "current": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
+ "current": "smith-devereux-cabernet-sauvignon-single-vineyard-oak-knoll-district-napa-valley-2023",
  "offers": [
+  {
+   "ids": [
+    11074862088476
+   ],
+   "handles": [
+    "the-mascot-cabernet-sauvignon-napa-valley-2020"
+   ],
+   "first_seen": "2026-12-11T19:16:19Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 139.0,
+   "retail": 185.0,
+   "discount": 25,
+   "title": "The Mascot Cabernet Sauvignon Napa Valley 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/the-mascot-cabernet-sauvignon-napa-valley-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-093.jpg?v=1796697031",
+   "sku": "1008820",
+   "free_ship": 1,
+   "published_at": "2026-12-11T11:14:09-08:00"
+  },
+  {
+   "ids": [
+    10795670798620
+   ],
+   "handles": [
+    "smith-devereux-cabernet-sauvignon-single-vineyard-oak-knoll-district-napa-valley-2023"
+   ],
+   "first_seen": "2026-10-24T17:00:19Z",
+   "featured": [
+    "2026-12-11T19:16:19Z"
+   ],
+   "statuses": [
+    "dailyoffer",
+    "other"
+   ],
+   "marathon": true,
+   "price": 22.0,
+   "retail": 85.0,
+   "discount": 74,
+   "title": "Smith Devereux Cabernet Sauvignon Single Vineyard Oak Knoll District Napa Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/smith-devereux-cabernet-sauvignon-single-vineyard-oak-knoll-district-napa-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Smith_Devereux_Cabernet_Sauvignon_Single_Vineyard_Oak_Knoll_District_Napa_Valley_2023_1013575_LB_BottleShot.jpg?v=1792620304",
+   "sku": "1013575",
+   "free_ship": 6,
+   "published_at": "2026-10-24T09:56:02-07:00"
+  },
   {
    "ids": [
     10940380741916
@@ -15015,9 +15066,10 @@
    "first_seen": "2026-11-02T18:15:20Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 49.0,
    "retail": 215.0,
    "discount": 77,
@@ -15924,31 +15976,6 @@
    "sku": "1013830",
    "free_ship": 6,
    "published_at": "2026-10-24T10:00:12-07:00"
-  },
-  {
-   "ids": [
-    10795670798620
-   ],
-   "handles": [
-    "smith-devereux-cabernet-sauvignon-single-vineyard-oak-knoll-district-napa-valley-2023"
-   ],
-   "first_seen": "2026-10-24T17:00:19Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer",
-    "other"
-   ],
-   "marathon": true,
-   "price": 22.0,
-   "retail": 85.0,
-   "discount": 74,
-   "title": "Smith Devereux Cabernet Sauvignon Single Vineyard Oak Knoll District Napa Valley 2023",
-   "vintage": 2023,
-   "url": "https://lastbottlewines.com/products/smith-devereux-cabernet-sauvignon-single-vineyard-oak-knoll-district-napa-valley-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Smith_Devereux_Cabernet_Sauvignon_Single_Vineyard_Oak_Knoll_District_Napa_Valley_2023_1013575_LB_BottleShot.jpg?v=1792620304",
-   "sku": "1013575",
-   "free_ship": 6,
-   "published_at": "2026-10-24T09:56:02-07:00"
   },
   {
    "ids": [

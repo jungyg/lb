@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10660934320412,
+   "title": "On Q Cabernet Sauvignon Appassionata Oakville Napa Valley 2022",
+   "handle": "on-q-cabernet-sauvignon-appassionata-oakville-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/on-q-cabernet-sauvignon-appassionata-oakville-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 215.0,
+   "discount": 77,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012522",
+   "variant_id": 53345844592924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012522-123698.jpg?v=1763797959",
+   "published_at": "2026-12-11T11:14:52-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:16:19Z"
+  },
+  {
+   "id": 11074862088476,
+   "title": "The Mascot Cabernet Sauvignon Napa Valley 2020",
+   "handle": "the-mascot-cabernet-sauvignon-napa-valley-2020",
+   "url": "https://lastbottlewines.com/products/the-mascot-cabernet-sauvignon-napa-valley-2020",
+   "status": "other",
+   "available": true,
+   "price": 139.0,
+   "retail": 185.0,
+   "discount": 25,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008820",
+   "variant_id": 54961884922140,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-093.jpg?v=1796697031",
+   "published_at": "2026-12-11T11:14:09-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T19:16:19Z"
+  },
+  {
    "id": 10940380741916,
    "title": "Pope Valley Winery Cabernet Sauvignon Localloma Napa Valley 2023",
    "handle": "pope-valley-winery-cabernet-sauvignon-localloma-napa-valley-2023",
@@ -75,31 +123,6 @@
    "first_seen": "2026-12-11T19:07:19Z"
   },
   {
-   "id": 10776094343452,
-   "title": "Kapcsándy Cabernet Sauvignon Grand Vin State Lane Vineyard Yountville Napa Valley 2021",
-   "handle": "kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 229.0,
-   "retail": 375.0,
-   "discount": 39,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013491",
-   "variant_id": 53936559980828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7567.jpg?v=1772651313",
-   "published_at": "2026-12-11T11:04:21-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T19:07:19Z"
-  },
-  {
    "id": 10936551178524,
    "title": "Grape Culture Cabernet Sauvignon Veeder Mount Veeder Napa Valley 2023",
    "handle": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
@@ -118,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-24.jpg?v=1796093254",
    "published_at": "2026-12-11T11:03:33-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T19:04:20Z"
   },
