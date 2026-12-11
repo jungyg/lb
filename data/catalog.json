@@ -1,6 +1,34 @@
 {
  "products": [
   {
+   "id": 10660904370460,
+   "title": "Nellcôte Cabernet Sauvignon Rutherford Reserve Napa Valley 2021",
+   "handle": "nellcote-cabernet-sauvignon-rutherford-reserve-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/nellcote-cabernet-sauvignon-rutherford-reserve-napa-valley-2021",
+   "status": "pdp",
+   "available": true,
+   "price": 49.0,
+   "retail": 150.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007721",
+   "variant_id": 53345805435164,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007721-657981.jpg?v=1763797795",
+   "published_at": "2026-12-11T08:07:52-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:2",
+    "Marathon",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-11T16:10:22Z"
+  },
+  {
    "id": 10705892966684,
    "title": "Casisano Brunello di Montalcino 2020",
    "handle": "casisano-brunello-di-montalcino-2020",
@@ -91,8 +119,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26.jpg?v=1796186577",
    "published_at": "2026-12-11T07:53:46-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T15:55:13Z"
   },
