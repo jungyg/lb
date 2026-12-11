@@ -1,35 +1,107 @@
 {
- "updated": "2026-12-11T21:56:43Z",
+ "updated": "2026-12-11T21:59:43Z",
  "offer": {
-  "handle": "anthem-cabernet-sauvignon-beckstoffer-las-piedras-vineyard-napa-valley-2022",
+  "handle": "champagne-louis-roederer-cristal-vinotheque-edition-brut-1997",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
   {
-   "id": 10940419178780,
-   "title": "Domaine Jean-Marc Pillot Corton-Bressandes Grand Cru 2023",
-   "handle": "domaine-jean-marc-pillot-corton-bressandes-grand-cru-2023",
-   "url": "https://lastbottlewines.com/products/domaine-jean-marc-pillot-corton-bressandes-grand-cru-2023",
+   "id": 10660911743260,
+   "title": "Kapcsándy Cabernet Sauvignon Grand Vin State Lane Vineyard Yountville Napa Valley 2011 (Magnum 1.5L)",
+   "handle": "kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2011-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-sauvignon-grand-vin-state-lane-vineyard-yountville-napa-valley-2011-magnum-1-5l",
    "status": "other",
    "available": true,
-   "price": 239.0,
-   "retail": 317.0,
-   "discount": 25,
+   "price": 279.0,
+   "retail": 695.0,
+   "discount": 60,
    "free_ship": 1,
-   "vintage": 2023,
+   "vintage": 2011,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1015655",
-   "variant_id": 54423215669532,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-73_678ccb58-1b2b-4c1b-a5c3-84c46499e5a7.jpg?v=1787101231",
-   "published_at": "2026-12-11T13:56:29-08:00",
+   "sku": "1010542",
+   "variant_id": 53345812807964,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010542-232053.jpg?v=1763797833",
+   "published_at": "2026-12-11T13:59:28-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T21:56:43Z"
+   "first_seen": "2026-12-11T21:59:43Z"
+  },
+  {
+   "id": 10660909777180,
+   "title": "Domaine Georges Lignier & Fils Bonnes Mares Grand Cru 2021",
+   "handle": "domaine-georges-lignier-fils-bonnes-mares-grand-cru-2021",
+   "url": "https://lastbottlewines.com/products/domaine-georges-lignier-fils-bonnes-mares-grand-cru-2021",
+   "status": "other",
+   "available": true,
+   "price": 399.0,
+   "retail": 546.65,
+   "discount": 27,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010170",
+   "variant_id": 53345810841884,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010170-133802.jpg?v=1769374335",
+   "published_at": "2026-12-11T13:59:16-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T21:59:43Z"
+  },
+  {
+   "id": 10941469851932,
+   "title": "Lerner Project Cabernet Sauvignon RMS Napa Valley 2018",
+   "handle": "lerner-project-cabernet-sauvignon-rms-napa-valley-2018",
+   "url": "https://lastbottlewines.com/products/lerner-project-cabernet-sauvignon-rms-napa-valley-2018",
+   "status": "other",
+   "available": true,
+   "price": 129.0,
+   "retail": 195.0,
+   "discount": 34,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "AA15837",
+   "variant_id": 54425090162972,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-61_cbd7beef-60e9-45f0-9cdf-7f8c184b21f9.jpg?v=1787099905",
+   "published_at": "2026-12-11T13:59:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T21:59:43Z"
+  },
+  {
+   "id": 11081712599324,
+   "title": "E. Guigal Ex-Voto Ermitage 2020",
+   "handle": "e-guigal-ex-voto-ermitage-2020",
+   "url": "https://lastbottlewines.com/products/e-guigal-ex-voto-ermitage-2020",
+   "status": "other",
+   "available": true,
+   "price": 315.0,
+   "retail": 690.0,
+   "discount": 54,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001050",
+   "variant_id": 54988333154588,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-32_9b6f192c-91e1-44c7-a296-1b2b50ef8a26.jpg?v=1796700621",
+   "published_at": "2026-12-11T13:57:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T21:59:43Z"
   },
   {
    "id": 11074862186780,
@@ -54,30 +126,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T21:56:43Z"
-  },
-  {
-   "id": 11074861629724,
-   "title": "Anthem Cabernet Sauvignon 'Beckstoffer Las Piedras Vineyard' Napa Valley  2022",
-   "handle": "anthem-cabernet-sauvignon-beckstoffer-las-piedras-vineyard-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/anthem-cabernet-sauvignon-beckstoffer-las-piedras-vineyard-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 115.0,
-   "retail": 185.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012172",
-   "variant_id": 54961884430620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-117.jpg?v=1796698586",
-   "published_at": "2026-12-11T13:53:08-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T21:53:41Z"
   },
   {
    "id": 10798785069340,
@@ -126,30 +174,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T21:53:41Z"
-  },
-  {
-   "id": 10784471351580,
-   "title": "San Filippo Brunello di Montalcino Le Lucere 2020 (Magnum 1.5L)",
-   "handle": "san-filippo-brunello-di-montalcino-le-lucere-2020-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-2020-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 169.0,
-   "retail": 325.0,
-   "discount": 48,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012476",
-   "variant_id": 53955735650588,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/San_Filippo_Le_Lucere_2020_SKU_LB_BottleShot.jpg?v=1787767355",
-   "published_at": "2026-12-11T13:46:32-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T21:47:34Z"
   },
   {
    "id": 11077863080220,
