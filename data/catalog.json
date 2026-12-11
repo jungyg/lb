@@ -1,6 +1,32 @@
 {
  "products": [
   {
+   "id": 10678310928668,
+   "title": "Etude Chardonnay Grace Benoist Ranch Carneros 2022",
+   "handle": "etude-chardonnay-grace-benoist-ranch-carneros-2022",
+   "url": "https://lastbottlewines.com/products/etude-chardonnay-grace-benoist-ranch-carneros-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 40.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012821",
+   "variant_id": 53441886191900,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012821-393597.jpg?v=1764816592",
+   "published_at": "2026-12-11T03:41:19-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:44:07Z"
+  },
+  {
    "id": 11047020429596,
    "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
    "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
@@ -117,8 +143,7 @@
    "published_at": "2026-12-11T03:29:04-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T11:32:13Z"
   },
