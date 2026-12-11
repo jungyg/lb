@@ -3187,6 +3187,7 @@
    "regions": [
     {
      "name": "Barolo",
+     "area": "Piemonte",
      "scores": {
       "2023": {
        "avg": 91,
@@ -3429,6 +3430,7 @@
     },
     {
      "name": "Brunello",
+     "area": "Toscana",
      "scores": {
       "2023": {
        "avg": 91,
@@ -3651,6 +3653,7 @@
     },
     {
      "name": "Chianti Classico",
+     "area": "Toscana",
      "scores": {
       "2023": {
        "avg": 91,
@@ -3876,6 +3879,7 @@
     },
     {
      "name": "Bolgheri",
+     "area": "Toscana",
      "scores": {
       "2023": {
        "avg": 90,

@@ -112,16 +112,17 @@
   .vint-body { padding: 0 10px 14px; }
   /* The years scroll sideways; the region column stays pinned on the left */
   .vint-scroll { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--rule) transparent;
-                 scroll-snap-type: x proximity; scroll-padding-left: 136px; }
+                 scroll-snap-type: x proximity; scroll-padding-left: 160px; }
   .vint tr.country:first-child th.yr { scroll-snap-align: start; }
   /* Each year column is a tenth of the room beside the names, so the view is a 10-year window;
      the table is as wide as all the years and the rest scroll into it. */
-  .vint { --name: 132px; --col: calc((100% - var(--name) - 4px) / 10);
+  .vint { --name: 156px; --col: calc((100% - var(--name) - 4px) / 10);
           width: calc(var(--name) + 4px + var(--years, 10) * var(--col)); border-collapse: separate; border-spacing: 2px; table-layout: fixed;
           font: 500 0.74rem/1.1 var(--sans); font-variant-numeric: lining-nums tabular-nums; }
   .vint th, .vint td { padding: 0; text-align: center; }
   .vint col.name { width: var(--name); }
   .vint tbody th { text-align: left; font-weight: 400; color: var(--ink); padding: 0 4px 0 2px; }
+  .vint tbody th .area { color: var(--muted); }
   .vint tbody th:first-child { position: sticky; left: 0; z-index: 1; background: var(--field); box-shadow: -2px 0 0 var(--field), 2px 0 0 var(--field); }
   .vint-nav { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 8px;
               background: var(--field); padding: 4px 2px 8px; }
@@ -604,9 +605,9 @@ async function loadVintages() {
 function renderVintages(v) {
   const names = Object.fromEntries(v.sources.map((s) => [s.code, s.name]));
   const yy = (y) => "’" + String(y).slice(2);
-  $("#vint-span").textContent = `${v.years[v.years.length - 1]}–${v.years[0]}, average of ${v.sources.length} critics`;
+  $("#vint-span").textContent = `${v.years[0]}–${v.years[v.years.length - 1]}, average of ${v.sources.length} critics`;
   const table = el("table", { class: "vint" },
-    el("caption", { class: "sr-only" }, `Average vintage scores by region, ${v.years[v.years.length - 1]} to ${v.years[0]}`),
+    el("caption", { class: "sr-only" }, `Average vintage scores by region, ${v.years[0]} back to ${v.years[v.years.length - 1]}`),
     el("colgroup", {}, el("col", { class: "name" }), v.years.map(() => el("col"))),
     // Each country's heading row repeats the years, so they stay close to every group in a long chart.
     el("tbody", {}, v.countries.flatMap((c, i) => [
@@ -614,7 +615,7 @@ function renderVintages(v) {
       el("tr", { class: "country" }, el("th", { scope: "rowgroup" }, c.name),
         v.years.map((y) => el("th", { scope: "col", class: "yr", "aria-label": String(y) }, yy(y)))),
       ...c.regions.map((r) => el("tr", {},
-        el("th", { scope: "row" }, r.name),
+        el("th", { scope: "row" }, r.area && [el("span", { class: "area" }, r.area), " "], r.name),
         v.years.map((y) => {
           const s = r.scores[y];
           return s ? el("td", { class: `s${band(s.avg)}`, "data-region": r.name, "data-year": y }, s.avg)
@@ -630,7 +631,7 @@ function renderVintages(v) {
   function show(td) {
     const s = lookup.get(td.dataset.region).scores[td.dataset.year];
     tip.replaceChildren(
-      el("div", {}, el("b", {}, `${td.dataset.region} ${td.dataset.year}`), ` · average ${s.avg}`),
+      el("div", {}, el("b", {}, `${[lookup.get(td.dataset.region).area, td.dataset.region].filter(Boolean).join(" ")} ${td.dataset.year}`), ` · average ${s.avg}`),
       ...Object.entries(s.by).map(([code, score]) =>
         el("div", { class: "row-tip" }, el("span", {}, names[code] || code), el("span", {}, Math.round(score)))));
     tip.hidden = false;
@@ -662,7 +663,7 @@ function renderVintages(v) {
     nav.hidden = scroller.scrollWidth <= scroller.clientWidth + 1;
     const from = scroller.scrollLeft + heads[0].offsetLeft - 1, to = scroller.scrollLeft + scroller.clientWidth + 1;
     const shown = heads.filter((h) => h.offsetLeft >= from && h.offsetLeft + h.offsetWidth <= to);
-    if (shown.length) inView.textContent = `${shown[shown.length - 1].getAttribute("aria-label")}–${shown[0].getAttribute("aria-label")}`;
+    if (shown.length) inView.textContent = `${shown[0].getAttribute("aria-label")}–${shown[shown.length - 1].getAttribute("aria-label")}`;
     newer.disabled = scroller.scrollLeft <= 1;
     older.disabled = scroller.scrollLeft + scroller.clientWidth >= scroller.scrollWidth - 1;
   }

@@ -39,6 +39,9 @@ SOURCES = {
 }
 
 # (country, region, {critic: [row labels as printed on that critic's chart]})
+# Shown in muted type before a region's name, where the name alone doesn't say where it is.
+AREAS = {"Barolo": "Piemonte", "Brunello": "Toscana", "Chianti Classico": "Toscana", "Bolgheri": "Toscana"}
+
 # Countries are shown in the order they first appear here (France, USA, Italy and Spain lead).
 REGIONS = [
     ("France", "Bordeaux Left Bank", {
@@ -321,7 +324,8 @@ def build(charts: dict[str, dict[str, dict[int, str]]]) -> dict:
                 scores[str(y)] = {"avg": int(sum(by.values()) / len(by) + 0.5), "by": by}
         if not countries or countries[-1]["name"] != r["country"]:
             countries.append({"name": r["country"], "regions": []})
-        countries[-1]["regions"].append({"name": r["region"], "scores": scores})
+        area = {"area": AREAS[r["region"]]} if r["region"] in AREAS else {}
+        countries[-1]["regions"].append({"name": r["region"], **area, "scores": scores})
     return {
         "built": date.today().isoformat(),
         "years": shown,
