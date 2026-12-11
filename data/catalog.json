@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10912049332508,
+   "title": "Champagne Domaine Bauchet Origine Brut NV",
+   "handle": "champagne-domaine-bauchet-origine-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-domaine-bauchet-origine-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 38.0,
+   "retail": 60.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007132",
+   "variant_id": 54344074035484,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-38_d9aebb4b-dd76-47a7-b922-46dc5a824ddb.jpg?v=1787098399",
+   "published_at": "2026-12-11T01:19:31-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:19:34Z"
+  },
+  {
+   "id": 10660913152284,
+   "title": "Angles Cabernet Sauvignon Reserve Calistoga Napa Valley 2022",
+   "handle": "angles-cabernet-sauvignon-reserve-calistoga-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/angles-cabernet-sauvignon-reserve-calistoga-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 130.0,
+   "discount": 70,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010198",
+   "variant_id": 53345814216988,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/AnglesCabernetSauvignonReserveCalistogaNapaValley2022_1010198_LB_BottleShot.jpg?v=1796703511",
+   "published_at": "2026-12-11T01:17:56-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:19:34Z"
+  },
+  {
    "id": 10942602903836,
    "title": "Heymann-Löwenstein Riesling Auslese Goldkapsel Uhlen Roth Lay Mosel 2007 (Half Bottle 375mL)",
    "handle": "heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2007-half-bottle-375ml",
@@ -141,8 +190,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-75_0916751b-8f88-47d8-8409-4d0f750616bc.jpg?v=1796198305",
    "published_at": "2026-12-11T00:57:02-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T08:58:32Z"
   },
@@ -168,29 +216,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T08:55:28Z"
-  },
-  {
-   "id": 10873692193052,
-   "title": "Maison Roche de Bellene Clos Saint-Jean Chassagne-Montrachet 2022",
-   "handle": "maison-roche-de-bellene-clos-saint-jean-chassagne-montrachet-2022",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-clos-saint-jean-chassagne-montrachet-2022",
-   "status": "other",
-   "available": true,
-   "price": 109.0,
-   "retail": 225.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015345",
-   "variant_id": 54216794276124,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-12.jpg?v=1786054839",
-   "published_at": "2026-12-11T00:51:45-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T08:52:29Z"
   },
   {
    "id": 10800252289308,
