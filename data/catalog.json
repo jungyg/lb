@@ -74,29 +74,6 @@
    "first_seen": "2026-12-11T16:31:44Z"
   },
   {
-   "id": 10847014027548,
-   "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
-   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
-   "url": "https://lastbottlewines.com/products/clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 150.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014057",
-   "variant_id": 54137760186652,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
-   "published_at": "2026-12-11T08:33:18-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T16:34:53Z"
-  },
-  {
    "id": 11081874702620,
    "title": "Cordant Grenache Cain Vineyard Willow Creek District of Paso Robles 2022",
    "handle": "cordant-grenache-cain-vineyard-willow-creek-district-of-paso-robles-2022",
@@ -140,8 +117,7 @@
    "published_at": "2026-12-11T08:14:45-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T16:16:25Z"
   },
