@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 11077861605660,
+   "title": "Château La Fleur-Pétrus Pomerol 2020",
+   "handle": "chateau-la-fleur-petrus-pomerol-2020",
+   "url": "https://lastbottlewines.com/products/chateau-la-fleur-petrus-pomerol-2020",
+   "status": "other",
+   "available": true,
+   "price": 229.0,
+   "retail": 350.0,
+   "discount": 35,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000827",
+   "variant_id": 54974999626012,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-47_5abe3ff6-5c86-4095-b02b-72effc450ef4.jpg?v=1796442862",
+   "published_at": "2026-12-11T09:15:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:15:12Z"
+  },
+  {
+   "id": 9658990625052,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Oakville Napa Valley 2021",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-oakville-napa-valley-2021-13177",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-oakville-napa-valley-2021-13177",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 115.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000994",
+   "variant_id": 49891426173212,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-37_7915dd8f-e919-4ff2-98f8-6ba447122583.jpg?v=1786161403",
+   "published_at": "2026-12-11T09:11:12-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T17:15:12Z"
+  },
+  {
    "id": 11047185678620,
    "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV",
    "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-1",
@@ -93,8 +142,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_3e2c9a65-4b4b-4358-b453-03464347ef12.jpg?v=1796791382",
    "published_at": "2026-12-11T09:01:18-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T17:02:02Z"
   },
@@ -117,56 +165,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13_9209bee4-59e7-4d0d-b82f-ea01f4eb1615.jpg?v=1796703654",
    "published_at": "2026-12-11T09:01:11-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T17:02:02Z"
-  },
-  {
-   "id": 10660899914012,
-   "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
-   "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 65.0,
-   "retail": 175.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBT36XM6P",
-   "variant_id": 53345795571996,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBT36XM6P-526243_23c71b88-639e-467d-b591-4b0aa3bd5335.jpg?v=1763797769",
-   "published_at": "2026-12-11T08:34:33-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T16:31:44Z"
-  },
-  {
-   "id": 10979819290908,
-   "title": "Tour Saint Martin Rouge Pommerais Menetou Salon 2022",
-   "handle": "tour-saint-martin-rouge-pommerais-menetou-salon-2022",
-   "url": "https://lastbottlewines.com/products/tour-saint-martin-rouge-pommerais-menetou-salon-2022",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 50.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000315",
-   "variant_id": 54574857748764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-69.jpg?v=1795650963",
-   "published_at": "2026-12-11T07:30:26-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T15:30:59Z"
   },
   {
    "id": 10800252289308,
