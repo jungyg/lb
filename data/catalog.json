@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10979819290908,
+   "title": "Tour Saint Martin Rouge Pommerais Menetou Salon 2022",
+   "handle": "tour-saint-martin-rouge-pommerais-menetou-salon-2022",
+   "url": "https://lastbottlewines.com/products/tour-saint-martin-rouge-pommerais-menetou-salon-2022",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 50.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000315",
+   "variant_id": 54574857748764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-69.jpg?v=1795650963",
+   "published_at": "2026-12-10T20:56:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:57:21Z"
+  },
+  {
+   "id": 11037371629852,
+   "title": "Broc Cellars Zinfandel Wirth Vineyard Solano County Green Valley 2022",
+   "handle": "broc-cellars-zinfandel-wirth-vineyard-solano-county-green-valley-2022",
+   "url": "https://lastbottlewines.com/products/broc-cellars-zinfandel-wirth-vineyard-solano-county-green-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 32.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000836",
+   "variant_id": 54825432416540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-14.jpg?v=1795574216",
+   "published_at": "2026-12-10T20:55:17-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:57:21Z"
+  },
+  {
    "id": 10958666563868,
    "title": "High Pass Winery Pinot Noir Union School Vineyard Lower Long Tom Willamette Valley Oregon 2023",
    "handle": "high-pass-winery-pinot-noir-union-school-vineyard-lower-long-tom-willamette-valley-oregon-2023",
@@ -93,8 +141,7 @@
    "published_at": "2026-12-10T20:43:30-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T04:45:22Z"
   },
@@ -122,29 +169,6 @@
    "first_seen": "2026-12-11T04:45:22Z"
   },
   {
-   "id": 10988728189212,
-   "title": "Waypost Red Blend Columbia Valley 2021",
-   "handle": "waypost-red-blend-columbia-valley-2021",
-   "url": "https://lastbottlewines.com/products/waypost-red-blend-columbia-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 10.0,
-   "retail": 25.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000631",
-   "variant_id": 54623748423964,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-31.jpg?v=1795649611",
-   "published_at": "2026-12-10T20:43:04-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:45:22Z"
-  },
-  {
    "id": 11074862121244,
    "title": "Romuald Valot Aloxe-Corton 2023",
    "handle": "romuald-valot-aloxe-corton-2023",
@@ -164,30 +188,6 @@
    "published_at": "2026-12-10T20:36:13-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:36:24Z"
-  },
-  {
-   "id": 11081874309404,
-   "title": "Cordant Red Blend Maniacal Central Coast 2021",
-   "handle": "cordant-red-blend-maniacal-central-coast-2021",
-   "url": "https://lastbottlewines.com/products/cordant-red-blend-maniacal-central-coast-2021",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 43.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000962",
-   "variant_id": 54988737380636,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_2361-Duplicate-Edit-Edit.jpg?v=1796925530",
-   "published_at": "2026-12-10T20:35:04-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
    ],
    "first_seen": "2026-12-11T04:36:24Z"
   },
