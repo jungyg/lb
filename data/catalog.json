@@ -1,6 +1,103 @@
 {
  "products": [
   {
+   "id": 10942602903836,
+   "title": "Heymann-Löwenstein Riesling Auslese Goldkapsel Uhlen Roth Lay Mosel 2007 (Half Bottle 375mL)",
+   "handle": "heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2007-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-auslese-goldkapsel-uhlen-roth-lay-mosel-2007-half-bottle-375ml",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 70.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2007,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000411",
+   "variant_id": 54428589261084,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-54.jpg?v=1796172348",
+   "published_at": "2026-12-11T01:04:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:04:30Z"
+  },
+  {
+   "id": 10795670765852,
+   "title": "Gary Farrell Pinot Noir Martaella Vineyard Russian River Valley 2022",
+   "handle": "gary-farrell-pinot-noir-martella-vineyard-russian-river-valley-2022",
+   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-martella-vineyard-russian-river-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 75.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Gary Farrell",
+   "sku": "1013711",
+   "variant_id": 53987580543260,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013711_LB_BottleShot_3.jpg?v=1777597012",
+   "published_at": "2026-12-11T01:02:37-08:00",
+   "tags": [
+    "freeship:1",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:04:30Z"
+  },
+  {
+   "id": 10830746681628,
+   "title": "Meteor Vineyard Cabernet Sauvignon Clone Project 337 Coombsville Napa Valley 2018",
+   "handle": "meteor-vineyard-cabernet-sauvignon-clone-project-337-coombsville-napa-valley-2018",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-clone-project-337-coombsville-napa-valley-2018",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 150.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014000",
+   "variant_id": 54084822958364,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-48.jpg?v=1786164379",
+   "published_at": "2026-12-11T01:02:17-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:04:30Z"
+  },
+  {
+   "id": 10795671224604,
+   "title": "Armida Pinot Noir Parmelee-Hill Vineyard Sonoma Coast 2019",
+   "handle": "armida-pinot-noir-parmelee-hill-vineyard-sonoma-coast-2019",
+   "url": "https://lastbottlewines.com/products/armida-pinot-noir-parmelee-hill-vineyard-sonoma-coast-2019",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 55.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Wines by Volume",
+   "sku": "1013582",
+   "variant_id": 53987581002012,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013582_LB_BottleShot.jpg?v=1787869986",
+   "published_at": "2026-12-11T01:01:36-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T09:04:30Z"
+  },
+  {
    "id": 10660924424476,
    "title": "Terra Valentine Cabernet Sauvignon Fountain Grove Sonoma County 2017",
    "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
@@ -123,30 +220,6 @@
    "first_seen": "2026-12-11T08:52:29Z"
   },
   {
-   "id": 11047020396828,
-   "title": "Champagne Chaudron Grande Réserve Brut NV",
-   "handle": "champagne-chaudron-grande-reserve-brut-nv",
-   "url": "https://lastbottlewines.com/products/champagne-chaudron-grande-reserve-brut-nv",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 70.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007471",
-   "variant_id": 54861613269276,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-36_c8e5a7f3-aebe-4857-b03e-a902e3a1383b.jpg?v=1796689346",
-   "published_at": "2026-12-11T00:48:30-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T08:49:29Z"
-  },
-  {
    "id": 11054373699868,
    "title": "Cobb Pinot Noir Sonoma Coast 2022",
    "handle": "cobb-pinot-noir-sonoma-coast-2022",
@@ -192,30 +265,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-11T08:43:24Z"
-  },
-  {
-   "id": 10847014453532,
-   "title": "Keplinger Cabernet Sauvignon Oakville Ranch Oakville Napa Valley 2022",
-   "handle": "keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 169.0,
-   "retail": 250.0,
-   "discount": 32,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011144",
-   "variant_id": 54137760612636,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011144_LB_BottleShot.jpg?v=1779954812",
-   "published_at": "2026-12-11T00:38:25-08:00",
-   "tags": [
-    "freeship:1",
-    "NCD"
-   ],
-   "first_seen": "2026-12-11T08:40:23Z"
   },
   {
    "id": 10800252289308,
