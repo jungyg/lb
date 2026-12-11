@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10941575299356,
+   "title": "Domaine Philippe Livera Les Évocelles Gevrey-Chambertin 2023",
+   "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
+   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 110.0,
+   "discount": 28,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000442",
+   "variant_id": 54426763264284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
+   "published_at": "2026-12-11T04:50:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T12:50:22Z"
+  },
+  {
    "id": 10940402073884,
    "title": "Bold Wine Co. Pinot Noir Monterey 2023",
    "handle": "bold-pinot-noir-monterey-2023",
@@ -148,29 +172,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T12:23:13Z"
-  },
-  {
-   "id": 11047185645852,
-   "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
-   "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 40.0,
-   "discount": 35,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008931",
-   "variant_id": 54862005109020,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
-   "published_at": "2026-12-11T04:16:36-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T12:17:10Z"
   },
   {
    "id": 10800252289308,
