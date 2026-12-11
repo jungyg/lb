@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11047020429596,
+   "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
+   "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
+   "url": "https://lastbottlewines.com/products/grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
+   "status": "other",
+   "available": true,
+   "price": 65.0,
+   "retail": 175.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010750",
+   "variant_id": 54861613302044,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-49_e29d6f54-5667-4ca5-9e54-e44c5fc926f1.jpg?v=1795830934",
+   "published_at": "2026-12-11T03:38:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T11:41:08Z"
+  },
+  {
    "id": 11074862547228,
    "title": "Domaine Chanson Les Grèves Beaune Premier Cru 2021",
    "handle": "domaine-chanson-les-greves-beaune-premier-cru-2021",
@@ -120,29 +144,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T11:19:58Z"
-  },
-  {
-   "id": 11074862776604,
-   "title": "Ca Rome Barolo Rapet 2017",
-   "handle": "ca-rome-barolo-rapet-2017",
-   "url": "https://lastbottlewines.com/products/ca-rome-barolo-rapet-2017",
-   "status": "other",
-   "available": true,
-   "price": 41.0,
-   "retail": 65.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010261",
-   "variant_id": 54961885610268,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-100.jpg?v=1796697470",
-   "published_at": "2026-12-11T03:08:12-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T11:10:56Z"
   },
   {
    "id": 10800252289308,
