@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10705890738460,
+   "title": "Cupano Sant'Antimo Ombrone Tuscany 2018",
+   "handle": "cupano-ombrone-santantimo-2018",
+   "url": "https://lastbottlewines.com/products/cupano-ombrone-santantimo-2018",
+   "status": "other",
+   "available": true,
+   "price": 73.0,
+   "retail": 150.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011491",
+   "variant_id": 53556261290268,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-52.jpg?v=1796444970",
+   "published_at": "2026-12-10T20:48:30-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:51:21Z"
+  },
+  {
    "id": 10979816309020,
    "title": "2 Vite Rosso Campania 2019",
    "handle": "2-vite-rosso-campania-2019",
@@ -115,8 +140,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-118-2.jpg?v=1796698653",
    "published_at": "2026-12-10T20:36:13-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T04:36:24Z"
   },
@@ -166,29 +190,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T04:33:24Z"
-  },
-  {
-   "id": 11074862579996,
-   "title": "Fisher Vineyards Cabernet Sauvignon Unity North Coast 2022",
-   "handle": "fisher-vineyards-cabernet-sauvignon-unity-north-coast-2022",
-   "url": "https://lastbottlewines.com/products/fisher-vineyards-cabernet-sauvignon-unity-north-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 60.0,
-   "discount": 35,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000992",
-   "variant_id": 54961885413660,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-092.jpg?v=1796696702",
-   "published_at": "2026-12-10T20:29:29-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:30:25Z"
   },
   {
    "id": 9659041284380,
