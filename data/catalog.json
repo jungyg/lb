@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-11T21:53:41Z",
+ "updated": "2026-12-11T21:56:43Z",
  "offer": {
-  "handle": "beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2017",
+  "handle": "anthem-cabernet-sauvignon-beckstoffer-las-piedras-vineyard-napa-valley-2022",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10940419178780,
+   "title": "Domaine Jean-Marc Pillot Corton-Bressandes Grand Cru 2023",
+   "handle": "domaine-jean-marc-pillot-corton-bressandes-grand-cru-2023",
+   "url": "https://lastbottlewines.com/products/domaine-jean-marc-pillot-corton-bressandes-grand-cru-2023",
+   "status": "other",
+   "available": true,
+   "price": 239.0,
+   "retail": 317.0,
+   "discount": 25,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015655",
+   "variant_id": 54423215669532,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-73_678ccb58-1b2b-4c1b-a5c3-84c46499e5a7.jpg?v=1787101231",
+   "published_at": "2026-12-11T13:56:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T21:56:43Z"
+  },
+  {
+   "id": 11074862186780,
+   "title": "Domaine Gille Nuits-Saint-Georges 1er Cru Les Cailles 2020",
+   "handle": "domaine-gille-nuits-saint-georges-1er-cru-les-cailles-2020",
+   "url": "https://lastbottlewines.com/products/domaine-gille-nuits-saint-georges-1er-cru-les-cailles-2020",
+   "status": "other",
+   "available": true,
+   "price": 95.0,
+   "retail": 135.0,
+   "discount": 30,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010523",
+   "variant_id": 54961885020444,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-104.jpg?v=1796697729",
+   "published_at": "2026-12-11T13:55:32-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T21:56:43Z"
+  },
   {
    "id": 11074861629724,
    "title": "Anthem Cabernet Sauvignon 'Beckstoffer Las Piedras Vineyard' Napa Valley  2022",
@@ -27,31 +75,6 @@
    "published_at": "2026-12-11T13:53:08-08:00",
    "tags": [
     "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T21:53:41Z"
-  },
-  {
-   "id": 10660919574812,
-   "title": "Marchesi Antinori Tenuta Guado al Tasso Bolgheri 2022",
-   "handle": "marchesi-antinori-tenuta-guado-al-tasso-bolgheri-2022",
-   "url": "https://lastbottlewines.com/products/marchesi-antinori-tenuta-guado-al-tasso-bolgheri-2022",
-   "status": "other",
-   "available": true,
-   "price": 124.0,
-   "retail": 190.0,
-   "discount": 35,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011495",
-   "variant_id": 53345823981852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011495-941315.jpg?v=1763797874",
-   "published_at": "2026-12-11T13:52:58-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
     "Marathon"
    ],
    "first_seen": "2026-12-11T21:53:41Z"
@@ -148,30 +171,6 @@
    "published_at": "2026-12-11T13:45:37-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-11T21:47:34Z"
-  },
-  {
-   "id": 10795621777692,
-   "title": "Beringer Cabernet Sauvignon Pauli Vineyard Howell Mountain Napa Valley 2017",
-   "handle": "beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2017",
-   "url": "https://lastbottlewines.com/products/beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2017",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 170.0,
-   "discount": 54,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013839",
-   "variant_id": 53987303227676,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Beringer_CSV17_SKU_LB_BottleShot.jpg?v=1781038894",
-   "published_at": "2026-12-11T13:45:07-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
    ],
    "first_seen": "2026-12-11T21:47:34Z"
   },
