@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 10931066044700,
+   "title": "Pope Valley Winery Petit Verdot Napa Valley Napa Valley 2022",
+   "handle": "pope-valley-winery-petit-verdot-napa-valley-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/pope-valley-winery-petit-verdot-napa-valley-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 69.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000081",
+   "variant_id": 54400514785564,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000081.jpg?v=1788895004",
+   "published_at": "2026-12-10T21:22:59-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:24:43Z"
+  },
+  {
+   "id": 10784448119068,
+   "title": "Nicolas Girard Terres Blanche Menetou-Salon Blanc 2024",
+   "handle": "nicolas-girard-terres-blanche-menetou-salon-blanc-2024",
+   "url": "https://lastbottlewines.com/products/nicolas-girard-terres-blanche-menetou-salon-blanc-2024",
+   "status": "other",
+   "available": true,
+   "price": 20.0,
+   "retail": 38.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010026",
+   "variant_id": 53955673030940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010026_LB_BottleShot.jpg?v=1772984136",
+   "published_at": "2026-12-10T21:21:58-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:24:43Z"
+  },
+  {
    "id": 10879344574748,
    "title": "Las Jaras Pinot Noir High Elevation Mendocino 2023",
    "handle": "las-jaras-pinot-noir-high-elevation-mendocino-2023",
@@ -146,55 +195,6 @@
    "first_seen": "2026-12-11T05:12:33Z"
   },
   {
-   "id": 10660933959964,
-   "title": "Brij Mourvèdre San Luis Obispo Coast 2023",
-   "handle": "brij-mourvedre-san-luis-obispo-coast-2023",
-   "url": "https://lastbottlewines.com/products/brij-mourvedre-san-luis-obispo-coast-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 45.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012398",
-   "variant_id": 53345844232476,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012398-970202.jpg?v=1769374122",
-   "published_at": "2026-12-10T21:10:18-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:12:33Z"
-  },
-  {
-   "id": 10847014093084,
-   "title": "Shattercane Cabernet Sauvignon Napa Valley 2021",
-   "handle": "shattercane-cabernet-sauvignon-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/shattercane-cabernet-sauvignon-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 110.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011099",
-   "variant_id": 54137760252188,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011099_LB_BottleShot.jpg?v=1779957216",
-   "published_at": "2026-12-10T21:07:18-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon",
-    "NCD"
-   ],
-   "first_seen": "2026-12-11T05:09:28Z"
-  },
-  {
    "id": 10678310928668,
    "title": "Etude Chardonnay Grace Benoist Ranch Carneros 2022",
    "handle": "etude-chardonnay-grace-benoist-ranch-carneros-2022",
@@ -216,29 +216,6 @@
     "freeship:1",
     "freeship:4",
     "last-bottle-credit-awarded"
-   ],
-   "first_seen": "2026-12-11T05:09:28Z"
-  },
-  {
-   "id": 11047020429596,
-   "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
-   "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
-   "url": "https://lastbottlewines.com/products/grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
-   "status": "other",
-   "available": true,
-   "price": 65.0,
-   "retail": 175.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010750",
-   "variant_id": 54861613302044,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-49_e29d6f54-5667-4ca5-9e54-e44c5fc926f1.jpg?v=1795830934",
-   "published_at": "2026-12-10T21:06:37-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-11T05:09:28Z"
   },
