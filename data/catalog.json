@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10978498969884,
+   "title": "Poderi Luigi Einaudi Barolo Bussia 2019",
+   "handle": "poderi-luigi-einaudi-barolo-bussia-2019",
+   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-bussia-2019",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 135.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014008",
+   "variant_id": 54571968856348,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PoderiLuigiEinaudiBaroloBussia2019_SKU_LB_BottleShot.jpg?v=1795639726",
+   "published_at": "2026-12-11T12:27:19-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T20:28:59Z"
+  },
+  {
    "id": 10937320866076,
    "title": "Benovia Chardonnay La Pommeraie Russian River Valley 2023",
    "handle": "benovia-chardonnay-la-pommeraie-russian-river-valley-2023",
@@ -116,8 +141,7 @@
    "published_at": "2026-12-11T12:10:31-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T20:13:45Z"
   },
