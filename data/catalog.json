@@ -1,6 +1,55 @@
 {
  "products": [
   {
+   "id": 11077861703964,
+   "title": "Quintessa Proprietary Red Napa Valley 2018",
+   "handle": "quintessa-proprietary-red-napa-valley-2018",
+   "url": "https://lastbottlewines.com/products/quintessa-proprietary-red-napa-valley-2018",
+   "status": "other",
+   "available": true,
+   "price": 169.0,
+   "retail": 300.0,
+   "discount": 44,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014704",
+   "variant_id": 54974999691548,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-46_75f0ec17-a032-43af-84e6-168037c65717.jpg?v=1796442815",
+   "published_at": "2026-12-11T10:06:07-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:06:35Z"
+  },
+  {
+   "id": 10979820503324,
+   "title": "Brave & Maiden Merlot Limited Santa Ynez Valley 2022",
+   "handle": "brave-maiden-merlot-limited-santa-ynez-valley-2022",
+   "url": "https://lastbottlewines.com/products/brave-maiden-merlot-limited-santa-ynez-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 75.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000190",
+   "variant_id": 54574860173596,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-86.jpg?v=1795572736",
+   "published_at": "2026-12-11T10:03:35-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:06:35Z"
+  },
+  {
    "id": 10824218312988,
    "title": "No Love Lost Cabernet Sauvignon Napa Valley 2023",
    "handle": "no-love-lost-cabernet-sauvignon-napa-valley-2023",
@@ -75,30 +124,6 @@
    "first_seen": "2026-12-11T17:54:29Z"
   },
   {
-   "id": 11054373994780,
-   "title": "Cobb Pinot Noir Emmaline Ann Vineyard Sonoma Coast 2022",
-   "handle": "cobb-pinot-noir-emmaline-ann-vineyard-sonoma-coast-2022",
-   "url": "https://lastbottlewines.com/products/cobb-pinot-noir-emmaline-ann-vineyard-sonoma-coast-2022",
-   "status": "other",
-   "available": true,
-   "price": 51.0,
-   "retail": 85.0,
-   "discount": 40,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008638",
-   "variant_id": 54898751963420,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-09_0ca2e809-8480-459f-b5d1-1d715ed5ed26.jpg?v=1796675956",
-   "published_at": "2026-12-11T09:49:22-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T17:51:29Z"
-  },
-  {
    "id": 11054378025244,
    "title": "Beau Vigne Cabernet Sauvignon Guest Cottage Napa Valley 2023",
    "handle": "beau-vigne-cabernet-sauvignon-guest-cottage-napa-valley-2023",
@@ -143,52 +168,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T17:45:28Z"
-  },
-  {
-   "id": 10979816276252,
-   "title": "2 Vite Rosso Campania 2020",
-   "handle": "2-vite-rosso-campania-2020",
-   "url": "https://lastbottlewines.com/products/2-vite-rosso-campania-2020",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 50.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000349",
-   "variant_id": 54574849523996,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3.jpg?v=1795561239",
-   "published_at": "2026-12-11T09:38:38-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T17:39:25Z"
-  },
-  {
-   "id": 10936551309596,
-   "title": "Grape Culture Cabernet Sauvignon Dualridge Vineyard Howell Mountain Napa Valley 2023",
-   "handle": "grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-dualridge-vineyard-howell-mountain-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 175.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000039",
-   "variant_id": 54413160513820,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_6e4f8138-aa7a-4366-809f-d0e11917448b.jpg?v=1796092809",
-   "published_at": "2026-12-11T09:36:27-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T17:39:25Z"
   },
   {
    "id": 10800252289308,
