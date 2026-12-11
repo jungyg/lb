@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10786970108188,
+   "title": "Bodegas Los Astrales Ribera del Duero Astrales 2019",
+   "handle": "bodegas-los-astrales-ribera-del-duero-astrales-2020",
+   "url": "https://lastbottlewines.com/products/bodegas-los-astrales-ribera-del-duero-astrales-2020",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1020012",
+   "variant_id": 53962239508764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-09_4e8a306c-f89a-4182-bb18-fd8545eb7de9.jpg?v=1796684933",
+   "published_at": "2026-12-11T05:04:38-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T13:05:32Z"
+  },
+  {
    "id": 10879344574748,
    "title": "Las Jaras Pinot Noir High Elevation Mendocino 2023",
    "handle": "las-jaras-pinot-noir-high-elevation-mendocino-2023",
@@ -117,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40.jpg?v=1795573050",
    "published_at": "2026-12-11T04:32:30-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T12:35:19Z"
   },
