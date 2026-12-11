@@ -1,35 +1,108 @@
 {
- "updated": "2026-12-11T21:50:46Z",
+ "updated": "2026-12-11T21:53:41Z",
  "offer": {
-  "handle": "chateau-lafleur-pomerol-2015",
+  "handle": "beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2017",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
   {
-   "id": 10940359934236,
-   "title": "Louis Jadot Clos de la Roche Grand Cru 2019",
-   "handle": "maison-louis-latour-clos-de-la-roche-grand-cru-2019",
-   "url": "https://lastbottlewines.com/products/maison-louis-latour-clos-de-la-roche-grand-cru-2019",
+   "id": 11074861629724,
+   "title": "Anthem Cabernet Sauvignon 'Beckstoffer Las Piedras Vineyard' Napa Valley  2022",
+   "handle": "anthem-cabernet-sauvignon-beckstoffer-las-piedras-vineyard-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/anthem-cabernet-sauvignon-beckstoffer-las-piedras-vineyard-napa-valley-2022",
    "status": "other",
    "available": true,
-   "price": 249.0,
-   "retail": 360.0,
-   "discount": 31,
+   "price": 115.0,
+   "retail": 185.0,
+   "discount": 38,
    "free_ship": 1,
-   "vintage": 2019,
+   "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1014813",
-   "variant_id": 54423145283868,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-17_9078d2b8-3ade-4673-9a4d-01d1a84ec0c4.jpg?v=1794945584",
-   "published_at": "2026-12-11T13:48:57-08:00",
+   "sku": "1012172",
+   "variant_id": 54961884430620,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-117.jpg?v=1796698586",
+   "published_at": "2026-12-11T13:53:08-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T21:50:46Z"
+   "first_seen": "2026-12-11T21:53:41Z"
+  },
+  {
+   "id": 10660919574812,
+   "title": "Marchesi Antinori Tenuta Guado al Tasso Bolgheri 2022",
+   "handle": "marchesi-antinori-tenuta-guado-al-tasso-bolgheri-2022",
+   "url": "https://lastbottlewines.com/products/marchesi-antinori-tenuta-guado-al-tasso-bolgheri-2022",
+   "status": "other",
+   "available": true,
+   "price": 124.0,
+   "retail": 190.0,
+   "discount": 35,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011495",
+   "variant_id": 53345823981852,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011495-941315.jpg?v=1763797874",
+   "published_at": "2026-12-11T13:52:58-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T21:53:41Z"
+  },
+  {
+   "id": 10798785069340,
+   "title": "Champagne Louis Roederer Cristal Vinothèque Edition Brut 1997",
+   "handle": "champagne-louis-roederer-cristal-vinotheque-edition-brut-1997",
+   "url": "https://lastbottlewines.com/products/champagne-louis-roederer-cristal-vinotheque-edition-brut-1997",
+   "status": "other",
+   "available": true,
+   "price": 1049.0,
+   "retail": 1750.0,
+   "discount": 40,
+   "free_ship": 1,
+   "vintage": 1997,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013434",
+   "variant_id": 53995528356124,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8293.jpg?v=1774394143",
+   "published_at": "2026-12-11T13:52:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T21:53:41Z"
+  },
+  {
+   "id": 11081714237724,
+   "title": "Tenuta Luce Luce Toscana 2021 (Magnum 1.5L)",
+   "handle": "tenuta-luce-luce-toscana-2021-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/tenuta-luce-luce-toscana-2021-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 265.0,
+   "retail": 360.0,
+   "discount": 26,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001023",
+   "variant_id": 54988334792988,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-77_20b1031a-0a54-44c8-910c-7d60eb66d804.jpg?v=1796692933",
+   "published_at": "2026-12-11T13:52:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T21:53:41Z"
   },
   {
    "id": 10784471351580,
@@ -74,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-51_de7cef0a-67db-4037-9ca4-7c15de8994e9.jpg?v=1796443076",
    "published_at": "2026-12-11T13:45:37-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T21:47:34Z"
   },
@@ -102,53 +174,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T21:47:34Z"
-  },
-  {
-   "id": 10980510794012,
-   "title": "Meteor Vineyard Estate Estate Cabernet Sauvignon Special Family Reserve Coombsville Napa Valley 2013 (Magnum 1.5L OWC)",
-   "handle": "meteor-vineyard-estate-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2013-magnum-1-5l-owc",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2013-magnum-1-5l-owc",
-   "status": "other",
-   "available": true,
-   "price": 219.0,
-   "retail": 750.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2013,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000529",
-   "variant_id": 54577310630172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-7_a8958723-e6e4-4df3-8217-69c7c949eb0e.jpg?v=1796778156",
-   "published_at": "2026-12-11T13:44:29-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T21:44:32Z"
-  },
-  {
-   "id": 11074861859100,
-   "title": "Domaine Gérard Raphet Clos de la Roche Grand Cru 2023",
-   "handle": "domaine-gerard-raphet-clos-de-la-roche-grand-cru-2023",
-   "url": "https://lastbottlewines.com/products/domaine-gerard-raphet-clos-de-la-roche-grand-cru-2023",
-   "status": "other",
-   "available": false,
-   "price": 210.0,
-   "retail": 300.0,
-   "discount": 30,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011423",
-   "variant_id": 54961884692764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-103.jpg?v=1796697687",
-   "published_at": "2026-12-11T13:37:24-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T21:44:32Z"
   },
   {
    "id": 10800812458268,

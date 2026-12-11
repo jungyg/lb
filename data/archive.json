@@ -1,6 +1,105 @@
 {
- "current": "chateau-lafleur-pomerol-2015",
+ "current": "beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2017",
  "offers": [
+  {
+   "ids": [
+    11081714237724
+   ],
+   "handles": [
+    "tenuta-luce-luce-toscana-2021-magnum-1-5l"
+   ],
+   "first_seen": "2026-12-11T21:53:41Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 265.0,
+   "retail": 360.0,
+   "discount": 26,
+   "title": "Tenuta Luce Luce Toscana 2021 (Magnum 1.5L)",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/tenuta-luce-luce-toscana-2021-magnum-1-5l",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-77_20b1031a-0a54-44c8-910c-7d60eb66d804.jpg?v=1796692933",
+   "sku": "2001023",
+   "free_ship": 1,
+   "published_at": "2026-12-11T13:52:00-08:00"
+  },
+  {
+   "ids": [
+    11074861629724
+   ],
+   "handles": [
+    "anthem-cabernet-sauvignon-beckstoffer-las-piedras-vineyard-napa-valley-2022"
+   ],
+   "first_seen": "2026-12-11T21:53:41Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 115.0,
+   "retail": 185.0,
+   "discount": 38,
+   "title": "Anthem Cabernet Sauvignon 'Beckstoffer Las Piedras Vineyard' Napa Valley  2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/anthem-cabernet-sauvignon-beckstoffer-las-piedras-vineyard-napa-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-117.jpg?v=1796698586",
+   "sku": "1012172",
+   "free_ship": 1,
+   "published_at": "2026-12-11T13:53:08-08:00"
+  },
+  {
+   "ids": [
+    10798785069340
+   ],
+   "handles": [
+    "champagne-louis-roederer-cristal-vinotheque-edition-brut-1997"
+   ],
+   "first_seen": "2026-12-11T21:53:41Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 1049.0,
+   "retail": 1750.0,
+   "discount": 40,
+   "title": "Champagne Louis Roederer Cristal Vinothèque Edition Brut 1997",
+   "vintage": 1997,
+   "url": "https://lastbottlewines.com/products/champagne-louis-roederer-cristal-vinotheque-edition-brut-1997",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8293.jpg?v=1774394143",
+   "sku": "1013434",
+   "free_ship": 1,
+   "published_at": "2026-12-11T13:52:29-08:00"
+  },
+  {
+   "ids": [
+    10795621777692
+   ],
+   "handles": [
+    "beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2017"
+   ],
+   "first_seen": "2026-09-11T20:07:26Z",
+   "featured": [
+    "2026-12-11T21:53:41Z"
+   ],
+   "statuses": [
+    "pdp",
+    "other"
+   ],
+   "marathon": true,
+   "price": 79.0,
+   "retail": 170.0,
+   "discount": 54,
+   "title": "Beringer Cabernet Sauvignon Pauli Vineyard Howell Mountain Napa Valley 2017",
+   "vintage": 2017,
+   "url": "https://lastbottlewines.com/products/beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2017",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Beringer_CSV17_SKU_LB_BottleShot.jpg?v=1781038894",
+   "sku": "1013839",
+   "free_ship": 1,
+   "published_at": "2026-08-24T11:56:50-07:00"
+  },
   {
    "ids": [
     11077863080220
@@ -18680,9 +18779,10 @@
    "first_seen": "2026-09-21T16:15:18Z",
    "featured": [],
    "statuses": [
-    "pdp"
+    "pdp",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 124.0,
    "retail": 190.0,
    "discount": 35,
@@ -19947,31 +20047,6 @@
    "sku": "1013715",
    "free_ship": 2,
    "published_at": "2026-08-24T22:53:48-07:00"
-  },
-  {
-   "ids": [
-    10795621777692
-   ],
-   "handles": [
-    "beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2017"
-   ],
-   "first_seen": "2026-09-11T20:07:26Z",
-   "featured": [],
-   "statuses": [
-    "pdp",
-    "other"
-   ],
-   "marathon": true,
-   "price": 79.0,
-   "retail": 170.0,
-   "discount": 54,
-   "title": "Beringer Cabernet Sauvignon Pauli Vineyard Howell Mountain Napa Valley 2017",
-   "vintage": 2017,
-   "url": "https://lastbottlewines.com/products/beringer-cabernet-sauvignon-pauli-vineyard-howell-mountain-napa-valley-2017",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Beringer_CSV17_SKU_LB_BottleShot.jpg?v=1781038894",
-   "sku": "1013839",
-   "free_ship": 1,
-   "published_at": "2026-08-24T11:56:50-07:00"
   },
   {
    "ids": [
