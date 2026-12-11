@@ -1,6 +1,56 @@
 {
  "products": [
   {
+   "id": 10705891885340,
+   "title": "Bouchaine Vineyards Chardonnay Unoaked Carneros 2022",
+   "handle": "bouchaine-vineyards-chardonnay-unoaked-carneros-2022",
+   "url": "https://lastbottlewines.com/products/bouchaine-vineyards-chardonnay-unoaked-carneros-2022",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 40.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012850",
+   "variant_id": 53556262764828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012850-964063.jpg?v=1769209001",
+   "published_at": "2026-12-10T21:28:06-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:30:36Z"
+  },
+  {
+   "id": 10744257151260,
+   "title": "Meteor Vineyard Cabernet Sauvignon Perseid Napa Valley 2010 (Double Magnum 3L)",
+   "handle": "meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2010-double-magnum-3l",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2010-double-magnum-3l",
+   "status": "other",
+   "available": true,
+   "price": 249.0,
+   "retail": 900.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2010,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012985",
+   "variant_id": 53796680335644,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-91.jpg?v=1786139423",
+   "published_at": "2026-12-10T21:28:05-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T05:30:36Z"
+  },
+  {
    "id": 9659045118236,
    "title": "San Filippo Brunello di Montalcino Le Lucére 2018",
    "handle": "san-filippo-brunello-di-montalcino-le-lucere-2018-13489",
@@ -167,30 +217,6 @@
    "variant_id": 54238881480988,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-64_4a992ff1-001c-40ac-aba9-f617a512543f.jpg?v=1787191534",
    "published_at": "2026-12-10T21:20:32-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T05:21:39Z"
-  },
-  {
-   "id": 10705893097756,
-   "title": "J. Wilkes Cabernet Franc Highlands District Paso Robles 2021",
-   "handle": "j-wilkes-cabernet-franc-highlands-district-paso-robles-2021",
-   "url": "https://lastbottlewines.com/products/j-wilkes-cabernet-franc-highlands-district-paso-robles-2021",
-   "status": "other",
-   "available": true,
-   "price": 18.0,
-   "retail": 60.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011392",
-   "variant_id": 53556264206620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011392-389968.jpg?v=1769374469",
-   "published_at": "2026-12-10T21:20:30-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
