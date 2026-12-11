@@ -1,12 +1,36 @@
 {
  "products": [
   {
+   "id": 10979815948572,
+   "title": "Seckinger Riesling Tal Pfalz 2021",
+   "handle": "seckinger-riesling-tal-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-riesling-tal-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 60.0,
+   "discount": 42,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000357",
+   "variant_id": 54574849196316,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23_dfb89c4e-9cc5-4182-bdef-21a11e3fd748.jpg?v=1796443789",
+   "published_at": "2026-12-10T22:30:06-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T06:30:46Z"
+  },
+  {
    "id": 10940418162972,
    "title": "Domaine Lionnet Carignan Rien Que du Carignan France 2022",
    "handle": "domaine-lionnet-carignan-rien-que-du-carignan-france-2022",
    "url": "https://lastbottlewines.com/products/domaine-lionnet-carignan-rien-que-du-carignan-france-2022",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 19.0,
    "retail": 40.0,
    "discount": 52,
@@ -167,29 +191,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T06:12:44Z"
-  },
-  {
-   "id": 9658971881756,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Rancho El Adobe Vineyard Chiles Valley Napa Valley 2014",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 160.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2014,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000927",
-   "variant_id": 49891389440284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKXOY2R-924320.jpg?v=1726272797",
-   "published_at": "2026-12-10T22:06:26-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T06:06:46Z"
   },
   {
    "id": 10744257151260,
