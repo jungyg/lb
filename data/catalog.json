@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10612575863068,
+   "title": "Ca'Erto Soave Classico 2023",
+   "handle": "caerto-soave-classico-2023",
+   "url": "https://lastbottlewines.com/products/caerto-soave-classico-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 28.0,
+   "discount": 46,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007679",
+   "variant_id": 53006027948316,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007679-820474.jpg?v=1758318702",
+   "published_at": "2026-12-10T17:18:34-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:20:11Z"
+  },
+  {
    "id": 10983115981084,
    "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
    "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
@@ -117,8 +142,7 @@
    "tags": [
     "backup",
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-11T01:08:02Z"
   },
@@ -144,29 +168,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T01:05:02Z"
-  },
-  {
-   "id": 10980516266268,
-   "title": "Prince Hill Vineyards Chardonnay Willamette Valley 2022",
-   "handle": "prince-hill-vineyards-chardonnay-willamette-valley-2022",
-   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-chardonnay-willamette-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 75.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000691",
-   "variant_id": 54577355948316,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_a608c9d6-5874-4735-b9c2-6bf7880ff34e.jpg?v=1796240987",
-   "published_at": "2026-12-10T17:01:52-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T01:02:00Z"
   },
   {
    "id": 11081712075036,
