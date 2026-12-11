@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10660906959132,
+   "title": "Byrd Vineyard Cabernet Sauvignon Reserve Mendocino County 2019",
+   "handle": "byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
+   "url": "https://lastbottlewines.com/products/byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 65.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008447",
+   "variant_id": 53345808023836,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008447-530038.jpg?v=1763797805",
+   "published_at": "2026-12-11T05:31:31-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T13:32:53Z"
+  },
+  {
+   "id": 10937320767772,
+   "title": "Benovia Chardonnay Three Sisters Fort Ross-Seaview 2022",
+   "handle": "benovia-chardonnay-three-sisters-fort-ross-seaview-2022",
+   "url": "https://lastbottlewines.com/products/benovia-chardonnay-three-sisters-fort-ross-seaview-2022",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 65.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000216",
+   "variant_id": 54415112962332,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-2_2.jpg?v=1786661772",
+   "published_at": "2026-12-11T05:30:06-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T13:32:53Z"
+  },
+  {
    "id": 11047020003612,
    "title": "Martellotto Cabernet Sauvignon Bar None Stag's Leap Napa Valley 2023",
    "handle": "martellotto-cabernet-sauvignon-bar-none-stag-s-leap-napa-valley-2023",
@@ -72,30 +120,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-11T13:17:41Z"
-  },
-  {
-   "id": 10786970108188,
-   "title": "Bodegas Los Astrales Ribera del Duero Astrales 2019",
-   "handle": "bodegas-los-astrales-ribera-del-duero-astrales-2020",
-   "url": "https://lastbottlewines.com/products/bodegas-los-astrales-ribera-del-duero-astrales-2020",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 60.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1020012",
-   "variant_id": 53962239508764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-09_4e8a306c-f89a-4182-bb18-fd8545eb7de9.jpg?v=1796684933",
-   "published_at": "2026-12-11T05:04:38-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T13:05:32Z"
   },
   {
    "id": 10879344574748,
