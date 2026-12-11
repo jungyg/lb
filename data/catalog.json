@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10873692193052,
+   "title": "Maison Roche de Bellene Clos Saint-Jean Chassagne-Montrachet 2022",
+   "handle": "maison-roche-de-bellene-clos-saint-jean-chassagne-montrachet-2022",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-clos-saint-jean-chassagne-montrachet-2022",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 225.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015345",
+   "variant_id": 54216794276124,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-12.jpg?v=1786054839",
+   "published_at": "2026-12-11T00:51:45-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:52:29Z"
+  },
+  {
    "id": 11047020396828,
    "title": "Champagne Chaudron Grande Réserve Brut NV",
    "handle": "champagne-chaudron-grande-reserve-brut-nv",
@@ -117,7 +141,6 @@
    "published_at": "2026-12-11T00:38:25-08:00",
    "tags": [
     "freeship:1",
-    "Marathon",
     "NCD"
    ],
    "first_seen": "2026-12-11T08:40:23Z"
@@ -144,30 +167,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T08:31:20Z"
-  },
-  {
-   "id": 10956457017628,
-   "title": "Chateau Les Gravieres Saint-Émilion Grand Cru 2022",
-   "handle": "chateau-les-gravieres-saint-emilion-grand-cru-2022",
-   "url": "https://lastbottlewines.com/products/chateau-les-gravieres-saint-emilion-grand-cru-2022",
-   "status": "other",
-   "available": true,
-   "price": 23.0,
-   "retail": 45.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013813",
-   "variant_id": 54468800413980,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013813.jpg?v=1791584859",
-   "published_at": "2026-12-11T00:26:13-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4"
-   ],
-   "first_seen": "2026-12-11T08:28:20Z"
   },
   {
    "id": 10800252289308,
