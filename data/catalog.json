@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10942602445084,
+   "title": "Heymann-Löwenstein Riesling Uhlen Blaufüsser Lay Mosel 2014 (Magnum 1.5L)",
+   "handle": "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2014-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2014-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 160.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000435",
+   "variant_id": 54428588572956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-59_1.jpg?v=1796261434",
+   "published_at": "2026-12-10T23:25:09-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:25:11Z"
+  },
+  {
+   "id": 10660909613340,
+   "title": "Domaine Edmond Cornu & Fils Corton-Bressandes Grand Cru 2021",
+   "handle": "domaine-edmond-cornu-fils-corton-bressandes-grand-cru-2021",
+   "url": "https://lastbottlewines.com/products/domaine-edmond-cornu-fils-corton-bressandes-grand-cru-2021",
+   "status": "other",
+   "available": true,
+   "price": 149.0,
+   "retail": 200.0,
+   "discount": 26,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010160",
+   "variant_id": 53345810678044,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010160-454241.jpg?v=1769374330",
+   "published_at": "2026-12-10T23:25:08-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T07:25:11Z"
+  },
+  {
    "id": 9658975748380,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Probst Vineyard Atlas Peak Napa Valley 2015",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2015-13108",
@@ -139,8 +187,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000015.jpg?v=1788374289",
    "published_at": "2026-12-10T23:13:12-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T07:16:11Z"
   },
