@@ -1,6 +1,31 @@
 {
  "products": [
   {
+   "id": 10980374806812,
+   "title": "Cedar Knoll Vineyard Cabernet Sauvignon Napa Valley 2022",
+   "handle": "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 75.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000462",
+   "variant_id": 54576897032476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CedarKnollVineyardCabernetSauvignonNapaValley2022_2000462_LB_BottleShot.jpg?v=1794961827",
+   "published_at": "2026-12-10T19:46:23-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T03:48:05Z"
+  },
+  {
    "id": 10976368951580,
    "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
    "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
@@ -116,8 +141,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_17d4706b-71f9-4467-bc59-aeb97508c8fd.jpg?v=1795828432",
    "published_at": "2026-12-10T19:32:33-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T03:32:59Z"
   },
@@ -166,29 +190,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T03:32:59Z"
-  },
-  {
-   "id": 10847014027548,
-   "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
-   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
-   "url": "https://lastbottlewines.com/products/clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 150.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014057",
-   "variant_id": 54137760186652,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
-   "published_at": "2026-12-10T19:28:11-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:29:57Z"
   },
   {
    "id": 10756720820508,
