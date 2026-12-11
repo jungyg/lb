@@ -1,6 +1,54 @@
 {
  "products": [
   {
+   "id": 10982385680668,
+   "title": "Hiller Zweigelt Rosé Niederösterreich 2025",
+   "handle": "hiller-zweigelt-rose-niederosterreich-2025",
+   "url": "https://lastbottlewines.com/products/hiller-zweigelt-rose-niederosterreich-2025",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 35.0,
+   "discount": 46,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015430",
+   "variant_id": 54597752815900,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23.jpg?v=1796094332",
+   "published_at": "2026-12-11T10:39:27-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:40:03Z"
+  },
+  {
+   "id": 10980510662940,
+   "title": "Meteor Vineyard Estate Cabernet Sauvignon Family Reserve Coombsville Napa Valley 2016 (Magnum 1.5L)",
+   "handle": "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 219.0,
+   "retail": 750.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010865",
+   "variant_id": 54577310499100,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_7d3f812e-e909-4e5d-a03e-edd01f19700f.jpg?v=1796850005",
+   "published_at": "2026-12-11T10:37:07-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T18:40:03Z"
+  },
+  {
    "id": 11005809656092,
    "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2022",
    "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022",
@@ -92,8 +140,7 @@
    "published_at": "2026-12-11T10:16:03-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T18:18:43Z"
   },
