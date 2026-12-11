@@ -169,33 +169,9 @@
    "tags": [
     "freeship:1",
     "freeship:6",
-    "last-bottle-credit-awarded",
-    "Marathon"
+    "last-bottle-credit-awarded"
    ],
    "first_seen": "2026-12-11T09:22:36Z"
-  },
-  {
-   "id": 10912049332508,
-   "title": "Champagne Domaine Bauchet Origine Brut NV",
-   "handle": "champagne-domaine-bauchet-origine-brut-nv",
-   "url": "https://lastbottlewines.com/products/champagne-domaine-bauchet-origine-brut-nv",
-   "status": "other",
-   "available": true,
-   "price": 38.0,
-   "retail": 60.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007132",
-   "variant_id": 54344074035484,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-38_d9aebb4b-dd76-47a7-b922-46dc5a824ddb.jpg?v=1787098399",
-   "published_at": "2026-12-11T01:19:31-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T09:19:34Z"
   },
   {
    "id": 10800252289308,
