@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10660922425628,
+   "title": "Gary Farrell Chardonnay La Rinconada Vineyard Santa Rita Hills 2021",
+   "handle": "gary-farrell-chardonnay-la-rinconada-vineyard-santa-rita-hills-2021",
+   "url": "https://lastbottlewines.com/products/gary-farrell-chardonnay-la-rinconada-vineyard-santa-rita-hills-2021",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 65.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011549",
+   "variant_id": 53345826832668,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011549-516420.jpg?v=1763797890",
+   "published_at": "2026-12-10T18:14:27-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:14:32Z"
+  },
+  {
    "id": 10744256889116,
    "title": "Alma Rosa Pinot Noir Radian Vineyard Sta. Rita Hills 2022",
    "handle": "alma-rosa-pinot-noir-radian-vineyard-sta-rita-hills-2022",
@@ -118,8 +142,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1014046.jpg?v=1791588094",
    "published_at": "2026-12-10T18:01:05-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:02:23Z"
   },
