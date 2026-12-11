@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11074862448924,
+   "title": "Romuald Valot En Largillière Pommard Premier Cru 2022",
+   "handle": "romuald-valot-en-largilliere-pommard-premier-cru-2022",
+   "url": "https://lastbottlewines.com/products/romuald-valot-en-largilliere-pommard-premier-cru-2022",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 80.0,
+   "discount": 39,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010015",
+   "variant_id": 54961885282588,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-105.jpg?v=1796697775",
+   "published_at": "2026-12-11T02:56:32-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T10:58:54Z"
+  },
+  {
    "id": 10705891426588,
    "title": "Hiller Simone Grüner Veltliner I Queen & Pulka Valley 2024",
    "handle": "hiller-simone-gruner-veltliner-i-queen-pulka-valley-2024",
@@ -91,30 +115,6 @@
    "variant_id": 49891435086108,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKLYLL4-2-778627.jpg?v=1726273169",
    "published_at": "2026-12-11T02:40:41-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T10:40:58Z"
-  },
-  {
-   "id": 11047020265756,
-   "title": "Massimo Rivetti Via Rivetti 22 Langhe Rosato 2022",
-   "handle": "massimo-rivetti-via-rivetti-22-langhe-rosato-2022-1",
-   "url": "https://lastbottlewines.com/products/massimo-rivetti-via-rivetti-22-langhe-rosato-2022-1",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 30.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012340",
-   "variant_id": 54861613105436,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012340_LB_Marathon-16.jpg?v=1796916440",
-   "published_at": "2026-12-11T02:40:39-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
