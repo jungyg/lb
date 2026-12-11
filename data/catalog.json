@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081874374940,
+   "title": "Cordant Red Blend Indocile Central Coast 2024",
+   "handle": "cordant-red-blend-indocile-central-coast-2024",
+   "url": "https://lastbottlewines.com/products/cordant-red-blend-indocile-central-coast-2024",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000961",
+   "variant_id": 54988737544476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_78084013-1b97-4e6c-bf92-5ee5b90a0e2a.jpg?v=1796444885",
+   "published_at": "2026-12-11T08:43:53-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T16:43:55Z"
+  },
+  {
    "id": 10660899914012,
    "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
    "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
@@ -46,54 +70,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-11T16:34:53Z"
-  },
-  {
-   "id": 11000864571676,
-   "title": "Vigo Cellars Grenache Los Olivos District Santa Barbara County 2022",
-   "handle": "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022",
-   "url": "https://lastbottlewines.com/products/vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 45.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000751",
-   "variant_id": 54666911777052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_78986041-5dd3-4e0e-88cd-43aeb1632a79.jpg?v=1795651972",
-   "published_at": "2026-12-11T08:32:32-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T16:34:53Z"
-  },
-  {
-   "id": 10940402073884,
-   "title": "Bold Wine Co. Pinot Noir Monterey 2023",
-   "handle": "bold-pinot-noir-monterey-2023",
-   "url": "https://lastbottlewines.com/products/bold-pinot-noir-monterey-2023",
-   "status": "other",
-   "available": false,
-   "price": 12.0,
-   "retail": 30.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000107",
-   "variant_id": 54423195779356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Bold_PNR23_Monterey_2000107_LB_BottleShot.jpg?v=1789401276",
-   "published_at": "2026-12-11T08:24:29-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-11T16:25:30Z"
   },
   {
    "id": 11081874702620,
