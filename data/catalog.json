@@ -121,31 +121,6 @@
    "first_seen": "2026-12-11T03:57:17Z"
   },
   {
-   "id": 10830903935260,
-   "title": "Furioso Vineyards Pinot Noir Willamette Valley 2023",
-   "handle": "furioso-vineyards-pinot-noir-willamette-valley-2023",
-   "url": "https://lastbottlewines.com/products/furioso-vineyards-pinot-noir-willamette-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 40.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015230",
-   "variant_id": 54085720473884,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015230_LB_BottleShot.jpg?v=1778254620",
-   "published_at": "2026-12-10T19:55:14-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T03:57:17Z"
-  },
-  {
    "id": 10980510302492,
    "title": "Meteor Vineyard Estate Cabernet Sauvignon Perseid Napa Valley 2021 (Magnum 1.5L)",
    "handle": "meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2021-magnum-1-5l",
@@ -212,8 +187,7 @@
    "published_at": "2026-12-10T19:44:44-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-11T03:45:06Z"
   },
@@ -236,30 +210,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-099.jpg?v=1796697430",
    "published_at": "2026-12-10T19:41:33-08:00",
    "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T03:42:08Z"
-  },
-  {
-   "id": 10751095243036,
-   "title": "Castello Romitorio Brunello di Montalcino Riserva 2019",
-   "handle": "castello-di-romitorio-brunello-di-montalcino-riserva-2019",
-   "url": "https://lastbottlewines.com/products/castello-di-romitorio-brunello-di-montalcino-riserva-2019",
-   "status": "other",
-   "available": true,
-   "price": 199.0,
-   "retail": 314.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012444",
-   "variant_id": 53854457757980,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012444_LB_BottleShot.jpg?v=1778103102",
-   "published_at": "2026-12-10T19:39:33-08:00",
-   "tags": [
-    "display:no-seo",
     "freeship:1"
    ],
    "first_seen": "2026-12-11T03:42:08Z"
