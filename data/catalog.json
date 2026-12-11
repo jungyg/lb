@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 11081818407196,
+   "title": "Thomas Fogarty Chardonnay Langley Hill Vineyard Santa Cruz Mountains 2022",
+   "handle": "thomas-fogarty-chardonnay-langley-hill-vineyard-santa-cruz-mountains-2022",
+   "url": "https://lastbottlewines.com/products/thomas-fogarty-chardonnay-langley-hill-vineyard-santa-cruz-mountains-2022",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 60.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001070",
+   "variant_id": 54988579733788,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_0d68ba84-7bf1-4a94-acf2-f65d8723119e.jpg?v=1796699690",
+   "published_at": "2026-12-10T17:51:32-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T01:53:21Z"
+  },
+  {
    "id": 10958666367260,
    "title": "Lasseter Family Winery “Voilà” Sauvignon Blanc/Sémillon Sonoma Valley CA 2022",
    "handle": "lasseter-family-winery-voila-sauvignon-blanc-semillon-sonoma-valley-ca-2022",
@@ -67,8 +91,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013974.jpg?v=1788372236",
    "published_at": "2026-12-10T17:48:03-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T01:50:21Z"
   },
