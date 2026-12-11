@@ -1,6 +1,30 @@
 {
  "products": [
   {
+   "id": 10942602707228,
+   "title": "Heymann-Löwenstein Riesling Uhlen Roth Lay Mosel 2014 (Magnum 1.5L)",
+   "handle": "heymann-lowenstein-riesling-uhlen-roth-lay-mosel-2014-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-roth-lay-mosel-2014-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 160.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000405",
+   "variant_id": 54428588998940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-67_1.jpg?v=1796262072",
+   "published_at": "2026-12-11T00:53:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T08:55:28Z"
+  },
+  {
    "id": 10873692193052,
    "title": "Maison Roche de Bellene Clos Saint-Jean Chassagne-Montrachet 2022",
    "handle": "maison-roche-de-bellene-clos-saint-jean-chassagne-montrachet-2022",
@@ -98,30 +122,6 @@
    "first_seen": "2026-12-11T08:43:24Z"
   },
   {
-   "id": 10660915675420,
-   "title": "Fort Ross Vineyard Pinot Noir Fort Ross-Seaview Sonoma Coast 2021",
-   "handle": "fort-ross-vineyard-pinot-noir-fort-ross-seaview-sonoma-coast-2021",
-   "url": "https://lastbottlewines.com/products/fort-ross-vineyard-pinot-noir-fort-ross-seaview-sonoma-coast-2021",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 54.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010894",
-   "variant_id": 53345816740124,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010894-329226.jpg?v=1763797853",
-   "published_at": "2026-12-11T00:42:23-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T08:43:24Z"
-  },
-  {
    "id": 10847014453532,
    "title": "Keplinger Cabernet Sauvignon Oakville Ranch Oakville Napa Valley 2022",
    "handle": "keplinger-cabernet-sauvignon-oakville-ranch-oakville-napa-valley-2022",
@@ -144,29 +144,6 @@
     "NCD"
    ],
    "first_seen": "2026-12-11T08:40:23Z"
-  },
-  {
-   "id": 10784465387804,
-   "title": "Les Vignerons Corsicans Rosé Terra Nostra Corse 2024",
-   "handle": "les-vignerons-corsicans-rose-terra-nostra-corse-2024",
-   "url": "https://lastbottlewines.com/products/les-vignerons-corsicans-rose-terra-nostra-corse-2024",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 25.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013536",
-   "variant_id": 53955722772764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7486.jpg?v=1772649437",
-   "published_at": "2026-12-11T00:30:10-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T08:31:20Z"
   },
   {
    "id": 10800252289308,
