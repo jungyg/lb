@@ -1,28 +1,82 @@
 {
  "products": [
   {
-   "id": 11054373011740,
-   "title": "Maison Roche de Bellene Les Vergelesses Savigny-lès-Beaune Premier Cru 2022",
-   "handle": "maison-roche-de-bellene-les-vergelesses-savigny-les-beaune-premier-cru-2022",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-les-vergelesses-savigny-les-beaune-premier-cru-2022",
+   "id": 10660921377052,
+   "title": "Jacopo Biondi Santi Castello di Montepò Morellino di Scansano 2021",
+   "handle": "jacopo-biondi-santi-castello-di-montepo-morellino-di-scansano-2021",
+   "url": "https://lastbottlewines.com/products/jacopo-biondi-santi-castello-di-montepo-morellino-di-scansano-2021",
    "status": "other",
    "available": true,
-   "price": 59.0,
-   "retail": 95.0,
-   "discount": 38,
+   "price": 26.0,
+   "retail": 50.0,
+   "discount": 48,
    "free_ship": 1,
-   "vintage": 2022,
+   "vintage": 2021,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1015338",
-   "variant_id": 54898750751004,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-14_bad16a19-8bdf-433c-8dad-4fc53337c6fc.jpg?v=1796676241",
-   "published_at": "2026-12-10T18:49:45-08:00",
+   "sku": "1008938",
+   "variant_id": 53345825784092,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008938-469143.jpg?v=1766041475",
+   "published_at": "2026-12-10T18:52:49-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T02:53:42Z"
+  },
+  {
+   "id": 10940402237724,
+   "title": "Bold Chardonnay Monterey 2021",
+   "handle": "bold-chardonnay-monterey-2021",
+   "url": "https://lastbottlewines.com/products/bold-chardonnay-monterey-2021",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 25.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000104",
+   "variant_id": 54423196008732,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-6_2.jpg?v=1786935965",
+   "published_at": "2026-12-10T18:52:11-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T02:50:37Z"
+   "first_seen": "2026-12-11T02:53:42Z"
+  },
+  {
+   "id": 10776263000348,
+   "title": "8th Art Cabernet Sauvignon Napa Valley 2024",
+   "handle": "8th-art-cabernet-sauvignon-napa-valley-2024",
+   "url": "https://lastbottlewines.com/products/8th-art-cabernet-sauvignon-napa-valley-2024",
+   "status": "pdp",
+   "available": true,
+   "price": 29.0,
+   "retail": 105.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013509",
+   "variant_id": 53937148231964,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013509_LB_BottleShot_1.jpg?v=1776786758",
+   "published_at": "2026-12-10T18:51:47-08:00",
+   "tags": [
+    "collection:swirl",
+    "display:no-seo",
+    "freeship:1",
+    "freeship:3",
+    "Marathon",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-11T02:53:42Z"
   },
   {
    "id": 10798292304156,
@@ -70,60 +124,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-06.jpg?v=1795660637",
    "published_at": "2026-12-10T18:48:09-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T02:50:37Z"
-  },
-  {
-   "id": 10660931830044,
-   "title": "Beau Vigne Cabernet Sauvignon Cult Napa Valley 2023",
-   "handle": "beau-vigne-cabernet-sauvignon-cult-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-cult-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 125.0,
-   "discount": 77,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012270",
-   "variant_id": 53345842102556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012270-997113.jpg?v=1763797937",
-   "published_at": "2026-12-10T18:42:42-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T02:44:39Z"
-  },
-  {
-   "id": 10950060409116,
-   "title": "Adversity Cellars Red Blend Riley’s Napa Valley 2024",
-   "handle": "adversity-cellars-red-blend-rileys-napa-valley-2024",
-   "url": "https://lastbottlewines.com/products/adversity-cellars-red-blend-rileys-napa-valley-2024",
-   "status": "pdp",
-   "available": true,
-   "price": 99.0,
-   "retail": 225.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000051",
-   "variant_id": 54452850819356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000051.jpg?v=1787504542",
-   "published_at": "2026-12-10T18:31:53-08:00",
-   "tags": [
-    "freeship:1",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-12-11T02:32:38Z"
   },
   {
    "id": 10660918657308,
