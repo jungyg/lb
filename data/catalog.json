@@ -1,28 +1,53 @@
 {
  "products": [
   {
-   "id": 10958666432796,
-   "title": "Rasa Vineyards Ocam's Razor Pinot Gris Columbia Valley 2022",
-   "handle": "rasa-vineyards-ocam-s-razor-pinot-gris-columbia-valley-2022",
-   "url": "https://lastbottlewines.com/products/rasa-vineyards-ocam-s-razor-pinot-gris-columbia-valley-2022",
+   "id": 10660923408668,
+   "title": "Massimo Rivetti Barbaresco 2021",
+   "handle": "massimo-rivetti-barbaresco-2021",
+   "url": "https://lastbottlewines.com/products/massimo-rivetti-barbaresco-2021",
    "status": "other",
    "available": true,
-   "price": 13.0,
-   "retail": 24.0,
-   "discount": 46,
+   "price": 29.0,
+   "retail": 65.0,
+   "discount": 55,
    "free_ship": 1,
-   "vintage": 2022,
+   "vintage": 2021,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1012841",
-   "variant_id": 54475725046044,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-63.jpg?v=1796242139",
-   "published_at": "2026-12-10T20:11:10-08:00",
+   "sku": "1008844",
+   "variant_id": 53345827815708,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008844_SKU_LB_BottleShot.jpg?v=1787770648",
+   "published_at": "2026-12-10T20:14:09-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-11T04:06:13Z"
+  },
+  {
+   "id": 10660923965724,
+   "title": "Terra Valentine Cabernet Sauvignon Fountain Grove Sonoma County 2018",
+   "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2018",
+   "url": "https://lastbottlewines.com/products/terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2018",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 95.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011713",
+   "variant_id": 53345828372764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011713-561730.jpg?v=1769374762",
+   "published_at": "2026-12-10T20:13:34-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-11T04:12:14Z"
+   "first_seen": "2026-12-11T04:15:21Z"
   },
   {
    "id": 10660930847004,
@@ -68,32 +93,6 @@
    "published_at": "2026-12-10T20:11:05-08:00",
    "tags": [
     "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T04:12:14Z"
-  },
-  {
-   "id": 10796091244828,
-   "title": "Cerro Cabernet Sauvignon Napa Valley 2021",
-   "handle": "cerro-cabernet-sauvignon-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/cerro-cabernet-sauvignon-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 100.0,
-   "discount": 75,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "JDB Wines",
-   "sku": "1013782",
-   "variant_id": 53989720654108,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013782_LB_BottleShot.jpg?v=1775922984",
-   "published_at": "2026-12-10T20:11:00-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "last-bottle-credit-awarded",
     "Marathon"
    ],
    "first_seen": "2026-12-11T04:12:14Z"
@@ -147,31 +146,6 @@
    "first_seen": "2026-12-11T04:12:14Z"
   },
   {
-   "id": 10660923408668,
-   "title": "Massimo Rivetti Barbaresco 2021",
-   "handle": "massimo-rivetti-barbaresco-2021",
-   "url": "https://lastbottlewines.com/products/massimo-rivetti-barbaresco-2021",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 65.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008844",
-   "variant_id": 53345827815708,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008844_SKU_LB_BottleShot.jpg?v=1787770648",
-   "published_at": "2026-12-10T20:05:32-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T04:06:13Z"
-  },
-  {
    "id": 10873394659612,
    "title": "Podere le Ripi Lupi e Sirene Brunello di Montalcino Riserva 2018",
    "handle": "podere-le-ripi-lupi-e-sirene-brunello-di-montalcino-riserva-2018",
@@ -191,8 +165,7 @@
    "published_at": "2026-12-10T20:04:27-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-11T04:06:13Z"
   },
@@ -214,29 +187,6 @@
    "variant_id": 54988731777308,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_792ceae4-4d07-41a0-ba77-c2233294857a.jpg?v=1796703606",
    "published_at": "2026-12-10T19:59:15-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-11T04:00:12Z"
-  },
-  {
-   "id": 10936558813468,
-   "title": "Nottingham Petit Verdot Oakview Vineyard Oakville Napa Valley 2022",
-   "handle": "nottingham-petit-verdot-oakview-vineyard-oakville-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/nottingham-petit-verdot-oakview-vineyard-oakville-napa-valley-2022",
-   "status": "other",
-   "available": false,
-   "price": 21.0,
-   "retail": 65.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000031",
-   "variant_id": 54413169590556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000031.jpg?v=1788381305",
-   "published_at": "2026-12-10T19:59:11-08:00",
    "tags": [
     "freeship:1"
    ],
@@ -294,7 +244,7 @@
    "handle": "conti-boca-il-rosso-delle-donne-boca-2019",
    "url": "https://lastbottlewines.com/products/conti-boca-il-rosso-delle-donne-boca-2019",
    "status": "other",
-   "available": true,
+   "available": false,
    "price": 33.0,
    "retail": 83.0,
    "discount": 60,
@@ -960,33 +910,6 @@
     "freeship:2",
     "status:pdp",
     "status:pdp_ad"
-   ],
-   "first_seen": null
-  },
-  {
-   "id": 10763757420828,
-   "title": "Palazzo Rivolo Brunello di Montalcino 2020",
-   "handle": "palazzo-rivolo-brunello-di-montalcino-2020",
-   "url": "https://lastbottlewines.com/products/palazzo-rivolo-brunello-di-montalcino-2020",
-   "status": "pdp",
-   "available": true,
-   "price": 35.0,
-   "retail": 75.0,
-   "discount": 53,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012463",
-   "variant_id": 53904982147356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012463_LB_BottleShot.jpg?v=1773158035",
-   "published_at": "2026-08-20T11:25:48-07:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2",
-    "pdp",
-    "product:welcome_flow",
-    "status:pdp"
    ],
    "first_seen": null
   },
