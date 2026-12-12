@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:48:16Z",
+ "updated": "2026-12-12T15:51:25Z",
  "offer": {
   "handle": "beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
   "collection": "marathon",
@@ -7,6 +7,55 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10660909383964,
+   "title": "Domaine Jean Chauvenet Nuits-Saint-Georges Les Vaucrains Premier Cru 2021",
+   "handle": "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
+   "url": "https://lastbottlewines.com/products/domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
+   "status": "other",
+   "available": true,
+   "price": 149.0,
+   "retail": 183.0,
+   "discount": 19,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010173",
+   "variant_id": 53345810448668,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010173-398219.jpg?v=1769374337",
+   "published_at": "2026-12-12T07:51:24-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:51:25Z"
+  },
+  {
+   "id": 10744257020188,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 370.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2010,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012988",
+   "variant_id": 53796680204572,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-81.jpg?v=1786171909",
+   "published_at": "2026-12-12T07:49:19-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:51:25Z"
+  },
   {
    "id": 10941445144860,
    "title": "Alphonse Mellot Les Romains Sancerre 2025",
@@ -56,32 +105,6 @@
    "first_seen": "2026-12-12T15:48:16Z"
   },
   {
-   "id": 10776161354012,
-   "title": "Beau Vigne Cabernet Sauvignon Old Rutherford Napa Valley 2023",
-   "handle": "beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 42.0,
-   "retail": 150.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013465",
-   "variant_id": 53936799252764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013465_FB_BottleShot.jpg?v=1772644197",
-   "published_at": "2026-12-12T07:46:10-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T15:48:16Z"
-  },
-  {
    "id": 10936431477020,
    "title": "Eichenstein Sauvignon Blanc Knott South Tyrol 2024",
    "handle": "eichenstein-sauvignon-blanc-knott-south-tyrol-2024",
@@ -100,8 +123,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013974.jpg?v=1788372236",
    "published_at": "2026-12-12T07:42:21-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T15:42:16Z"
   },
@@ -151,31 +173,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T15:36:13Z"
-  },
-  {
-   "id": 10934925099292,
-   "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
-   "handle": "famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
-   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
-   "status": "other",
-   "available": true,
-   "price": 16.0,
-   "retail": 30.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014119",
-   "variant_id": 54410141008156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/FamigliaFusiTenuteFusiVermentinoToscana2025_1014119_LB_BottleShot.jpg?v=1790030998",
-   "published_at": "2026-12-12T07:20:47-08:00",
-   "tags": [
-    "backup",
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-12T14:51:16Z"
   },
   {
    "id": 10800251830556,
