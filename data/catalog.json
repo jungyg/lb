@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T14:33:08Z",
+ "updated": "2026-12-12T14:36:10Z",
  "offer": {
-  "handle": "famiglia-bruno-barolo-2021",
+  "handle": "xanadu-estate-chardonnay-margaret-river-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10979820798236,
+   "title": "Grasso Tiziano Barolo Briccolina 2020",
+   "handle": "grasso-tiziano-barolo-briccolina-2020",
+   "url": "https://lastbottlewines.com/products/grasso-tiziano-barolo-briccolina-2020",
+   "status": "other",
+   "available": true,
+   "price": 40.0,
+   "retail": 125.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000390",
+   "variant_id": 54574860599580,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_69dc5f9e-a628-4b7d-b1a1-9d53c687a230.jpg?v=1796093603",
+   "published_at": "2026-12-12T06:33:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T14:36:10Z"
+  },
   {
    "id": 10934918578460,
    "title": "Michel-Schlumberger Chardonnay La Brume Dry Creek Valley 2021",
@@ -123,8 +147,7 @@
    "published_at": "2026-12-12T06:04:19-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
-    "Marathon"
+    "freeship:4"
    ],
    "first_seen": "2026-12-12T14:06:09Z"
   },
@@ -148,31 +171,6 @@
    "published_at": "2026-12-12T06:01:54-08:00",
    "tags": [],
    "first_seen": "2026-12-12T14:03:12Z"
-  },
-  {
-   "id": 10887329644828,
-   "title": "Stuhlmuller Vineyards Cabernet Sauvignon Reserve Alexander Valley 2023",
-   "handle": "stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023",
-   "url": "https://lastbottlewines.com/products/stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 125.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000020",
-   "variant_id": 54268624142620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Stuhlmuller_CSV23_Reserve_Alexander_Valley_2000020_LB_BottleShot.jpg?v=1787590333",
-   "published_at": "2026-12-12T05:56:59-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3",
-    "last-bottle-credit-awarded"
-   ],
-   "first_seen": "2026-12-12T13:57:11Z"
   },
   {
    "id": 10800251830556,
