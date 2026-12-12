@@ -1,13 +1,11 @@
 {
  "bottle": {
-  "handle": "casanova-di-neri-brunello-di-montalcino-giovanni-neri-2020",
+  "handle": "prince-hill-vineyards-chardonnay-willamette-valley-2022",
   "sent": {
    "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022": "2026-12-11T16:40:54Z",
    "mullan-road-cabernet-franc-royal-slope-2022": "2026-12-11T15:40:10Z",
    "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020": "2026-12-11T16:16:25Z",
-   "castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020": "2026-12-11T03:08:44Z",
    "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023": "2026-12-11T16:34:53Z",
-   "e-guigal-la-turque-cote-rotie-2021": "2026-12-11T03:11:41Z",
    "petrolo-torrione-toscana-2023": "2026-12-11T15:27:59Z",
    "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023": "2026-12-11T16:10:22Z",
    "keller-estate-syrah-precioso-petaluma-gap-sonoma-county-2022": "2026-12-11T03:26:53Z",
@@ -29,17 +27,8 @@
    "eichenstein-sauvignon-blanc-knott-south-tyrol-2024": "2026-12-11T12:05:09Z",
    "iris-vineyards-sauvignon-blanc-rogue-valley-2024": "2026-12-11T12:11:15Z",
    "adversity-cellars-red-blend-rileys-napa-valley-2024": "2026-12-11T04:27:25Z",
-   "seckinger-riesling-olberg-pfalz-2021": "2026-12-11T02:47:37Z",
-   "maison-roche-de-bellene-les-vergelesses-savigny-les-beaune-premier-cru-2022": "2026-12-11T02:50:37Z",
-   "dylans-ghost-cabernet-sauvignon-stags-leap-district-napa-valley-2023": "2026-12-11T02:53:42Z",
-   "bold-chardonnay-monterey-2021": "2026-12-11T02:56:38Z",
    "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023": "2026-12-11T13:23:47Z",
-   "medlock-ames-cabernet-sauvignon-special-select-bell-mountain-vineyard-alexander-valley-2023": "2026-12-11T03:02:37Z",
    "thomas-fogarty-pinot-noir-la-vida-bella-vineyard-santa-cruz-mountains-2022": "2026-12-11T11:59:08Z",
-   "kochana-pinot-noir-edna-valley-2022": "2026-12-11T03:14:45Z",
-   "mommenpop-blood-orange-aperitif": "2026-12-11T03:17:46Z",
-   "eichenstein-gloria-dei-cuvee-mitterberg-2024": "2026-12-11T03:20:47Z",
-   "heymann-lowenstein-riesling-uhlen-laubach-mosel-2015-magnum-1-5l": "2026-12-11T03:23:50Z",
    "mon-trajet-chardonnay-sta-rita-hilla-2022": "2026-12-11T15:21:58Z",
    "nottingham-petit-verdot-oakview-vineyard-oakville-napa-valley-2022": "2026-12-11T04:03:12Z",
    "cordant-red-blend-pandemonium-central-coast-2020-magnum-1-5l": "2026-12-11T04:06:13Z",
@@ -256,7 +245,8 @@
    "skinner-vineyards-native-blanc-california-2022": "2026-12-12T00:57:39Z",
    "smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024": "2026-12-12T02:13:15Z",
    "cordant-grenache-wills-hills-vineyard-paso-robles-2021": "2026-12-12T02:16:13Z",
-   "casanova-di-neri-brunello-di-montalcino-giovanni-neri-2020": "2026-12-12T02:46:15Z"
+   "casanova-di-neri-brunello-di-montalcino-giovanni-neri-2020": "2026-12-12T02:46:15Z",
+   "prince-hill-vineyards-chardonnay-willamette-valley-2022": "2026-12-12T03:25:29Z"
   }
  },
  "bubbles": {
