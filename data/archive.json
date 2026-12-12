@@ -1,6 +1,78 @@
 {
- "current": "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
+ "current": "jean-luc-colombo-la-divine-cote-rotie-2023",
  "offers": [
+  {
+   "ids": [
+    10846282383644
+   ],
+   "handles": [
+    "sunshine-spritz-6-pack"
+   ],
+   "first_seen": "2026-12-12T07:05:25Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 49.0,
+   "retail": 201.0,
+   "discount": 76,
+   "title": "Sunshine Spritz 6 Pack",
+   "vintage": null,
+   "url": "https://lastbottlewines.com/products/sunshine-spritz-6-pack",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015523_LB_GroupShot_1.jpg?v=1779473777",
+   "sku": "1015523",
+   "free_ship": 1,
+   "published_at": "2026-12-11T22:02:18-08:00"
+  },
+  {
+   "ids": [
+    10800251830556
+   ],
+   "handles": [
+    "edge-hill-red-blend-mixed-blacks-napa-valley-2016-etched-double-magnum-3l"
+   ],
+   "first_seen": "2026-12-12T07:05:25Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": false,
+   "price": 179.0,
+   "retail": 650.0,
+   "discount": 72,
+   "title": "Edge Hill Red Blend Mixed Blacks Napa Valley 2016 (Etched Double Magnum 3L)",
+   "vintage": 2016,
+   "url": "https://lastbottlewines.com/products/edge-hill-red-blend-mixed-blacks-napa-valley-2016-etched-double-magnum-3l",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8009.jpg?v=1785396655",
+   "sku": "1013644",
+   "free_ship": 1,
+   "published_at": "2026-12-11T21:58:44-08:00"
+  },
+  {
+   "ids": [
+    10705891819804
+   ],
+   "handles": [
+    "chapter-24-pinot-noir-the-flood-willamette-valley-2015"
+   ],
+   "first_seen": "2026-12-12T07:05:25Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": false,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "title": "Chapter 24 Pinot Noir The Flood Willamette Valley 2015",
+   "vintage": 2015,
+   "url": "https://lastbottlewines.com/products/chapter-24-pinot-noir-the-flood-willamette-valley-2015",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011907-424196.jpg?v=1769209035",
+   "sku": "1011907",
+   "free_ship": 1,
+   "published_at": "2026-12-11T21:51:30-08:00"
+  },
   {
    "ids": [
     10978029404444
@@ -3539,7 +3611,8 @@
    ],
    "first_seen": "2026-12-11T17:27:20Z",
    "featured": [
-    "2026-12-11T17:36:21Z"
+    "2026-12-11T17:36:21Z",
+    "2026-12-12T07:05:25Z"
    ],
    "statuses": [
     "other"

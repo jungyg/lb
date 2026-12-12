@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T05:25:53Z",
+ "updated": "2026-12-12T07:05:25Z",
  "offer": {
-  "handle": "jean-bailly-cremant-d-alsace-la-grande-cuvee-brut-nv",
+  "handle": "champagne-georges-laval-cumieres-brut-nature-premier-cru-nv",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -13,7 +13,7 @@
    "handle": "jean-bailly-cremant-d-alsace-la-grande-cuvee-brut-nv",
    "url": "https://lastbubbles.com/products/jean-bailly-cremant-d-alsace-la-grande-cuvee-brut-nv",
    "status": "dailyoffer",
-   "available": true,
+   "available": false,
    "price": 34.0,
    "retail": 50.0,
    "discount": 32,
@@ -27,6 +27,7 @@
    "published_at": "2026-12-11T09:51:18-08:00",
    "tags": [
     "freeship:4",
+    "last-bottle-credit-awarded",
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-11T17:51:29Z"
