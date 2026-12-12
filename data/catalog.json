@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T11:29:54Z",
+ "updated": "2026-12-12T11:33:02Z",
  "offer": {
-  "handle": "chakana-malbec-ayni-vineyard-paraje-altamira-2020",
+  "handle": "champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
   "collection": "marathon",
   "special": true,
   "available": true
@@ -123,8 +123,7 @@
    "published_at": "2026-12-12T03:09:18-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-12T11:14:54Z"
   },
@@ -150,29 +149,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T11:14:54Z"
-  },
-  {
-   "id": 10934925197596,
-   "title": "Famiglia Fusi Tenute Fusi Autore Toscana 2022",
-   "handle": "famiglia-fusi-tenute-fusi-autore-toscana-2022",
-   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-autore-toscana-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 36.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014120",
-   "variant_id": 54410141139228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-6_aa8e045b-07c8-47df-a659-0c4c84698ca2.jpg?v=1787192847",
-   "published_at": "2026-12-12T02:57:19-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T10:59:56Z"
   },
   {
    "id": 10800251830556,

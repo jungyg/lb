@@ -1,6 +1,32 @@
 {
- "current": "chakana-malbec-ayni-vineyard-paraje-altamira-2020",
+ "current": "champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
  "offers": [
+  {
+   "ids": [
+    11047185776924
+   ],
+   "handles": [
+    "champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017"
+   ],
+   "first_seen": "2026-12-11T22:57:03Z",
+   "featured": [
+    "2026-12-12T11:33:02Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 94.0,
+   "retail": 140.0,
+   "discount": 33,
+   "title": "Champagne Gondé-Rousseaux Chapitre V Blanc de Fût Brut Premier Cru 2017",
+   "vintage": 2017,
+   "url": "https://lastbottlewines.com/products/champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-07.jpg?v=1795664822",
+   "sku": "1007153-001",
+   "free_ship": 1,
+   "published_at": "2026-12-11T14:50:05-08:00"
+  },
   {
    "ids": [
     11081713058076
@@ -1718,30 +1744,6 @@
    "sku": "1013890",
    "free_ship": 1,
    "published_at": "2026-12-11T15:50:32-08:00"
-  },
-  {
-   "ids": [
-    11047185776924
-   ],
-   "handles": [
-    "champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017"
-   ],
-   "first_seen": "2026-12-11T22:57:03Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 94.0,
-   "retail": 140.0,
-   "discount": 33,
-   "title": "Champagne Gondé-Rousseaux Chapitre V Blanc de Fût Brut Premier Cru 2017",
-   "vintage": 2017,
-   "url": "https://lastbottlewines.com/products/champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-07.jpg?v=1795664822",
-   "sku": "1007153-001",
-   "free_ship": 1,
-   "published_at": "2026-12-11T14:50:05-08:00"
   },
   {
    "ids": [
