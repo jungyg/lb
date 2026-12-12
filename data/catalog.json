@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:30:16Z",
+ "updated": "2026-12-12T15:33:13Z",
  "offer": {
   "handle": "jean-luc-colombo-la-divine-cote-rotie-2023",
   "collection": "marathon",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 11074861924636,
+   "title": "Paul Hobbs Pinot Noir Goldrock Estate West Sonoma Coast Sonoma County 2022",
+   "handle": "paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022",
+   "url": "https://lastbottlewines.com/products/paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022",
+   "status": "other",
+   "available": true,
+   "price": 70.0,
+   "retail": 90.0,
+   "discount": 22,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012230",
+   "variant_id": 54961884758300,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-102-2.jpg?v=1796697615",
+   "published_at": "2026-12-12T07:30:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:33:13Z"
+  },
   {
    "id": 10942601724188,
    "title": "Domaine de La Maison Carrée Savagnin Auvernier Neuchâtel 2020",
@@ -126,29 +150,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T15:18:19Z"
-  },
-  {
-   "id": 10979763683612,
-   "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2017",
-   "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
-   "url": "https://lastbottlewines.com/products/breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
-   "status": "other",
-   "available": true,
-   "price": 25.0,
-   "retail": 80.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000632",
-   "variant_id": 54574716518684,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40.jpg?v=1795573050",
-   "published_at": "2026-12-12T07:09:11-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T15:09:18Z"
   },
   {
    "id": 10796090786076,
