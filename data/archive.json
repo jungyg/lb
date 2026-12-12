@@ -1,6 +1,54 @@
 {
- "current": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
+ "current": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
  "offers": [
+  {
+   "ids": [
+    10941470343452
+   ],
+   "handles": [
+    "ca-rome-rapet-barolo-2018"
+   ],
+   "first_seen": "2026-12-12T04:43:48Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 48.0,
+   "retail": 100.0,
+   "discount": 52,
+   "title": "Ca Rome Rapet Barolo 2018",
+   "vintage": 2018,
+   "url": "https://lastbottlewines.com/products/ca-rome-rapet-barolo-2018",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-54.jpg?v=1787099531",
+   "sku": "1010262",
+   "free_ship": 1,
+   "published_at": "2026-12-11T20:42:19-08:00"
+  },
+  {
+   "ids": [
+    10941454024988
+   ],
+   "handles": [
+    "10-ninths-estate-pinot-noir-radius-blend-stanta-rita-hills-2022"
+   ],
+   "first_seen": "2026-12-12T04:43:48Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 13.0,
+   "retail": 45.0,
+   "discount": 71,
+   "title": "10 Ninths Estate Pinot Noir Radius Blend Stanta Rita Hills 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/10-ninths-estate-pinot-noir-radius-blend-stanta-rita-hills-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-35_9ced357c-b191-4e85-82d4-3e3eb87459e6.jpg?v=1787195281",
+   "sku": "1012305",
+   "free_ship": 1,
+   "published_at": "2026-12-11T20:34:57-08:00"
+  },
   {
    "ids": [
     10776137269532
@@ -13,7 +61,7 @@
    "statuses": [
     "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 19.0,
    "retail": 60.0,
    "discount": 68,
@@ -2408,7 +2456,8 @@
    ],
    "first_seen": "2026-12-11T19:04:20Z",
    "featured": [
-    "2026-12-11T19:13:25Z"
+    "2026-12-11T19:13:25Z",
+    "2026-12-12T04:43:48Z"
    ],
    "statuses": [
     "other"
@@ -15665,9 +15714,10 @@
    "first_seen": "2026-12-03T22:15:25Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 49.0,
    "retail": 80.0,
    "discount": 39,

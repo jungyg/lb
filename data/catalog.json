@@ -1,12 +1,109 @@
 {
- "updated": "2026-12-12T04:22:47Z",
+ "updated": "2026-12-12T04:43:48Z",
  "offer": {
-  "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
+  "handle": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10941470343452,
+   "title": "Ca Rome Rapet Barolo 2018",
+   "handle": "ca-rome-rapet-barolo-2018",
+   "url": "https://lastbottlewines.com/products/ca-rome-rapet-barolo-2018",
+   "status": "other",
+   "available": true,
+   "price": 48.0,
+   "retail": 100.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010262",
+   "variant_id": 54425090654492,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-54.jpg?v=1787099531",
+   "published_at": "2026-12-11T20:42:19-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:43:48Z"
+  },
+  {
+   "id": 10941454024988,
+   "title": "10 Ninths Estate Pinot Noir Radius Blend Stanta Rita Hills 2022",
+   "handle": "10-ninths-estate-pinot-noir-radius-blend-stanta-rita-hills-2022",
+   "url": "https://lastbottlewines.com/products/10-ninths-estate-pinot-noir-radius-blend-stanta-rita-hills-2022",
+   "status": "other",
+   "available": true,
+   "price": 13.0,
+   "retail": 45.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012305",
+   "variant_id": 54425044320540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-35_9ced357c-b191-4e85-82d4-3e3eb87459e6.jpg?v=1787195281",
+   "published_at": "2026-12-11T20:34:57-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:43:48Z"
+  },
+  {
+   "id": 11047185482012,
+   "title": "Champagne Philippe Clerget Cuvée Prestigieuse Brut NV",
+   "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 80.0,
+   "discount": 39,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008789",
+   "variant_id": 54862004945180,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePhilippeClergetCuveePrestigieuseBrutNV_1008789_LB_BottleShot-14.jpg?v=1795665402",
+   "published_at": "2026-12-11T20:29:07-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:43:48Z"
+  },
+  {
+   "id": 10936551178524,
+   "title": "Grape Culture Cabernet Sauvignon Veeder Mount Veeder Napa Valley 2023",
+   "handle": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 175.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000041",
+   "variant_id": 54413160415516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-24.jpg?v=1796093254",
+   "published_at": "2026-12-11T20:25:37-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:43:48Z"
+  },
   {
    "id": 10979819258140,
    "title": "Reta Quebrada Chalinga Limari 2021",
@@ -26,8 +123,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_741a8ed5-678b-4c8c-a2e5-ebf4cdfe69c0.jpg?v=1796194040",
    "published_at": "2026-12-11T20:20:54-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T04:22:47Z"
   },
@@ -51,151 +147,9 @@
    "published_at": "2026-12-11T20:17:50-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-12T04:19:47Z"
-  },
-  {
-   "id": 11081874243868,
-   "title": "Cordant Red Blend Maniacal Central Coast 2023",
-   "handle": "cordant-red-blend-maniacal-central-coast-2023",
-   "url": "https://lastbottlewines.com/products/cordant-red-blend-maniacal-central-coast-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 48.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000964",
-   "variant_id": 54988737315100,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_b900fecb-6499-41e4-86f0-6a26b1a2318e.jpg?v=1796444699",
-   "published_at": "2026-12-11T20:15:42-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T04:16:37Z"
-  },
-  {
-   "id": 11081712795932,
-   "title": "E. Guigal La Landonne Côte-Rôtie 2021",
-   "handle": "e-guigal-la-landonne-cote-rotie-2021",
-   "url": "https://lastbottlewines.com/products/e-guigal-la-landonne-cote-rotie-2021",
-   "status": "other",
-   "available": true,
-   "price": 390.0,
-   "retail": 622.0,
-   "discount": 37,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001039",
-   "variant_id": 54988333351196,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-34_50705531-727d-4fc4-85c7-56338b50256a.jpg?v=1796700715",
-   "published_at": "2026-12-11T20:14:19-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T04:16:37Z"
-  },
-  {
-   "id": 10988728287516,
-   "title": "Mullan Road Chardonnay Royal Slope 2023",
-   "handle": "mullan-road-chardonnay-royal-slope-2023",
-   "url": "https://lastbottlewines.com/products/mullan-road-chardonnay-royal-slope-2023",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 35.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000625",
-   "variant_id": 54623748522268,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
-   "published_at": "2026-12-11T20:10:57-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T04:13:37Z"
-  },
-  {
-   "id": 10980516102428,
-   "title": "Prince Hill Vineyards Pinot Noir Willamette Valley 2023",
-   "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
-   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-willamette-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 70.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000695",
-   "variant_id": 54577355718940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
-   "published_at": "2026-12-11T20:10:49-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T04:13:37Z"
-  },
-  {
-   "id": 10979763650844,
-   "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2018",
-   "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
-   "url": "https://lastbottlewines.com/products/breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 80.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000633",
-   "variant_id": 54574716485916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-35_cb5d6e05-885d-4ee7-99b1-6c564953803c.jpg?v=1795573462",
-   "published_at": "2026-12-11T20:10:11-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T04:13:37Z"
-  },
-  {
-   "id": 10940401713436,
-   "title": "Seabold Mourvèdre Rodnick Farm Vineyard Chalone 2020",
-   "handle": "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
-   "url": "https://lastbottlewines.com/products/seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 40.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000116",
-   "variant_id": 54423195386140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_3.jpg?v=1786732337",
-   "published_at": "2026-12-11T20:09:26-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T04:13:37Z"
   },
   {
    "id": 10776137269532,
@@ -219,7 +173,8 @@
     "display:no-seo",
     "freeship:1",
     "freeship:6",
-    "last-bottle-credit-awarded"
+    "last-bottle-credit-awarded",
+    "Marathon"
    ],
    "first_seen": "2026-12-12T04:13:37Z"
   },
