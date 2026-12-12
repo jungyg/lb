@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:50:37Z",
+ "updated": "2026-12-12T07:53:37Z",
  "offer": {
   "handle": "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
   "collection": "marathon",
@@ -150,53 +150,6 @@
    "tags": [
     "freeship:1",
     "freeship:6"
-   ],
-   "first_seen": "2026-12-12T07:44:35Z"
-  },
-  {
-   "id": 11081874374940,
-   "title": "Cordant Red Blend Indocile Central Coast 2024",
-   "handle": "cordant-red-blend-indocile-central-coast-2024",
-   "url": "https://lastbottlewines.com/products/cordant-red-blend-indocile-central-coast-2024",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 48.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000961",
-   "variant_id": 54988737544476,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_78084013-1b97-4e6c-bf92-5ee5b90a0e2a.jpg?v=1796444885",
-   "published_at": "2026-12-11T23:25:34-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T07:44:35Z"
-  },
-  {
-   "id": 11047186039068,
-   "title": "Ca'Erto La Diva Bollicina Verona Garganega Frizzante IGT 2023",
-   "handle": "ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
-   "url": "https://lastbottlewines.com/products/ca-erto-la-diva-bollicina-verona-garganega-frizzante-igt-2023",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 25.0,
-   "discount": 44,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1006536",
-   "variant_id": 54862005502236,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CaErtoLaDivaBollicinaVeronaGarganegaFrizzanteIGT2023_1006536_LB_BottleShot-11.jpg?v=1795662133",
-   "published_at": "2026-12-11T23:20:44-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
    ],
    "first_seen": "2026-12-12T07:44:35Z"
   },
