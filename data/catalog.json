@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T03:46:40Z",
+ "updated": "2026-12-12T03:49:37Z",
  "offer": {
-  "handle": "north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
+  "handle": "famille-chaudiere-le-paradou-cinsault-rose-mediterranee-2024",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11053053083932,
+   "title": "POE Pinot Noir Van der Kamp Vineyard Sonoma Mountain 2022",
+   "handle": "poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
+   "url": "https://lastbottlewines.com/products/poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000933",
+   "variant_id": 54889900966172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20_e2ce37f6-ec46-4517-8520-40d6102b457a.jpg?v=1796791852",
+   "published_at": "2026-12-11T19:48:30-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:49:37Z"
+  },
   {
    "id": 10873691930908,
    "title": "Maison Roche de Bellene Vieilles Vignes Meursault 2022",
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_c86d3360-ab42-4714-8f0e-3a0e9b461480.jpg?v=1796702000",
    "published_at": "2026-12-11T19:41:35-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:46:40Z"
   },
@@ -220,30 +243,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T03:28:32Z"
-  },
-  {
-   "id": 10661017387292,
-   "title": "Chateau Grand Clapeau Olivier Haut-Medoc 2010",
-   "handle": "chateau-grand-clapeau-olivier-haut-medoc-2010",
-   "url": "https://lastbottlewines.com/products/chateau-grand-clapeau-olivier-haut-medoc-2010",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 25.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2010,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LB2688",
-   "variant_id": 53345962852636,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB2688-7288.jpg?v=1769374206",
-   "published_at": "2026-12-11T19:14:15-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-12T03:25:29Z"
   },
   {
    "id": 10721060815132,
