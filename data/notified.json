@@ -1,6 +1,6 @@
 {
  "bottle": {
-  "handle": "beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
+  "handle": "crescere-chardonnay-sonoma-coast-2018",
   "sent": {
    "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022": "2026-12-11T16:40:54Z",
    "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020": "2026-12-12T04:19:47Z",
@@ -13,8 +13,6 @@
    "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022": "2026-12-12T05:25:53Z",
    "sinnet-extended-tirage-brut-nature-north-coast-2018": "2026-12-12T10:08:49Z",
    "mullan-road-red-blend-winemaker-selection-royal-slope-2021": "2026-12-11T16:04:19Z",
-   "conn-creek-cabernet-sauvignon-cuvee-collins-napa-valley-2021": "2026-12-11T15:49:11Z",
-   "romuald-valot-aloxe-corton-2023": "2026-12-11T15:52:12Z",
    "mystery-red-blend-spring-mountain-district-napa-valley-2014": "2026-12-11T16:46:58Z",
    "iris-vineyards-chardonnay-willamette-valley-2021": "2026-12-12T13:57:11Z",
    "bold-pinot-noir-monterey-2023": "2026-12-11T16:31:44Z",
@@ -138,7 +136,8 @@
    "famiglia-fusi-tenute-fusi-vermentino-toscana-2025": "2026-12-12T15:36:13Z",
    "paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022": "2026-12-12T15:39:15Z",
    "domaine-de-la-maison-carree-savagnin-auvernier-neuchatel-2020": "2026-12-12T15:42:16Z",
-   "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024": "2026-12-12T15:45:15Z"
+   "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024": "2026-12-12T15:45:15Z",
+   "crescere-chardonnay-sonoma-coast-2018": "2026-12-12T15:54:20Z"
   }
  },
  "bubbles": {
