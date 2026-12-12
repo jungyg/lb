@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:56:38Z",
+ "updated": "2026-12-12T07:59:45Z",
  "offer": {
   "handle": "champagne-camille-jacquet-rose-brut-nv",
   "collection": "marathon",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10979815719196,
+   "title": "Seckinger Riesling Vom Löss Pfalz 2021",
+   "handle": "seckinger-riesling-vom-loss-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-riesling-vom-loss-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 20.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000363",
+   "variant_id": 54574847787292,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-11_7e5042ba-2fe6-4b10-abe4-8f86d4254c54.jpg?v=1796435449",
+   "published_at": "2026-12-11T23:56:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T07:59:45Z"
+  },
   {
    "id": 10980491755804,
    "title": "Famille Chaudiere Rosé Le Paradou Côtes de Provence 2024",
@@ -125,30 +149,6 @@
    "published_at": "2026-12-11T23:37:13-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-12T07:44:35Z"
-  },
-  {
-   "id": 10744257085724,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2017 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 199.0,
-   "retail": 750.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012979",
-   "variant_id": 53796680270108,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012979_LB_BottleShot-6.jpg?v=1787766153",
-   "published_at": "2026-12-11T23:30:39-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
    ],
    "first_seen": "2026-12-12T07:44:35Z"
   },
