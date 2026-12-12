@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-12T13:54:14Z",
+ "updated": "2026-12-12T13:57:11Z",
  "offer": {
-  "handle": "il-molino-di-grace-chianti-classico-2024",
+  "handle": "iris-vineyards-chardonnay-willamette-valley-2021",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10887329644828,
+   "title": "Stuhlmuller Vineyards Cabernet Sauvignon Reserve Alexander Valley 2023",
+   "handle": "stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023",
+   "url": "https://lastbottlewines.com/products/stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 125.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000020",
+   "variant_id": 54268624142620,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Stuhlmuller_CSV23_Reserve_Alexander_Valley_2000020_LB_BottleShot.jpg?v=1787590333",
+   "published_at": "2026-12-12T05:56:59-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:57:11Z"
+  },
   {
    "id": 10873372410140,
    "title": "Smith & Sheth CRU Sauvignon Blanc Wairau Marlborough 2024",
@@ -124,8 +150,7 @@
    "published_at": "2026-12-12T05:33:08-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
-    "Marathon"
+    "freeship:4"
    ],
    "first_seen": "2026-12-12T13:36:07Z"
   },
@@ -151,30 +176,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T13:30:05Z"
-  },
-  {
-   "id": 10660910924060,
-   "title": "La Massa Asiram Toscana 2019",
-   "handle": "la-massa-asiram-toscana-2019",
-   "url": "https://lastbottlewines.com/products/la-massa-asiram-toscana-2019",
-   "status": "other",
-   "available": true,
-   "price": 279.0,
-   "retail": 400.0,
-   "discount": 30,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008444",
-   "variant_id": 53345811988764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/La_Massa_Asiram_Toscana_2019_1008444_LB_BottleShot.jpg?v=1787589047",
-   "published_at": "2026-12-12T05:22:06-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-12T13:24:04Z"
   },
   {
    "id": 10800251830556,
