@@ -1,6 +1,32 @@
 {
- "current": "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
+ "current": "benoit-chauveau-silex-coteaux-du-giennois-blanc-2024",
  "offers": [
+  {
+   "ids": [
+    10964230799644
+   ],
+   "handles": [
+    "benoit-chauveau-silex-coteaux-du-giennois-blanc-2024"
+   ],
+   "first_seen": "2026-12-12T21:25:08Z",
+   "featured": [
+    "2026-12-12T22:01:13Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 19.0,
+   "retail": 32.0,
+   "discount": 41,
+   "title": "Benoit Chauveau Silex Coteaux du Giennois Blanc 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/benoit-chauveau-silex-coteaux-du-giennois-blanc-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/BenoitChauveau_LB_BottleShot.jpg?v=1795119510",
+   "sku": "1013803",
+   "free_ship": 1,
+   "published_at": "2026-12-12T13:24:03-08:00"
+  },
   {
    "ids": [
     10982385647900
@@ -13,7 +39,8 @@
     "2026-12-12T21:52:13Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 39.0,
@@ -126,30 +153,6 @@
    "sku": "1008992",
    "free_ship": 1,
    "published_at": "2026-12-12T13:23:52-08:00"
-  },
-  {
-   "ids": [
-    10964230799644
-   ],
-   "handles": [
-    "benoit-chauveau-silex-coteaux-du-giennois-blanc-2024"
-   ],
-   "first_seen": "2026-12-12T21:25:08Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 19.0,
-   "retail": 32.0,
-   "discount": 41,
-   "title": "Benoit Chauveau Silex Coteaux du Giennois Blanc 2024",
-   "vintage": 2024,
-   "url": "https://lastbottlewines.com/products/benoit-chauveau-silex-coteaux-du-giennois-blanc-2024",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/BenoitChauveau_LB_BottleShot.jpg?v=1795119510",
-   "sku": "1013803",
-   "free_ship": 1,
-   "published_at": "2026-12-12T13:24:03-08:00"
   },
   {
    "ids": [
@@ -19882,7 +19885,8 @@
    "first_seen": "2026-10-22T19:00:22Z",
    "featured": [],
    "statuses": [
-    "pdp"
+    "pdp",
+    "dailyoffer"
    ],
    "marathon": false,
    "price": 49.0,
