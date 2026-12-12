@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:03:30Z",
+ "updated": "2026-12-12T16:06:23Z",
  "offer": {
   "handle": "champagne-philippe-glavier-blanc-de-blancs-la-grace-dalphael-brut-nature-grand-cru-nv-nd",
   "collection": "homepage",
@@ -1969,27 +1969,6 @@
    "variant_id": 48908104859963,
    "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/GinglinerFix_1000751_BottleShot.jpg?v=1733960594",
    "published_at": "2026-07-14T14:53:14-07:00",
-   "tags": [],
-   "first_seen": null
-  },
-  {
-   "id": 14945363558769,
-   "title": "Champagne Franck Pascal Fluence Brut Nature NV",
-   "handle": "champagne-franck-pascal-fluence-brut-nature-nv-disg-2022",
-   "url": "https://lastbubbles.com/products/champagne-franck-pascal-fluence-brut-nature-nv-disg-2022",
-   "status": "other",
-   "available": false,
-   "price": 55.0,
-   "retail": 90.0,
-   "discount": 39,
-   "free_ship": null,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1008768",
-   "variant_id": 52129152565617,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/FranckPascal_BRT_1008768-001_BottleShot_7de484bd-194e-4f27-8be9-6553a6afe309.jpg?v=1754700358",
-   "published_at": "2026-07-14T14:48:52-07:00",
    "tags": [],
    "first_seen": null
   },
