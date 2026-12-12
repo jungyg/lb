@@ -1,6 +1,33 @@
 {
- "current": "smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024",
+ "current": "stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023",
  "offers": [
+  {
+   "ids": [
+    10887329644828
+   ],
+   "handles": [
+    "stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023"
+   ],
+   "first_seen": "2026-11-12T18:45:17Z",
+   "featured": [
+    "2026-12-12T14:18:10Z"
+   ],
+   "statuses": [
+    "dailyoffer",
+    "other"
+   ],
+   "marathon": true,
+   "price": 39.0,
+   "retail": 125.0,
+   "discount": 69,
+   "title": "Stuhlmuller Vineyards Cabernet Sauvignon Reserve Alexander Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Stuhlmuller_CSV23_Reserve_Alexander_Valley_2000020_LB_BottleShot.jpg?v=1787590333",
+   "sku": "2000020",
+   "free_ship": 3,
+   "published_at": "2026-11-12T10:37:32-08:00"
+  },
   {
    "ids": [
     10847014158620
@@ -17331,31 +17358,6 @@
    "sku": "1013762",
    "free_ship": 4,
    "published_at": "2026-11-13T09:56:02-08:00"
-  },
-  {
-   "ids": [
-    10887329644828
-   ],
-   "handles": [
-    "stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023"
-   ],
-   "first_seen": "2026-11-12T18:45:17Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer",
-    "other"
-   ],
-   "marathon": true,
-   "price": 39.0,
-   "retail": 125.0,
-   "discount": 69,
-   "title": "Stuhlmuller Vineyards Cabernet Sauvignon Reserve Alexander Valley 2023",
-   "vintage": 2023,
-   "url": "https://lastbottlewines.com/products/stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Stuhlmuller_CSV23_Reserve_Alexander_Valley_2000020_LB_BottleShot.jpg?v=1787590333",
-   "sku": "2000020",
-   "free_ship": 3,
-   "published_at": "2026-11-12T10:37:32-08:00"
   },
   {
    "ids": [
