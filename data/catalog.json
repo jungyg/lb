@@ -1,12 +1,133 @@
 {
- "updated": "2026-12-12T22:58:16Z",
+ "updated": "2026-12-12T23:01:15Z",
  "offer": {
-  "handle": "champagne-sleeper-brut-grand-cru-nv",
+  "handle": "kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10988653052188,
+   "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
+   "handle": "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 11.0,
+   "retail": 25.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000726",
+   "variant_id": 54623539822876,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15.jpg?v=1795652289",
+   "published_at": "2026-12-12T15:00:35-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z"
+  },
+  {
+   "id": 11031224090908,
+   "title": "Mi Sueño Cabernet Sauvignon Dos Sueños Vineyard Rutherford Napa Valley 2021",
+   "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 42.0,
+   "retail": 125.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000900",
+   "variant_id": 54803602997532,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_0ffc52b1-339f-4983-8d6d-3ed234ce62ad.jpg?v=1796338119",
+   "published_at": "2026-12-12T15:00:31-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z"
+  },
+  {
+   "id": 11000487379228,
+   "title": "Lamborn Family Cabernet Sauvignon Bianchini Vineyards Atlas Peak Napa Valley 2023",
+   "handle": "lamborn-family-cabernet-sauvignon-bianchini-vineyards-atlas-peak-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/lamborn-family-cabernet-sauvignon-bianchini-vineyards-atlas-peak-napa-valley-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 38.0,
+   "retail": 150.0,
+   "discount": 75,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000732",
+   "variant_id": 54665924313372,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-4_4dffd0a1-71e8-47f0-a1b9-8ae84a13b8ff.jpg?v=1796097216",
+   "published_at": "2026-12-12T15:00:28-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z"
+  },
+  {
+   "id": 11109339070748,
+   "title": "Stag's Leap Wine Cellars Cabernet Sauvignon Armillary Napa Valley 2021",
+   "handle": "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 69.0,
+   "retail": 185.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001114",
+   "variant_id": 55069070754076,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-02_d1f4590f-509b-4152-b2f5-86c5f720a617.jpg?v=1796852126",
+   "published_at": "2026-12-12T15:00:23-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z"
+  },
+  {
+   "id": 10776091590940,
+   "title": "Kapcsándy Cabernet Franc Rapszodia Yountville Napa Valley 2022",
+   "handle": "kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 149.0,
+   "retail": 350.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013486",
+   "variant_id": 53936553099548,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7565_5b59f522-6361-496f-9844-eccaea8d6e9e.jpg?v=1797058074",
+   "published_at": "2026-12-12T15:00:00-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z"
+  },
   {
    "id": 10941444915484,
    "title": "Alphonse Mellot Edmond Sancerre 2023",
@@ -108,7 +229,7 @@
    "title": "Champagne Sleeper Brut Grand Cru NV",
    "handle": "champagne-sleeper-brut-grand-cru-nv",
    "url": "https://lastbottlewines.com/products/champagne-sleeper-brut-grand-cru-nv",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 49.0,
    "retail": 120.0,
@@ -123,8 +244,7 @@
    "published_at": "2026-12-12T14:00:12-08:00",
    "tags": [
     "display:no-seo",
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T22:01:13Z"
   },

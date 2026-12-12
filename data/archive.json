@@ -1,6 +1,128 @@
 {
- "current": "champagne-sleeper-brut-grand-cru-nv",
+ "current": "kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
  "offers": [
+  {
+   "ids": [
+    11109339070748
+   ],
+   "handles": [
+    "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 69.0,
+   "retail": 185.0,
+   "discount": 63,
+   "title": "Stag's Leap Wine Cellars Cabernet Sauvignon Armillary Napa Valley 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-02_d1f4590f-509b-4152-b2f5-86c5f720a617.jpg?v=1796852126",
+   "sku": "2001114",
+   "free_ship": 1,
+   "published_at": "2026-12-12T15:00:23-08:00"
+  },
+  {
+   "ids": [
+    11031224090908
+   ],
+   "handles": [
+    "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 42.0,
+   "retail": 125.0,
+   "discount": 66,
+   "title": "Mi Sueño Cabernet Sauvignon Dos Sueños Vineyard Rutherford Napa Valley 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_0ffc52b1-339f-4983-8d6d-3ed234ce62ad.jpg?v=1796338119",
+   "sku": "2000900",
+   "free_ship": 1,
+   "published_at": "2026-12-12T15:00:31-08:00"
+  },
+  {
+   "ids": [
+    11000487379228
+   ],
+   "handles": [
+    "lamborn-family-cabernet-sauvignon-bianchini-vineyards-atlas-peak-napa-valley-2023"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 38.0,
+   "retail": 150.0,
+   "discount": 75,
+   "title": "Lamborn Family Cabernet Sauvignon Bianchini Vineyards Atlas Peak Napa Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/lamborn-family-cabernet-sauvignon-bianchini-vineyards-atlas-peak-napa-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-4_4dffd0a1-71e8-47f0-a1b9-8ae84a13b8ff.jpg?v=1796097216",
+   "sku": "2000732",
+   "free_ship": 1,
+   "published_at": "2026-12-12T15:00:28-08:00"
+  },
+  {
+   "ids": [
+    10988653052188
+   ],
+   "handles": [
+    "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 11.0,
+   "retail": 25.0,
+   "discount": 56,
+   "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15.jpg?v=1795652289",
+   "sku": "2000726",
+   "free_ship": 1,
+   "published_at": "2026-12-12T15:00:35-08:00"
+  },
+  {
+   "ids": [
+    10776091590940
+   ],
+   "handles": [
+    "kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z",
+   "featured": [
+    "2026-12-12T23:01:15Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 149.0,
+   "retail": 350.0,
+   "discount": 57,
+   "title": "Kapcsándy Cabernet Franc Rapszodia Yountville Napa Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7565_5b59f522-6361-496f-9844-eccaea8d6e9e.jpg?v=1797058074",
+   "sku": "1013486",
+   "free_ship": 1,
+   "published_at": "2026-12-12T15:00:00-08:00"
+  },
   {
    "ids": [
     10762702717212
@@ -14,7 +136,8 @@
    ],
    "statuses": [
     "pdp",
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 49.0,
