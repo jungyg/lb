@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:51:16Z",
+ "updated": "2026-12-12T14:54:15Z",
  "offer": {
   "handle": "michel-schlumberger-chardonnay-la-brume-dry-creek-valley-2021",
   "collection": "marathon",
@@ -151,29 +151,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T14:24:08Z"
-  },
-  {
-   "id": 11047185645852,
-   "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
-   "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 40.0,
-   "discount": 35,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008931",
-   "variant_id": 54862005109020,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
-   "published_at": "2026-12-12T06:18:10-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T14:18:10Z"
   },
   {
    "id": 10800251830556,
