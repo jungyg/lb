@@ -1,12 +1,84 @@
 {
- "updated": "2026-12-12T15:33:13Z",
+ "updated": "2026-12-12T15:36:13Z",
  "offer": {
-  "handle": "jean-luc-colombo-la-divine-cote-rotie-2023",
+  "handle": "famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11005809852700,
+   "title": "Amista Chardonnay Morningsong Vineyard Dry Creek Valley 2023",
+   "handle": "amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
+   "url": "https://lastbottlewines.com/products/amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 42.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000756",
+   "variant_id": 54681687818524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6.jpg?v=1795561850",
+   "published_at": "2026-12-12T07:35:05-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:36:13Z"
+  },
+  {
+   "id": 10820831183132,
+   "title": "TOR Wines Cabernet Sauvignon Vaca Ridge Vineyard Napa Valley 2021",
+   "handle": "tor-wines-cabernet-sauvignon-vaca-ridge-vineyard-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/tor-wines-cabernet-sauvignon-vaca-ridge-vineyard-napa-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 140.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014090",
+   "variant_id": 54055823114524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-14.jpg?v=1786055025",
+   "published_at": "2026-12-12T07:34:16-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:36:13Z"
+  },
+  {
+   "id": 10983115981084,
+   "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
+   "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+   "url": "https://lastbottlewines.com/products/bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 18.0,
+   "discount": 33,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000706",
+   "variant_id": 54600477311260,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
+   "published_at": "2026-12-12T07:33:46-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:36:13Z"
+  },
   {
    "id": 11074861924636,
    "title": "Paul Hobbs Pinot Noir Goldrock Estate West Sonoma Coast Sonoma County 2022",
@@ -82,30 +154,6 @@
    "first_seen": "2026-12-12T14:51:16Z"
   },
   {
-   "id": 9658971881756,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Rancho El Adobe Vineyard Chiles Valley Napa Valley 2014",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 160.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2014,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000927",
-   "variant_id": 49891389440284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKXOY2R-924320.jpg?v=1726272797",
-   "published_at": "2026-12-12T07:17:41-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T15:18:19Z"
-  },
-  {
    "id": 11047020429596,
    "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
    "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
@@ -123,29 +171,6 @@
    "variant_id": 54861613302044,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-49_e29d6f54-5667-4ca5-9e54-e44c5fc926f1.jpg?v=1795830934",
    "published_at": "2026-12-12T07:17:15-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T15:18:19Z"
-  },
-  {
-   "id": 10958674133276,
-   "title": "Domaine Jean-Marc Bernhard Riesling Alsace 2024",
-   "handle": "domaine-jean-marc-bernhard-riesling-alsace-2024",
-   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-riesling-alsace-2024",
-   "status": "other",
-   "available": true,
-   "price": 21.0,
-   "retail": 40.0,
-   "discount": 48,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015258",
-   "variant_id": 54475794219292,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-69_15d705e6-3600-4d48-9b0a-3e49dcfe31b8.jpg?v=1795724305",
-   "published_at": "2026-12-12T07:16:54-08:00",
    "tags": [
     "freeship:1"
    ],
@@ -171,8 +196,7 @@
    "published_at": "2026-12-12T07:09:01-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
-    "Marathon"
+    "freeship:3"
    ],
    "first_seen": "2026-12-12T15:09:18Z"
   },

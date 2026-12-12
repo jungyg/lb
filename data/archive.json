@@ -1,6 +1,30 @@
 {
- "current": "jean-luc-colombo-la-divine-cote-rotie-2023",
+ "current": "famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
  "offers": [
+  {
+   "ids": [
+    10820831183132
+   ],
+   "handles": [
+    "tor-wines-cabernet-sauvignon-vaca-ridge-vineyard-napa-valley-2021"
+   ],
+   "first_seen": "2026-12-12T15:36:13Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 69.0,
+   "retail": 140.0,
+   "discount": 51,
+   "title": "TOR Wines Cabernet Sauvignon Vaca Ridge Vineyard Napa Valley 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/tor-wines-cabernet-sauvignon-vaca-ridge-vineyard-napa-valley-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-14.jpg?v=1786055025",
+   "sku": "1014090",
+   "free_ship": 1,
+   "published_at": "2026-12-12T07:34:16-08:00"
+  },
   {
    "ids": [
     10958674133276
@@ -11507,7 +11531,8 @@
    ],
    "first_seen": "2026-09-23T16:15:17Z",
    "featured": [
-    "2026-12-11T01:17:08Z"
+    "2026-12-11T01:17:08Z",
+    "2026-12-12T15:36:13Z"
    ],
    "statuses": [
     "dailyoffer",
