@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T19:58:14Z",
+ "updated": "2026-12-12T20:01:09Z",
  "offer": {
-  "handle": "roberto-voerzio-nebbiolo-langhe-2023",
+  "handle": "cupano-brunello-di-montalcino-2020",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -109,7 +109,7 @@
    "title": "Roberto Voerzio Nebbiolo Langhe 2023",
    "handle": "roberto-voerzio-nebbiolo-langhe-2023",
    "url": "https://lastbottlewines.com/products/roberto-voerzio-nebbiolo-langhe-2023",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 30.0,
    "retail": 60.0,
@@ -123,8 +123,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Roberto_Voerzio_1012258_LB_BottleShot.jpg?v=1780676870",
    "published_at": "2026-12-12T11:30:21-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T19:31:05Z"
   },
@@ -488,7 +487,7 @@
    "title": "Agricola Molino Ausario Barbaresco 2022",
    "handle": "agricola-molino-ausario-barbaresco-2022",
    "url": "https://lastbottlewines.com/products/agricola-molino-ausario-barbaresco-2022",
-   "status": "pdp",
+   "status": "dailyoffer",
    "available": true,
    "price": 35.0,
    "retail": 70.0,
@@ -503,6 +502,7 @@
    "published_at": "2026-08-24T11:57:49-07:00",
    "tags": [
     "freeship:1",
+    "status:dailyoffer",
     "status:pdp",
     "status:pdp_ad"
    ],

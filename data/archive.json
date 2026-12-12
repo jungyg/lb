@@ -1,6 +1,32 @@
 {
- "current": "roberto-voerzio-nebbiolo-langhe-2023",
+ "current": "cupano-brunello-di-montalcino-2020",
  "offers": [
+  {
+   "ids": [
+    10724872782108
+   ],
+   "handles": [
+    "cupano-brunello-di-montalcino-2020"
+   ],
+   "first_seen": "2026-12-12T19:31:05Z",
+   "featured": [
+    "2026-12-12T20:01:09Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 109.0,
+   "retail": 170.0,
+   "discount": 36,
+   "title": "Cupano Brunello di Montalcino 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/cupano-brunello-di-montalcino-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7754_bdf39421-22a8-4e27-9162-efe2e97108b9.jpg?v=1797054490",
+   "sku": "1011492",
+   "free_ship": 1,
+   "published_at": "2026-12-12T11:30:24-08:00"
+  },
   {
    "ids": [
     10830746550556
@@ -37,7 +63,8 @@
     "2026-12-12T19:46:11Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 30.0,
@@ -125,30 +152,6 @@
    "sku": "1014117",
    "free_ship": 1,
    "published_at": "2026-12-12T11:30:26-08:00"
-  },
-  {
-   "ids": [
-    10724872782108
-   ],
-   "handles": [
-    "cupano-brunello-di-montalcino-2020"
-   ],
-   "first_seen": "2026-12-12T19:31:05Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 109.0,
-   "retail": 170.0,
-   "discount": 36,
-   "title": "Cupano Brunello di Montalcino 2020",
-   "vintage": 2020,
-   "url": "https://lastbottlewines.com/products/cupano-brunello-di-montalcino-2020",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7754_bdf39421-22a8-4e27-9162-efe2e97108b9.jpg?v=1797054490",
-   "sku": "1011492",
-   "free_ship": 1,
-   "published_at": "2026-12-12T11:30:24-08:00"
   },
   {
    "ids": [
@@ -22775,7 +22778,8 @@
    "first_seen": "2026-09-11T20:07:26Z",
    "featured": [],
    "statuses": [
-    "pdp"
+    "pdp",
+    "dailyoffer"
    ],
    "marathon": false,
    "price": 35.0,
