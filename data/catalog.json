@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-12T12:33:00Z",
+ "updated": "2026-12-12T12:35:59Z",
  "offer": {
-  "handle": "decades-5-cabernet-sauvignon-napa-valley-2023",
+  "handle": "mullan-road-red-blend-winemaker-selection-royal-slope-2022",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10830746485020,
+   "title": "Mystery Red Blend Spring Mountain District Napa Valley 2014",
+   "handle": "mystery-red-blend-spring-mountain-district-napa-valley-2014",
+   "url": "https://lastbottlewines.com/products/mystery-red-blend-spring-mountain-district-napa-valley-2014",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 160.0,
+   "discount": 76,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015440",
+   "variant_id": 54084822794524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064.jpg?v=1781283637",
+   "published_at": "2026-12-12T04:35:34-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T12:35:59Z"
+  },
   {
    "id": 10796090753308,
    "title": "Artesa Red Blend Pinnacle Sonoma Valley 2019",
@@ -125,7 +150,6 @@
     "backup",
     "freeship:1",
     "freeship:2",
-    "Marathon",
     "status:pdp",
     "status:pdp_ad"
    ],
@@ -152,29 +176,6 @@
    "tags": [
     "freeship:1",
     "freeship:2"
-   ],
-   "first_seen": "2026-12-12T12:33:00Z"
-  },
-  {
-   "id": 10660913447196,
-   "title": "San Filippo Brunello di Montalcino Le Lucére Riserva 2019",
-   "handle": "san-filippo-brunello-di-montalcino-le-lucere-riserva-2019",
-   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-riserva-2019",
-   "status": "other",
-   "available": true,
-   "price": 149.0,
-   "retail": 270.0,
-   "discount": 45,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010658",
-   "variant_id": 53345814511900,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010658-166190.jpg?v=1769374695",
-   "published_at": "2026-12-12T04:04:35-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-12T12:33:00Z"
   },
