@@ -1,6 +1,32 @@
 {
- "current": "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
+ "current": "tassi-brunello-di-montalcino-2021",
  "offers": [
+  {
+   "ids": [
+    10830746550556
+   ],
+   "handles": [
+    "tassi-brunello-di-montalcino-2021"
+   ],
+   "first_seen": "2026-12-12T19:46:11Z",
+   "featured": [
+    "2026-12-12T20:43:12Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 59.0,
+   "retail": 125.0,
+   "discount": 53,
+   "title": "Tassi Brunello di Montalcino 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/tassi-brunello-di-montalcino-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Tassi_1013303_LB_BottleShot.jpg?v=1786898062",
+   "sku": "1013303",
+   "free_ship": 1,
+   "published_at": "2026-12-12T11:45:44-08:00"
+  },
   {
    "ids": [
     10978499035420
@@ -128,30 +154,6 @@
    "sku": "1011492",
    "free_ship": 1,
    "published_at": "2026-12-12T11:30:24-08:00"
-  },
-  {
-   "ids": [
-    10830746550556
-   ],
-   "handles": [
-    "tassi-brunello-di-montalcino-2021"
-   ],
-   "first_seen": "2026-12-12T19:46:11Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 59.0,
-   "retail": 125.0,
-   "discount": 53,
-   "title": "Tassi Brunello di Montalcino 2021",
-   "vintage": 2021,
-   "url": "https://lastbottlewines.com/products/tassi-brunello-di-montalcino-2021",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Tassi_1013303_LB_BottleShot.jpg?v=1786898062",
-   "sku": "1013303",
-   "free_ship": 1,
-   "published_at": "2026-12-12T11:45:44-08:00"
   },
   {
    "ids": [
