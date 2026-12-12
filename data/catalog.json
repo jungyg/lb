@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T03:34:28Z",
+ "updated": "2026-12-12T03:46:40Z",
  "offer": {
-  "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
+  "handle": "north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10873691930908,
+   "title": "Maison Roche de Bellene Vieilles Vignes Meursault 2022",
+   "handle": "maison-roche-de-bellene-vieilles-vignes-meursault-2022",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-vieilles-vignes-meursault-2022",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 100.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015360",
+   "variant_id": 54216794013980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-23.jpg?v=1786143591",
+   "published_at": "2026-12-11T19:45:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:46:40Z"
+  },
   {
    "id": 10980491723036,
    "title": "Famille Chaudiere Le Paradou Cinsault Rosé Méditerranée 2024",
@@ -24,12 +48,107 @@
    "sku": "2000045",
    "variant_id": 54577225007388,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000045.jpg?v=1795207361",
-   "published_at": "2026-12-11T19:32:49-08:00",
+   "published_at": "2026-12-11T19:44:04-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
    "first_seen": "2026-12-12T03:34:28Z"
+  },
+  {
+   "id": 10988728189212,
+   "title": "Waypost Red Blend Columbia Valley 2021",
+   "handle": "waypost-red-blend-columbia-valley-2021",
+   "url": "https://lastbottlewines.com/products/waypost-red-blend-columbia-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 25.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000631",
+   "variant_id": 54623748423964,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-31.jpg?v=1795649611",
+   "published_at": "2026-12-11T19:42:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:46:40Z"
+  },
+  {
+   "id": 10981330256156,
+   "title": "Broccardo Barolo Bricco San Pietro 2022",
+   "handle": "broccardo-barolo-bricco-san-pietro-2022",
+   "url": "https://lastbottlewines.com/products/broccardo-barolo-bricco-san-pietro-2022",
+   "status": "other",
+   "available": true,
+   "price": 36.0,
+   "retail": 40.0,
+   "discount": 10,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015262",
+   "variant_id": 54581337096476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_c61ccb3e-4c78-43d0-8288-770d75d1789e.jpg?v=1795661031",
+   "published_at": "2026-12-11T19:41:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:46:40Z"
+  },
+  {
+   "id": 11105362379036,
+   "title": "North Valley Vineyards Pinot Noir Thoma Vineyard Dundee Hills Willamette Valley 2021",
+   "handle": "north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
+   "url": "https://lastbottlewines.com/products/north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 65.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001082",
+   "variant_id": 55050092085532,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_c86d3360-ab42-4714-8f0e-3a0e9b461480.jpg?v=1796702000",
+   "published_at": "2026-12-11T19:41:35-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:46:40Z"
+  },
+  {
+   "id": 11054378025244,
+   "title": "Beau Vigne Cabernet Sauvignon Guest Cottage Napa Valley 2023",
+   "handle": "beau-vigne-cabernet-sauvignon-guest-cottage-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-guest-cottage-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 99.0,
+   "retail": 250.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013464",
+   "variant_id": 54898761335068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-34_d820db62-c76d-428b-894d-c397e3685a52.jpg?v=1796695179",
+   "published_at": "2026-12-11T19:41:25-08:00",
+   "tags": [
+    "freeship:1"
+   ],
+   "first_seen": "2026-12-12T03:46:40Z"
   },
   {
    "id": 10847014027548,
@@ -50,32 +169,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
    "published_at": "2026-12-11T19:30:02-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T03:31:26Z"
-  },
-  {
-   "id": 11005809721628,
-   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2023",
-   "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
-   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 18.0,
-   "retail": 48.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000754",
-   "variant_id": 54681687589148,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-7.jpg?v=1795566223",
-   "published_at": "2026-12-11T19:29:54-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:31:26Z"
   },
@@ -99,33 +193,8 @@
    "published_at": "2026-12-11T19:29:41-08:00",
    "tags": [
     "freeship:1",
-    "Marathon",
     "status:pdp",
     "status:pdp_ad"
-   ],
-   "first_seen": "2026-12-12T03:31:26Z"
-  },
-  {
-   "id": 10962215928092,
-   "title": "Negretti Barolo 2021",
-   "handle": "negretti-barolo-2021",
-   "url": "https://lastbottlewines.com/products/negretti-barolo-2021",
-   "status": "other",
-   "available": true,
-   "price": 32.0,
-   "retail": 60.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014044",
-   "variant_id": 54486490743068,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NegrettiBarolo2021_1014044_LB_BottleShot.jpg?v=1790875211",
-   "published_at": "2026-12-11T19:29:28-08:00",
-   "tags": [
-    "collection:HOL26OT",
-    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:31:26Z"
   },
@@ -153,29 +222,6 @@
    "first_seen": "2026-12-12T03:28:32Z"
   },
   {
-   "id": 10980516266268,
-   "title": "Prince Hill Vineyards Chardonnay Willamette Valley 2022",
-   "handle": "prince-hill-vineyards-chardonnay-willamette-valley-2022",
-   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-chardonnay-willamette-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 75.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000691",
-   "variant_id": 54577355948316,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_a608c9d6-5874-4735-b9c2-6bf7880ff34e.jpg?v=1796240987",
-   "published_at": "2026-12-11T19:16:45-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T03:25:29Z"
-  },
-  {
    "id": 10661017387292,
    "title": "Chateau Grand Clapeau Olivier Haut-Medoc 2010",
    "handle": "chateau-grand-clapeau-olivier-haut-medoc-2010",
@@ -195,8 +241,7 @@
    "published_at": "2026-12-11T19:14:15-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-12T03:25:29Z"
   },
@@ -2308,32 +2353,6 @@
    "published_at": "2026-06-18T12:50:47-07:00",
    "tags": [
     "freeship:3",
-    "status:pastoffer"
-   ],
-   "first_seen": null
-  },
-  {
-   "id": 10828863668508,
-   "title": "Rudius Cabernet Sauvignon Howell Mountain Napa Valley 2023",
-   "handle": "rudius-cabernet-sauvignon-howell-mountain-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/rudius-cabernet-sauvignon-howell-mountain-napa-valley-2023",
-   "status": "pastoffer",
-   "available": false,
-   "price": 39.0,
-   "retail": 132.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013893",
-   "variant_id": 54079734907164,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013893_LB_BottleShot.jpg?v=1780338951",
-   "published_at": "2026-06-02T09:53:24-07:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "last-bottle-credit-awarded",
     "status:pastoffer"
    ],
    "first_seen": null
