@@ -1,5 +1,5 @@
 {
- "current": "kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
+ "current": "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
  "offers": [
   {
    "ids": [
@@ -9,7 +9,9 @@
     "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021"
    ],
    "first_seen": "2026-12-12T23:01:15Z",
-   "featured": [],
+   "featured": [
+    "2026-12-12T23:25:23Z"
+   ],
    "statuses": [
     "dailyoffer"
    ],
@@ -24,6 +26,30 @@
    "sku": "2001114",
    "free_ship": 1,
    "published_at": "2026-12-12T15:00:23-08:00"
+  },
+  {
+   "ids": [
+    10830747304220
+   ],
+   "handles": [
+    "meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2020"
+   ],
+   "first_seen": "2026-12-12T23:25:23Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": false,
+   "price": 39.0,
+   "retail": 150.0,
+   "discount": 74,
+   "title": "Meteor Vineyard Cabernet Sauvignon Perseid Napa Valley 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8610_fe559ddf-9b89-44de-b964-22fde3344e2f.jpg?v=1797099361",
+   "sku": "1012920",
+   "free_ship": 1,
+   "published_at": "2026-12-12T15:24:18-08:00"
   },
   {
    "ids": [
@@ -109,7 +135,8 @@
     "2026-12-12T23:01:15Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 149.0,
