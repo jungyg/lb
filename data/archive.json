@@ -1,6 +1,30 @@
 {
- "current": "ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022",
+ "current": "decades-5-cabernet-sauvignon-napa-valley-2023",
  "offers": [
+  {
+   "ids": [
+    10660913447196
+   ],
+   "handles": [
+    "san-filippo-brunello-di-montalcino-le-lucere-riserva-2019"
+   ],
+   "first_seen": "2026-12-12T12:33:00Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": false,
+   "price": 149.0,
+   "retail": 270.0,
+   "discount": 45,
+   "title": "San Filippo Brunello di Montalcino Le Lucére Riserva 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-riserva-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010658-166190.jpg?v=1769374695",
+   "sku": "1010658",
+   "free_ship": 1,
+   "published_at": "2026-12-12T04:04:35-08:00"
+  },
   {
    "ids": [
     11081712927004
@@ -1005,7 +1029,7 @@
    "statuses": [
     "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 22.0,
    "retail": 65.0,
    "discount": 66,
@@ -1029,7 +1053,7 @@
    "statuses": [
     "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 15.0,
    "retail": 36.0,
    "discount": 58,
@@ -2737,7 +2761,8 @@
    ],
    "first_seen": "2026-09-23T06:30:20Z",
    "featured": [
-    "2026-12-11T19:46:29Z"
+    "2026-12-11T19:46:29Z",
+    "2026-12-12T12:33:00Z"
    ],
    "statuses": [
     "dailyoffer",
