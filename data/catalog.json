@@ -1,12 +1,85 @@
 {
- "updated": "2026-12-12T03:49:37Z",
+ "updated": "2026-12-12T03:52:38Z",
  "offer": {
-  "handle": "famille-chaudiere-le-paradou-cinsault-rose-mediterranee-2024",
+  "handle": "broccardo-barolo-bricco-san-pietro-2022",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10980510368028,
+   "title": "Meteor Vineyard Estate Cabernet Sauvignon Special Family Reserve Coombsville Napa Valley 2019 (Magnum 1.5L)",
+   "handle": "meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2019-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2019-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 219.0,
+   "retail": 750.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000538",
+   "variant_id": 54577310204188,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_9843.jpg?v=1796953258",
+   "published_at": "2026-12-11T19:52:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:52:38Z"
+  },
+  {
+   "id": 10979819225372,
+   "title": "Granite Project Pais Granito Itata Valley 2023",
+   "handle": "granite-project-pais-granito-itata-valley-2023",
+   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000319",
+   "variant_id": 54574857683228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GraniteProjectPaisGranitoItataValley2022_2000319_LB_Marathon.jpg?v=1796163038",
+   "published_at": "2026-12-11T19:51:53-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:52:38Z"
+  },
+  {
+   "id": 10942787748124,
+   "title": "OnQ Cabernet Sauvignon Oakville Napa Valley 2023",
+   "handle": "onq-cabernet-sauvignon-oakville-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/onq-cabernet-sauvignon-oakville-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 215.0,
+   "discount": 82,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000245",
+   "variant_id": 54429008363804,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/OnQ_CSV23_Oakville_NV_2000245_LB_BottleShot_1.jpg?v=1788882726",
+   "published_at": "2026-12-11T19:50:50-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:52:38Z"
+  },
   {
    "id": 11053053083932,
    "title": "POE Pinot Noir Van der Kamp Vineyard Sonoma Mountain 2022",
@@ -74,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000045.jpg?v=1795207361",
    "published_at": "2026-12-11T19:44:04-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:34:28Z"
   },
@@ -98,8 +170,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-31.jpg?v=1795649611",
    "published_at": "2026-12-11T19:42:10-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:46:40Z"
   },
@@ -193,31 +264,6 @@
    "published_at": "2026-12-11T19:30:02-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-12T03:31:26Z"
-  },
-  {
-   "id": 10950060409116,
-   "title": "Adversity Cellars Red Blend Riley’s Napa Valley 2024",
-   "handle": "adversity-cellars-red-blend-rileys-napa-valley-2024",
-   "url": "https://lastbottlewines.com/products/adversity-cellars-red-blend-rileys-napa-valley-2024",
-   "status": "pdp",
-   "available": true,
-   "price": 99.0,
-   "retail": 225.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000051",
-   "variant_id": 54452850819356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000051.jpg?v=1787504542",
-   "published_at": "2026-12-11T19:29:41-08:00",
-   "tags": [
-    "freeship:1",
-    "status:pdp",
-    "status:pdp_ad"
    ],
    "first_seen": "2026-12-12T03:31:26Z"
   },
