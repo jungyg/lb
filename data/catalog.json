@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-12T14:54:15Z",
+ "updated": "2026-12-12T14:57:14Z",
  "offer": {
-  "handle": "michel-schlumberger-chardonnay-la-brume-dry-creek-valley-2021",
+  "handle": "grasso-tiziano-barolo-briccolina-2020",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10847014617372,
+   "title": "Conn Creek Napa Carneros Reserve Chardonnay 2024",
+   "handle": "conn-creek-napa-carneros-reserve-chardonnay-2024",
+   "url": "https://lastbottlewines.com/products/conn-creek-napa-carneros-reserve-chardonnay-2024",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011235",
+   "variant_id": 54137760710940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ConnCreek_1011235_LB_BottleShot.jpg?v=1783702931",
+   "published_at": "2026-12-12T06:55:56-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T14:57:14Z"
+  },
   {
    "id": 10934925099292,
    "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
@@ -124,8 +149,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_4.jpg?v=1787189942",
    "published_at": "2026-12-12T06:27:56-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T14:30:08Z"
   },
