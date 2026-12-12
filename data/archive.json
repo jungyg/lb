@@ -1534,7 +1534,7 @@
    "statuses": [
     "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 18.0,
    "retail": 38.0,
    "discount": 53,
