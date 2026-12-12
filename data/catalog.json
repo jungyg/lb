@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T22:13:15Z",
+ "updated": "2026-12-12T22:16:14Z",
  "offer": {
-  "handle": "benoit-chauveau-silex-coteaux-du-giennois-blanc-2024",
+  "handle": "alphonse-mellot-edmond-sancerre-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10958447935772,
+   "title": "Vivera Etna Bianco 2024",
+   "handle": "vivera-etna-bianco-2024",
+   "url": "https://lastbottlewines.com/products/vivera-etna-bianco-2024",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 22.0,
+   "retail": 45.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013544",
+   "variant_id": 54475204362524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14.jpg?v=1795650027",
+   "published_at": "2026-12-12T14:15:25-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T22:16:14Z"
+  },
   {
    "id": 10762702717212,
    "title": "Champagne Sleeper Brut Grand Cru NV",
@@ -109,7 +133,7 @@
    "title": "Benoit Chauveau Silex Coteaux du Giennois Blanc 2024",
    "handle": "benoit-chauveau-silex-coteaux-du-giennois-blanc-2024",
    "url": "https://lastbottlewines.com/products/benoit-chauveau-silex-coteaux-du-giennois-blanc-2024",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 19.0,
    "retail": 32.0,
@@ -123,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/BenoitChauveau_LB_BottleShot.jpg?v=1795119510",
    "published_at": "2026-12-12T13:24:03-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T21:25:08Z"
   },
