@@ -1,12 +1,61 @@
 {
- "updated": "2026-12-12T16:57:42Z",
+ "updated": "2026-12-12T17:00:43Z",
  "offer": {
-  "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
+  "handle": "eichenstein-sauvignon-blanc-knott-south-tyrol-2024",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10942601953564,
+   "title": "Heymann-Löwenstein Riesling Uhlen Blaufüsser Lay Mosel 2016 (Magnum 1.5L)",
+   "handle": "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2016-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 135.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000433",
+   "variant_id": 54428587950364,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8_06ba4a6a-8fa7-42f7-879d-f249a9ffd143.jpg?v=1796435670",
+   "published_at": "2026-12-12T08:59:57-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T17:00:43Z"
+  },
+  {
+   "id": 10744256626972,
+   "title": "Champagne LeClerc Briant Blanc de Blancs Extra Brut 2018",
+   "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
+   "url": "https://lastbottlewines.com/products/champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
+   "status": "other",
+   "available": true,
+   "price": 89.0,
+   "retail": 145.0,
+   "discount": 39,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008011",
+   "variant_id": 53796679778588,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneLeClercBriantBlancdeBlancsExtraBrut2018_1008011_LB_BottleShot-04.jpg?v=1795665112",
+   "published_at": "2026-12-12T08:58:41-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T17:00:43Z"
+  },
   {
    "id": 11056749510940,
    "title": "Bien Nacido Estate Pinot Noir Santa Maria Valley 2022",
@@ -102,56 +151,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-12T16:48:41Z"
-  },
-  {
-   "id": 9658814136604,
-   "title": "The Vice American Paradox Cabernet Sauvignon Napa Valley 2017",
-   "handle": "the-vice-american-paradox-cabernet-sauvignon-napa-valley-2017-10978",
-   "url": "https://lastbottlewines.com/products/the-vice-american-paradox-cabernet-sauvignon-napa-valley-2017-10978",
-   "status": "other",
-   "available": true,
-   "price": 55.0,
-   "retail": 95.0,
-   "discount": 42,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1006206",
-   "variant_id": 49891046162716,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB2QE0PG-656817.jpg?v=1726270123",
-   "published_at": "2026-12-12T08:45:25-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:45:39Z"
-  },
-  {
-   "id": 10660924424476,
-   "title": "Terra Valentine Cabernet Sauvignon Fountain Grove Sonoma County 2017",
-   "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
-   "url": "https://lastbottlewines.com/products/terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 95.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011712",
-   "variant_id": 53345828831516,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011712-772249.jpg?v=1769374762",
-   "published_at": "2026-12-12T08:43:07-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:45:39Z"
   },
   {
    "id": 10847014617372,
