@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T15:24:18Z",
+ "updated": "2026-12-12T15:27:16Z",
  "offer": {
-  "handle": "domaine-jean-marc-bernhard-riesling-alsace-2024",
+  "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10942601724188,
+   "title": "Domaine de La Maison Carrée Savagnin Auvernier Neuchâtel 2020",
+   "handle": "domaine-de-la-maison-carree-savagnin-auvernier-neuchatel-2020",
+   "url": "https://lastbottlewines.com/products/domaine-de-la-maison-carree-savagnin-auvernier-neuchatel-2020",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 40.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000428",
+   "variant_id": 54428587655452,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_de687a46-a87c-40e8-90ff-cb2949604e6a.jpg?v=1795723093",
+   "published_at": "2026-12-12T07:25:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:27:16Z"
+  },
   {
    "id": 10934925099292,
    "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
@@ -100,8 +124,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-69_15d705e6-3600-4d48-9b0a-3e49dcfe31b8.jpg?v=1795724305",
    "published_at": "2026-12-12T07:16:54-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T15:18:19Z"
   },
@@ -150,29 +173,6 @@
     "freeship:1",
     "freeship:3",
     "Marathon"
-   ],
-   "first_seen": "2026-12-12T15:09:18Z"
-  },
-  {
-   "id": 11081712238876,
-   "title": "Petrolo Torrione Toscana 2023",
-   "handle": "petrolo-torrione-toscana-2023",
-   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2023",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 45.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001025",
-   "variant_id": 54988332794140,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
-   "published_at": "2026-12-12T07:08:32-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-12T15:09:18Z"
   },
