@@ -1,6 +1,6 @@
 {
  "bottle": {
-  "handle": "cordant-grenache-wills-hills-vineyard-paso-robles-2021",
+  "handle": "casanova-di-neri-brunello-di-montalcino-giovanni-neri-2020",
   "sent": {
    "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022": "2026-12-11T16:40:54Z",
    "mullan-road-cabernet-franc-royal-slope-2022": "2026-12-11T15:40:10Z",
@@ -28,12 +28,7 @@
    "grape-culture-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2023": "2026-12-11T12:23:13Z",
    "eichenstein-sauvignon-blanc-knott-south-tyrol-2024": "2026-12-11T12:05:09Z",
    "iris-vineyards-sauvignon-blanc-rogue-valley-2024": "2026-12-11T12:11:15Z",
-   "domaine-bernard-fleuriet-et-fils-pinot-noir-france-2024": "2026-12-11T02:17:33Z",
-   "bold-chardonnay-monterey-2023": "2026-12-11T02:23:33Z",
-   "pope-valley-winery-sauvignon-blanc-parcel-3-napa-valley-2025": "2026-12-11T02:29:40Z",
-   "modus-operandi-cellars-pinot-noir-uv-laguna-vineyard-sonoma-coast-2022": "2026-12-11T02:35:36Z",
    "adversity-cellars-red-blend-rileys-napa-valley-2024": "2026-12-11T04:27:25Z",
-   "champagne-taittinger-blanc-de-blancs-comtes-de-champagne-brut-grand-cru-2007-6-liter": "2026-12-11T02:44:39Z",
    "seckinger-riesling-olberg-pfalz-2021": "2026-12-11T02:47:37Z",
    "maison-roche-de-bellene-les-vergelesses-savigny-les-beaune-premier-cru-2022": "2026-12-11T02:50:37Z",
    "dylans-ghost-cabernet-sauvignon-stags-leap-district-napa-valley-2023": "2026-12-11T02:53:42Z",
@@ -260,7 +255,8 @@
    "petrolo-cabernet-sauvignon-campo-lusso-val-d-arno-di-sopra-2022": "2026-12-12T00:54:36Z",
    "skinner-vineyards-native-blanc-california-2022": "2026-12-12T00:57:39Z",
    "smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024": "2026-12-12T02:13:15Z",
-   "cordant-grenache-wills-hills-vineyard-paso-robles-2021": "2026-12-12T02:16:13Z"
+   "cordant-grenache-wills-hills-vineyard-paso-robles-2021": "2026-12-12T02:16:13Z",
+   "casanova-di-neri-brunello-di-montalcino-giovanni-neri-2020": "2026-12-12T02:46:15Z"
   }
  },
  "bubbles": {

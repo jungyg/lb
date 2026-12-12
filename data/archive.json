@@ -1,6 +1,104 @@
 {
- "current": "cordant-grenache-wills-hills-vineyard-paso-robles-2021",
+ "current": "casanova-di-neri-brunello-di-montalcino-giovanni-neri-2020",
  "offers": [
+  {
+   "ids": [
+    10988728221980
+   ],
+   "handles": [
+    "mullan-road-red-blend-winemaker-selection-royal-slope-2022"
+   ],
+   "first_seen": "2026-12-12T02:46:15Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": false,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "title": "Mullan Cabernet Sauvignon Blend Winemaker Selection Royal Slope 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/mullan-road-red-blend-winemaker-selection-royal-slope-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_1ac71d0d-4def-484a-b5ac-85e5ff77aa8f.jpg?v=1796169633",
+   "sku": "2000627",
+   "free_ship": 1,
+   "published_at": "2026-12-11T18:31:25-08:00"
+  },
+  {
+   "ids": [
+    10958666498332
+   ],
+   "handles": [
+    "roark-wine-company-grenache-santa-barbara-county-2022"
+   ],
+   "first_seen": "2026-12-12T02:46:15Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": false,
+   "price": 15.0,
+   "retail": 36.0,
+   "discount": 58,
+   "title": "Roark Wine Company Grenache Santa Barbara County 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/roark-wine-company-grenache-santa-barbara-county-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-66_a77107ee-876e-458f-aeba-8dd61b63e0ec.jpg?v=1796241799",
+   "sku": "1013012",
+   "free_ship": 1,
+   "published_at": "2026-12-11T18:32:21-08:00"
+  },
+  {
+   "ids": [
+    10796090753308
+   ],
+   "handles": [
+    "artesa-red-blend-pinacle-sonoma-valley-2019"
+   ],
+   "first_seen": "2026-12-12T02:46:15Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 35.0,
+   "retail": 75.0,
+   "discount": 53,
+   "title": "Artesa Red Blend Pinnacle Sonoma Valley 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/artesa-red-blend-pinacle-sonoma-valley-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7718.jpg?v=1774291194",
+   "sku": "1013744",
+   "free_ship": 1,
+   "published_at": "2026-12-11T18:40:18-08:00"
+  },
+  {
+   "ids": [
+    10660921573660
+   ],
+   "handles": [
+    "casanova-di-neri-brunello-di-montalcino-giovanni-neri-2020"
+   ],
+   "first_seen": "2026-12-12T02:46:15Z",
+   "featured": [
+    "2026-12-12T02:46:15Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 249.0,
+   "retail": 350.0,
+   "discount": 29,
+   "title": "Casanova di Neri Brunello di Montalcino Giovanni Neri 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/casanova-di-neri-brunello-di-montalcino-giovanni-neri-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1008702-475529.jpg?v=1763797880",
+   "sku": "1008702",
+   "free_ship": 1,
+   "published_at": "2026-12-11T18:43:00-08:00"
+  },
   {
    "ids": [
     11081873424668
@@ -15356,9 +15454,10 @@
    "first_seen": "2026-12-03T21:15:19Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 28.0,
    "retail": 70.0,
    "discount": 60,
@@ -18429,7 +18528,8 @@
    "first_seen": "2026-10-12T17:15:16Z",
    "featured": [],
    "statuses": [
-    "pdp"
+    "pdp",
+    "other"
    ],
    "marathon": false,
    "price": 159.0,
