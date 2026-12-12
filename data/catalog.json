@@ -1,12 +1,132 @@
 {
- "updated": "2026-12-12T12:44:57Z",
+ "updated": "2026-12-12T13:09:02Z",
  "offer": {
-  "handle": "roark-wine-company-grenache-santa-barbara-county-2022",
+  "handle": "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2024-half-bottle-375ml",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10660913414428,
+   "title": "San Filippo Brunello di Montalcino Le Lucére 2020",
+   "handle": "san-filippo-brunello-di-montalcino-le-lucere-2020",
+   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-2020",
+   "status": "other",
+   "available": true,
+   "price": 75.0,
+   "retail": 150.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010660",
+   "variant_id": 53345814479132,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010660-714477.jpg?v=1763797842",
+   "published_at": "2026-12-12T05:06:40-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:09:02Z"
+  },
+  {
+   "id": 10830747271452,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2009",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 380.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2009,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012923",
+   "variant_id": 54084823580956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Vineyard_Cabernet_Sauvignon_Special_Family_Reserve_Napa_Valley_2009_1012923_LB_BottleShot.jpg?v=1796423764",
+   "published_at": "2026-12-12T05:00:11-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:09:02Z"
+  },
+  {
+   "id": 10979815653660,
+   "title": "Seckinger Weiss Zügellos Pfalz 2021",
+   "handle": "seckinger-weiss-zugellos-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-weiss-zugellos-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 25.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000365",
+   "variant_id": 54574847721756,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_2.jpg?v=1796156647",
+   "published_at": "2026-12-12T04:55:30-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:09:02Z"
+  },
+  {
+   "id": 11018873241884,
+   "title": "Keller Estate Pinot Noir Precioso Petaluma Gap Sonoma County 2023",
+   "handle": "keller-estate-pinot-noir-precioso-petaluma-gap-sonoma-county-2023",
+   "url": "https://lastbottlewines.com/products/keller-estate-pinot-noir-precioso-petaluma-gap-sonoma-county-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 70.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000777",
+   "variant_id": 54740704657692,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_3e2c9a65-4b4b-4358-b453-03464347ef12.jpg?v=1796791382",
+   "published_at": "2026-12-12T04:49:43-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:09:02Z"
+  },
+  {
+   "id": 11081713156380,
+   "title": "Château d'Estoublon Rosé Roseblood Coteaux Varois en Provence 2024 (Half Bottle 375mL)",
+   "handle": "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2024-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2024-half-bottle-375ml",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 17.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001073",
+   "variant_id": 54988333711644,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-29_50ec36ae-9e81-400a-8501-48b7471b0ec2.jpg?v=1796700466",
+   "published_at": "2026-12-12T04:45:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:09:02Z"
+  },
   {
    "id": 10660915052828,
    "title": "The Vice Cabernet Sauvignon The Legacy Stags Leap District Napa Valley 2022",
@@ -27,7 +147,6 @@
    "published_at": "2026-12-12T04:42:02-08:00",
    "tags": [
     "freeship:1",
-    "Marathon",
     "NCD"
    ],
    "first_seen": "2026-12-12T12:44:57Z"
@@ -52,105 +171,9 @@
    "published_at": "2026-12-12T04:35:34-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-12T12:35:59Z"
-  },
-  {
-   "id": 10796090753308,
-   "title": "Artesa Red Blend Pinnacle Sonoma Valley 2019",
-   "handle": "artesa-red-blend-pinacle-sonoma-valley-2019",
-   "url": "https://lastbottlewines.com/products/artesa-red-blend-pinacle-sonoma-valley-2019",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 75.0,
-   "discount": 53,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013744",
-   "variant_id": 53989720162588,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7718.jpg?v=1774291194",
-   "published_at": "2026-12-12T04:29:25-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T12:33:00Z"
-  },
-  {
-   "id": 10942671356188,
-   "title": "Angela Vineyards Chardonnay Willamette Valley 2021",
-   "handle": "angela-vineyards-chardonnay-willamette-valley-2021",
-   "url": "https://lastbottlewines.com/products/angela-vineyards-chardonnay-willamette-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 38.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000313",
-   "variant_id": 54428746744092,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Angela21_CHD_Marathon_2.jpg?v=1795571760",
-   "published_at": "2026-12-12T04:26:40-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T12:33:00Z"
-  },
-  {
-   "id": 10958666498332,
-   "title": "Roark Wine Company Grenache Santa Barbara County 2022",
-   "handle": "roark-wine-company-grenache-santa-barbara-county-2022",
-   "url": "https://lastbottlewines.com/products/roark-wine-company-grenache-santa-barbara-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 36.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013012",
-   "variant_id": 54475725111580,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-66_a77107ee-876e-458f-aeba-8dd61b63e0ec.jpg?v=1796241799",
-   "published_at": "2026-12-12T04:21:33-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T12:33:00Z"
-  },
-  {
-   "id": 10988728221980,
-   "title": "Mullan Cabernet Sauvignon Blend Winemaker Selection Royal Slope 2022",
-   "handle": "mullan-road-red-blend-winemaker-selection-royal-slope-2022",
-   "url": "https://lastbottlewines.com/products/mullan-road-red-blend-winemaker-selection-royal-slope-2022",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000627",
-   "variant_id": 54623748456732,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_1ac71d0d-4def-484a-b5ac-85e5ff77aa8f.jpg?v=1796169633",
-   "published_at": "2026-12-12T04:18:38-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T12:33:00Z"
   },
   {
    "id": 10800251830556,

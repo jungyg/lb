@@ -1,6 +1,56 @@
 {
- "current": "roark-wine-company-grenache-santa-barbara-county-2022",
+ "current": "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2024-half-bottle-375ml",
  "offers": [
+  {
+   "ids": [
+    11081713156380
+   ],
+   "handles": [
+    "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2024-half-bottle-375ml"
+   ],
+   "first_seen": "2026-12-12T13:09:02Z",
+   "featured": [
+    "2026-12-12T13:09:02Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 10.0,
+   "retail": 17.0,
+   "discount": 41,
+   "title": "Château d'Estoublon Rosé Roseblood Coteaux Varois en Provence 2024 (Half Bottle 375mL)",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2024-half-bottle-375ml",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-29_50ec36ae-9e81-400a-8501-48b7471b0ec2.jpg?v=1796700466",
+   "sku": "2001073",
+   "free_ship": 1,
+   "published_at": "2026-12-12T04:45:14-08:00"
+  },
+  {
+   "ids": [
+    10660913414428
+   ],
+   "handles": [
+    "san-filippo-brunello-di-montalcino-le-lucere-2020"
+   ],
+   "first_seen": "2026-12-12T13:09:02Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 75.0,
+   "retail": 150.0,
+   "discount": 50,
+   "title": "San Filippo Brunello di Montalcino Le Lucére 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010660-714477.jpg?v=1763797842",
+   "sku": "1010660",
+   "free_ship": 1,
+   "published_at": "2026-12-12T05:06:40-08:00"
+  },
   {
    "ids": [
     10660915052828
