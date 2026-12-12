@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T13:36:07Z",
+ "updated": "2026-12-12T13:39:07Z",
  "offer": {
-  "handle": "e-guigal-blanc-lieu-dit-saint-joseph-2021",
+  "handle": "amista-chardonnay-morningsong-vineyard-dry-creek-valley-2022",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10798292074780,
+   "title": "Iris Vineyards Chardonnay Willamette Valley 2021",
+   "handle": "iris-vineyards-chardonnay-willamette-valley-2021",
+   "url": "https://lastbottlewines.com/products/iris-vineyards-chardonnay-willamette-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 30.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "WineBid",
+   "sku": "1012364",
+   "variant_id": 53994496819484,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8214.jpg?v=1774545110",
+   "published_at": "2026-12-12T05:38:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:39:07Z"
+  },
   {
    "id": 10847014158620,
    "title": "Il Molino di Grace Chianti Classico 2024",
@@ -124,8 +148,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_46369279-dff6-47a0-89f8-b0a9a9753c1d.jpg?v=1796700288",
    "published_at": "2026-12-12T05:11:43-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T13:12:07Z"
   },
@@ -147,29 +170,6 @@
    "variant_id": 53345814479132,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010660-714477.jpg?v=1763797842",
    "published_at": "2026-12-12T05:06:40-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T13:09:02Z"
-  },
-  {
-   "id": 10830747271452,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2009",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
-   "status": "other",
-   "available": true,
-   "price": 109.0,
-   "retail": 380.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2009,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012923",
-   "variant_id": 54084823580956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Vineyard_Cabernet_Sauvignon_Special_Family_Reserve_Napa_Valley_2009_1012923_LB_BottleShot.jpg?v=1796423764",
-   "published_at": "2026-12-12T05:00:11-08:00",
    "tags": [
     "freeship:1"
    ],
