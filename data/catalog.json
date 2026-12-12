@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-12T15:42:16Z",
+ "updated": "2026-12-12T15:45:15Z",
  "offer": {
-  "handle": "domaine-de-la-maison-carree-savagnin-auvernier-neuchatel-2020",
+  "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10847014617372,
+   "title": "Conn Creek Napa Carneros Reserve Chardonnay 2024",
+   "handle": "conn-creek-napa-carneros-reserve-chardonnay-2024",
+   "url": "https://lastbottlewines.com/products/conn-creek-napa-carneros-reserve-chardonnay-2024",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011235",
+   "variant_id": 54137760710940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ConnCreek_1011235_LB_BottleShot.jpg?v=1783702931",
+   "published_at": "2026-12-12T07:43:58-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:45:15Z"
+  },
   {
    "id": 10936431477020,
    "title": "Eichenstein Sauvignon Blanc Knott South Tyrol 2024",
@@ -24,9 +49,10 @@
    "sku": "1013974",
    "variant_id": 54412981731612,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013974.jpg?v=1788372236",
-   "published_at": "2026-12-12T07:42:00-08:00",
+   "published_at": "2026-12-12T07:42:21-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-12T15:42:16Z"
   },
@@ -103,30 +129,6 @@
    "first_seen": "2026-12-12T15:36:13Z"
   },
   {
-   "id": 10942601724188,
-   "title": "Domaine de La Maison Carrée Savagnin Auvernier Neuchâtel 2020",
-   "handle": "domaine-de-la-maison-carree-savagnin-auvernier-neuchatel-2020",
-   "url": "https://lastbottlewines.com/products/domaine-de-la-maison-carree-savagnin-auvernier-neuchatel-2020",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 40.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000428",
-   "variant_id": 54428587655452,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_de687a46-a87c-40e8-90ff-cb2949604e6a.jpg?v=1795723093",
-   "published_at": "2026-12-12T07:25:29-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T15:27:16Z"
-  },
-  {
    "id": 10934925099292,
    "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
    "handle": "famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
@@ -150,30 +152,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-12T14:51:16Z"
-  },
-  {
-   "id": 10796090786076,
-   "title": "Jean-Luc Colombo La Divine Côte-Rôtie 2023",
-   "handle": "jean-luc-colombo-la-divine-cote-rotie-2023",
-   "url": "https://lastbottlewines.com/products/jean-luc-colombo-la-divine-cote-rotie-2023",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Vin DiVino LLC dba Gonzalez Byass USA",
-   "sku": "1013736",
-   "variant_id": 53989720195356,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013736_LB_BottleShot.jpg?v=1775580539",
-   "published_at": "2026-12-12T07:09:01-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-12T15:09:18Z"
   },
   {
    "id": 10800251830556,
