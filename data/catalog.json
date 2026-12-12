@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:06:23Z",
+ "updated": "2026-12-12T16:09:30Z",
  "offer": {
   "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
   "collection": "marathon",
@@ -8,28 +8,78 @@
  },
  "products": [
   {
-   "id": 10942602117404,
-   "title": "Heymann-Löwenstein Riesling Röttgen Mosel 2014 (Magnum 1.5L)",
-   "handle": "heymann-lowenstein-riesling-rottgen-mosel-2014-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-rottgen-mosel-2014-magnum-1-5l",
+   "id": 10847014027548,
+   "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
+   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
+   "url": "https://lastbottlewines.com/products/clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
    "status": "other",
    "available": true,
-   "price": 55.0,
-   "retail": 120.0,
-   "discount": 54,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
    "free_ship": 1,
-   "vintage": 2014,
+   "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000431",
-   "variant_id": 54428588245276,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-58.jpg?v=1791845821",
-   "published_at": "2026-12-12T08:03:03-08:00",
+   "sku": "1014057",
+   "variant_id": 54137760186652,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
+   "published_at": "2026-12-12T08:06:52-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-12T16:00:21Z"
+   "first_seen": "2026-12-12T16:09:30Z"
+  },
+  {
+   "id": 11074862350620,
+   "title": "Weingut Frederich Becker Pinot Noir Sankt Paul Grosses Gewachs Pfalz 2018",
+   "handle": "weingut-frederich-becker-pinot-noir-sankt-paul-grosses-gewachs-pfalz-2018",
+   "url": "https://lastbottlewines.com/products/weingut-frederich-becker-pinot-noir-sankt-paul-grosses-gewachs-pfalz-2018",
+   "status": "other",
+   "available": true,
+   "price": 85.0,
+   "retail": 150.0,
+   "discount": 43,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011732",
+   "variant_id": 54961885184284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-090.jpg?v=1796693513",
+   "published_at": "2026-12-12T08:06:41-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:09:30Z"
+  },
+  {
+   "id": 10824218411292,
+   "title": "Domaine de l'Accent Rouge Una Notte France 2023",
+   "handle": "domaine-de-laccent-rouge-una-notte-france-2023",
+   "url": "https://lastbottlewines.com/products/domaine-de-laccent-rouge-una-notte-france-2023",
+   "status": "other",
+   "available": true,
+   "price": 14.0,
+   "retail": 30.0,
+   "discount": 53,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013978",
+   "variant_id": 54066828607772,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Domaine_de_l_Accent_Rouge_Una_Notte_France_2023_1013978_LB_BottleShot.jpg?v=1788189371",
+   "published_at": "2026-12-12T08:06:25-08:00",
+   "tags": [
+    "backup",
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:09:30Z"
   },
   {
    "id": 11047185482012,
@@ -81,30 +131,6 @@
    "first_seen": "2026-12-12T16:00:21Z"
   },
   {
-   "id": 10931066077468,
-   "title": "Pope Valley Winery Proprietary Blend Delavina Napa Valley 2023",
-   "handle": "pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 79.0,
-   "discount": 76,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000075",
-   "variant_id": 54400514818332,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000075.jpg?v=1788377805",
-   "published_at": "2026-12-12T07:59:01-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:00:21Z"
-  },
-  {
    "id": 10941445144860,
    "title": "Alphonse Mellot Les Romains Sancerre 2025",
    "handle": "alphonse-mellot-les-romains-sancerre-2025",
@@ -122,29 +148,6 @@
    "variant_id": 54425023643932,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
    "published_at": "2026-12-12T07:47:01-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T15:48:16Z"
-  },
-  {
-   "id": 10980406591772,
-   "title": "Crescere Chardonnay Sonoma Coast 2018",
-   "handle": "crescere-chardonnay-sonoma-coast-2018",
-   "url": "https://lastbottlewines.com/products/crescere-chardonnay-sonoma-coast-2018",
-   "status": "other",
-   "available": true,
-   "price": 29.0,
-   "retail": 80.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000580",
-   "variant_id": 54576957456668,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
-   "published_at": "2026-12-12T07:46:49-08:00",
    "tags": [
     "freeship:1"
    ],
