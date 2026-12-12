@@ -1,6 +1,30 @@
 {
- "current": "champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
+ "current": "cordant-grenache-wills-hills-vineyard-paso-robles-2021",
  "offers": [
+  {
+   "ids": [
+    11000864604444
+   ],
+   "handles": [
+    "vigo-cellars-picpoul-blanc-paso-robles-2024"
+   ],
+   "first_seen": "2026-12-12T11:51:03Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "title": "Vigo Cellars Picpoul Blanc Paso Robles 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/vigo-cellars-picpoul-blanc-paso-robles-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-48.jpg?v=1795650544",
+   "sku": "2000750",
+   "free_ship": 1,
+   "published_at": "2026-12-12T03:47:22-08:00"
+  },
   {
    "ids": [
     11047185776924
@@ -1026,7 +1050,8 @@
    ],
    "first_seen": "2026-12-12T00:54:36Z",
    "featured": [
-    "2026-12-12T02:16:13Z"
+    "2026-12-12T02:16:13Z",
+    "2026-12-12T11:51:03Z"
    ],
    "statuses": [
     "other"

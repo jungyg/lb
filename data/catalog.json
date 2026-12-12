@@ -1,12 +1,84 @@
 {
- "updated": "2026-12-12T11:36:00Z",
+ "updated": "2026-12-12T11:51:03Z",
  "offer": {
-  "handle": "champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
+  "handle": "cordant-grenache-wills-hills-vineyard-paso-robles-2021",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11000864604444,
+   "title": "Vigo Cellars Picpoul Blanc Paso Robles 2024",
+   "handle": "vigo-cellars-picpoul-blanc-paso-robles-2024",
+   "url": "https://lastbottlewines.com/products/vigo-cellars-picpoul-blanc-paso-robles-2024",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000750",
+   "variant_id": 54666911809820,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-48.jpg?v=1795650544",
+   "published_at": "2026-12-12T03:47:22-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:51:03Z"
+  },
+  {
+   "id": 11000487248156,
+   "title": "Lamborn Family Zinfandel Trags Vineyard Calistoga Napa Valley 2023",
+   "handle": "lamborn-family-zinfandel-trags-vineyard-calistoga-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/lamborn-family-zinfandel-trags-vineyard-calistoga-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 63.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000731",
+   "variant_id": 54665924215068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6_ae6bf82a-2e5c-4fca-8e3a-509442630860.jpg?v=1796168237",
+   "published_at": "2026-12-12T03:42:11-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:51:03Z"
+  },
+  {
+   "id": 10979815981340,
+   "title": "Seckinger Pinot Noir Pfalz 2021",
+   "handle": "seckinger-pinot-noir-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-pinot-noir-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 36.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000356",
+   "variant_id": 54574849229084,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot_4812d6ec-ebad-4395-a1ac-ceae1e937ed3.jpg?v=1796161042",
+   "published_at": "2026-12-12T03:36:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:51:03Z"
+  },
   {
    "id": 10898919620892,
    "title": "Ruth Lewandowski Carignan Boaz Testa Vineyard Redwood Valley Mendocino County 2022",
@@ -74,82 +146,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7719.jpg?v=1774291234",
    "published_at": "2026-12-12T03:20:44-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T11:29:54Z"
-  },
-  {
-   "id": 11022244020508,
-   "title": "Château Chantecler Pauillac 2021",
-   "handle": "chateau-chantecler-pauillac-2021",
-   "url": "https://lastbottlewines.com/products/chateau-chantecler-pauillac-2021",
-   "status": "other",
-   "available": true,
-   "price": 55.0,
-   "retail": 127.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015699",
-   "variant_id": 54754874261788,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-52.jpg?v=1795666212",
-   "published_at": "2026-12-12T03:17:59-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T11:29:54Z"
-  },
-  {
-   "id": 11047185776924,
-   "title": "Champagne Gondé-Rousseaux Chapitre V Blanc de Fût Brut Premier Cru 2017",
-   "handle": "champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
-   "url": "https://lastbottlewines.com/products/champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
-   "status": "other",
-   "available": true,
-   "price": 94.0,
-   "retail": 140.0,
-   "discount": 33,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007153-001",
-   "variant_id": 54862005240092,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-07.jpg?v=1795664822",
-   "published_at": "2026-12-12T03:12:21-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T11:14:54Z"
-  },
-  {
-   "id": 10979819487516,
-   "title": "Chakana Malbec Ayni Vineyard Paraje Altamira 2020",
-   "handle": "chakana-malbec-ayni-vineyard-paraje-altamira-2020",
-   "url": "https://lastbottlewines.com/products/chakana-malbec-ayni-vineyard-paraje-altamira-2020",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 39.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013992",
-   "variant_id": 54574858109212,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChakanaMalbecAyniVineyardParajeAltamira2020_1013992_LB_BottleShot_d1c18348-c89e-45f7-805f-b74e3867ef70.jpg?v=1795031947",
-   "published_at": "2026-12-12T03:09:18-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-12T11:14:54Z"
   },
   {
    "id": 10800251830556,
