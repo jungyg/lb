@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T04:19:47Z",
+ "updated": "2026-12-12T04:22:47Z",
  "offer": {
-  "handle": "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
+  "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10979819258140,
+   "title": "Reta Quebrada Chalinga Limari 2021",
+   "handle": "reta-quebrada-chalinga-limari-2021",
+   "url": "https://lastbottlewines.com/products/reta-quebrada-chalinga-limari-2021",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000318",
+   "variant_id": 54574857715996,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_741a8ed5-678b-4c8c-a2e5-ebf4cdfe69c0.jpg?v=1796194040",
+   "published_at": "2026-12-11T20:20:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:22:47Z"
+  },
   {
    "id": 10976368951580,
    "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
@@ -169,8 +193,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_3.jpg?v=1786732337",
    "published_at": "2026-12-11T20:09:26-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T04:13:37Z"
   },
@@ -197,30 +220,6 @@
     "freeship:1",
     "freeship:6",
     "last-bottle-credit-awarded"
-   ],
-   "first_seen": "2026-12-12T04:13:37Z"
-  },
-  {
-   "id": 10660904173852,
-   "title": "Teeter-Totter Cabernet Sauvignon Panache Napa Valley 2022",
-   "handle": "teeter-totter-cabernet-sauvignon-panache-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/teeter-totter-cabernet-sauvignon-panache-napa-valley-2022",
-   "status": "other",
-   "available": false,
-   "price": 59.0,
-   "retail": 150.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007630",
-   "variant_id": 53345805238556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007630-332961.jpg?v=1763797792",
-   "published_at": "2026-12-11T20:04:25-08:00",
-   "tags": [
-    "freeship:1",
-    "NCD"
    ],
    "first_seen": "2026-12-12T04:13:37Z"
   },
