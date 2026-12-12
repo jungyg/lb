@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T13:27:07Z",
+ "updated": "2026-12-12T13:30:05Z",
  "offer": {
-  "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
+  "handle": "san-filippo-brunello-di-montalcino-le-lucere-2020",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10980510662940,
+   "title": "Meteor Vineyard Estate Cabernet Sauvignon Family Reserve Coombsville Napa Valley 2016 (Magnum 1.5L)",
+   "handle": "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 199.0,
+   "retail": 750.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010865",
+   "variant_id": 54577310499100,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_7d3f812e-e909-4e5d-a03e-edd01f19700f.jpg?v=1796850005",
+   "published_at": "2026-12-12T05:27:58-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:30:05Z"
+  },
   {
    "id": 10660910924060,
    "title": "La Massa Asiram Toscana 2019",
@@ -123,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Vineyard_Cabernet_Sauvignon_Special_Family_Reserve_Napa_Valley_2009_1012923_LB_BottleShot.jpg?v=1796423764",
    "published_at": "2026-12-12T05:00:11-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T13:09:02Z"
   },
@@ -146,29 +169,6 @@
    "variant_id": 54574847721756,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_2.jpg?v=1796156647",
    "published_at": "2026-12-12T04:55:30-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T13:09:02Z"
-  },
-  {
-   "id": 11018873241884,
-   "title": "Keller Estate Pinot Noir Precioso Petaluma Gap Sonoma County 2023",
-   "handle": "keller-estate-pinot-noir-precioso-petaluma-gap-sonoma-county-2023",
-   "url": "https://lastbottlewines.com/products/keller-estate-pinot-noir-precioso-petaluma-gap-sonoma-county-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 70.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000777",
-   "variant_id": 54740704657692,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_3e2c9a65-4b4b-4358-b453-03464347ef12.jpg?v=1796791382",
-   "published_at": "2026-12-12T04:49:43-08:00",
    "tags": [
     "freeship:1"
    ],
