@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-12T16:45:39Z",
+ "updated": "2026-12-12T16:48:41Z",
  "offer": {
-  "handle": "champagne-paul-dethune-brut-grand-cru-nv-10810",
+  "handle": "conn-creek-cabernet-sauvignon-ava-series-atlas-peak-napa-valley-2020-13167",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 9658986987804,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Atlas Peak Napa Valley 2020",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-atlas-peak-napa-valley-2020-13167",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-atlas-peak-napa-valley-2020-13167",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 110.0,
+   "discount": 55,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000984",
+   "variant_id": 49891421815068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_0372.jpg?v=1787173108",
+   "published_at": "2026-12-12T08:46:24-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:48:41Z"
+  },
   {
    "id": 9658814136604,
    "title": "The Vice American Paradox Cabernet Sauvignon Napa Valley 2017",
@@ -28,30 +53,6 @@
    "tags": [
     "freeship:1",
     "freeship:3",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:45:39Z"
-  },
-  {
-   "id": 10879344574748,
-   "title": "Las Jaras Pinot Noir High Elevation Mendocino 2023",
-   "handle": "las-jaras-pinot-noir-high-elevation-mendocino-2023",
-   "url": "https://lastbottlewines.com/products/las-jaras-pinot-noir-high-elevation-mendocino-2023",
-   "status": "other",
-   "available": true,
-   "price": 42.0,
-   "retail": 53.0,
-   "discount": 21,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012640",
-   "variant_id": 54238881480988,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-64_4a992ff1-001c-40ac-aba9-f617a512543f.jpg?v=1787191534",
-   "published_at": "2026-12-12T08:44:10-08:00",
-   "tags": [
-    "freeship:1",
     "Marathon"
    ],
    "first_seen": "2026-12-12T16:45:39Z"
@@ -148,8 +149,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB34RED2-175933.jpg?v=1726269851",
    "published_at": "2026-12-12T08:35:28-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T16:39:34Z"
   },
