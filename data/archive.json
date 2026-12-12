@@ -1,6 +1,80 @@
 {
- "current": "bien-nacido-estate-pinot-noir-santa-maria-valley-2022",
+ "current": "bevan-cellars-pinot-noir-petaluma-gap-2022",
  "offers": [
+  {
+   "ids": [
+    11045324292380
+   ],
+   "handles": [
+    "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l"
+   ],
+   "first_seen": "2026-12-12T18:12:52Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 29.0,
+   "retail": 100.0,
+   "discount": 71,
+   "title": "Etude Pinot Noir Grace Benoist Ranch Carneros Napa Valley 2018 (Magnum 1.5L)",
+   "vintage": 2018,
+   "url": "https://lastbottlewines.com/products/etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-1_8e17bd09-132b-46c9-8c4a-258e31c44468.jpg?v=1796702556",
+   "sku": "2000949",
+   "free_ship": 1,
+   "published_at": "2026-12-12T09:25:38-08:00"
+  },
+  {
+   "ids": [
+    10981353685276
+   ],
+   "handles": [
+    "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023"
+   ],
+   "first_seen": "2026-12-12T18:12:52Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 23.0,
+   "retail": 65.0,
+   "discount": 65,
+   "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
+   "sku": "2000454",
+   "free_ship": 1,
+   "published_at": "2026-12-12T09:43:16-08:00"
+  },
+  {
+   "ids": [
+    10873692061980
+   ],
+   "handles": [
+    "bevan-cellars-pinot-noir-petaluma-gap-2022"
+   ],
+   "first_seen": "2026-12-12T17:21:47Z",
+   "featured": [
+    "2026-12-12T18:12:52Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 49.0,
+   "retail": 80.0,
+   "discount": 39,
+   "title": "Bevan Cellars Pinot Noir Petaluma Gap 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/bevan-cellars-pinot-noir-petaluma-gap-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1015469_LB_Bottleshot_418de22d-e716-4d13-86a8-ff272c965a8f.jpg?v=1796957800",
+   "sku": "1015469",
+   "free_ship": 1,
+   "published_at": "2026-12-12T09:05:41-08:00"
+  },
   {
    "ids": [
     11097509396764
@@ -98,30 +172,6 @@
    "sku": "2000230",
    "free_ship": 1,
    "published_at": "2026-12-12T09:05:43-08:00"
-  },
-  {
-   "ids": [
-    10873692061980
-   ],
-   "handles": [
-    "bevan-cellars-pinot-noir-petaluma-gap-2022"
-   ],
-   "first_seen": "2026-12-12T17:21:47Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 49.0,
-   "retail": 80.0,
-   "discount": 39,
-   "title": "Bevan Cellars Pinot Noir Petaluma Gap 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/bevan-cellars-pinot-noir-petaluma-gap-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1015469_LB_Bottleshot_418de22d-e716-4d13-86a8-ff272c965a8f.jpg?v=1796957800",
-   "sku": "1015469",
-   "free_ship": 1,
-   "published_at": "2026-12-12T09:05:41-08:00"
   },
   {
    "ids": [
@@ -22387,7 +22437,8 @@
    "first_seen": "2026-09-11T20:07:26Z",
    "featured": [],
    "statuses": [
-    "pdp"
+    "pdp",
+    "dailyoffer"
    ],
    "marathon": false,
    "price": 29.0,

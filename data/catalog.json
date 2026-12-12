@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-12T17:21:47Z",
+ "updated": "2026-12-12T18:12:52Z",
  "offer": {
-  "handle": "bien-nacido-estate-pinot-noir-santa-maria-valley-2022",
+  "handle": "bevan-cellars-pinot-noir-petaluma-gap-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10981353685276,
+   "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
+   "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+   "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 23.0,
+   "retail": 65.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000454",
+   "variant_id": 54581422227740,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
+   "published_at": "2026-12-12T09:43:16-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T18:12:52Z"
+  },
+  {
+   "id": 11045324292380,
+   "title": "Etude Pinot Noir Grace Benoist Ranch Carneros Napa Valley 2018 (Magnum 1.5L)",
+   "handle": "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 29.0,
+   "retail": 100.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000949",
+   "variant_id": 54855851507996,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-1_8e17bd09-132b-46c9-8c4a-258e31c44468.jpg?v=1796702556",
+   "published_at": "2026-12-12T09:25:38-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T18:12:52Z"
+  },
   {
    "id": 10938535182620,
    "title": "Furthermore Wines Rosé of Pinot Noir Russian River Valley 2024",
@@ -54,78 +102,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-12T17:21:47Z"
-  },
-  {
-   "id": 11018873176348,
-   "title": "Keller Estate Pinot Noir El Coro Vineyard Petaluma Gap Sonoma County 2023",
-   "handle": "keller-estate-pinot-noir-el-coro-vineyard-petaluma-gap-sonoma-county-2023",
-   "url": "https://lastbottlewines.com/products/keller-estate-pinot-noir-el-coro-vineyard-petaluma-gap-sonoma-county-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 19.0,
-   "retail": 70.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000775",
-   "variant_id": 54740704592156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08.jpg?v=1796337320",
-   "published_at": "2026-12-12T09:05:37-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T17:21:47Z"
-  },
-  {
-   "id": 11097509396764,
-   "title": "Red Car Pinot Noir Estate Fort Ross-Seaview 2022",
-   "handle": "red-car-pinot-noir-estate-fort-ross-seaview-2022",
-   "url": "https://lastbottlewines.com/products/red-car-pinot-noir-estate-fort-ross-seaview-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 36.0,
-   "retail": 80.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001079",
-   "variant_id": 55023474245916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-6_df7af457-8098-4d5e-958b-ac175b153626_1.jpg?v=1796923018",
-   "published_at": "2026-12-12T09:05:35-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T17:21:47Z"
-  },
-  {
-   "id": 11056749510940,
-   "title": "Bien Nacido Estate Pinot Noir Santa Maria Valley 2022",
-   "handle": "bien-nacido-estate-pinot-noir-santa-maria-valley-2022",
-   "url": "https://lastbottlewines.com/products/bien-nacido-estate-pinot-noir-santa-maria-valley-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 23.0,
-   "retail": 75.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001007",
-   "variant_id": 54907820966172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_514ffc3a-d340-47d8-9800-f8f178d4b6de.jpg?v=1796337507",
-   "published_at": "2026-12-12T08:56:04-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T16:57:42Z"
   },
   {
    "id": 10980516069660,
@@ -511,7 +487,7 @@
    "title": "Gary Farrell Pinot Noir Terra de Promissio Vineyard Petaluma Gap 2023",
    "handle": "gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023",
    "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023",
-   "status": "pdp",
+   "status": "dailyoffer",
    "available": true,
    "price": 29.0,
    "retail": 85.0,
@@ -527,6 +503,7 @@
    "tags": [
     "freeship:1",
     "product:welcome_flow",
+    "status:dailyoffer",
     "status:pdp"
    ],
    "first_seen": null

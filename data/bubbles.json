@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:21:47Z",
+ "updated": "2026-12-12T18:12:52Z",
  "offer": {
   "handle": "champagne-franck-pascal-fluence-brut-nature-nv-disg-june-2024",
   "collection": "homepage",
@@ -55,30 +55,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-11T17:51:29Z"
-  },
-  {
-   "id": 15204897358193,
-   "title": "Champagne Piollot Cuvée Come des Tallants Brut Nature NV",
-   "handle": "champagne-piollot-cuvve-come-des-tallants-extra-brut-nv",
-   "url": "https://lastbubbles.com/products/champagne-piollot-cuvve-come-des-tallants-extra-brut-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 64.0,
-   "retail": 100.0,
-   "discount": 36,
-   "free_ship": 3,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1008827",
-   "variant_id": 55681456931185,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Champagne_Piollot_Cuvee_Come_des_Tallants_Brut_Nature_NV_1008827_BottleShot.jpg?v=1796750973",
-   "published_at": "2026-12-09T09:31:17-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-09T17:45:19Z"
   },
   {
    "id": 15928967102833,
