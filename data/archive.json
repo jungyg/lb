@@ -1,6 +1,32 @@
 {
- "current": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
+ "current": "domaine-jean-marc-bernhard-riesling-alsace-2024",
  "offers": [
+  {
+   "ids": [
+    10958674133276
+   ],
+   "handles": [
+    "domaine-jean-marc-bernhard-riesling-alsace-2024"
+   ],
+   "first_seen": "2026-12-11T01:50:21Z",
+   "featured": [
+    "2026-12-12T15:21:17Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 21.0,
+   "retail": 40.0,
+   "discount": 48,
+   "title": "Domaine Jean-Marc Bernhard Riesling Alsace 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-riesling-alsace-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-69_15d705e6-3600-4d48-9b0a-3e49dcfe31b8.jpg?v=1795724305",
+   "sku": "1015258",
+   "free_ship": 1,
+   "published_at": "2026-12-10T17:49:12-08:00"
+  },
   {
    "ids": [
     10940401484060
@@ -11010,30 +11036,6 @@
    "sku": "2001070",
    "free_ship": 1,
    "published_at": "2026-12-10T09:24:40-08:00"
-  },
-  {
-   "ids": [
-    10958674133276
-   ],
-   "handles": [
-    "domaine-jean-marc-bernhard-riesling-alsace-2024"
-   ],
-   "first_seen": "2026-12-11T01:50:21Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 21.0,
-   "retail": 40.0,
-   "discount": 48,
-   "title": "Domaine Jean-Marc Bernhard Riesling Alsace 2024",
-   "vintage": 2024,
-   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-riesling-alsace-2024",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-69_15d705e6-3600-4d48-9b0a-3e49dcfe31b8.jpg?v=1795724305",
-   "sku": "1015258",
-   "free_ship": 1,
-   "published_at": "2026-12-10T17:49:12-08:00"
   },
   {
    "ids": [

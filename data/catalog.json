@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-12T15:18:19Z",
+ "updated": "2026-12-12T15:21:17Z",
  "offer": {
-  "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
+  "handle": "domaine-jean-marc-bernhard-riesling-alsace-2024",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10934925099292,
+   "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
+   "handle": "famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
+   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
+   "status": "other",
+   "available": true,
+   "price": 16.0,
+   "retail": 30.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014119",
+   "variant_id": 54410141008156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/FamigliaFusiTenuteFusiVermentinoToscana2025_1014119_LB_BottleShot.jpg?v=1790030998",
+   "published_at": "2026-12-12T07:20:47-08:00",
+   "tags": [
+    "backup",
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T14:51:16Z"
+  },
   {
    "id": 9658971881756,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Rancho El Adobe Vineyard Chiles Valley Napa Valley 2014",
@@ -80,32 +106,6 @@
    "first_seen": "2026-12-12T15:18:19Z"
   },
   {
-   "id": 10934925099292,
-   "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
-   "handle": "famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
-   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
-   "status": "other",
-   "available": true,
-   "price": 16.0,
-   "retail": 30.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014119",
-   "variant_id": 54410141008156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/FamigliaFusiTenuteFusiVermentinoToscana2025_1014119_LB_BottleShot.jpg?v=1790030998",
-   "published_at": "2026-12-12T07:11:13-08:00",
-   "tags": [
-    "backup",
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T14:51:16Z"
-  },
-  {
    "id": 10979763683612,
    "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2017",
    "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
@@ -124,8 +124,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40.jpg?v=1795573050",
    "published_at": "2026-12-12T07:09:11-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T15:09:18Z"
   },
