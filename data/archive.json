@@ -1,6 +1,32 @@
 {
- "current": "agricola-molino-ausario-barbaresco-2022",
+ "current": "grasso-tiziano-barolo-briccolina-2019",
  "offers": [
+  {
+   "ids": [
+    10979820831004
+   ],
+   "handles": [
+    "grasso-tiziano-barolo-briccolina-2019"
+   ],
+   "first_seen": "2026-12-12T20:10:08Z",
+   "featured": [
+    "2026-12-12T21:01:09Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 40.0,
+   "retail": 125.0,
+   "discount": 68,
+   "title": "Grasso Tiziano Barolo Briccolina 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/grasso-tiziano-barolo-briccolina-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-19.jpg?v=1796093544",
+   "sku": "2000389",
+   "free_ship": 1,
+   "published_at": "2026-12-12T12:08:20-08:00"
+  },
   {
    "ids": [
     10705890902300
@@ -104,30 +130,6 @@
    "sku": "1013760",
    "free_ship": 1,
    "published_at": "2026-12-12T12:24:51-08:00"
-  },
-  {
-   "ids": [
-    10979820831004
-   ],
-   "handles": [
-    "grasso-tiziano-barolo-briccolina-2019"
-   ],
-   "first_seen": "2026-12-12T20:10:08Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 40.0,
-   "retail": 125.0,
-   "discount": 68,
-   "title": "Grasso Tiziano Barolo Briccolina 2019",
-   "vintage": 2019,
-   "url": "https://lastbottlewines.com/products/grasso-tiziano-barolo-briccolina-2019",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-19.jpg?v=1796093544",
-   "sku": "2000389",
-   "free_ship": 1,
-   "published_at": "2026-12-12T12:08:20-08:00"
   },
   {
    "ids": [
