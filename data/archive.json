@@ -1,6 +1,56 @@
 {
- "current": "vivera-etna-bianco-2024",
+ "current": "domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
  "offers": [
+  {
+   "ids": [
+    10941444915484
+   ],
+   "handles": [
+    "alphonse-mellot-edmond-sancerre-2023"
+   ],
+   "first_seen": "2026-12-12T21:40:15Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 89.0,
+   "retail": 125.0,
+   "discount": 29,
+   "title": "Alphonse Mellot Edmond Sancerre 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/alphonse-mellot-edmond-sancerre-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-9_fecb71f0-afa5-44b9-b242-b2e59a079200.jpg?v=1797057346",
+   "sku": "1013881",
+   "free_ship": 1,
+   "published_at": "2026-12-12T13:39:54-08:00"
+  },
+  {
+   "ids": [
+    10837256438044
+   ],
+   "handles": [
+    "domaine-besson-chablis-mont-de-milieu-premier-cru-2022"
+   ],
+   "first_seen": "2026-12-12T21:25:08Z",
+   "featured": [
+    "2026-12-12T21:40:15Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 32.0,
+   "retail": 65.0,
+   "discount": 51,
+   "title": "Domaine Besson Chablis Mont de Milieu Premier Cru 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1008992_LB_Bottleshot_2138aab6-e8ce-48e8-ad96-014ba31281ba.jpg?v=1797056422",
+   "sku": "1008992",
+   "free_ship": 1,
+   "published_at": "2026-12-12T13:23:52-08:00"
+  },
   {
    "ids": [
     10982385647900
@@ -85,7 +135,8 @@
     "2026-12-12T21:25:08Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 22.0,
@@ -98,30 +149,6 @@
    "sku": "1013544",
    "free_ship": 1,
    "published_at": "2026-12-12T13:23:45-08:00"
-  },
-  {
-   "ids": [
-    10837256438044
-   ],
-   "handles": [
-    "domaine-besson-chablis-mont-de-milieu-premier-cru-2022"
-   ],
-   "first_seen": "2026-12-12T21:25:08Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 32.0,
-   "retail": 65.0,
-   "discount": 51,
-   "title": "Domaine Besson Chablis Mont de Milieu Premier Cru 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1008992_LB_Bottleshot_2138aab6-e8ce-48e8-ad96-014ba31281ba.jpg?v=1797056422",
-   "sku": "1008992",
-   "free_ship": 1,
-   "published_at": "2026-12-12T13:23:52-08:00"
   },
   {
    "ids": [
