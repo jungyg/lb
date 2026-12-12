@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:34:24Z",
+ "updated": "2026-12-12T23:37:29Z",
  "offer": {
   "handle": "lamborn-family-cabernet-sauvignon-bianchini-vineyards-atlas-peak-napa-valley-2023",
   "collection": "homepage",
@@ -123,30 +123,6 @@
    "tags": [
     "freeship:1",
     "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T23:01:15Z"
-  },
-  {
-   "id": 10776091590940,
-   "title": "Kapcsándy Cabernet Franc Rapszodia Yountville Napa Valley 2022",
-   "handle": "kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 149.0,
-   "retail": 350.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013486",
-   "variant_id": 53936553099548,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7565_5b59f522-6361-496f-9844-eccaea8d6e9e.jpg?v=1797058074",
-   "published_at": "2026-12-12T15:00:00-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1"
    ],
    "first_seen": "2026-12-12T23:01:15Z"
   },
