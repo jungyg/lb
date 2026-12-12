@@ -1,12 +1,84 @@
 {
- "updated": "2026-12-12T16:51:43Z",
+ "updated": "2026-12-12T16:54:41Z",
  "offer": {
-  "handle": "conn-creek-cabernet-sauvignon-ava-series-atlas-peak-napa-valley-2020-13167",
+  "handle": "ca-rome-cerretta-barolo-2018",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10980510400796,
+   "title": "Meteor Vineyard Estate Cabernet Sauvignon Perseid Napa Valley 2022 (Magnum 1.5L)",
+   "handle": "meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2022-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2022-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 119.0,
+   "retail": 300.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000527",
+   "variant_id": 54577310236956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MeteorVineyardEstateCabernetSauvignonPerseidNapaValley_Magnum_VintageScrub__LB_Marathon_1.jpg?v=1796920869",
+   "published_at": "2026-12-12T08:54:12-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:54:41Z"
+  },
+  {
+   "id": 11005809852700,
+   "title": "Amista Chardonnay Morningsong Vineyard Dry Creek Valley 2023",
+   "handle": "amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
+   "url": "https://lastbottlewines.com/products/amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 42.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000756",
+   "variant_id": 54681687818524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6.jpg?v=1795561850",
+   "published_at": "2026-12-12T08:52:32-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:54:41Z"
+  },
+  {
+   "id": 10879344574748,
+   "title": "Las Jaras Pinot Noir High Elevation Mendocino 2023",
+   "handle": "las-jaras-pinot-noir-high-elevation-mendocino-2023",
+   "url": "https://lastbottlewines.com/products/las-jaras-pinot-noir-high-elevation-mendocino-2023",
+   "status": "other",
+   "available": true,
+   "price": 42.0,
+   "retail": 53.0,
+   "discount": 21,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012640",
+   "variant_id": 54238881480988,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-64_4a992ff1-001c-40ac-aba9-f617a512543f.jpg?v=1787191534",
+   "published_at": "2026-12-12T08:52:30-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:54:41Z"
+  },
   {
    "id": 9658986987804,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Atlas Peak Napa Valley 2020",
@@ -27,8 +99,7 @@
    "published_at": "2026-12-12T08:46:24-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-12T16:48:41Z"
   },
@@ -150,30 +221,6 @@
    "published_at": "2026-12-12T08:35:28-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-12T16:39:34Z"
-  },
-  {
-   "id": 10744257020188,
-   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
-   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
-   "status": "other",
-   "available": true,
-   "price": 109.0,
-   "retail": 370.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2010,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012988",
-   "variant_id": 53796680204572,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-81.jpg?v=1786171909",
-   "published_at": "2026-12-12T08:32:56-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
    ],
    "first_seen": "2026-12-12T16:39:34Z"
   },
