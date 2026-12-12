@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T18:24:56Z",
+ "updated": "2026-12-12T18:27:57Z",
  "offer": {
-  "handle": "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
+  "handle": "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11007707578652,
+   "title": "Alma Rosa Pinot Noir La Encantada Vineyard Sta. Rita Hills 2023",
+   "handle": "alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023",
+   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 29.0,
+   "retail": 75.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000787",
+   "variant_id": 54688828653852,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-21_00dcdbdb-a28d-4b55-b1da-4ef0a15f4f97.jpg?v=1796780594",
+   "published_at": "2026-12-12T10:27:56-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T18:27:57Z"
+  },
   {
    "id": 11081874604316,
    "title": "Cordant Pinot Noir Escolle Vineyard Santa Lucia Highlands 2024",
@@ -78,30 +102,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-12T18:12:52Z"
-  },
-  {
-   "id": 10938535182620,
-   "title": "Furthermore Wines Rosé of Pinot Noir Russian River Valley 2024",
-   "handle": "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
-   "url": "https://lastbottlewines.com/products/furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 13.0,
-   "retail": 32.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000230",
-   "variant_id": 54418775277852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-2_1_ad649709-071a-4617-8624-ac2158650b47.jpg?v=1797052515",
-   "published_at": "2026-12-12T09:05:43-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T17:21:47Z"
   },
   {
    "id": 10873692061980,

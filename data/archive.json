@@ -1,6 +1,56 @@
 {
- "current": "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
+ "current": "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l",
  "offers": [
+  {
+   "ids": [
+    11045324292380
+   ],
+   "handles": [
+    "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l"
+   ],
+   "first_seen": "2026-12-12T18:12:52Z",
+   "featured": [
+    "2026-12-12T18:27:57Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 29.0,
+   "retail": 100.0,
+   "discount": 71,
+   "title": "Etude Pinot Noir Grace Benoist Ranch Carneros Napa Valley 2018 (Magnum 1.5L)",
+   "vintage": 2018,
+   "url": "https://lastbottlewines.com/products/etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-1_8e17bd09-132b-46c9-8c4a-258e31c44468.jpg?v=1796702556",
+   "sku": "2000949",
+   "free_ship": 1,
+   "published_at": "2026-12-12T09:25:38-08:00"
+  },
+  {
+   "ids": [
+    11007707578652
+   ],
+   "handles": [
+    "alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023"
+   ],
+   "first_seen": "2026-12-12T18:27:57Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 29.0,
+   "retail": 75.0,
+   "discount": 61,
+   "title": "Alma Rosa Pinot Noir La Encantada Vineyard Sta. Rita Hills 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-21_00dcdbdb-a28d-4b55-b1da-4ef0a15f4f97.jpg?v=1796780594",
+   "sku": "2000787",
+   "free_ship": 1,
+   "published_at": "2026-12-12T10:27:56-08:00"
+  },
   {
    "ids": [
     11081874604316
@@ -62,30 +112,6 @@
      "retail": 32.0
     }
    ]
-  },
-  {
-   "ids": [
-    11045324292380
-   ],
-   "handles": [
-    "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l"
-   ],
-   "first_seen": "2026-12-12T18:12:52Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 29.0,
-   "retail": 100.0,
-   "discount": 71,
-   "title": "Etude Pinot Noir Grace Benoist Ranch Carneros Napa Valley 2018 (Magnum 1.5L)",
-   "vintage": 2018,
-   "url": "https://lastbottlewines.com/products/etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-1_8e17bd09-132b-46c9-8c4a-258e31c44468.jpg?v=1796702556",
-   "sku": "2000949",
-   "free_ship": 1,
-   "published_at": "2026-12-12T09:25:38-08:00"
   },
   {
    "ids": [
