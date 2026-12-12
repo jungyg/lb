@@ -1,35 +1,156 @@
 {
- "updated": "2026-12-12T15:57:19Z",
+ "updated": "2026-12-12T16:00:21Z",
  "offer": {
-  "handle": "crescere-chardonnay-sonoma-coast-2018",
+  "handle": "alphonse-mellot-les-romains-sancerre-2025",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
   {
-   "id": 10660909383964,
-   "title": "Domaine Jean Chauvenet Nuits-Saint-Georges Les Vaucrains Premier Cru 2021",
-   "handle": "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
-   "url": "https://lastbottlewines.com/products/domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
+   "id": 10979819258140,
+   "title": "Reta Quebrada Chalinga Limari 2021",
+   "handle": "reta-quebrada-chalinga-limari-2021",
+   "url": "https://lastbottlewines.com/products/reta-quebrada-chalinga-limari-2021",
    "status": "other",
    "available": true,
-   "price": 149.0,
-   "retail": 183.0,
-   "discount": 19,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
    "free_ship": 1,
    "vintage": 2021,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1010173",
-   "variant_id": 53345810448668,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010173-398219.jpg?v=1769374337",
-   "published_at": "2026-12-12T07:51:24-08:00",
+   "sku": "2000318",
+   "variant_id": 54574857715996,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_741a8ed5-678b-4c8c-a2e5-ebf4cdfe69c0.jpg?v=1796194040",
+   "published_at": "2026-12-12T08:00:07-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-12T15:51:25Z"
+   "first_seen": "2026-12-12T16:00:21Z"
+  },
+  {
+   "id": 11047185482012,
+   "title": "Champagne Philippe Clerget Cuvée Prestigieuse Brut NV",
+   "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 80.0,
+   "discount": 39,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008789",
+   "variant_id": 54862004945180,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePhilippeClergetCuveePrestigieuseBrutNV_1008789_LB_BottleShot-14.jpg?v=1795665402",
+   "published_at": "2026-12-12T07:59:45-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:00:21Z"
+  },
+  {
+   "id": 10940131868956,
+   "title": "Westwood Estate Chardonnay Founder's Reserve Sangiacomo Roberts Road Vineyard Sonoma Coast 2021",
+   "handle": "westwood-estate-chardonnay-founder-s-reserve-sangiacomo-roberts-road-vineyard-sonoma-coast-2021",
+   "url": "https://lastbottlewines.com/products/westwood-estate-chardonnay-founder-s-reserve-sangiacomo-roberts-road-vineyard-sonoma-coast-2021",
+   "status": "other",
+   "available": true,
+   "price": 26.0,
+   "retail": 95.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000174",
+   "variant_id": 54422525280540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Westwood_Chardonnay_Founders_Reserve_Sonoma_Coast_2021_2000174_LB_BottleShot-12.jpg?v=1793298154",
+   "published_at": "2026-12-12T07:59:17-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:00:21Z"
+  },
+  {
+   "id": 10931066077468,
+   "title": "Pope Valley Winery Proprietary Blend Delavina Napa Valley 2023",
+   "handle": "pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 79.0,
+   "discount": 76,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000075",
+   "variant_id": 54400514818332,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000075.jpg?v=1788377805",
+   "published_at": "2026-12-12T07:59:01-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:00:21Z"
+  },
+  {
+   "id": 10942602117404,
+   "title": "Heymann-Löwenstein Riesling Röttgen Mosel 2014 (Magnum 1.5L)",
+   "handle": "heymann-lowenstein-riesling-rottgen-mosel-2014-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-rottgen-mosel-2014-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 55.0,
+   "retail": 120.0,
+   "discount": 54,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000431",
+   "variant_id": 54428588245276,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-58.jpg?v=1791845821",
+   "published_at": "2026-12-12T07:58:57-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:00:21Z"
+  },
+  {
+   "id": 11054373077276,
+   "title": "Maison Roche de Bellene Gevrey-Chambertin Premier Cru 2020",
+   "handle": "maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 200.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015328",
+   "variant_id": 54898750816540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-36_c1dfe2f8-e6d1-4718-ab18-ae4572cf7a78.jpg?v=1796695384",
+   "published_at": "2026-12-12T07:58:51-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:00:21Z"
   },
   {
    "id": 10744257020188,
@@ -99,8 +220,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
    "published_at": "2026-12-12T07:46:49-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T15:48:16Z"
   },
@@ -126,53 +246,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T15:42:16Z"
-  },
-  {
-   "id": 10820831183132,
-   "title": "TOR Wines Cabernet Sauvignon Vaca Ridge Vineyard Napa Valley 2021",
-   "handle": "tor-wines-cabernet-sauvignon-vaca-ridge-vineyard-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/tor-wines-cabernet-sauvignon-vaca-ridge-vineyard-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 140.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014090",
-   "variant_id": 54055823114524,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-14.jpg?v=1786055025",
-   "published_at": "2026-12-12T07:34:16-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T15:36:13Z"
-  },
-  {
-   "id": 10983115981084,
-   "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
-   "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
-   "url": "https://lastbottlewines.com/products/bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 18.0,
-   "discount": 33,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000706",
-   "variant_id": 54600477311260,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
-   "published_at": "2026-12-12T07:33:46-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T15:36:13Z"
   },
   {
    "id": 10800251830556,
