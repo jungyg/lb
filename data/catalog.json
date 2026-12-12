@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T03:25:29Z",
+ "updated": "2026-12-12T03:28:32Z",
  "offer": {
-  "handle": "prince-hill-vineyards-chardonnay-willamette-valley-2022",
+  "handle": "rudius-cabernet-sauvignon-howell-mountain-napa-valley-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10660926816540,
+   "title": "Marchesi Antinori Castello della Sala Cervaro della Sala Umbria 2022",
+   "handle": "marchesi-antinori-castello-della-sala-cervaro-della-sala-umbria-2022",
+   "url": "https://lastbottlewines.com/products/marchesi-antinori-castello-della-sala-cervaro-della-sala-umbria-2022",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011111",
+   "variant_id": 53345831223580,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011111-682955.jpg?v=1769374554",
+   "published_at": "2026-12-11T19:27:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:28:32Z"
+  },
   {
    "id": 10980491723036,
    "title": "Famille Chaudiere Le Paradou Cinsault Rosé Méditerranée 2024",
@@ -74,8 +98,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_a608c9d6-5874-4735-b9c2-6bf7880ff34e.jpg?v=1796240987",
    "published_at": "2026-12-11T19:16:45-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:25:29Z"
   },
@@ -148,30 +171,6 @@
     "freeship:1",
     "freeship:6",
     "Marathon"
-   ],
-   "first_seen": "2026-12-12T03:25:29Z"
-  },
-  {
-   "id": 10660910924060,
-   "title": "La Massa Asiram Toscana 2019",
-   "handle": "la-massa-asiram-toscana-2019",
-   "url": "https://lastbottlewines.com/products/la-massa-asiram-toscana-2019",
-   "status": "other",
-   "available": true,
-   "price": 279.0,
-   "retail": 400.0,
-   "discount": 30,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008444",
-   "variant_id": 53345811988764,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/La_Massa_Asiram_Toscana_2019_1008444_LB_BottleShot.jpg?v=1787589047",
-   "published_at": "2026-12-11T18:57:59-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
    ],
    "first_seen": "2026-12-12T03:25:29Z"
   },
