@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:34:17Z",
+ "updated": "2026-12-12T22:37:24Z",
  "offer": {
   "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2024",
   "collection": "homepage",
@@ -127,29 +127,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-12T21:52:13Z"
-  },
-  {
-   "id": 10941444915484,
-   "title": "Alphonse Mellot Edmond Sancerre 2023",
-   "handle": "alphonse-mellot-edmond-sancerre-2023",
-   "url": "https://lastbottlewines.com/products/alphonse-mellot-edmond-sancerre-2023",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 125.0,
-   "discount": 29,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013881",
-   "variant_id": 54425023381788,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-9_fecb71f0-afa5-44b9-b242-b2e59a079200.jpg?v=1797057346",
-   "published_at": "2026-12-12T13:39:54-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T21:40:15Z"
   },
   {
    "id": 10980516069660,
