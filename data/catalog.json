@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T16:15:25Z",
+ "updated": "2026-12-12T16:18:26Z",
  "offer": {
-  "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
+  "handle": "poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
   "collection": "marathon",
   "special": true,
   "available": true
@@ -98,8 +98,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_c86d3360-ab42-4714-8f0e-3a0e9b461480.jpg?v=1796702000",
    "published_at": "2026-12-12T08:13:39-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T16:15:25Z"
   },
@@ -122,8 +121,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
    "published_at": "2026-12-12T08:06:52-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T16:09:30Z"
   },
