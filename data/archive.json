@@ -1,6 +1,32 @@
 {
- "current": "alphonse-mellot-edmond-sancerre-2023",
+ "current": "seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
  "offers": [
+  {
+   "ids": [
+    10979816046876
+   ],
+   "handles": [
+    "seckinger-grauburgunder-vom-kalkstein-pfalz-2022"
+   ],
+   "first_seen": "2026-12-12T21:46:13Z",
+   "featured": [
+    "2026-12-12T22:25:13Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 12.0,
+   "retail": 30.0,
+   "discount": 60,
+   "title": "Seckinger Grauburgunder Vom Kalkstein Pfalz 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_ae70f515-b3c8-4ce8-aeea-d90fca9a1ac7.jpg?v=1796161500",
+   "sku": "2000355",
+   "free_ship": 1,
+   "published_at": "2026-12-12T13:44:02-08:00"
+  },
   {
    "ids": [
     10941444915484
@@ -13,7 +39,8 @@
     "2026-12-12T22:16:14Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 89.0,
@@ -80,30 +107,6 @@
    "sku": "1015427",
    "free_ship": 1,
    "published_at": "2026-12-12T13:23:59-08:00"
-  },
-  {
-   "ids": [
-    10979816046876
-   ],
-   "handles": [
-    "seckinger-grauburgunder-vom-kalkstein-pfalz-2022"
-   ],
-   "first_seen": "2026-12-12T21:46:13Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 12.0,
-   "retail": 30.0,
-   "discount": 60,
-   "title": "Seckinger Grauburgunder Vom Kalkstein Pfalz 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_ae70f515-b3c8-4ce8-aeea-d90fca9a1ac7.jpg?v=1796161500",
-   "sku": "2000355",
-   "free_ship": 1,
-   "published_at": "2026-12-12T13:44:02-08:00"
   },
   {
    "ids": [
