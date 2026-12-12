@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T14:00:17Z",
+ "updated": "2026-12-12T14:03:12Z",
  "offer": {
-  "handle": "iris-vineyards-chardonnay-willamette-valley-2021",
+  "handle": "seckinger-chardonnay-pur-pfalz-2021",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10937320702236,
+   "title": "Benovia Chardonnay Three Sisters Fort Ross-Seaview 2023",
+   "handle": "benovia-chardonnay-three-sisters-fort-ross-seaview-2023",
+   "url": "https://lastbottlewines.com/products/benovia-chardonnay-three-sisters-fort-ross-seaview-2023",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 65.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000218",
+   "variant_id": 54415112929564,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-4_1_e14616d1-31e5-48f8-9010-a1595e6f1d11.jpg?v=1786662870",
+   "published_at": "2026-12-12T06:01:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T14:03:12Z"
+  },
   {
    "id": 10887329644828,
    "title": "Stuhlmuller Vineyards Cabernet Sauvignon Reserve Alexander Valley 2023",
@@ -125,8 +149,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8214.jpg?v=1774545110",
    "published_at": "2026-12-12T05:38:13-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T13:39:07Z"
   },
