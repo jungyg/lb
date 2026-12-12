@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:41:59Z",
+ "updated": "2026-12-12T12:44:57Z",
  "offer": {
   "handle": "roark-wine-company-grenache-santa-barbara-county-2022",
   "collection": "marathon",
@@ -7,6 +7,31 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10660915052828,
+   "title": "The Vice Cabernet Sauvignon The Legacy Stags Leap District Napa Valley 2022",
+   "handle": "the-vice-cabernet-sauvignon-the-legacy-stags-leap-district-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/the-vice-cabernet-sauvignon-the-legacy-stags-leap-district-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 155.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011220",
+   "variant_id": 53345816117532,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011220-525032.jpg?v=1763797848",
+   "published_at": "2026-12-12T04:42:02-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon",
+    "NCD"
+   ],
+   "first_seen": "2026-12-12T12:44:57Z"
+  },
   {
    "id": 10830746485020,
    "title": "Mystery Red Blend Spring Mountain District Napa Valley 2014",
@@ -124,33 +149,6 @@
    "published_at": "2026-12-12T04:18:38-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-12T12:33:00Z"
-  },
-  {
-   "id": 10837300773148,
-   "title": "Decades 5 Cabernet Sauvignon Napa Valley 2023",
-   "handle": "decades-5-cabernet-sauvignon-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/decades-5-cabernet-sauvignon-napa-valley-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 49.0,
-   "retail": 175.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015436",
-   "variant_id": 54106838761756,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015436_LB_BottleShot.jpg?v=1778695542",
-   "published_at": "2026-12-12T04:13:29-08:00",
-   "tags": [
-    "backup",
-    "freeship:1",
-    "freeship:2",
-    "status:pdp",
-    "status:pdp_ad"
    ],
    "first_seen": "2026-12-12T12:33:00Z"
   },

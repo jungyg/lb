@@ -3,6 +3,30 @@
  "offers": [
   {
    "ids": [
+    10660915052828
+   ],
+   "handles": [
+    "the-vice-cabernet-sauvignon-the-legacy-stags-leap-district-napa-valley-2022"
+   ],
+   "first_seen": "2026-12-12T12:44:57Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 49.0,
+   "retail": 155.0,
+   "discount": 68,
+   "title": "The Vice Cabernet Sauvignon The Legacy Stags Leap District Napa Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/the-vice-cabernet-sauvignon-the-legacy-stags-leap-district-napa-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011220-525032.jpg?v=1763797848",
+   "sku": "1011220",
+   "free_ship": 1,
+   "published_at": "2026-12-12T04:42:02-08:00"
+  },
+  {
+   "ids": [
     10958666498332
    ],
    "handles": [
