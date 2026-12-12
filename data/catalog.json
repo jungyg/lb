@@ -1,12 +1,132 @@
 {
- "updated": "2026-12-11T23:54:21Z",
+ "updated": "2026-12-12T00:15:27Z",
  "offer": {
-  "handle": "conn-creek-napa-carneros-reserve-chardonnay-2024",
+  "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10979819487516,
+   "title": "Chakana Malbec Ayni Vineyard Paraje Altamira 2020",
+   "handle": "chakana-malbec-ayni-vineyard-paraje-altamira-2020",
+   "url": "https://lastbottlewines.com/products/chakana-malbec-ayni-vineyard-paraje-altamira-2020",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 39.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013992",
+   "variant_id": 54574858109212,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChakanaMalbecAyniVineyardParajeAltamira2020_1013992_LB_BottleShot_d1c18348-c89e-45f7-805f-b74e3867ef70.jpg?v=1795031947",
+   "published_at": "2026-12-11T16:14:41-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T00:15:27Z"
+  },
+  {
+   "id": 11081874243868,
+   "title": "Cordant Red Blend Maniacal Central Coast 2023",
+   "handle": "cordant-red-blend-maniacal-central-coast-2023",
+   "url": "https://lastbottlewines.com/products/cordant-red-blend-maniacal-central-coast-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000964",
+   "variant_id": 54988737315100,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_b900fecb-6499-41e4-86f0-6a26b1a2318e.jpg?v=1796444699",
+   "published_at": "2026-12-11T16:14:14-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T00:15:27Z"
+  },
+  {
+   "id": 10979815686428,
+   "title": "Seckinger Weiss Steinwasser Ried Steinwasser Pfalz 2021",
+   "handle": "seckinger-weiss-steinwasser-ried-steinwasser-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-weiss-steinwasser-ried-steinwasser-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 30.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000364",
+   "variant_id": 54574847754524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-32.jpg?v=1796156928",
+   "published_at": "2026-12-11T16:14:06-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T00:15:27Z"
+  },
+  {
+   "id": 11047185776924,
+   "title": "Champagne Gondé-Rousseaux Chapitre V Blanc de Fût Brut Premier Cru 2017",
+   "handle": "champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
+   "url": "https://lastbottlewines.com/products/champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
+   "status": "other",
+   "available": true,
+   "price": 94.0,
+   "retail": 140.0,
+   "discount": 33,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007153-001",
+   "variant_id": 54862005240092,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-07.jpg?v=1795664822",
+   "published_at": "2026-12-11T16:14:03-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T00:15:27Z"
+  },
+  {
+   "id": 10936543215900,
+   "title": "Nottingham Cellars Gamay Noir Highland Ranch Santa Lucia Highlands 2023",
+   "handle": "nottingham-cellars-gamay-noir-highland-ranch-santa-lucia-highlands-2023",
+   "url": "https://lastbottlewines.com/products/nottingham-cellars-gamay-noir-highland-ranch-santa-lucia-highlands-2023",
+   "status": "other",
+   "available": true,
+   "price": 16.0,
+   "retail": 36.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000374",
+   "variant_id": 54413151437084,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-43.jpg?v=1796168856",
+   "published_at": "2026-12-11T16:13:42-08:00",
+   "tags": [
+    "freeship:1"
+   ],
+   "first_seen": "2026-12-12T00:15:27Z"
+  },
   {
    "id": 10936543150364,
    "title": "Nottingham Cellars Merlot Sugarloaf Mountain Vineyard Napa Valley 2022",
@@ -26,106 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40_2079a60e-68f6-4424-aa84-cf85c794c6a5.jpg?v=1796169034",
    "published_at": "2026-12-11T15:52:22-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T23:54:21Z"
-  },
-  {
-   "id": 10798292402460,
-   "title": "Nuxy Revenge Red Blend Red Hills-Lake County 2022",
-   "handle": "nuxy-revenge-red-blend-red-hills-lake-county-2022",
-   "url": "https://lastbottlewines.com/products/nuxy-revenge-red-blend-red-hills-lake-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 25.0,
-   "discount": 44,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013890",
-   "variant_id": 53994497147164,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013890_LB_BottleShot.jpg?v=1787872388",
-   "published_at": "2026-12-11T15:50:32-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T23:54:21Z"
-  },
-  {
-   "id": 10847014617372,
-   "title": "Conn Creek Napa Carneros Reserve Chardonnay 2024",
-   "handle": "conn-creek-napa-carneros-reserve-chardonnay-2024",
-   "url": "https://lastbottlewines.com/products/conn-creek-napa-carneros-reserve-chardonnay-2024",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011235",
-   "variant_id": 54137760710940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ConnCreek_1011235_LB_BottleShot.jpg?v=1783702931",
-   "published_at": "2026-12-11T15:48:03-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T23:54:21Z"
-  },
-  {
-   "id": 10983025344796,
-   "title": "Petrified Forest Merlot Totem Ridge Vineyard Knights Valley 2016",
-   "handle": "petrified-forest-merlot-totem-ridge-vineyard-knights-valley-2016",
-   "url": "https://lastbottlewines.com/products/petrified-forest-merlot-totem-ridge-vineyard-knights-valley-2016",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 90.0,
-   "discount": 83,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014054",
-   "variant_id": 54600070136092,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_ebd60661-64e6-4f60-8262-40c29f05c6ab.jpg?v=1796190262",
-   "published_at": "2026-12-11T15:42:59-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-11T23:54:21Z"
-  },
-  {
-   "id": 10979833872668,
-   "title": "Arbuckle Ridge Red Blend Western Lights Adelaida District Paso Robles 2025",
-   "handle": "arbuckle-ridge-red-blend-western-lights-adelaida-district-paso-robles-2025",
-   "url": "https://lastbottlewines.com/products/arbuckle-ridge-red-blend-western-lights-adelaida-district-paso-robles-2025",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 75.0,
-   "discount": 77,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000540",
-   "variant_id": 54574909227292,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ArbuckleRidgeRedBlendWesternLightsAdelaidaDistrictPasoRobles2025_2000540_LB_BottleShot.jpg?v=1790798988",
-   "published_at": "2026-12-11T15:32:37-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-11T23:54:21Z"
   },
@@ -148,7 +169,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKU4GFA_LB_BottleShot.jpg?v=1779956960",
    "published_at": "2026-12-11T14:58:41-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T23:54:21Z"
   },
@@ -171,7 +193,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011173-780581.jpg?v=1769374710",
    "published_at": "2026-12-11T14:53:37-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-11T22:57:03Z"
   },

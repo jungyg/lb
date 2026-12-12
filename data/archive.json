@@ -1,6 +1,80 @@
 {
- "current": "conn-creek-napa-carneros-reserve-chardonnay-2024",
+ "current": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020",
  "offers": [
+  {
+   "ids": [
+    11081874243868
+   ],
+   "handles": [
+    "cordant-red-blend-maniacal-central-coast-2023"
+   ],
+   "first_seen": "2026-12-12T00:15:27Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "title": "Cordant Red Blend Maniacal Central Coast 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/cordant-red-blend-maniacal-central-coast-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_b900fecb-6499-41e4-86f0-6a26b1a2318e.jpg?v=1796444699",
+   "sku": "2000964",
+   "free_ship": 1,
+   "published_at": "2026-12-11T16:14:14-08:00"
+  },
+  {
+   "ids": [
+    10979815686428
+   ],
+   "handles": [
+    "seckinger-weiss-steinwasser-ried-steinwasser-pfalz-2021"
+   ],
+   "first_seen": "2026-12-12T00:15:27Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 10.0,
+   "retail": 30.0,
+   "discount": 67,
+   "title": "Seckinger Weiss Steinwasser Ried Steinwasser Pfalz 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/seckinger-weiss-steinwasser-ried-steinwasser-pfalz-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-32.jpg?v=1796156928",
+   "sku": "2000364",
+   "free_ship": 1,
+   "published_at": "2026-12-11T16:14:06-08:00"
+  },
+  {
+   "ids": [
+    10660898734364
+   ],
+   "handles": [
+    "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020"
+   ],
+   "first_seen": "2026-12-11T23:54:21Z",
+   "featured": [
+    "2026-12-12T00:15:27Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 39.0,
+   "retail": 125.0,
+   "discount": 69,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKU4GFA_LB_BottleShot.jpg?v=1779956960",
+   "sku": "LBCCKU4GFA",
+   "free_ship": 1,
+   "published_at": "2026-12-11T14:58:41-08:00"
+  },
   {
    "ids": [
     10983025344796
@@ -98,30 +172,6 @@
    "sku": "1013890",
    "free_ship": 1,
    "published_at": "2026-12-11T15:50:32-08:00"
-  },
-  {
-   "ids": [
-    10660898734364
-   ],
-   "handles": [
-    "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020"
-   ],
-   "first_seen": "2026-12-11T23:54:21Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": false,
-   "price": 39.0,
-   "retail": 125.0,
-   "discount": 69,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2020",
-   "vintage": 2020,
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKU4GFA_LB_BottleShot.jpg?v=1779956960",
-   "sku": "LBCCKU4GFA",
-   "free_ship": 1,
-   "published_at": "2026-12-11T14:58:41-08:00"
   },
   {
    "ids": [
@@ -15401,19 +15451,32 @@
    "first_seen": "2026-11-21T18:00:25Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 19.0,
-   "retail": 47.0,
-   "discount": 60,
+   "retail": 39.0,
+   "discount": 51,
    "title": "Chakana Malbec Ayni Vineyard Paraje Altamira 2020",
    "vintage": 2020,
    "url": "https://lastbottlewines.com/products/chakana-malbec-ayni-vineyard-paraje-altamira-2020",
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChakanaMalbecAyniVineyardParajeAltamira2020_1013992_LB_BottleShot_d1c18348-c89e-45f7-805f-b74e3867ef70.jpg?v=1795031947",
    "sku": "1013992",
    "free_ship": 6,
-   "published_at": "2026-11-21T09:56:02-08:00"
+   "published_at": "2026-11-21T09:56:02-08:00",
+   "prices": [
+    {
+     "at": "2026-11-21T18:00:25Z",
+     "price": 19.0,
+     "retail": 47.0
+    },
+    {
+     "at": "2026-12-12T00:15:27Z",
+     "price": 19.0,
+     "retail": 39.0
+    }
+   ]
   },
   {
    "ids": [
