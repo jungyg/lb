@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T18:21:55Z",
+ "updated": "2026-12-12T18:24:56Z",
  "offer": {
-  "handle": "bevan-cellars-pinot-noir-petaluma-gap-2022",
+  "handle": "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11081874604316,
+   "title": "Cordant Pinot Noir Escolle Vineyard Santa Lucia Highlands 2024",
+   "handle": "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
+   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000979",
+   "variant_id": 54988738527516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_1.jpg?v=1796343830",
+   "published_at": "2026-12-12T10:22:16-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T18:24:56Z"
+  },
   {
    "id": 10981353685276,
    "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
@@ -84,7 +108,7 @@
    "title": "Bevan Cellars Pinot Noir Petaluma Gap 2022",
    "handle": "bevan-cellars-pinot-noir-petaluma-gap-2022",
    "url": "https://lastbottlewines.com/products/bevan-cellars-pinot-noir-petaluma-gap-2022",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 49.0,
    "retail": 80.0,
@@ -98,8 +122,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1015469_LB_Bottleshot_418de22d-e716-4d13-86a8-ff272c965a8f.jpg?v=1796957800",
    "published_at": "2026-12-12T09:05:41-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T17:21:47Z"
   },
