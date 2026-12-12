@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T03:31:26Z",
+ "updated": "2026-12-12T03:34:28Z",
  "offer": {
-  "handle": "negretti-barolo-2021",
+  "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10980491723036,
+   "title": "Famille Chaudiere Le Paradou Cinsault Rosé Méditerranée 2024",
+   "handle": "famille-chaudiere-le-paradou-cinsault-rose-mediterranee-2024",
+   "url": "https://lastbottlewines.com/products/famille-chaudiere-le-paradou-cinsault-rose-mediterranee-2024",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 25.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000045",
+   "variant_id": 54577225007388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000045.jpg?v=1795207361",
+   "published_at": "2026-12-11T19:32:49-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:34:28Z"
+  },
   {
    "id": 10847014027548,
    "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
@@ -101,8 +125,7 @@
    "published_at": "2026-12-11T19:29:28-08:00",
    "tags": [
     "collection:HOL26OT",
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:31:26Z"
   },
@@ -149,30 +172,6 @@
    "published_at": "2026-12-11T19:16:45-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-12T03:25:29Z"
-  },
-  {
-   "id": 10847014158620,
-   "title": "Il Molino di Grace Chianti Classico 2024",
-   "handle": "il-molino-di-grace-chianti-classico-2024",
-   "url": "https://lastbottlewines.com/products/il-molino-di-grace-chianti-classico-2024",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 45.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013503",
-   "variant_id": 54137760317724,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Il_Molino_di_Grace_1013503_LB_BottleShot.jpg?v=1786679677",
-   "published_at": "2026-12-11T19:16:38-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4"
    ],
    "first_seen": "2026-12-12T03:25:29Z"
   },
