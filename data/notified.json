@@ -1,6 +1,6 @@
 {
  "bottle": {
-  "handle": "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l",
+  "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
   "sent": {
    "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020": "2026-12-12T04:19:47Z",
    "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023": "2026-12-12T16:12:26Z",
@@ -19,9 +19,6 @@
    "jean-luc-colombo-la-divine-cote-rotie-2023": "2026-12-12T15:30:16Z",
    "maison-roche-de-bellene-vieilles-vignes-meursault-2022": "2026-12-12T03:58:38Z",
    "brave-maiden-merlot-limited-santa-ynez-valley-2022": "2026-12-12T05:22:53Z",
-   "mas-jullien-terrasses-du-larzac-2018": "2026-12-11T18:31:00Z",
-   "champagne-carole-haudot-blanc-de-blancs-selection-parcellaire-la-cul-crut-extra-brut-nv": "2026-12-11T18:37:03Z",
-   "cordant-pinot-noir-hyperbole-central-coast-2022": "2026-12-11T18:40:03Z",
    "negretti-barolo-rive-2021": "2026-12-11T18:43:12Z",
    "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2022": "2026-12-11T18:49:11Z",
    "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l": "2026-12-12T13:48:10Z",
@@ -127,7 +124,8 @@
    "bien-nacido-estate-pinot-noir-santa-maria-valley-2022": "2026-12-12T17:21:47Z",
    "bevan-cellars-pinot-noir-petaluma-gap-2022": "2026-12-12T18:12:52Z",
    "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024": "2026-12-12T18:24:56Z",
-   "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l": "2026-12-12T18:27:57Z"
+   "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l": "2026-12-12T18:27:57Z",
+   "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023": "2026-12-12T18:42:59Z"
   }
  },
  "bubbles": {

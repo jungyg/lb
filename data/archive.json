@@ -1,6 +1,32 @@
 {
- "current": "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l",
+ "current": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
  "offers": [
+  {
+   "ids": [
+    10981353685276
+   ],
+   "handles": [
+    "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023"
+   ],
+   "first_seen": "2026-12-12T18:12:52Z",
+   "featured": [
+    "2026-12-12T18:42:59Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 23.0,
+   "retail": 65.0,
+   "discount": 65,
+   "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
+   "sku": "2000454",
+   "free_ship": 1,
+   "published_at": "2026-12-12T09:43:16-08:00"
+  },
   {
    "ids": [
     11045324292380
@@ -112,30 +138,6 @@
      "retail": 32.0
     }
    ]
-  },
-  {
-   "ids": [
-    10981353685276
-   ],
-   "handles": [
-    "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023"
-   ],
-   "first_seen": "2026-12-12T18:12:52Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 23.0,
-   "retail": 65.0,
-   "discount": 65,
-   "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
-   "vintage": 2023,
-   "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
-   "sku": "2000454",
-   "free_ship": 1,
-   "published_at": "2026-12-12T09:43:16-08:00"
   },
   {
    "ids": [
