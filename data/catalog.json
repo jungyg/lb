@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:12:26Z",
+ "updated": "2026-12-12T16:15:25Z",
  "offer": {
   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
   "collection": "marathon",
@@ -8,52 +8,100 @@
  },
  "products": [
   {
-   "id": 10931066077468,
-   "title": "Pope Valley Winery Proprietary Blend Delavina Napa Valley 2023",
-   "handle": "pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
+   "id": 10979763650844,
+   "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2018",
+   "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
+   "url": "https://lastbottlewines.com/products/breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 80.0,
+   "discount": 70,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000633",
+   "variant_id": 54574716485916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-35_cb5d6e05-885d-4ee7-99b1-6c564953803c.jpg?v=1795573462",
+   "published_at": "2026-12-12T08:14:21-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:15:25Z"
+  },
+  {
+   "id": 11053053083932,
+   "title": "POE Pinot Noir Van der Kamp Vineyard Sonoma Mountain 2022",
+   "handle": "poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
+   "url": "https://lastbottlewines.com/products/poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
    "status": "other",
    "available": true,
    "price": 19.0,
-   "retail": 79.0,
-   "discount": 76,
+   "retail": 50.0,
+   "discount": 62,
    "free_ship": 1,
-   "vintage": 2023,
+   "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000075",
-   "variant_id": 54400514818332,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000075.jpg?v=1788377805",
-   "published_at": "2026-12-12T08:11:48-08:00",
+   "sku": "2000933",
+   "variant_id": 54889900966172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20_e2ce37f6-ec46-4517-8520-40d6102b457a.jpg?v=1796791852",
+   "published_at": "2026-12-12T08:14:01-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-12T16:12:26Z"
+   "first_seen": "2026-12-12T16:15:25Z"
   },
   {
-   "id": 11054373077276,
-   "title": "Maison Roche de Bellene Gevrey-Chambertin Premier Cru 2020",
-   "handle": "maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
+   "id": 10873691930908,
+   "title": "Maison Roche de Bellene Vieilles Vignes Meursault 2022",
+   "handle": "maison-roche-de-bellene-vieilles-vignes-meursault-2022",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-vieilles-vignes-meursault-2022",
    "status": "other",
    "available": true,
-   "price": 79.0,
-   "retail": 200.0,
-   "discount": 60,
+   "price": 49.0,
+   "retail": 100.0,
+   "discount": 51,
    "free_ship": 1,
-   "vintage": 2020,
+   "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1015328",
-   "variant_id": 54898750816540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-36_c1dfe2f8-e6d1-4718-ab18-ae4572cf7a78.jpg?v=1796695384",
-   "published_at": "2026-12-12T08:10:03-08:00",
+   "sku": "1015360",
+   "variant_id": 54216794013980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-23.jpg?v=1786143591",
+   "published_at": "2026-12-12T08:13:44-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-12T16:12:26Z"
+   "first_seen": "2026-12-12T16:15:25Z"
+  },
+  {
+   "id": 11105362379036,
+   "title": "North Valley Vineyards Pinot Noir Thoma Vineyard Dundee Hills Willamette Valley 2021",
+   "handle": "north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
+   "url": "https://lastbottlewines.com/products/north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 65.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001082",
+   "variant_id": 55050092085532,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_c86d3360-ab42-4714-8f0e-3a0e9b461480.jpg?v=1796702000",
+   "published_at": "2026-12-12T08:13:39-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:15:25Z"
   },
   {
    "id": 10847014027548,
@@ -146,33 +194,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Westwood_Chardonnay_Founders_Reserve_Sonoma_Coast_2021_2000174_LB_BottleShot-12.jpg?v=1793298154",
    "published_at": "2026-12-12T07:59:17-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:00:21Z"
-  },
-  {
-   "id": 10941445144860,
-   "title": "Alphonse Mellot Les Romains Sancerre 2025",
-   "handle": "alphonse-mellot-les-romains-sancerre-2025",
-   "url": "https://lastbottlewines.com/products/alphonse-mellot-les-romains-sancerre-2025",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 90.0,
-   "discount": 34,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013880",
-   "variant_id": 54425023643932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
-   "published_at": "2026-12-12T07:47:01-08:00",
-   "tags": [
     "freeship:1"
    ],
-   "first_seen": "2026-12-12T15:48:16Z"
+   "first_seen": "2026-12-12T16:00:21Z"
   },
   {
    "id": 10936431477020,
