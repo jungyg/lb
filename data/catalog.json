@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-12T14:03:12Z",
+ "updated": "2026-12-12T14:06:09Z",
  "offer": {
-  "handle": "seckinger-chardonnay-pur-pfalz-2021",
+  "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10982367265052,
+   "title": "Famiglia Bruno Barolo 2021",
+   "handle": "famiglia-bruno-barolo-2021",
+   "url": "https://lastbottlewines.com/products/famiglia-bruno-barolo-2021",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 55.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015374",
+   "variant_id": 54597686198556,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/FamigliaBrunoBarolo2021_1015374_LB_BottleShot.jpg?v=1794861919",
+   "published_at": "2026-12-12T06:04:19-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T14:06:09Z"
+  },
   {
    "id": 10937320702236,
    "title": "Benovia Chardonnay Three Sisters Fort Ross-Seaview 2023",
@@ -105,30 +130,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-12T13:48:10Z"
-  },
-  {
-   "id": 10979816112412,
-   "title": "Seckinger Chardonnay Pur Pfalz 2021",
-   "handle": "seckinger-chardonnay-pur-pfalz-2021",
-   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-pur-pfalz-2021",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 36.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000353",
-   "variant_id": 54574849360156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_d3ef5972-45ec-460e-8d81-26c010a78fc0.jpg?v=1796162454",
-   "published_at": "2026-12-12T05:41:27-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T13:42:08Z"
   },
   {
    "id": 10798292074780,
