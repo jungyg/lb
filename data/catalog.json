@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T19:43:06Z",
+ "updated": "2026-12-12T19:46:11Z",
  "offer": {
-  "handle": "campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
+  "handle": "roberto-voerzio-nebbiolo-langhe-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10830746550556,
+   "title": "Tassi Brunello di Montalcino 2021",
+   "handle": "tassi-brunello-di-montalcino-2021",
+   "url": "https://lastbottlewines.com/products/tassi-brunello-di-montalcino-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 59.0,
+   "retail": 125.0,
+   "discount": 53,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Tassi",
+   "sku": "1013303",
+   "variant_id": 54084822892828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Tassi_1013303_LB_BottleShot.jpg?v=1786898062",
+   "published_at": "2026-12-12T11:45:44-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T19:46:11Z"
+  },
   {
    "id": 10978499035420,
    "title": "Poderi Luigi Einaudi Barolo Terlo Vigna Costa Grimaldi 2015",
@@ -109,7 +133,7 @@
    "title": "Campo alla Comete Torre alla Comete Bolgheri Superiore 2022",
    "handle": "campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
    "url": "https://lastbottlewines.com/products/campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 47.0,
    "retail": 130.0,
@@ -123,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-5_fce81d73-04c7-4688-baba-3ba53d8b40ca.jpg?v=1796702806",
    "published_at": "2026-12-12T11:30:00-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T19:31:05Z"
   },
