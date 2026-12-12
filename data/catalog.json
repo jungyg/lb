@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-12T13:21:03Z",
+ "updated": "2026-12-12T13:24:04Z",
  "offer": {
-  "handle": "seckinger-weiss-zugellos-pfalz-2021",
+  "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10660910924060,
+   "title": "La Massa Asiram Toscana 2019",
+   "handle": "la-massa-asiram-toscana-2019",
+   "url": "https://lastbottlewines.com/products/la-massa-asiram-toscana-2019",
+   "status": "other",
+   "available": true,
+   "price": 279.0,
+   "retail": 400.0,
+   "discount": 30,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1008444",
+   "variant_id": 53345811988764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/La_Massa_Asiram_Toscana_2019_1008444_LB_BottleShot.jpg?v=1787589047",
+   "published_at": "2026-12-12T05:22:06-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:24:04Z"
+  },
   {
    "id": 11005809787164,
    "title": "Amista Chardonnay Morningsong Vineyard Dry Creek Valley 2022",
@@ -122,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_2.jpg?v=1796156647",
    "published_at": "2026-12-12T04:55:30-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T13:09:02Z"
   },
@@ -145,29 +169,6 @@
    "variant_id": 54740704657692,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_3e2c9a65-4b4b-4358-b453-03464347ef12.jpg?v=1796791382",
    "published_at": "2026-12-12T04:49:43-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T13:09:02Z"
-  },
-  {
-   "id": 11081713156380,
-   "title": "Château d'Estoublon Rosé Roseblood Coteaux Varois en Provence 2024 (Half Bottle 375mL)",
-   "handle": "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2024-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2024-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 10.0,
-   "retail": 17.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001073",
-   "variant_id": 54988333711644,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-29_50ec36ae-9e81-400a-8501-48b7471b0ec2.jpg?v=1796700466",
-   "published_at": "2026-12-12T04:45:14-08:00",
    "tags": [
     "freeship:1"
    ],

@@ -1,5 +1,5 @@
 {
- "current": "seckinger-weiss-zugellos-pfalz-2021",
+ "current": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2009",
  "offers": [
   {
    "ids": [
@@ -1179,7 +1179,7 @@
    "statuses": [
     "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 279.0,
    "retail": 400.0,
    "discount": 30,
@@ -2836,7 +2836,8 @@
    ],
    "first_seen": "2026-12-07T18:15:18Z",
    "featured": [
-    "2026-12-11T19:49:31Z"
+    "2026-12-11T19:49:31Z",
+    "2026-12-12T13:24:04Z"
    ],
    "statuses": [
     "pdp",
