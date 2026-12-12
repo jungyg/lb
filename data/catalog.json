@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-12T15:09:18Z",
+ "updated": "2026-12-12T15:12:17Z",
  "offer": {
-  "handle": "nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
+  "handle": "petrolo-torrione-toscana-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10934925099292,
+   "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
+   "handle": "famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
+   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
+   "status": "other",
+   "available": true,
+   "price": 16.0,
+   "retail": 30.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014119",
+   "variant_id": 54410141008156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/FamigliaFusiTenuteFusiVermentinoToscana2025_1014119_LB_BottleShot.jpg?v=1790030998",
+   "published_at": "2026-12-12T07:11:13-08:00",
+   "tags": [
+    "backup",
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T14:51:16Z"
+  },
   {
    "id": 10979763683612,
    "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2017",
@@ -100,85 +126,9 @@
    "published_at": "2026-12-12T07:05:57-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-12T15:06:20Z"
-  },
-  {
-   "id": 10983115981084,
-   "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
-   "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
-   "url": "https://lastbottlewines.com/products/bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 18.0,
-   "discount": 33,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000706",
-   "variant_id": 54600477311260,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
-   "published_at": "2026-12-12T07:02:25-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T15:03:18Z"
-  },
-  {
-   "id": 10847014617372,
-   "title": "Conn Creek Napa Carneros Reserve Chardonnay 2024",
-   "handle": "conn-creek-napa-carneros-reserve-chardonnay-2024",
-   "url": "https://lastbottlewines.com/products/conn-creek-napa-carneros-reserve-chardonnay-2024",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011235",
-   "variant_id": 54137760710940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ConnCreek_1011235_LB_BottleShot.jpg?v=1783702931",
-   "published_at": "2026-12-12T06:55:56-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T14:57:14Z"
-  },
-  {
-   "id": 10934925099292,
-   "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
-   "handle": "famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
-   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
-   "status": "other",
-   "available": true,
-   "price": 16.0,
-   "retail": 30.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014119",
-   "variant_id": 54410141008156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/FamigliaFusiTenuteFusiVermentinoToscana2025_1014119_LB_BottleShot.jpg?v=1790030998",
-   "published_at": "2026-12-12T06:51:07-08:00",
-   "tags": [
-    "backup",
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T14:51:16Z"
   },
   {
    "id": 10940401484060,
