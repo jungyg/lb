@@ -1,6 +1,6 @@
 {
  "bottle": {
-  "handle": "jean-luc-colombo-la-divine-cote-rotie-2023",
+  "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l",
   "sent": {
    "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022": "2026-12-11T16:40:54Z",
    "mullan-road-cabernet-franc-royal-slope-2022": "2026-12-11T15:40:10Z",
@@ -43,16 +43,6 @@
    "iris-vineyards-chardonnay-willamette-valley-2021": "2026-12-11T14:00:06Z",
    "shunyi-cellars-pinot-noir-sta-rita-hills-2021": "2026-12-11T13:54:01Z",
    "romain-vincent-papilloud-petite-arvine-cave-du-vieux-moulin-vetroz-2020": "2026-12-11T13:51:00Z",
-   "stonestreet-estate-vineyards-cabernet-sauvignon-rockfall-vineyard-alexander-valley-2019": "2026-12-11T07:13:05Z",
-   "chateau-de-la-bottiere-julienas-vielles-vignes-2019-1": "2026-12-11T07:16:11Z",
-   "ruth-lewandowski-rose-cuvee-zero-fox-hill-vineyard-mendocino-county-2022": "2026-12-11T07:22:15Z",
-   "domaine-de-bellene-hommage-a-francoise-potel-vieilles-vignes-beaune-premier-cru-2022": "2026-12-11T07:25:11Z",
-   "iris-vineyards-brut-willamette-valley-nv": "2026-12-11T07:28:13Z",
-   "domaine-edmond-cornu-fils-corton-bressandes-grand-cru-2021": "2026-12-11T07:31:11Z",
-   "heymann-lowenstein-riesling-uhlen-blaufusser-lay-mosel-2014-magnum-1-5l": "2026-12-11T07:34:12Z",
-   "conn-creek-cabernet-sauvignon-ava-series-probst-vineyard-atlas-peak-napa-valley-2015-13108": "2026-12-11T07:37:12Z",
-   "due-fontane-cabernet-sauvignon-alexander-valley-2022": "2026-12-11T07:40:14Z",
-   "domaine-besson-chablis-vaillons-premier-cru-2024": "2026-12-11T07:43:14Z",
    "paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022": "2026-12-11T14:03:07Z",
    "champagne-paul-dethune-brut-grand-cru-nv-10810": "2026-12-11T07:49:13Z",
    "selection-laurence-feraud-lirac-2020": "2026-12-11T13:48:01Z",
@@ -208,14 +198,16 @@
    "broccardo-barolo-bricco-san-pietro-2022": "2026-12-12T03:52:38Z",
    "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv": "2026-12-12T04:49:55Z",
    "etude-pinot-noir-north-canyon-santa-maria-2021": "2026-12-12T04:52:54Z",
-   "arcudi-cabernet-sauvignon-napa-valley-2022": "2026-12-12T05:07:54Z"
+   "arcudi-cabernet-sauvignon-napa-valley-2022": "2026-12-12T05:07:54Z",
+   "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l": "2026-12-12T07:44:35Z"
   }
  },
  "bubbles": {
-  "handle": "champagne-georges-laval-cumieres-brut-nature-premier-cru-nv",
+  "handle": "champagne-philippe-glavier-blanc-de-blancs-la-grace-dalphael-brut-nature-grand-cru-nv-nd",
   "sent": {
    "jean-bailly-cremant-d-alsace-la-grande-cuvee-brut-nv": "2026-12-11T17:54:29Z",
-   "champagne-georges-laval-cumieres-brut-nature-premier-cru-nv": "2026-12-12T07:05:25Z"
+   "champagne-georges-laval-cumieres-brut-nature-premier-cru-nv": "2026-12-12T07:05:25Z",
+   "champagne-philippe-glavier-blanc-de-blancs-la-grace-dalphael-brut-nature-grand-cru-nv-nd": "2026-12-12T07:44:35Z"
   }
  }
 }
