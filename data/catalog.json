@@ -1,12 +1,64 @@
 {
- "updated": "2026-12-12T00:54:36Z",
+ "updated": "2026-12-12T00:57:39Z",
  "offer": {
-  "handle": "petrolo-cabernet-sauvignon-campo-lusso-val-d-arno-di-sopra-2022",
+  "handle": "skinner-vineyards-native-blanc-california-2022",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10721060815132,
+   "title": "Mystery Cabernet Sauvignon Napa Valley 2022",
+   "handle": "mystery-cabernet-sauvignon-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 75.0,
+   "discount": 48,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011143",
+   "variant_id": 53628094808348,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011143-681429.jpg?v=1776452727",
+   "published_at": "2026-12-11T16:55:45-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "last-bottle-credit-awarded",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T00:57:39Z"
+  },
+  {
+   "id": 10763631329564,
+   "title": "Broccardo Barolo San Giovanni Riserva 2019",
+   "handle": "broccardo-barolo-san-giovanni-riserva-2019",
+   "url": "https://lastbottlewines.com/products/broccardo-barolo-san-giovanni-riserva-2019",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012460",
+   "variant_id": 53904745464092,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012460_LB_BottleShot.jpg?v=1777222418",
+   "published_at": "2026-12-11T16:55:09-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:4",
+    "last-bottle-credit-awarded"
+   ],
+   "first_seen": "2026-12-12T00:57:39Z"
+  },
   {
    "id": 11081873424668,
    "title": "Cordant Grenache Wills Hills Vineyard Paso Robles 2021",
@@ -78,78 +130,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-12T00:54:36Z"
-  },
-  {
-   "id": 10739326157084,
-   "title": "Alma Rosa Pinot Noir Caracol Sta. Rita Hills 2021",
-   "handle": "alma-rosa-pinot-noir-caracol-sta-rita-hills-2021",
-   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-caracol-sta-rita-hills-2021",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 125.0,
-   "discount": 72,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012889",
-   "variant_id": 53763460563228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012889_LB_BottleShot.jpg?v=1771002423",
-   "published_at": "2026-12-11T16:45:38-08:00",
-   "tags": [
-    "freeship:1",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T00:54:36Z"
-  },
-  {
-   "id": 11081712369948,
-   "title": "Petrolo Cabernet Sauvignon Campo Lusso Val d'Arno di Sopra 2022",
-   "handle": "petrolo-cabernet-sauvignon-campo-lusso-val-d-arno-di-sopra-2022",
-   "url": "https://lastbottlewines.com/products/petrolo-cabernet-sauvignon-campo-lusso-val-d-arno-di-sopra-2022",
-   "status": "other",
-   "available": true,
-   "price": 69.0,
-   "retail": 155.0,
-   "discount": 55,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001043",
-   "variant_id": 54988332925212,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-23_c14f101c-ecbe-4923-83d1-60c0170c6412.jpg?v=1796700210",
-   "published_at": "2026-12-11T16:44:55-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T00:54:36Z"
-  },
-  {
-   "id": 11081874243868,
-   "title": "Cordant Red Blend Maniacal Central Coast 2023",
-   "handle": "cordant-red-blend-maniacal-central-coast-2023",
-   "url": "https://lastbottlewines.com/products/cordant-red-blend-maniacal-central-coast-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 48.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000964",
-   "variant_id": 54988737315100,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_b900fecb-6499-41e4-86f0-6a26b1a2318e.jpg?v=1796444699",
-   "published_at": "2026-12-11T16:19:28-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T00:15:27Z"
   },
   {
    "id": 10800812458268,
