@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T15:00:17Z",
+ "updated": "2026-12-12T15:03:18Z",
  "offer": {
-  "handle": "grasso-tiziano-barolo-briccolina-2020",
+  "handle": "seabold-pinot-noir-eden-rift-vineyard-cienega-valley-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10983115981084,
+   "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
+   "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+   "url": "https://lastbottlewines.com/products/bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 18.0,
+   "discount": 33,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000706",
+   "variant_id": 54600477311260,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
+   "published_at": "2026-12-12T07:02:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:03:18Z"
+  },
   {
    "id": 10847014617372,
    "title": "Conn Creek Napa Carneros Reserve Chardonnay 2024",
@@ -125,8 +149,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_69dc5f9e-a628-4b7d-b1a1-9d53c687a230.jpg?v=1796093603",
    "published_at": "2026-12-12T06:33:54-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T14:36:10Z"
   },
