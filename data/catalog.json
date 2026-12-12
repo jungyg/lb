@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T13:30:05Z",
+ "updated": "2026-12-12T13:33:06Z",
  "offer": {
-  "handle": "san-filippo-brunello-di-montalcino-le-lucere-2020",
+  "handle": "e-guigal-blanc-lieu-dit-saint-joseph-2021",
   "collection": "marathon",
   "special": true,
   "available": true
@@ -123,8 +123,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010660-714477.jpg?v=1763797842",
    "published_at": "2026-12-12T05:06:40-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T13:09:02Z"
   },
@@ -146,29 +145,6 @@
    "variant_id": 54084823580956,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Meteor_Vineyard_Cabernet_Sauvignon_Special_Family_Reserve_Napa_Valley_2009_1012923_LB_BottleShot.jpg?v=1796423764",
    "published_at": "2026-12-12T05:00:11-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T13:09:02Z"
-  },
-  {
-   "id": 10979815653660,
-   "title": "Seckinger Weiss Zügellos Pfalz 2021",
-   "handle": "seckinger-weiss-zugellos-pfalz-2021",
-   "url": "https://lastbottlewines.com/products/seckinger-weiss-zugellos-pfalz-2021",
-   "status": "other",
-   "available": true,
-   "price": 10.0,
-   "retail": 25.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000365",
-   "variant_id": 54574847721756,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_2.jpg?v=1796156647",
-   "published_at": "2026-12-12T04:55:30-08:00",
    "tags": [
     "freeship:1"
    ],

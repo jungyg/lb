@@ -1,6 +1,32 @@
 {
- "current": "san-filippo-brunello-di-montalcino-le-lucere-2020",
+ "current": "e-guigal-blanc-lieu-dit-saint-joseph-2021",
  "offers": [
+  {
+   "ids": [
+    11081712730396
+   ],
+   "handles": [
+    "e-guigal-blanc-lieu-dit-saint-joseph-2021"
+   ],
+   "first_seen": "2026-12-12T13:12:07Z",
+   "featured": [
+    "2026-12-12T13:33:06Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 51.0,
+   "retail": 90.0,
+   "discount": 43,
+   "title": "E. Guigal Blanc Lieu-Dit Saint-Joseph 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/e-guigal-blanc-lieu-dit-saint-joseph-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_46369279-dff6-47a0-89f8-b0a9a9753c1d.jpg?v=1796700288",
+   "sku": "2001035",
+   "free_ship": 1,
+   "published_at": "2026-12-12T05:11:43-08:00"
+  },
   {
    "ids": [
     10660913414428
@@ -50,30 +76,6 @@
    "sku": "2000755",
    "free_ship": 1,
    "published_at": "2026-12-12T05:18:03-08:00"
-  },
-  {
-   "ids": [
-    11081712730396
-   ],
-   "handles": [
-    "e-guigal-blanc-lieu-dit-saint-joseph-2021"
-   ],
-   "first_seen": "2026-12-12T13:12:07Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 51.0,
-   "retail": 90.0,
-   "discount": 43,
-   "title": "E. Guigal Blanc Lieu-Dit Saint-Joseph 2021",
-   "vintage": 2021,
-   "url": "https://lastbottlewines.com/products/e-guigal-blanc-lieu-dit-saint-joseph-2021",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_46369279-dff6-47a0-89f8-b0a9a9753c1d.jpg?v=1796700288",
-   "sku": "2001035",
-   "free_ship": 1,
-   "published_at": "2026-12-12T05:11:43-08:00"
   },
   {
    "ids": [
