@@ -1,6 +1,174 @@
 {
- "current": "skinner-vineyards-native-blanc-california-2022",
+ "current": "beringer-vineyards-cabernet-sauvignon-knights-valley-2018-magnum-1-5l",
  "offers": [
+  {
+   "ids": [
+    11105362411804
+   ],
+   "handles": [
+    "north-valley-vineyards-red-blend-montescarlatto-vineyard-columbia-valley-2022"
+   ],
+   "first_seen": "2026-12-12T01:51:57Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 33.0,
+   "retail": 95.0,
+   "discount": 65,
+   "title": "North Valley Vineyards Red Blend MonteScarlatto Vineyard Columbia Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/north-valley-vineyards-red-blend-montescarlatto-vineyard-columbia-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-01_f27e074f-d1e9-4a3a-8191-79560ed8e086.jpg?v=1796701371",
+   "sku": "2001083",
+   "free_ship": 1,
+   "published_at": "2026-12-11T17:45:23-08:00"
+  },
+  {
+   "ids": [
+    11047019807004
+   ],
+   "handles": [
+    "estevez-bodegas-y-vinedos-versos-de-valtuille-casares-2022-1"
+   ],
+   "first_seen": "2026-12-12T01:51:57Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 28.0,
+   "retail": 70.0,
+   "discount": 60,
+   "title": "Estévez Bodegas y Viñedos Versos de Valtuille Casares 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/estevez-bodegas-y-vinedos-versos-de-valtuille-casares-2022-1",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-40_579a6ff7-7838-4c9b-a368-560139e3794f.jpg?v=1796689843",
+   "sku": "1013428",
+   "free_ship": 1,
+   "published_at": "2026-12-11T17:40:45-08:00"
+  },
+  {
+   "ids": [
+    11000487215388
+   ],
+   "handles": [
+    "lamborn-family-zinfandel-r-w-moore-vineyard-coombsville-napa-valley-2023"
+   ],
+   "first_seen": "2026-12-12T01:51:57Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 22.0,
+   "retail": 63.0,
+   "discount": 65,
+   "title": "Lamborn Family Zinfandel R.W. Moore Vineyard Coombsville Napa Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/lamborn-family-zinfandel-r-w-moore-vineyard-coombsville-napa-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-44.jpg?v=1796168122",
+   "sku": "2000730",
+   "free_ship": 1,
+   "published_at": "2026-12-11T17:46:43-08:00"
+  },
+  {
+   "ids": [
+    10979815981340
+   ],
+   "handles": [
+    "seckinger-pinot-noir-pfalz-2021"
+   ],
+   "first_seen": "2026-12-12T01:51:57Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": false,
+   "price": 12.0,
+   "retail": 36.0,
+   "discount": 67,
+   "title": "Seckinger Pinot Noir Pfalz 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/seckinger-pinot-noir-pfalz-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot_4812d6ec-ebad-4395-a1ac-ceae1e937ed3.jpg?v=1796161042",
+   "sku": "2000356",
+   "free_ship": 1,
+   "published_at": "2026-12-11T16:59:42-08:00"
+  },
+  {
+   "ids": [
+    10937320276252
+   ],
+   "handles": [
+    "benovia-grenache-sonoma-coast-2024"
+   ],
+   "first_seen": "2026-12-12T01:51:57Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 19.0,
+   "retail": 45.0,
+   "discount": 58,
+   "title": "Benovia Grenache Sonoma Mountain 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/benovia-grenache-sonoma-coast-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_2.jpg?v=1786925194",
+   "sku": "2000227",
+   "free_ship": 1,
+   "published_at": "2026-12-11T17:36:47-08:00"
+  },
+  {
+   "ids": [
+    10898919620892
+   ],
+   "handles": [
+    "ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022"
+   ],
+   "first_seen": "2026-12-12T01:51:57Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": false,
+   "price": 15.0,
+   "retail": 42.0,
+   "discount": 64,
+   "title": "Ruth Lewandowski Carignan Boaz Testa Vineyard Redwood Valley Mendocino County 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000018.jpg?v=1788374562",
+   "sku": "2000018",
+   "free_ship": 1,
+   "published_at": "2026-12-11T16:57:59-08:00"
+  },
+  {
+   "ids": [
+    10884705583388
+   ],
+   "handles": [
+    "xanadu-estate-chardonnay-margaret-river-2023"
+   ],
+   "first_seen": "2026-12-12T01:51:57Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": false,
+   "price": 18.0,
+   "retail": 38.0,
+   "discount": 53,
+   "title": "Xanadu Estate Chardonnay Margaret River 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/xanadu-estate-chardonnay-margaret-river-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015644.jpg?v=1788374936",
+   "sku": "1015644",
+   "free_ship": 1,
+   "published_at": "2026-12-11T17:30:53-08:00"
+  },
   {
    "ids": [
     10795671257372
@@ -2809,7 +2977,8 @@
    ],
    "first_seen": "2026-12-11T17:02:02Z",
    "featured": [
-    "2026-12-11T17:02:02Z"
+    "2026-12-11T17:02:02Z",
+    "2026-12-12T01:51:57Z"
    ],
    "statuses": [
     "other"
