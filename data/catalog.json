@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T13:09:02Z",
+ "updated": "2026-12-12T13:12:07Z",
  "offer": {
-  "handle": "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2024-half-bottle-375ml",
+  "handle": "keller-estate-pinot-noir-precioso-petaluma-gap-sonoma-county-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11081712730396,
+   "title": "E. Guigal Blanc Lieu-Dit Saint-Joseph 2021",
+   "handle": "e-guigal-blanc-lieu-dit-saint-joseph-2021",
+   "url": "https://lastbottlewines.com/products/e-guigal-blanc-lieu-dit-saint-joseph-2021",
+   "status": "other",
+   "available": true,
+   "price": 51.0,
+   "retail": 90.0,
+   "discount": 43,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001035",
+   "variant_id": 54988333285660,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_46369279-dff6-47a0-89f8-b0a9a9753c1d.jpg?v=1796700288",
+   "published_at": "2026-12-12T05:11:43-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:12:07Z"
+  },
   {
    "id": 10660913414428,
    "title": "San Filippo Brunello di Montalcino Le Lucére 2020",
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-29_50ec36ae-9e81-400a-8501-48b7471b0ec2.jpg?v=1796700466",
    "published_at": "2026-12-12T04:45:14-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T13:09:02Z"
   },
@@ -150,30 +173,6 @@
     "NCD"
    ],
    "first_seen": "2026-12-12T12:44:57Z"
-  },
-  {
-   "id": 10830746485020,
-   "title": "Mystery Red Blend Spring Mountain District Napa Valley 2014",
-   "handle": "mystery-red-blend-spring-mountain-district-napa-valley-2014",
-   "url": "https://lastbottlewines.com/products/mystery-red-blend-spring-mountain-district-napa-valley-2014",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 160.0,
-   "discount": 76,
-   "free_ship": 1,
-   "vintage": 2014,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015440",
-   "variant_id": 54084822794524,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064.jpg?v=1781283637",
-   "published_at": "2026-12-12T04:35:34-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-12T12:35:59Z"
   },
   {
    "id": 10800251830556,
