@@ -3,6 +3,30 @@
  "offers": [
   {
    "ids": [
+    10940401484060
+   ],
+   "handles": [
+    "seabold-pinot-noir-eden-rift-vineyard-cienega-valley-2023"
+   ],
+   "first_seen": "2026-12-12T14:45:15Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "title": "Seabold Pinot Noir Eden Rift Vineyard Cienega Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/seabold-pinot-noir-eden-rift-vineyard-cienega-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-12_2.jpg?v=1786930473",
+   "sku": "2000121",
+   "free_ship": 1,
+   "published_at": "2026-12-12T06:43:26-08:00"
+  },
+  {
+   "ids": [
     11005809852700
    ],
    "handles": [

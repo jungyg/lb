@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:42:14Z",
+ "updated": "2026-12-12T14:45:15Z",
  "offer": {
   "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
   "collection": "marathon",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10940401484060,
+   "title": "Seabold Pinot Noir Eden Rift Vineyard Cienega Valley 2023",
+   "handle": "seabold-pinot-noir-eden-rift-vineyard-cienega-valley-2023",
+   "url": "https://lastbottlewines.com/products/seabold-pinot-noir-eden-rift-vineyard-cienega-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000121",
+   "variant_id": 54423195091228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-12_2.jpg?v=1786930473",
+   "published_at": "2026-12-12T06:43:26-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T14:45:15Z"
+  },
   {
    "id": 11005809852700,
    "title": "Amista Chardonnay Morningsong Vineyard Dry Creek Valley 2023",
@@ -148,30 +172,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T14:15:09Z"
-  },
-  {
-   "id": 10982367265052,
-   "title": "Famiglia Bruno Barolo 2021",
-   "handle": "famiglia-bruno-barolo-2021",
-   "url": "https://lastbottlewines.com/products/famiglia-bruno-barolo-2021",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 55.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015374",
-   "variant_id": 54597686198556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/FamigliaBrunoBarolo2021_1015374_LB_BottleShot.jpg?v=1794861919",
-   "published_at": "2026-12-12T06:04:19-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4"
-   ],
-   "first_seen": "2026-12-12T14:06:09Z"
   },
   {
    "id": 10800251830556,
