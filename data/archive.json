@@ -1,6 +1,32 @@
 {
- "current": "petrolo-torrione-toscana-2022",
+ "current": "seckinger-chardonnay-linse-ried-pfalz-2021",
  "offers": [
+  {
+   "ids": [
+    10979816177948
+   ],
+   "handles": [
+    "seckinger-chardonnay-linse-ried-pfalz-2021"
+   ],
+   "first_seen": "2026-12-12T10:50:55Z",
+   "featured": [
+    "2026-12-12T10:53:55Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 17.0,
+   "retail": 55.0,
+   "discount": 69,
+   "title": "Seckinger Chardonnay Linse Ried Pfalz 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-linse-ried-pfalz-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-37.jpg?v=1796173047",
+   "sku": "2000351",
+   "free_ship": 1,
+   "published_at": "2026-12-12T02:35:22-08:00"
+  },
   {
    "ids": [
     11081712304412
@@ -50,30 +76,6 @@
    "sku": "2001003",
    "free_ship": 1,
    "published_at": "2026-12-12T02:47:02-08:00"
-  },
-  {
-   "ids": [
-    10979816177948
-   ],
-   "handles": [
-    "seckinger-chardonnay-linse-ried-pfalz-2021"
-   ],
-   "first_seen": "2026-12-12T10:50:55Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 17.0,
-   "retail": 55.0,
-   "discount": 69,
-   "title": "Seckinger Chardonnay Linse Ried Pfalz 2021",
-   "vintage": 2021,
-   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-linse-ried-pfalz-2021",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-37.jpg?v=1796173047",
-   "sku": "2000351",
-   "free_ship": 1,
-   "published_at": "2026-12-12T02:35:22-08:00"
   },
   {
    "ids": [
@@ -1675,7 +1677,7 @@
    "statuses": [
     "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 35.0,
    "retail": 72.0,
    "discount": 51,

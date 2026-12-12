@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T10:50:55Z",
+ "updated": "2026-12-12T10:53:55Z",
  "offer": {
-  "handle": "petrolo-torrione-toscana-2022",
+  "handle": "seckinger-chardonnay-linse-ried-pfalz-2021",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11081713058076,
+   "title": "Château d'Estoublon Rosé Roseblood Coteaux Varois en Provence 2025 (Magnum 1.5L)",
+   "handle": "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 72.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001030",
+   "variant_id": 54988333613340,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_5747ae92-1563-45fb-87b5-d6b33b5659c1.jpg?v=1796699312",
+   "published_at": "2026-12-12T02:52:44-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T10:53:55Z"
+  },
   {
    "id": 11056749642012,
    "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2022",
@@ -123,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_9f65a81d-f9f4-4899-a863-ce004a3a8a10.jpg?v=1796700388",
    "published_at": "2026-12-12T02:29:47-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T10:32:53Z"
   },
@@ -148,30 +171,6 @@
    "published_at": "2026-12-12T02:27:02-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-12T10:32:53Z"
-  },
-  {
-   "id": 10978498969884,
-   "title": "Poderi Luigi Einaudi Barolo Bussia 2019",
-   "handle": "poderi-luigi-einaudi-barolo-bussia-2019",
-   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-bussia-2019",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 135.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014008",
-   "variant_id": 54571968856348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PoderiLuigiEinaudiBaroloBussia2019_SKU_LB_BottleShot.jpg?v=1795639726",
-   "published_at": "2026-12-12T02:20:16-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
    ],
    "first_seen": "2026-12-12T10:32:53Z"
   },
