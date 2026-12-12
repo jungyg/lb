@@ -1,12 +1,84 @@
 {
- "updated": "2026-12-12T11:14:54Z",
+ "updated": "2026-12-12T11:29:54Z",
  "offer": {
-  "handle": "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l",
+  "handle": "chakana-malbec-ayni-vineyard-paraje-altamira-2020",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11081873424668,
+   "title": "Cordant Grenache Wills Hills Vineyard Paso Robles 2021",
+   "handle": "cordant-grenache-wills-hills-vineyard-paso-robles-2021",
+   "url": "https://lastbottlewines.com/products/cordant-grenache-wills-hills-vineyard-paso-robles-2021",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000975",
+   "variant_id": 54988731285788,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-01_9deb10a0-a207-45be-88f4-fcb08c3410c7.jpg?v=1796703068",
+   "published_at": "2026-12-12T03:26:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:29:54Z"
+  },
+  {
+   "id": 10796090655004,
+   "title": "Artesa Cabernet Sauvignon Cask Reserve Napa Valley 2019",
+   "handle": "artesa-cabernet-sauvignon-cask-reserve-napa-valley-2019",
+   "url": "https://lastbottlewines.com/products/artesa-cabernet-sauvignon-cask-reserve-napa-valley-2019",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 165.0,
+   "discount": 70,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013743",
+   "variant_id": 53989720064284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7719.jpg?v=1774291234",
+   "published_at": "2026-12-12T03:20:44-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:29:54Z"
+  },
+  {
+   "id": 11022244020508,
+   "title": "Château Chantecler Pauillac 2021",
+   "handle": "chateau-chantecler-pauillac-2021",
+   "url": "https://lastbottlewines.com/products/chateau-chantecler-pauillac-2021",
+   "status": "other",
+   "available": true,
+   "price": 55.0,
+   "retail": 127.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015699",
+   "variant_id": 54754874261788,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-52.jpg?v=1795666212",
+   "published_at": "2026-12-12T03:17:59-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:29:54Z"
+  },
   {
    "id": 11047185776924,
    "title": "Champagne Gondé-Rousseaux Chapitre V Blanc de Fût Brut Premier Cru 2017",
@@ -75,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-43.jpg?v=1796168856",
    "published_at": "2026-12-12T03:02:21-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T11:14:54Z"
   },
@@ -99,80 +170,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-6_aa8e045b-07c8-47df-a659-0c4c84698ca2.jpg?v=1787192847",
    "published_at": "2026-12-12T02:57:19-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T10:59:56Z"
-  },
-  {
-   "id": 11081713058076,
-   "title": "Château d'Estoublon Rosé Roseblood Coteaux Varois en Provence 2025 (Magnum 1.5L)",
-   "handle": "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 72.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001030",
-   "variant_id": 54988333613340,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_5747ae92-1563-45fb-87b5-d6b33b5659c1.jpg?v=1796699312",
-   "published_at": "2026-12-12T02:52:44-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T10:53:55Z"
-  },
-  {
-   "id": 11056749642012,
-   "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2022",
-   "handle": "solomon-hills-estate-chardonnay-santa-maria-valley-2022",
-   "url": "https://lastbottlewines.com/products/solomon-hills-estate-chardonnay-santa-maria-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001003",
-   "variant_id": 54907821097244,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-09.jpg?v=1796427668",
-   "published_at": "2026-12-12T02:47:02-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T10:50:55Z"
-  },
-  {
-   "id": 10978028781852,
-   "title": "Fedellos do Couto Lomba dos Ares Galicia 2022",
-   "handle": "fedellos-do-couto-lomba-dos-ares-galicia-2022",
-   "url": "https://lastbottlewines.com/products/fedellos-do-couto-lomba-dos-ares-galicia-2022",
-   "status": "other",
-   "available": true,
-   "price": 20.0,
-   "retail": 40.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000322",
-   "variant_id": 54569445228828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-16_8e09b2c9-f297-480b-80b6-0ebd63528e4e.jpg?v=1796854082",
-   "published_at": "2026-12-12T02:44:01-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T10:50:55Z"
   },
   {
    "id": 10800251830556,
