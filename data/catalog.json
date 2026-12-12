@@ -1,59 +1,60 @@
 {
- "updated": "2026-12-12T03:52:38Z",
+ "updated": "2026-12-12T03:55:38Z",
  "offer": {
-  "handle": "broccardo-barolo-bricco-san-pietro-2022",
+  "handle": "conn-creek-cabernet-sauvignon-ava-series-oakville-napa-valley-2021-13177",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
   {
-   "id": 10980510368028,
-   "title": "Meteor Vineyard Estate Cabernet Sauvignon Special Family Reserve Coombsville Napa Valley 2019 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2019-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2019-magnum-1-5l",
+   "id": 10660902502684,
+   "title": "Castello di Montepò by Jacopo Biondi BBS11 Santi Poggio Ferro Toscana 2020",
+   "handle": "castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
+   "url": "https://lastbottlewines.com/products/castello-di-montepo-by-jacopo-biondi-bbs11-santi-poggio-ferro-toscana-2020",
    "status": "other",
    "available": true,
-   "price": 219.0,
-   "retail": 750.0,
-   "discount": 71,
+   "price": 119.0,
+   "retail": 275.0,
+   "discount": 57,
    "free_ship": 1,
-   "vintage": 2019,
+   "vintage": 2020,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000538",
-   "variant_id": 54577310204188,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_9843.jpg?v=1796953258",
-   "published_at": "2026-12-11T19:52:25-08:00",
+   "sku": "LBTARGPF",
+   "variant_id": 53345802617116,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBTARGPF-600464.jpg?v=1763797785",
+   "published_at": "2026-12-11T19:53:06-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-12T03:52:38Z"
+   "first_seen": "2026-12-12T03:55:38Z"
   },
   {
-   "id": 10979819225372,
-   "title": "Granite Project Pais Granito Itata Valley 2023",
-   "handle": "granite-project-pais-granito-itata-valley-2023",
-   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2023",
+   "id": 9658990625052,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Oakville Napa Valley 2021",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-oakville-napa-valley-2021-13177",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-oakville-napa-valley-2021-13177",
    "status": "other",
    "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
+   "price": 49.0,
+   "retail": 115.0,
+   "discount": 57,
    "free_ship": 1,
-   "vintage": 2023,
+   "vintage": 2021,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000319",
-   "variant_id": 54574857683228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GraniteProjectPaisGranitoItataValley2022_2000319_LB_Marathon.jpg?v=1796163038",
-   "published_at": "2026-12-11T19:51:53-08:00",
+   "sku": "1000994",
+   "variant_id": 49891426173212,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-37_7915dd8f-e919-4ff2-98f8-6ba447122583.jpg?v=1786161403",
+   "published_at": "2026-12-11T19:52:43-08:00",
    "tags": [
     "freeship:1",
+    "freeship:6",
     "Marathon"
    ],
-   "first_seen": "2026-12-12T03:52:38Z"
+   "first_seen": "2026-12-12T03:55:38Z"
   },
   {
    "id": 10942787748124,
@@ -193,8 +194,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_c61ccb3e-4c78-43d0-8288-770d75d1789e.jpg?v=1795661031",
    "published_at": "2026-12-11T19:41:40-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:46:40Z"
   },
@@ -243,29 +243,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T03:46:40Z"
-  },
-  {
-   "id": 10847014027548,
-   "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
-   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
-   "url": "https://lastbottlewines.com/products/clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 150.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014057",
-   "variant_id": 54137760186652,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
-   "published_at": "2026-12-11T19:30:02-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T03:31:26Z"
   },
   {
    "id": 10660926816540,
