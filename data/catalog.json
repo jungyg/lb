@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T10:56:54Z",
+ "updated": "2026-12-12T10:59:56Z",
  "offer": {
-  "handle": "seckinger-chardonnay-linse-ried-pfalz-2021",
+  "handle": "domaine-jean-marc-bernhard-pinot-noir-hinterburg-alsace-2022",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10934925197596,
+   "title": "Famiglia Fusi Tenute Fusi Autore Toscana 2022",
+   "handle": "famiglia-fusi-tenute-fusi-autore-toscana-2022",
+   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-autore-toscana-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 36.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014120",
+   "variant_id": 54410141139228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-6_aa8e045b-07c8-47df-a659-0c4c84698ca2.jpg?v=1787192847",
+   "published_at": "2026-12-12T02:57:19-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T10:59:56Z"
+  },
   {
    "id": 11081713058076,
    "title": "Château d'Estoublon Rosé Roseblood Coteaux Varois en Provence 2025 (Magnum 1.5L)",
@@ -123,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-37.jpg?v=1796173047",
    "published_at": "2026-12-12T02:35:22-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T10:50:55Z"
   },
@@ -146,29 +169,6 @@
    "variant_id": 54988332859676,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_9f65a81d-f9f4-4899-a863-ce004a3a8a10.jpg?v=1796700388",
    "published_at": "2026-12-12T02:29:47-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T10:32:53Z"
-  },
-  {
-   "id": 11081874178332,
-   "title": "Cordant Syrah Coastview Vineyard Gabilan Mountains 2023",
-   "handle": "cordant-syrah-coastview-vineyard-gabilan-mountains-2023",
-   "url": "https://lastbottlewines.com/products/cordant-syrah-coastview-vineyard-gabilan-mountains-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 60.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000965",
-   "variant_id": 54988737282332,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_d89355ab-2654-4620-9ce2-34fbb9799fc6.jpg?v=1796703195",
-   "published_at": "2026-12-12T02:27:02-08:00",
    "tags": [
     "freeship:1"
    ],
