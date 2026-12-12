@@ -1,6 +1,32 @@
 {
- "current": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l",
+ "current": "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
  "offers": [
+  {
+   "ids": [
+    10958674198812
+   ],
+   "handles": [
+    "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024"
+   ],
+   "first_seen": "2026-12-10T18:54:52Z",
+   "featured": [
+    "2026-12-12T07:50:37Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 39.0,
+   "retail": 80.0,
+   "discount": 51,
+   "title": "Domaine Jean-Marc Bernhard Pinot Noir Vogelgarten Alsace 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49_dcb890bb-0a88-451f-aeeb-391a7d4eb439.jpg?v=1795724173",
+   "sku": "1015259",
+   "free_ship": 1,
+   "published_at": "2026-12-10T10:52:20-08:00"
+  },
   {
    "ids": [
     10846282383644
@@ -14910,30 +14936,6 @@
    "sku": "2000488",
    "free_ship": 1,
    "published_at": "2026-12-10T11:00:00-08:00"
-  },
-  {
-   "ids": [
-    10958674198812
-   ],
-   "handles": [
-    "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024"
-   ],
-   "first_seen": "2026-12-10T18:54:52Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 39.0,
-   "retail": 80.0,
-   "discount": 51,
-   "title": "Domaine Jean-Marc Bernhard Pinot Noir Vogelgarten Alsace 2024",
-   "vintage": 2024,
-   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49_dcb890bb-0a88-451f-aeeb-391a7d4eb439.jpg?v=1795724173",
-   "sku": "1015259",
-   "free_ship": 1,
-   "published_at": "2026-12-10T10:52:20-08:00"
   },
   {
    "ids": [
