@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T21:43:15Z",
+ "updated": "2026-12-12T21:46:13Z",
  "offer": {
-  "handle": "domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
+  "handle": "domaine-jean-marc-bernhard-riesling-wineck-schlossberg-grand-cru-alsace-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10979816046876,
+   "title": "Seckinger Grauburgunder Vom Kalkstein Pfalz 2022",
+   "handle": "seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
+   "url": "https://lastbottlewines.com/products/seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 12.0,
+   "retail": 30.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000355",
+   "variant_id": 54574849294620,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_ae70f515-b3c8-4ce8-aeea-d90fca9a1ac7.jpg?v=1796161500",
+   "published_at": "2026-12-12T13:44:02-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T21:46:13Z"
+  },
   {
    "id": 10941444915484,
    "title": "Alphonse Mellot Edmond Sancerre 2023",
@@ -97,30 +121,6 @@
    "variant_id": 54475794186524,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Domaine_Jean-Marc_Bernhard_Riesling_Wineck-Schlossberg_Grand_Cru_2019_LBOZ6G42_BottleShot.jpg?v=1796166022",
    "published_at": "2026-12-12T13:23:56-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T21:25:08Z"
-  },
-  {
-   "id": 10837256438044,
-   "title": "Domaine Besson Chablis Mont de Milieu Premier Cru 2022",
-   "handle": "domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
-   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 32.0,
-   "retail": 65.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Domaine Besson",
-   "sku": "1008992",
-   "variant_id": 54106727088412,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1008992_LB_Bottleshot_2138aab6-e8ce-48e8-ad96-014ba31281ba.jpg?v=1797056422",
-   "published_at": "2026-12-12T13:23:52-08:00",
    "tags": [
     "freeship:1",
     "status:dailyoffer"
