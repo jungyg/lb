@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T00:33:32Z",
+ "updated": "2026-12-12T00:36:28Z",
  "offer": {
-  "handle": "chateau-chantecler-pauillac-2021",
+  "handle": "artesa-cabernet-sauvignon-cask-reserve-napa-valley-2019",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10941302636828,
+   "title": "Pope Valley Winery Cabernet Sauvignon Oak Knoll District Napa Valley 2022",
+   "handle": "pope-valley-winery-cabernet-sauvignon-oak-knoll-district-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/pope-valley-winery-cabernet-sauvignon-oak-knoll-district-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 79.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000085",
+   "variant_id": 54424670634268,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000085.jpg?v=1788895474",
+   "published_at": "2026-12-11T16:34:18-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T00:36:28Z"
+  },
   {
    "id": 11022244020508,
    "title": "Château Chantecler Pauillac 2021",
@@ -26,8 +50,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-52.jpg?v=1795666212",
    "published_at": "2026-12-11T16:26:43-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T00:30:26Z"
   },
@@ -76,30 +99,6 @@
    "tags": [
     "freeship:1",
     "Marathon"
-   ],
-   "first_seen": "2026-12-12T00:15:27Z"
-  },
-  {
-   "id": 10979819487516,
-   "title": "Chakana Malbec Ayni Vineyard Paraje Altamira 2020",
-   "handle": "chakana-malbec-ayni-vineyard-paraje-altamira-2020",
-   "url": "https://lastbottlewines.com/products/chakana-malbec-ayni-vineyard-paraje-altamira-2020",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 39.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013992",
-   "variant_id": 54574858109212,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChakanaMalbecAyniVineyardParajeAltamira2020_1013992_LB_BottleShot_d1c18348-c89e-45f7-805f-b74e3867ef70.jpg?v=1795031947",
-   "published_at": "2026-12-11T16:14:41-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
    ],
    "first_seen": "2026-12-12T00:15:27Z"
   },
