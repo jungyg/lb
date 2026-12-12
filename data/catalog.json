@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T11:51:03Z",
+ "updated": "2026-12-12T11:54:03Z",
  "offer": {
-  "handle": "cordant-grenache-wills-hills-vineyard-paso-robles-2021",
+  "handle": "ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11081712927004,
+   "title": "E. Guigal La Mouline Côte-Rôtie 2021",
+   "handle": "e-guigal-la-mouline-cote-rotie-2021",
+   "url": "https://lastbottlewines.com/products/e-guigal-la-mouline-cote-rotie-2021",
+   "status": "other",
+   "available": true,
+   "price": 319.0,
+   "retail": 412.0,
+   "discount": 23,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001040",
+   "variant_id": 54988333482268,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-38_e1ec85f5-3717-4df2-bc71-c33c19e44324.jpg?v=1796700859",
+   "published_at": "2026-12-12T03:51:26-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:54:03Z"
+  },
   {
    "id": 11000864604444,
    "title": "Vigo Cellars Picpoul Blanc Paso Robles 2024",
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-01_9deb10a0-a207-45be-88f4-fcb08c3410c7.jpg?v=1796703068",
    "published_at": "2026-12-12T03:26:18-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T11:29:54Z"
   },

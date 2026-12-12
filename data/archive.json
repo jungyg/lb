@@ -1,6 +1,56 @@
 {
- "current": "cordant-grenache-wills-hills-vineyard-paso-robles-2021",
+ "current": "ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022",
  "offers": [
+  {
+   "ids": [
+    11081712927004
+   ],
+   "handles": [
+    "e-guigal-la-mouline-cote-rotie-2021"
+   ],
+   "first_seen": "2026-12-12T11:54:03Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 319.0,
+   "retail": 412.0,
+   "discount": 23,
+   "title": "E. Guigal La Mouline Côte-Rôtie 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/e-guigal-la-mouline-cote-rotie-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-38_e1ec85f5-3717-4df2-bc71-c33c19e44324.jpg?v=1796700859",
+   "sku": "2001040",
+   "free_ship": 1,
+   "published_at": "2026-12-12T03:51:26-08:00"
+  },
+  {
+   "ids": [
+    10898919620892
+   ],
+   "handles": [
+    "ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022"
+   ],
+   "first_seen": "2026-12-12T01:51:57Z",
+   "featured": [
+    "2026-12-12T11:54:03Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 15.0,
+   "retail": 42.0,
+   "discount": 64,
+   "title": "Ruth Lewandowski Carignan Boaz Testa Vineyard Redwood Valley Mendocino County 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000018.jpg?v=1788374562",
+   "sku": "2000018",
+   "free_ship": 1,
+   "published_at": "2026-12-11T16:57:59-08:00"
+  },
   {
    "ids": [
     11000864604444
@@ -1285,30 +1335,6 @@
    "sku": "2000227",
    "free_ship": 1,
    "published_at": "2026-12-11T17:36:47-08:00"
-  },
-  {
-   "ids": [
-    10898919620892
-   ],
-   "handles": [
-    "ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022"
-   ],
-   "first_seen": "2026-12-12T01:51:57Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 15.0,
-   "retail": 42.0,
-   "discount": 64,
-   "title": "Ruth Lewandowski Carignan Boaz Testa Vineyard Redwood Valley Mendocino County 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000018.jpg?v=1788374562",
-   "sku": "2000018",
-   "free_ship": 1,
-   "published_at": "2026-12-11T16:57:59-08:00"
   },
   {
    "ids": [
