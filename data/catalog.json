@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:25:13Z",
+ "updated": "2026-12-12T22:28:19Z",
  "offer": {
   "handle": "seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
   "collection": "homepage",
@@ -150,29 +150,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T21:40:15Z"
-  },
-  {
-   "id": 10964230799644,
-   "title": "Benoit Chauveau Silex Coteaux du Giennois Blanc 2024",
-   "handle": "benoit-chauveau-silex-coteaux-du-giennois-blanc-2024",
-   "url": "https://lastbottlewines.com/products/benoit-chauveau-silex-coteaux-du-giennois-blanc-2024",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 32.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013803",
-   "variant_id": 54497167704348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/BenoitChauveau_LB_BottleShot.jpg?v=1795119510",
-   "published_at": "2026-12-12T13:24:03-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T21:25:08Z"
   },
   {
    "id": 10980516069660,
