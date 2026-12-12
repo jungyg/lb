@@ -1,6 +1,33 @@
 {
- "current": "eichenstein-gloria-dei-cuvee-mitterberg-2024",
+ "current": "champagne-sleeper-brut-grand-cru-nv",
  "offers": [
+  {
+   "ids": [
+    10762702717212
+   ],
+   "handles": [
+    "champagne-sleeper-brut-grand-cru-nv"
+   ],
+   "first_seen": "2026-10-22T19:00:22Z",
+   "featured": [
+    "2026-12-12T22:43:21Z"
+   ],
+   "statuses": [
+    "pdp",
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 49.0,
+   "retail": 120.0,
+   "discount": 59,
+   "title": "Champagne Sleeper Brut Grand Cru NV",
+   "vintage": null,
+   "url": "https://lastbottlewines.com/products/champagne-sleeper-brut-grand-cru-nv",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011249_LB_BottleShot.jpg?v=1771085618",
+   "sku": "1011249",
+   "free_ship": 2,
+   "published_at": "2026-10-22T11:53:43-07:00"
+  },
   {
    "ids": [
     10979816046876
@@ -19881,31 +19908,6 @@
    "sku": "1013876",
    "free_ship": 6,
    "published_at": "2026-10-23T09:56:03-07:00"
-  },
-  {
-   "ids": [
-    10762702717212
-   ],
-   "handles": [
-    "champagne-sleeper-brut-grand-cru-nv"
-   ],
-   "first_seen": "2026-10-22T19:00:22Z",
-   "featured": [],
-   "statuses": [
-    "pdp",
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 49.0,
-   "retail": 120.0,
-   "discount": 59,
-   "title": "Champagne Sleeper Brut Grand Cru NV",
-   "vintage": null,
-   "url": "https://lastbottlewines.com/products/champagne-sleeper-brut-grand-cru-nv",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011249_LB_BottleShot.jpg?v=1771085618",
-   "sku": "1011249",
-   "free_ship": 2,
-   "published_at": "2026-10-22T11:53:43-07:00"
   },
   {
    "ids": [
