@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T13:39:07Z",
+ "updated": "2026-12-12T13:42:08Z",
  "offer": {
-  "handle": "amista-chardonnay-morningsong-vineyard-dry-creek-valley-2022",
+  "handle": "la-massa-asiram-toscana-2019",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10979816112412,
+   "title": "Seckinger Chardonnay Pur Pfalz 2021",
+   "handle": "seckinger-chardonnay-pur-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-pur-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 36.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000353",
+   "variant_id": 54574849360156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_d3ef5972-45ec-460e-8d81-26c010a78fc0.jpg?v=1796162454",
+   "published_at": "2026-12-12T05:41:27-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:42:08Z"
+  },
   {
    "id": 10798292074780,
    "title": "Iris Vineyards Chardonnay Willamette Valley 2021",
@@ -124,8 +148,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot_b900e3e8-5a14-4f4b-9318-443769d3cbde.jpg?v=1795561750",
    "published_at": "2026-12-12T05:18:03-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T13:21:03Z"
   },
