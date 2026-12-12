@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T07:53:37Z",
+ "updated": "2026-12-12T07:56:38Z",
  "offer": {
-  "handle": "domaine-jean-marc-bernhard-pinot-noir-vogelgarten-alsace-2024",
+  "handle": "champagne-camille-jacquet-rose-brut-nv",
   "collection": "marathon",
   "special": true,
   "available": true
@@ -124,8 +124,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49_dcb890bb-0a88-451f-aeeb-391a7d4eb439.jpg?v=1795724173",
    "published_at": "2026-12-11T23:37:13-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T07:44:35Z"
   },
