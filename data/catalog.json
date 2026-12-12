@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-12T04:49:55Z",
+ "updated": "2026-12-12T04:52:54Z",
  "offer": {
-  "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
+  "handle": "etude-pinot-noir-north-canyon-santa-maria-2021",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10660918460700,
+   "title": "Mommenpop Ruby Red Grapefruit Aperitif",
+   "handle": "mommenpop-ruby-red-grapefruit-aperitif",
+   "url": "https://lastbottlewines.com/products/mommenpop-ruby-red-grapefruit-aperitif",
+   "status": "other",
+   "available": true,
+   "price": 12.0,
+   "retail": 38.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011260",
+   "variant_id": 53345822867740,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011260-477687.jpg?v=1763797870",
+   "published_at": "2026-12-11T20:50:35-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:52:54Z"
+  },
+  {
+   "id": 10936481218844,
+   "title": "Stags' Leap Winery Sauvignon Blanc Napa Valley 2022",
+   "handle": "stags-leap-winery-sauvignon-blanc-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/stags-leap-winery-sauvignon-blanc-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 26.0,
+   "discount": 27,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000147",
+   "variant_id": 54413047103772,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000147.jpg?v=1791475142",
+   "published_at": "2026-12-11T20:50:33-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:52:54Z"
+  },
   {
    "id": 10942601527580,
    "title": "Domaines Lupier Garnacha La Dama Navarra 2015",
@@ -50,8 +98,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8460.jpg?v=1774540850",
    "published_at": "2026-12-11T20:47:34-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T04:49:55Z"
   },
@@ -104,30 +151,6 @@
    "first_seen": "2026-12-12T04:43:48Z"
   },
   {
-   "id": 10941454024988,
-   "title": "10 Ninths Estate Pinot Noir Radius Blend Stanta Rita Hills 2022",
-   "handle": "10-ninths-estate-pinot-noir-radius-blend-stanta-rita-hills-2022",
-   "url": "https://lastbottlewines.com/products/10-ninths-estate-pinot-noir-radius-blend-stanta-rita-hills-2022",
-   "status": "other",
-   "available": true,
-   "price": 13.0,
-   "retail": 45.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012305",
-   "variant_id": 54425044320540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-35_9ced357c-b191-4e85-82d4-3e3eb87459e6.jpg?v=1787195281",
-   "published_at": "2026-12-11T20:34:57-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T04:43:48Z"
-  },
-  {
    "id": 11047185482012,
    "title": "Champagne Philippe Clerget Cuvée Prestigieuse Brut NV",
    "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
@@ -147,8 +170,7 @@
    "published_at": "2026-12-11T20:29:07-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-12T04:43:48Z"
   },
@@ -174,29 +196,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T04:43:48Z"
-  },
-  {
-   "id": 10979819258140,
-   "title": "Reta Quebrada Chalinga Limari 2021",
-   "handle": "reta-quebrada-chalinga-limari-2021",
-   "url": "https://lastbottlewines.com/products/reta-quebrada-chalinga-limari-2021",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000318",
-   "variant_id": 54574857715996,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_741a8ed5-678b-4c8c-a2e5-ebf4cdfe69c0.jpg?v=1796194040",
-   "published_at": "2026-12-11T20:20:54-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T04:22:47Z"
   },
   {
    "id": 10776137269532,
