@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T14:39:11Z",
+ "updated": "2026-12-12T14:42:14Z",
  "offer": {
-  "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
+  "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
   "collection": "marathon",
   "special": true,
   "available": true
@@ -122,8 +122,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePaulBerthelotEminenceBrutPremierCruNV_SKU_LB_BottleShot-21.jpg?v=1795665302",
    "published_at": "2026-12-12T06:18:10-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T14:18:10Z"
   },
