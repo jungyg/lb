@@ -1,6 +1,105 @@
 {
- "current": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
+ "current": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
  "offers": [
+  {
+   "ids": [
+    11047185482012
+   ],
+   "handles": [
+    "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv"
+   ],
+   "first_seen": "2026-12-03T22:15:25Z",
+   "featured": [
+    "2026-12-12T04:49:55Z"
+   ],
+   "statuses": [
+    "dailyoffer",
+    "other"
+   ],
+   "marathon": true,
+   "price": 49.0,
+   "retail": 80.0,
+   "discount": 39,
+   "title": "Champagne Philippe Clerget Cuvée Prestigieuse Brut NV",
+   "vintage": null,
+   "url": "https://lastbottlewines.com/products/champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePhilippeClergetCuveePrestigieuseBrutNV_1008789_LB_BottleShot-14.jpg?v=1795665402",
+   "sku": "1008789",
+   "free_ship": 2,
+   "published_at": "2026-12-03T14:07:21-08:00"
+  },
+  {
+   "ids": [
+    10942601527580
+   ],
+   "handles": [
+    "domaines-lupier-garnacha-la-dama-navarra-2015"
+   ],
+   "first_seen": "2026-12-12T04:49:55Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "title": "Domaines Lupier Garnacha La Dama Navarra 2015",
+   "vintage": 2015,
+   "url": "https://lastbottlewines.com/products/domaines-lupier-garnacha-la-dama-navarra-2015",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-50.jpg?v=1796444644",
+   "sku": "2000418",
+   "free_ship": 1,
+   "published_at": "2026-12-11T20:49:00-08:00"
+  },
+  {
+   "ids": [
+    10936480923932
+   ],
+   "handles": [
+    "etude-pinot-noir-north-canyon-santa-maria-2021"
+   ],
+   "first_seen": "2026-12-12T04:49:55Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 22.0,
+   "retail": 50.0,
+   "discount": 56,
+   "title": "Etude Pinot Noir North Canyon Santa Maria 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/etude-pinot-noir-north-canyon-santa-maria-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000150.jpg?v=1788900859",
+   "sku": "2000150",
+   "free_ship": 1,
+   "published_at": "2026-12-11T20:47:07-08:00"
+  },
+  {
+   "ids": [
+    10800252027164
+   ],
+   "handles": [
+    "mount-eden-chardonnay-estate-santa-cruz-mountains-2020-magnum-1-5l"
+   ],
+   "first_seen": "2026-12-12T04:49:55Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 45.0,
+   "retail": 160.0,
+   "discount": 72,
+   "title": "Mount Eden Chardonnay Estate Santa Cruz Mountains 2020 (Magnum 1.5L)",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/mount-eden-chardonnay-estate-santa-cruz-mountains-2020-magnum-1-5l",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8460.jpg?v=1774540850",
+   "sku": "1013739",
+   "free_ship": 1,
+   "published_at": "2026-12-11T20:47:34-08:00"
+  },
   {
    "ids": [
     10941470343452
@@ -15703,31 +15802,6 @@
    "sku": "1011009-000N",
    "free_ship": 2,
    "published_at": "2026-12-03T15:59:01-08:00"
-  },
-  {
-   "ids": [
-    11047185482012
-   ],
-   "handles": [
-    "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv"
-   ],
-   "first_seen": "2026-12-03T22:15:25Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer",
-    "other"
-   ],
-   "marathon": true,
-   "price": 49.0,
-   "retail": 80.0,
-   "discount": 39,
-   "title": "Champagne Philippe Clerget Cuvée Prestigieuse Brut NV",
-   "vintage": null,
-   "url": "https://lastbottlewines.com/products/champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePhilippeClergetCuveePrestigieuseBrutNV_1008789_LB_BottleShot-14.jpg?v=1795665402",
-   "sku": "1008789",
-   "free_ship": 2,
-   "published_at": "2026-12-03T14:07:21-08:00"
   },
   {
    "ids": [

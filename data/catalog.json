@@ -1,12 +1,84 @@
 {
- "updated": "2026-12-12T04:46:55Z",
+ "updated": "2026-12-12T04:49:55Z",
  "offer": {
-  "handle": "grape-culture-cabernet-sauvignon-veeder-mount-veeder-napa-valley-2023",
+  "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10942601527580,
+   "title": "Domaines Lupier Garnacha La Dama Navarra 2015",
+   "handle": "domaines-lupier-garnacha-la-dama-navarra-2015",
+   "url": "https://lastbottlewines.com/products/domaines-lupier-garnacha-la-dama-navarra-2015",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000418",
+   "variant_id": 54428587426076,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-50.jpg?v=1796444644",
+   "published_at": "2026-12-11T20:49:00-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:49:55Z"
+  },
+  {
+   "id": 10800252027164,
+   "title": "Mount Eden Chardonnay Estate Santa Cruz Mountains 2020 (Magnum 1.5L)",
+   "handle": "mount-eden-chardonnay-estate-santa-cruz-mountains-2020-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/mount-eden-chardonnay-estate-santa-cruz-mountains-2020-magnum-1-5l",
+   "status": "other",
+   "available": false,
+   "price": 45.0,
+   "retail": 160.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013739",
+   "variant_id": 53998399095068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8460.jpg?v=1774540850",
+   "published_at": "2026-12-11T20:47:34-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:49:55Z"
+  },
+  {
+   "id": 10936480923932,
+   "title": "Etude Pinot Noir North Canyon Santa Maria 2021",
+   "handle": "etude-pinot-noir-north-canyon-santa-maria-2021",
+   "url": "https://lastbottlewines.com/products/etude-pinot-noir-north-canyon-santa-maria-2021",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 50.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000150",
+   "variant_id": 54413046907164,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000150.jpg?v=1788900859",
+   "published_at": "2026-12-11T20:47:07-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:49:55Z"
+  },
   {
    "id": 10941470343452,
    "title": "Ca Rome Rapet Barolo 2018",
@@ -99,8 +171,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-24.jpg?v=1796093254",
    "published_at": "2026-12-11T20:25:37-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T04:43:48Z"
   },
@@ -149,8 +220,7 @@
     "display:no-seo",
     "freeship:1",
     "freeship:6",
-    "last-bottle-credit-awarded",
-    "Marathon"
+    "last-bottle-credit-awarded"
    ],
    "first_seen": "2026-12-12T04:13:37Z"
   },
