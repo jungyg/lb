@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:40:07Z",
+ "updated": "2026-12-12T19:43:06Z",
  "offer": {
   "handle": "campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
   "collection": "homepage",
@@ -150,29 +150,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T19:10:01Z"
-  },
-  {
-   "id": 11007707578652,
-   "title": "Alma Rosa Pinot Noir La Encantada Vineyard Sta. Rita Hills 2023",
-   "handle": "alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023",
-   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023",
-   "status": "other",
-   "available": true,
-   "price": 27.0,
-   "retail": 75.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000787",
-   "variant_id": 54688828653852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-21_00dcdbdb-a28d-4b55-b1da-4ef0a15f4f97.jpg?v=1796780594",
-   "published_at": "2026-12-12T10:28:20-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T18:27:57Z"
   },
   {
    "id": 10980516069660,
