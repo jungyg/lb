@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:33:02Z",
+ "updated": "2026-12-12T11:36:00Z",
  "offer": {
   "handle": "champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
   "collection": "marathon",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10898919620892,
+   "title": "Ruth Lewandowski Carignan Boaz Testa Vineyard Redwood Valley Mendocino County 2022",
+   "handle": "ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022",
+   "url": "https://lastbottlewines.com/products/ruth-lewandowski-carignan-boaz-testa-vineyard-redwood-valley-mendocino-county-2022",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 42.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000018",
+   "variant_id": 54303901122844,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000018.jpg?v=1788374562",
+   "published_at": "2026-12-12T03:33:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:36:00Z"
+  },
   {
    "id": 11081873424668,
    "title": "Cordant Grenache Wills Hills Vineyard Paso Robles 2021",
@@ -124,29 +148,6 @@
    "tags": [
     "freeship:1",
     "freeship:6"
-   ],
-   "first_seen": "2026-12-12T11:14:54Z"
-  },
-  {
-   "id": 10936543215900,
-   "title": "Nottingham Cellars Gamay Noir Highland Ranch Santa Lucia Highlands 2023",
-   "handle": "nottingham-cellars-gamay-noir-highland-ranch-santa-lucia-highlands-2023",
-   "url": "https://lastbottlewines.com/products/nottingham-cellars-gamay-noir-highland-ranch-santa-lucia-highlands-2023",
-   "status": "other",
-   "available": true,
-   "price": 16.0,
-   "retail": 36.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000374",
-   "variant_id": 54413151437084,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-43.jpg?v=1796168856",
-   "published_at": "2026-12-12T03:02:21-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-12T11:14:54Z"
   },
