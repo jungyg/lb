@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T12:38:57Z",
+ "updated": "2026-12-12T12:41:59Z",
  "offer": {
-  "handle": "mullan-road-red-blend-winemaker-selection-royal-slope-2022",
+  "handle": "roark-wine-company-grenache-santa-barbara-county-2022",
   "collection": "marathon",
   "special": true,
   "available": true
@@ -123,8 +123,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_1ac71d0d-4def-484a-b5ac-85e5ff77aa8f.jpg?v=1796169633",
    "published_at": "2026-12-12T04:18:38-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T12:33:00Z"
   },
@@ -152,30 +151,6 @@
     "freeship:2",
     "status:pdp",
     "status:pdp_ad"
-   ],
-   "first_seen": "2026-12-12T12:33:00Z"
-  },
-  {
-   "id": 10824219722012,
-   "title": "Nellcôte Cabernet Sauvignon 500 Chevaux Napa Valley 2017",
-   "handle": "nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
-   "url": "https://lastbottlewines.com/products/nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 125.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014094",
-   "variant_id": 54066832769308,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Nellcote_Cabernet_Sauvignon_500_Chevaux_Napa_Valley_2017_101409_LB_BottleShot_1.jpg?v=1793914735",
-   "published_at": "2026-12-12T04:09:26-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
    ],
    "first_seen": "2026-12-12T12:33:00Z"
   },

@@ -1,6 +1,32 @@
 {
- "current": "mullan-road-red-blend-winemaker-selection-royal-slope-2022",
+ "current": "roark-wine-company-grenache-santa-barbara-county-2022",
  "offers": [
+  {
+   "ids": [
+    10958666498332
+   ],
+   "handles": [
+    "roark-wine-company-grenache-santa-barbara-county-2022"
+   ],
+   "first_seen": "2026-12-12T02:46:15Z",
+   "featured": [
+    "2026-12-12T12:41:59Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 15.0,
+   "retail": 36.0,
+   "discount": 58,
+   "title": "Roark Wine Company Grenache Santa Barbara County 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/roark-wine-company-grenache-santa-barbara-county-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-66_a77107ee-876e-458f-aeba-8dd61b63e0ec.jpg?v=1796241799",
+   "sku": "1013012",
+   "free_ship": 1,
+   "published_at": "2026-12-11T18:32:21-08:00"
+  },
   {
    "ids": [
     10988728221980
@@ -1042,30 +1068,6 @@
    "sku": "1008444",
    "free_ship": 1,
    "published_at": "2026-12-11T18:57:59-08:00"
-  },
-  {
-   "ids": [
-    10958666498332
-   ],
-   "handles": [
-    "roark-wine-company-grenache-santa-barbara-county-2022"
-   ],
-   "first_seen": "2026-12-12T02:46:15Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 15.0,
-   "retail": 36.0,
-   "discount": 58,
-   "title": "Roark Wine Company Grenache Santa Barbara County 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/roark-wine-company-grenache-santa-barbara-county-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-66_a77107ee-876e-458f-aeba-8dd61b63e0ec.jpg?v=1796241799",
-   "sku": "1013012",
-   "free_ship": 1,
-   "published_at": "2026-12-11T18:32:21-08:00"
   },
   {
    "ids": [
