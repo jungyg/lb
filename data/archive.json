@@ -1,6 +1,56 @@
 {
- "current": "chakana-malbec-ayni-vineyard-paraje-altamira-2020",
+ "current": "chateau-chantecler-pauillac-2021",
  "offers": [
+  {
+   "ids": [
+    11022244020508
+   ],
+   "handles": [
+    "chateau-chantecler-pauillac-2021"
+   ],
+   "first_seen": "2026-12-12T00:30:26Z",
+   "featured": [
+    "2026-12-12T00:30:26Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 55.0,
+   "retail": 127.0,
+   "discount": 57,
+   "title": "Château Chantecler Pauillac 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/chateau-chantecler-pauillac-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-52.jpg?v=1795666212",
+   "sku": "1015699",
+   "free_ship": 1,
+   "published_at": "2026-12-11T16:26:43-08:00"
+  },
+  {
+   "ids": [
+    10796090655004
+   ],
+   "handles": [
+    "artesa-cabernet-sauvignon-cask-reserve-napa-valley-2019"
+   ],
+   "first_seen": "2026-12-12T00:30:26Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 49.0,
+   "retail": 165.0,
+   "discount": 70,
+   "title": "Artesa Cabernet Sauvignon Cask Reserve Napa Valley 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/artesa-cabernet-sauvignon-cask-reserve-napa-valley-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7719.jpg?v=1774291234",
+   "sku": "1013743",
+   "free_ship": 1,
+   "published_at": "2026-12-11T16:26:23-08:00"
+  },
   {
    "ids": [
     10979819487516
