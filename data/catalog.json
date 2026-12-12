@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T08:02:48Z",
+ "updated": "2026-12-12T08:05:46Z",
  "offer": {
-  "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2025",
+  "handle": "cupano-sant-antimo-ombrone-tuscany-2021",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11005809623324,
+   "title": "Amista Mourvedre Morningsong Vineyard Dry Creek Valley 2022",
+   "handle": "amista-mourvedre-morningsong-vineyard-dry-creek-valley-2022",
+   "url": "https://lastbottlewines.com/products/amista-mourvedre-morningsong-vineyard-dry-creek-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 52.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000752",
+   "variant_id": 54681687490844,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-4.jpg?v=1795561939",
+   "published_at": "2026-12-12T00:05:11-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T08:05:46Z"
+  },
   {
    "id": 11047185449244,
    "title": "Champagne Vincent Testulat Carte d’Or Blanc de Noirs Brut NV",
@@ -124,8 +148,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013957_AND_1013973.jpg?v=1788372350",
    "published_at": "2026-12-11T23:41:17-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T07:44:35Z"
   },
