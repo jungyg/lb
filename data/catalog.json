@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-12T04:16:37Z",
+ "updated": "2026-12-12T04:19:47Z",
  "offer": {
-  "handle": "mullan-road-chardonnay-royal-slope-2023",
+  "handle": "seabold-mourvedre-rodnick-farm-vineyard-chalone-2020",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10976368951580,
+   "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
+   "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
+   "url": "https://lastbottlewines.com/products/rose-arrow-pinot-noir-red-label-willamette-valley-2024",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 70.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000482",
+   "variant_id": 54564002726172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/RoseArrow_PNR24_RedLabelWillametteValley2024_2000482_LB_BottleShot.jpg?v=1790031315",
+   "published_at": "2026-12-11T20:17:50-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:19:47Z"
+  },
   {
    "id": 11081874243868,
    "title": "Cordant Red Blend Maniacal Central Coast 2023",
@@ -74,8 +99,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-30.jpg?v=1796169697",
    "published_at": "2026-12-11T20:10:57-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T04:13:37Z"
   },
@@ -199,29 +223,6 @@
     "NCD"
    ],
    "first_seen": "2026-12-12T04:13:37Z"
-  },
-  {
-   "id": 10980510368028,
-   "title": "Meteor Vineyard Estate Cabernet Sauvignon Special Family Reserve Coombsville Napa Valley 2019 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2019-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2019-magnum-1-5l",
-   "status": "other",
-   "available": false,
-   "price": 219.0,
-   "retail": 750.0,
-   "discount": 71,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000538",
-   "variant_id": 54577310204188,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_9843.jpg?v=1796953258",
-   "published_at": "2026-12-11T19:58:27-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T03:58:38Z"
   },
   {
    "id": 10721060815132,
