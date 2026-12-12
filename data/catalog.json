@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-12T16:09:30Z",
+ "updated": "2026-12-12T16:12:26Z",
  "offer": {
-  "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
+  "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10931066077468,
+   "title": "Pope Valley Winery Proprietary Blend Delavina Napa Valley 2023",
+   "handle": "pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/pope-valley-winery-proprietary-blend-delavina-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 79.0,
+   "discount": 76,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000075",
+   "variant_id": 54400514818332,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000075.jpg?v=1788377805",
+   "published_at": "2026-12-12T08:11:48-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:12:26Z"
+  },
+  {
+   "id": 11054373077276,
+   "title": "Maison Roche de Bellene Gevrey-Chambertin Premier Cru 2020",
+   "handle": "maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
+   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-gevrey-chambertin-premier-cru-2020",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 200.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015328",
+   "variant_id": 54898750816540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-36_c1dfe2f8-e6d1-4718-ab18-ae4572cf7a78.jpg?v=1796695384",
+   "published_at": "2026-12-12T08:10:03-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:12:26Z"
+  },
   {
    "id": 10847014027548,
    "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
@@ -56,32 +104,6 @@
    "first_seen": "2026-12-12T16:09:30Z"
   },
   {
-   "id": 10824218411292,
-   "title": "Domaine de l'Accent Rouge Una Notte France 2023",
-   "handle": "domaine-de-laccent-rouge-una-notte-france-2023",
-   "url": "https://lastbottlewines.com/products/domaine-de-laccent-rouge-una-notte-france-2023",
-   "status": "other",
-   "available": true,
-   "price": 14.0,
-   "retail": 30.0,
-   "discount": 53,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013978",
-   "variant_id": 54066828607772,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Domaine_de_l_Accent_Rouge_Una_Notte_France_2023_1013978_LB_BottleShot.jpg?v=1788189371",
-   "published_at": "2026-12-12T08:06:25-08:00",
-   "tags": [
-    "backup",
-    "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:09:30Z"
-  },
-  {
    "id": 11047185482012,
    "title": "Champagne Philippe Clerget Cuvée Prestigieuse Brut NV",
    "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
@@ -101,8 +123,7 @@
    "published_at": "2026-12-12T07:59:45-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-12T16:00:21Z"
   },
