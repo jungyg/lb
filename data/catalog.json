@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:33:06Z",
+ "updated": "2026-12-12T13:36:07Z",
  "offer": {
   "handle": "e-guigal-blanc-lieu-dit-saint-joseph-2021",
   "collection": "marathon",
@@ -7,6 +7,31 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10847014158620,
+   "title": "Il Molino di Grace Chianti Classico 2024",
+   "handle": "il-molino-di-grace-chianti-classico-2024",
+   "url": "https://lastbottlewines.com/products/il-molino-di-grace-chianti-classico-2024",
+   "status": "other",
+   "available": true,
+   "price": 22.0,
+   "retail": 45.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013503",
+   "variant_id": 54137760317724,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Il_Molino_di_Grace_1013503_LB_BottleShot.jpg?v=1786679677",
+   "published_at": "2026-12-12T05:33:08-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:36:07Z"
+  },
   {
    "id": 10980510662940,
    "title": "Meteor Vineyard Estate Cabernet Sauvignon Family Reserve Coombsville Napa Valley 2016 (Magnum 1.5L)",
