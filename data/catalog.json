@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:42:08Z",
+ "updated": "2026-12-12T13:45:10Z",
  "offer": {
   "handle": "la-massa-asiram-toscana-2019",
   "collection": "marathon",
@@ -124,8 +124,7 @@
    "published_at": "2026-12-12T05:22:06-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-12T13:24:04Z"
   },
@@ -174,29 +173,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T13:12:07Z"
-  },
-  {
-   "id": 10660913414428,
-   "title": "San Filippo Brunello di Montalcino Le Lucére 2020",
-   "handle": "san-filippo-brunello-di-montalcino-le-lucere-2020",
-   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-2020",
-   "status": "other",
-   "available": true,
-   "price": 75.0,
-   "retail": 150.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010660",
-   "variant_id": 53345814479132,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010660-714477.jpg?v=1763797842",
-   "published_at": "2026-12-12T05:06:40-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T13:09:02Z"
   },
   {
    "id": 10800251830556,
