@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T14:21:10Z",
+ "updated": "2026-12-12T14:24:08Z",
  "offer": {
-  "handle": "stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023",
+  "handle": "benovia-chardonnay-three-sisters-fort-ross-seaview-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10934925132060,
+   "title": "Famiglia Fusi Torre Prumiano Chianti Classico Riserva 2021",
+   "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
+   "url": "https://lastbottlewines.com/products/famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014122",
+   "variant_id": 54410141040924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_17d4706b-71f9-4467-bc59-aeb97508c8fd.jpg?v=1795828432",
+   "published_at": "2026-12-12T06:23:13-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T14:24:08Z"
+  },
   {
    "id": 11047185645852,
    "title": "Champagne Paul Berthelot Eminence Brut Premier Cru NV (Half bottle 375mL)",
@@ -125,8 +149,7 @@
    "tags": [
     "freeship:1",
     "freeship:3",
-    "last-bottle-credit-awarded",
-    "Marathon"
+    "last-bottle-credit-awarded"
    ],
    "first_seen": "2026-12-12T13:57:11Z"
   },
@@ -153,29 +176,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-12T13:51:10Z"
-  },
-  {
-   "id": 10941575299356,
-   "title": "Domaine Philippe Livera Les Évocelles Gevrey-Chambertin 2023",
-   "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
-   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 110.0,
-   "discount": 28,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000442",
-   "variant_id": 54426763264284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
-   "published_at": "2026-12-12T05:46:31-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T13:48:10Z"
   },
   {
    "id": 10800251830556,
