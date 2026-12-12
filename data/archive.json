@@ -394,7 +394,8 @@
    "first_seen": "2026-12-12T17:21:47Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 19.0,
@@ -21417,7 +21418,8 @@
    "featured": [],
    "statuses": [
     "pdp",
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 39.0,
