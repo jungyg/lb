@@ -1,36 +1,85 @@
 {
- "updated": "2026-12-12T15:45:15Z",
+ "updated": "2026-12-12T15:48:16Z",
  "offer": {
-  "handle": "bodkin-muscat-canelli-sandy-bend-vineyard-lake-county-2024",
+  "handle": "beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
   {
-   "id": 10847014617372,
-   "title": "Conn Creek Napa Carneros Reserve Chardonnay 2024",
-   "handle": "conn-creek-napa-carneros-reserve-chardonnay-2024",
-   "url": "https://lastbottlewines.com/products/conn-creek-napa-carneros-reserve-chardonnay-2024",
+   "id": 10941445144860,
+   "title": "Alphonse Mellot Les Romains Sancerre 2025",
+   "handle": "alphonse-mellot-les-romains-sancerre-2025",
+   "url": "https://lastbottlewines.com/products/alphonse-mellot-les-romains-sancerre-2025",
    "status": "other",
    "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
+   "price": 59.0,
+   "retail": 90.0,
+   "discount": 34,
    "free_ship": 1,
-   "vintage": 2024,
+   "vintage": 2025,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1011235",
-   "variant_id": 54137760710940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ConnCreek_1011235_LB_BottleShot.jpg?v=1783702931",
-   "published_at": "2026-12-12T07:43:58-08:00",
+   "sku": "1013880",
+   "variant_id": 54425023643932,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013880_LB_BottleShot.jpg?v=1791586484",
+   "published_at": "2026-12-12T07:47:01-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
     "Marathon"
    ],
-   "first_seen": "2026-12-12T15:45:15Z"
+   "first_seen": "2026-12-12T15:48:16Z"
+  },
+  {
+   "id": 10980406591772,
+   "title": "Crescere Chardonnay Sonoma Coast 2018",
+   "handle": "crescere-chardonnay-sonoma-coast-2018",
+   "url": "https://lastbottlewines.com/products/crescere-chardonnay-sonoma-coast-2018",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 80.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000580",
+   "variant_id": 54576957456668,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_e6e6477c-33bf-4787-9d83-53319f65b932.jpg?v=1796780103",
+   "published_at": "2026-12-12T07:46:49-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:48:16Z"
+  },
+  {
+   "id": 10776161354012,
+   "title": "Beau Vigne Cabernet Sauvignon Old Rutherford Napa Valley 2023",
+   "handle": "beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-old-rutherford-napa-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 42.0,
+   "retail": 150.0,
+   "discount": 72,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013465",
+   "variant_id": 53936799252764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013465_FB_BottleShot.jpg?v=1772644197",
+   "published_at": "2026-12-12T07:46:10-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:48:16Z"
   },
   {
    "id": 10936431477020,
@@ -55,30 +104,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-12T15:42:16Z"
-  },
-  {
-   "id": 11005809852700,
-   "title": "Amista Chardonnay Morningsong Vineyard Dry Creek Valley 2023",
-   "handle": "amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
-   "url": "https://lastbottlewines.com/products/amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 42.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000756",
-   "variant_id": 54681687818524,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6.jpg?v=1795561850",
-   "published_at": "2026-12-12T07:35:05-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T15:36:13Z"
   },
   {
    "id": 10820831183132,
@@ -123,8 +148,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_ae4fa322-e4ef-4587-abf7-8e3016e97f3a.jpg?v=1795572569",
    "published_at": "2026-12-12T07:33:46-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T15:36:13Z"
   },
