@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T14:09:09Z",
+ "updated": "2026-12-12T14:12:11Z",
  "offer": {
-  "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
+  "handle": "smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024",
   "collection": "marathon",
   "special": true,
   "available": true
@@ -126,33 +126,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
    "published_at": "2026-12-12T05:46:31-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T13:48:10Z"
-  },
-  {
-   "id": 10798292074780,
-   "title": "Iris Vineyards Chardonnay Willamette Valley 2021",
-   "handle": "iris-vineyards-chardonnay-willamette-valley-2021",
-   "url": "https://lastbottlewines.com/products/iris-vineyards-chardonnay-willamette-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 30.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "WineBid",
-   "sku": "1012364",
-   "variant_id": 53994496819484,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8214.jpg?v=1774545110",
-   "published_at": "2026-12-12T05:38:13-08:00",
-   "tags": [
     "freeship:1"
    ],
-   "first_seen": "2026-12-12T13:39:07Z"
+   "first_seen": "2026-12-12T13:48:10Z"
   },
   {
    "id": 10800251830556,
