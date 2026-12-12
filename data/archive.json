@@ -1,6 +1,33 @@
 {
- "current": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+ "current": "gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023",
  "offers": [
+  {
+   "ids": [
+    10795670995228
+   ],
+   "handles": [
+    "gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023"
+   ],
+   "first_seen": "2026-09-11T20:07:26Z",
+   "featured": [
+    "2026-12-12T18:52:03Z"
+   ],
+   "statuses": [
+    "pdp",
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 29.0,
+   "retail": 85.0,
+   "discount": 66,
+   "title": "Gary Farrell Pinot Noir Terra de Promissio Vineyard Petaluma Gap 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013715_LB_BottleShot_2.jpg?v=1777650140",
+   "sku": "1013715",
+   "free_ship": 2,
+   "published_at": "2026-08-24T22:53:48-07:00"
+  },
   {
    "ids": [
     10981353685276
@@ -13,7 +40,8 @@
     "2026-12-12T18:42:59Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 23.0,
@@ -22493,31 +22521,6 @@
    "sku": "1013746",
    "free_ship": 4,
    "published_at": "2026-08-28T01:34:14-07:00"
-  },
-  {
-   "ids": [
-    10795670995228
-   ],
-   "handles": [
-    "gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023"
-   ],
-   "first_seen": "2026-09-11T20:07:26Z",
-   "featured": [],
-   "statuses": [
-    "pdp",
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 29.0,
-   "retail": 85.0,
-   "discount": 66,
-   "title": "Gary Farrell Pinot Noir Terra de Promissio Vineyard Petaluma Gap 2023",
-   "vintage": 2023,
-   "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013715_LB_BottleShot_2.jpg?v=1777650140",
-   "sku": "1013715",
-   "free_ship": 2,
-   "published_at": "2026-08-24T22:53:48-07:00"
   },
   {
    "ids": [
