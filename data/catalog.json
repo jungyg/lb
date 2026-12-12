@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-12T16:54:41Z",
+ "updated": "2026-12-12T16:57:42Z",
  "offer": {
-  "handle": "ca-rome-cerretta-barolo-2018",
+  "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
   {
-   "id": 10980510400796,
-   "title": "Meteor Vineyard Estate Cabernet Sauvignon Perseid Napa Valley 2022 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2022-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-perseid-napa-valley-2022-magnum-1-5l",
-   "status": "other",
+   "id": 11056749510940,
+   "title": "Bien Nacido Estate Pinot Noir Santa Maria Valley 2022",
+   "handle": "bien-nacido-estate-pinot-noir-santa-maria-valley-2022",
+   "url": "https://lastbottlewines.com/products/bien-nacido-estate-pinot-noir-santa-maria-valley-2022",
+   "status": "dailyoffer",
    "available": true,
-   "price": 119.0,
-   "retail": 300.0,
-   "discount": 60,
+   "price": 23.0,
+   "retail": 75.0,
+   "discount": 69,
    "free_ship": 1,
    "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000527",
-   "variant_id": 54577310236956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MeteorVineyardEstateCabernetSauvignonPerseidNapaValley_Magnum_VintageScrub__LB_Marathon_1.jpg?v=1796920869",
-   "published_at": "2026-12-12T08:54:12-08:00",
+   "sku": "2001007",
+   "variant_id": 54907820966172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_514ffc3a-d340-47d8-9800-f8f178d4b6de.jpg?v=1796337507",
+   "published_at": "2026-12-12T08:56:04-08:00",
    "tags": [
     "freeship:1",
-    "Marathon"
+    "status:dailyoffer"
    ],
-   "first_seen": "2026-12-12T16:54:41Z"
+   "first_seen": "2026-12-12T16:57:42Z"
   },
   {
    "id": 11005809852700,
@@ -176,53 +176,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-12T16:45:39Z"
-  },
-  {
-   "id": 10941470408988,
-   "title": "Ca Rome Cerretta Barolo 2018",
-   "handle": "ca-rome-cerretta-barolo-2018",
-   "url": "https://lastbottlewines.com/products/ca-rome-cerretta-barolo-2018",
-   "status": "other",
-   "available": true,
-   "price": 48.0,
-   "retail": 100.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010264",
-   "variant_id": 54425090720028,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-094-2.jpg?v=1796697180",
-   "published_at": "2026-12-12T08:36:53-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:39:34Z"
-  },
-  {
-   "id": 9658798342428,
-   "title": "Champagne Paul Dethune Brut Grand Cru NV",
-   "handle": "champagne-paul-dethune-brut-grand-cru-nv-10810",
-   "url": "https://lastbottlewines.com/products/champagne-paul-dethune-brut-grand-cru-nv-10810",
-   "status": "other",
-   "available": true,
-   "price": 48.0,
-   "retail": 70.0,
-   "discount": 31,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000442",
-   "variant_id": 49891010838812,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB34RED2-175933.jpg?v=1726269851",
-   "published_at": "2026-12-12T08:35:28-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T16:39:34Z"
   },
   {
    "id": 10936431477020,

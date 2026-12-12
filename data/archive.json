@@ -1,6 +1,30 @@
 {
- "current": "ca-rome-cerretta-barolo-2018",
+ "current": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
  "offers": [
+  {
+   "ids": [
+    11056749510940
+   ],
+   "handles": [
+    "bien-nacido-estate-pinot-noir-santa-maria-valley-2022"
+   ],
+   "first_seen": "2026-12-12T16:57:42Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 23.0,
+   "retail": 75.0,
+   "discount": 69,
+   "title": "Bien Nacido Estate Pinot Noir Santa Maria Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/bien-nacido-estate-pinot-noir-santa-maria-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-12_514ffc3a-d340-47d8-9800-f8f178d4b6de.jpg?v=1796337507",
+   "sku": "2001007",
+   "free_ship": 1,
+   "published_at": "2026-12-12T08:56:04-08:00"
+  },
   {
    "ids": [
     10979819258140
@@ -6055,7 +6079,8 @@
    ],
    "first_seen": "2026-12-11T08:58:32Z",
    "featured": [
-    "2026-12-11T09:19:34Z"
+    "2026-12-11T09:19:34Z",
+    "2026-12-12T16:57:42Z"
    ],
    "statuses": [
     "other"
