@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-12T03:55:38Z",
+ "updated": "2026-12-12T03:58:38Z",
  "offer": {
-  "handle": "conn-creek-cabernet-sauvignon-ava-series-oakville-napa-valley-2021-13177",
+  "handle": "maison-roche-de-bellene-vieilles-vignes-meursault-2022",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10980510368028,
+   "title": "Meteor Vineyard Estate Cabernet Sauvignon Special Family Reserve Coombsville Napa Valley 2019 (Magnum 1.5L)",
+   "handle": "meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2019-magnum-1-5l",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-special-family-reserve-coombsville-napa-valley-2019-magnum-1-5l",
+   "status": "other",
+   "available": true,
+   "price": 219.0,
+   "retail": 750.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000538",
+   "variant_id": 54577310204188,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_9843.jpg?v=1796953258",
+   "published_at": "2026-12-11T19:58:27-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:58:38Z"
+  },
+  {
+   "id": 10979819225372,
+   "title": "Granite Project Pais Granito Itata Valley 2023",
+   "handle": "granite-project-pais-granito-itata-valley-2023",
+   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000319",
+   "variant_id": 54574857683228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GraniteProjectPaisGranitoItataValley2022_2000319_LB_Marathon.jpg?v=1796163038",
+   "published_at": "2026-12-11T19:56:42-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:58:38Z"
+  },
   {
    "id": 10660902502684,
    "title": "Castello di Montepò by Jacopo Biondi BBS11 Santi Poggio Ferro Toscana 2020",
@@ -26,8 +74,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBTARGPF-600464.jpg?v=1763797785",
    "published_at": "2026-12-11T19:53:06-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:55:38Z"
   },
@@ -51,8 +98,7 @@
    "published_at": "2026-12-11T19:52:43-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-12T03:55:38Z"
   },
@@ -216,29 +262,6 @@
    "variant_id": 55050092085532,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_c86d3360-ab42-4714-8f0e-3a0e9b461480.jpg?v=1796702000",
    "published_at": "2026-12-11T19:41:35-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T03:46:40Z"
-  },
-  {
-   "id": 11054378025244,
-   "title": "Beau Vigne Cabernet Sauvignon Guest Cottage Napa Valley 2023",
-   "handle": "beau-vigne-cabernet-sauvignon-guest-cottage-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-guest-cottage-napa-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 99.0,
-   "retail": 250.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013464",
-   "variant_id": 54898761335068,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-34_d820db62-c76d-428b-894d-c397e3685a52.jpg?v=1796695179",
-   "published_at": "2026-12-11T19:41:25-08:00",
    "tags": [
     "freeship:1"
    ],
