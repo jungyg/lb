@@ -1,12 +1,84 @@
 {
- "updated": "2026-12-12T15:15:25Z",
+ "updated": "2026-12-12T15:18:19Z",
  "offer": {
-  "handle": "petrolo-torrione-toscana-2023",
+  "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 9658971881756,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Rancho El Adobe Vineyard Chiles Valley Napa Valley 2014",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rancho-el-adobe-vineyard-chiles-valley-napa-valley-2014-13093",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 160.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2014,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000927",
+   "variant_id": 49891389440284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKXOY2R-924320.jpg?v=1726272797",
+   "published_at": "2026-12-12T07:17:41-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:18:19Z"
+  },
+  {
+   "id": 11047020429596,
+   "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
+   "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
+   "url": "https://lastbottlewines.com/products/grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
+   "status": "other",
+   "available": true,
+   "price": 65.0,
+   "retail": 175.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010750",
+   "variant_id": 54861613302044,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-49_e29d6f54-5667-4ca5-9e54-e44c5fc926f1.jpg?v=1795830934",
+   "published_at": "2026-12-12T07:17:15-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:18:19Z"
+  },
+  {
+   "id": 10958674133276,
+   "title": "Domaine Jean-Marc Bernhard Riesling Alsace 2024",
+   "handle": "domaine-jean-marc-bernhard-riesling-alsace-2024",
+   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-riesling-alsace-2024",
+   "status": "other",
+   "available": true,
+   "price": 21.0,
+   "retail": 40.0,
+   "discount": 48,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015258",
+   "variant_id": 54475794219292,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-69_15d705e6-3600-4d48-9b0a-3e49dcfe31b8.jpg?v=1795724305",
+   "published_at": "2026-12-12T07:16:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:18:19Z"
+  },
   {
    "id": 10934925099292,
    "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
@@ -101,8 +173,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
    "published_at": "2026-12-12T07:08:32-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T15:09:18Z"
   },
@@ -129,53 +200,6 @@
     "freeship:2"
    ],
    "first_seen": "2026-12-12T15:06:20Z"
-  },
-  {
-   "id": 10940401484060,
-   "title": "Seabold Pinot Noir Eden Rift Vineyard Cienega Valley 2023",
-   "handle": "seabold-pinot-noir-eden-rift-vineyard-cienega-valley-2023",
-   "url": "https://lastbottlewines.com/products/seabold-pinot-noir-eden-rift-vineyard-cienega-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000121",
-   "variant_id": 54423195091228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-12_2.jpg?v=1786930473",
-   "published_at": "2026-12-12T06:43:26-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T14:45:15Z"
-  },
-  {
-   "id": 11005809852700,
-   "title": "Amista Chardonnay Morningsong Vineyard Dry Creek Valley 2023",
-   "handle": "amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
-   "url": "https://lastbottlewines.com/products/amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 42.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000756",
-   "variant_id": 54681687818524,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6.jpg?v=1795561850",
-   "published_at": "2026-12-12T06:38:05-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T14:39:11Z"
   },
   {
    "id": 10800251830556,
