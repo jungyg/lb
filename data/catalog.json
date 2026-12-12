@@ -1,36 +1,59 @@
 {
- "updated": "2026-12-12T04:13:37Z",
+ "updated": "2026-12-12T04:16:37Z",
  "offer": {
-  "handle": "prince-hill-vineyards-pinot-noir-willamette-valley-2023",
+  "handle": "mullan-road-chardonnay-royal-slope-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
   {
-   "id": 10976368951580,
-   "title": "Rose & Arrow Pinot Noir Red Label Willamette Valley 2024",
-   "handle": "rose-arrow-pinot-noir-red-label-willamette-valley-2024",
-   "url": "https://lastbottlewines.com/products/rose-arrow-pinot-noir-red-label-willamette-valley-2024",
+   "id": 11081874243868,
+   "title": "Cordant Red Blend Maniacal Central Coast 2023",
+   "handle": "cordant-red-blend-maniacal-central-coast-2023",
+   "url": "https://lastbottlewines.com/products/cordant-red-blend-maniacal-central-coast-2023",
    "status": "other",
    "available": true,
-   "price": 29.0,
-   "retail": 70.0,
-   "discount": 59,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
    "free_ship": 1,
-   "vintage": 2024,
+   "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000482",
-   "variant_id": 54564002726172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/RoseArrow_PNR24_RedLabelWillametteValley2024_2000482_LB_BottleShot.jpg?v=1790031315",
-   "published_at": "2026-12-11T20:11:01-08:00",
+   "sku": "2000964",
+   "variant_id": 54988737315100,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_b900fecb-6499-41e4-86f0-6a26b1a2318e.jpg?v=1796444699",
+   "published_at": "2026-12-11T20:15:42-08:00",
    "tags": [
     "freeship:1",
-    "freeship:3",
     "Marathon"
    ],
-   "first_seen": "2026-12-12T04:13:37Z"
+   "first_seen": "2026-12-12T04:16:37Z"
+  },
+  {
+   "id": 11081712795932,
+   "title": "E. Guigal La Landonne Côte-Rôtie 2021",
+   "handle": "e-guigal-la-landonne-cote-rotie-2021",
+   "url": "https://lastbottlewines.com/products/e-guigal-la-landonne-cote-rotie-2021",
+   "status": "other",
+   "available": true,
+   "price": 390.0,
+   "retail": 622.0,
+   "discount": 37,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001039",
+   "variant_id": 54988333351196,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-34_50705531-727d-4fc4-85c7-56338b50256a.jpg?v=1796700715",
+   "published_at": "2026-12-11T20:14:19-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T04:16:37Z"
   },
   {
    "id": 10988728287516,
@@ -75,8 +98,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-9_f5f4015d-4b1d-43ac-b3b4-fd487bda3499.jpg?v=1796704581",
    "published_at": "2026-12-11T20:10:49-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T04:13:37Z"
   },
@@ -200,52 +222,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T03:58:38Z"
-  },
-  {
-   "id": 10979819225372,
-   "title": "Granite Project Pais Granito Itata Valley 2023",
-   "handle": "granite-project-pais-granito-itata-valley-2023",
-   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000319",
-   "variant_id": 54574857683228,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GraniteProjectPaisGranitoItataValley2022_2000319_LB_Marathon.jpg?v=1796163038",
-   "published_at": "2026-12-11T19:56:42-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T03:58:38Z"
-  },
-  {
-   "id": 11053053083932,
-   "title": "POE Pinot Noir Van der Kamp Vineyard Sonoma Mountain 2022",
-   "handle": "poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
-   "url": "https://lastbottlewines.com/products/poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000933",
-   "variant_id": 54889900966172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20_e2ce37f6-ec46-4517-8520-40d6102b457a.jpg?v=1796791852",
-   "published_at": "2026-12-11T19:48:30-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T03:49:37Z"
   },
   {
    "id": 10721060815132,
