@@ -1,6 +1,54 @@
 {
- "current": "une-femme-sparkling-the-betty-california-nv",
+ "current": "martin-ray-pinot-noir-mardikian-vineyard-sonoma-coast-2023",
  "offers": [
+  {
+   "ids": [
+    11081874178332
+   ],
+   "handles": [
+    "cordant-syrah-coastview-vineyard-gabilan-mountains-2023"
+   ],
+   "first_seen": "2026-12-12T10:32:53Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "title": "Cordant Syrah Coastview Vineyard Gabilan Mountains 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/cordant-syrah-coastview-vineyard-gabilan-mountains-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_d89355ab-2654-4620-9ce2-34fbb9799fc6.jpg?v=1796703195",
+   "sku": "2000965",
+   "free_ship": 1,
+   "published_at": "2026-12-12T02:27:02-08:00"
+  },
+  {
+   "ids": [
+    11081712304412
+   ],
+   "handles": [
+    "petrolo-torrione-toscana-2022"
+   ],
+   "first_seen": "2026-12-12T10:32:53Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 28.0,
+   "retail": 45.0,
+   "discount": 38,
+   "title": "Petrolo Torrione Toscana 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_9f65a81d-f9f4-4899-a863-ce004a3a8a10.jpg?v=1796700388",
+   "sku": "2001046",
+   "free_ship": 1,
+   "published_at": "2026-12-12T02:29:47-08:00"
+  },
   {
    "ids": [
     10958674198812
@@ -2146,7 +2194,8 @@
    ],
    "first_seen": "2026-12-11T20:13:45Z",
    "featured": [
-    "2026-12-11T20:28:59Z"
+    "2026-12-11T20:28:59Z",
+    "2026-12-12T10:32:53Z"
    ],
    "statuses": [
     "other"

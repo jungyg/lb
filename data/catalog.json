@@ -1,12 +1,85 @@
 {
- "updated": "2026-12-12T10:17:53Z",
+ "updated": "2026-12-12T10:32:53Z",
  "offer": {
-  "handle": "une-femme-sparkling-the-betty-california-nv",
+  "handle": "martin-ray-pinot-noir-mardikian-vineyard-sonoma-coast-2023",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11081712304412,
+   "title": "Petrolo Torrione Toscana 2022",
+   "handle": "petrolo-torrione-toscana-2022",
+   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2022",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 45.0,
+   "discount": 38,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001046",
+   "variant_id": 54988332859676,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_9f65a81d-f9f4-4899-a863-ce004a3a8a10.jpg?v=1796700388",
+   "published_at": "2026-12-12T02:29:47-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T10:32:53Z"
+  },
+  {
+   "id": 11081874178332,
+   "title": "Cordant Syrah Coastview Vineyard Gabilan Mountains 2023",
+   "handle": "cordant-syrah-coastview-vineyard-gabilan-mountains-2023",
+   "url": "https://lastbottlewines.com/products/cordant-syrah-coastview-vineyard-gabilan-mountains-2023",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000965",
+   "variant_id": 54988737282332,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_d89355ab-2654-4620-9ce2-34fbb9799fc6.jpg?v=1796703195",
+   "published_at": "2026-12-12T02:27:02-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T10:32:53Z"
+  },
+  {
+   "id": 10978498969884,
+   "title": "Poderi Luigi Einaudi Barolo Bussia 2019",
+   "handle": "poderi-luigi-einaudi-barolo-bussia-2019",
+   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-bussia-2019",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 135.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014008",
+   "variant_id": 54571968856348,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PoderiLuigiEinaudiBaroloBussia2019_SKU_LB_BottleShot.jpg?v=1795639726",
+   "published_at": "2026-12-12T02:20:16-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T10:32:53Z"
+  },
   {
    "id": 11081714467100,
    "title": "Masciarelli Rosato Abruzzo 2022",
@@ -75,8 +148,7 @@
    "published_at": "2026-12-12T02:08:40-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-12T10:08:49Z"
   },
@@ -100,81 +172,7 @@
    "published_at": "2026-12-12T02:03:33-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T10:08:49Z"
-  },
-  {
-   "id": 10729722970396,
-   "title": "Une Femme Sparkling The Betty California NV",
-   "handle": "une-femme-sparkling-the-betty-california-nv",
-   "url": "https://lastbottlewines.com/products/une-femme-sparkling-the-betty-california-nv",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 29.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000613",
-   "variant_id": 53681954062620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Une_Femme_Sparkling_The_Betty_California_NV_1000613_BottleShot.jpg?v=1768414445",
-   "published_at": "2026-12-12T02:00:53-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T10:08:49Z"
-  },
-  {
-   "id": 10660899914012,
-   "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
-   "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 65.0,
-   "retail": 175.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBT36XM6P",
-   "variant_id": 53345795571996,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBT36XM6P-526243_23c71b88-639e-467d-b591-4b0aa3bd5335.jpg?v=1763797769",
-   "published_at": "2026-12-12T01:55:12-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T10:08:49Z"
-  },
-  {
-   "id": 11047185219868,
-   "title": "Sinnet Extended Tirage Brut Nature North Coast 2018",
-   "handle": "sinnet-extended-tirage-brut-nature-north-coast-2018",
-   "url": "https://lastbottlewines.com/products/sinnet-extended-tirage-brut-nature-north-coast-2018",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013990",
-   "variant_id": 54862004683036,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SinnetExtendedTirageBrutNatureNorthCoast2018_1013990_LB_BottleShot-22.jpg?v=1795816814",
-   "published_at": "2026-12-12T01:52:17-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
+    "freeship:6"
    ],
    "first_seen": "2026-12-12T10:08:49Z"
   },
