@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:51:10Z",
+ "updated": "2026-12-12T13:54:14Z",
  "offer": {
   "handle": "il-molino-di-grace-chianti-classico-2024",
   "collection": "marathon",
@@ -175,29 +175,6 @@
     "freeship:2"
    ],
    "first_seen": "2026-12-12T13:24:04Z"
-  },
-  {
-   "id": 11005809787164,
-   "title": "Amista Chardonnay Morningsong Vineyard Dry Creek Valley 2022",
-   "handle": "amista-chardonnay-morningsong-vineyard-dry-creek-valley-2022",
-   "url": "https://lastbottlewines.com/products/amista-chardonnay-morningsong-vineyard-dry-creek-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 42.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000755",
-   "variant_id": 54681687720220,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot_b900e3e8-5a14-4f4b-9318-443769d3cbde.jpg?v=1795561750",
-   "published_at": "2026-12-12T05:18:03-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T13:21:03Z"
   },
   {
    "id": 10800251830556,
