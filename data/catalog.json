@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:03:18Z",
+ "updated": "2026-12-12T15:06:20Z",
  "offer": {
   "handle": "seabold-pinot-noir-eden-rift-vineyard-cienega-valley-2023",
   "collection": "marathon",
@@ -7,6 +7,31 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10824219722012,
+   "title": "Nellcôte Cabernet Sauvignon 500 Chevaux Napa Valley 2017",
+   "handle": "nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
+   "url": "https://lastbottlewines.com/products/nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
+   "status": "other",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014094",
+   "variant_id": 54066832769308,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Nellcote_Cabernet_Sauvignon_500_Chevaux_Napa_Valley_2017_101409_LB_BottleShot_1.jpg?v=1793914735",
+   "published_at": "2026-12-12T07:05:57-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:06:20Z"
+  },
   {
    "id": 10983115981084,
    "title": "Bodkin Muscat Canelli Sandy Bend Vineyard Lake County 2024",
@@ -152,29 +177,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T14:36:10Z"
-  },
-  {
-   "id": 10934918578460,
-   "title": "Michel-Schlumberger Chardonnay La Brume Dry Creek Valley 2021",
-   "handle": "michel-schlumberger-chardonnay-la-brume-dry-creek-valley-2021",
-   "url": "https://lastbottlewines.com/products/michel-schlumberger-chardonnay-la-brume-dry-creek-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 40.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012122",
-   "variant_id": 54410118234396,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_4.jpg?v=1787189942",
-   "published_at": "2026-12-12T06:27:56-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T14:30:08Z"
   },
   {
    "id": 10800251830556,
