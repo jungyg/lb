@@ -1,6 +1,104 @@
 {
- "current": "martin-ray-pinot-noir-mardikian-vineyard-sonoma-coast-2023",
+ "current": "petrolo-torrione-toscana-2022",
  "offers": [
+  {
+   "ids": [
+    11081712304412
+   ],
+   "handles": [
+    "petrolo-torrione-toscana-2022"
+   ],
+   "first_seen": "2026-12-12T10:32:53Z",
+   "featured": [
+    "2026-12-12T10:50:55Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 28.0,
+   "retail": 45.0,
+   "discount": 38,
+   "title": "Petrolo Torrione Toscana 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_9f65a81d-f9f4-4899-a863-ce004a3a8a10.jpg?v=1796700388",
+   "sku": "2001046",
+   "free_ship": 1,
+   "published_at": "2026-12-12T02:29:47-08:00"
+  },
+  {
+   "ids": [
+    11056749642012
+   ],
+   "handles": [
+    "solomon-hills-estate-chardonnay-santa-maria-valley-2022"
+   ],
+   "first_seen": "2026-12-12T10:50:55Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/solomon-hills-estate-chardonnay-santa-maria-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-09.jpg?v=1796427668",
+   "sku": "2001003",
+   "free_ship": 1,
+   "published_at": "2026-12-12T02:47:02-08:00"
+  },
+  {
+   "ids": [
+    10979816177948
+   ],
+   "handles": [
+    "seckinger-chardonnay-linse-ried-pfalz-2021"
+   ],
+   "first_seen": "2026-12-12T10:50:55Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 17.0,
+   "retail": 55.0,
+   "discount": 69,
+   "title": "Seckinger Chardonnay Linse Ried Pfalz 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-linse-ried-pfalz-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-37.jpg?v=1796173047",
+   "sku": "2000351",
+   "free_ship": 1,
+   "published_at": "2026-12-12T02:35:22-08:00"
+  },
+  {
+   "ids": [
+    10978028781852
+   ],
+   "handles": [
+    "fedellos-do-couto-lomba-dos-ares-galicia-2022"
+   ],
+   "first_seen": "2026-12-12T10:50:55Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 20.0,
+   "retail": 40.0,
+   "discount": 50,
+   "title": "Fedellos do Couto Lomba dos Ares Galicia 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/fedellos-do-couto-lomba-dos-ares-galicia-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-16_8e09b2c9-f297-480b-80b6-0ebd63528e4e.jpg?v=1796854082",
+   "sku": "2000322",
+   "free_ship": 1,
+   "published_at": "2026-12-12T02:44:01-08:00"
+  },
   {
    "ids": [
     11081874178332
@@ -24,30 +122,6 @@
    "sku": "2000965",
    "free_ship": 1,
    "published_at": "2026-12-12T02:27:02-08:00"
-  },
-  {
-   "ids": [
-    11081712304412
-   ],
-   "handles": [
-    "petrolo-torrione-toscana-2022"
-   ],
-   "first_seen": "2026-12-12T10:32:53Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 28.0,
-   "retail": 45.0,
-   "discount": 38,
-   "title": "Petrolo Torrione Toscana 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_9f65a81d-f9f4-4899-a863-ce004a3a8a10.jpg?v=1796700388",
-   "sku": "2001046",
-   "free_ship": 1,
-   "published_at": "2026-12-12T02:29:47-08:00"
   },
   {
    "ids": [
@@ -16846,7 +16920,7 @@
     "pdp",
     "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 35.0,
    "retail": 68.0,
    "discount": 49,

@@ -1,12 +1,109 @@
 {
- "updated": "2026-12-12T10:32:53Z",
+ "updated": "2026-12-12T10:50:55Z",
  "offer": {
-  "handle": "martin-ray-pinot-noir-mardikian-vineyard-sonoma-coast-2023",
+  "handle": "petrolo-torrione-toscana-2022",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11056749642012,
+   "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2022",
+   "handle": "solomon-hills-estate-chardonnay-santa-maria-valley-2022",
+   "url": "https://lastbottlewines.com/products/solomon-hills-estate-chardonnay-santa-maria-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001003",
+   "variant_id": 54907821097244,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-09.jpg?v=1796427668",
+   "published_at": "2026-12-12T02:47:02-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T10:50:55Z"
+  },
+  {
+   "id": 10978028781852,
+   "title": "Fedellos do Couto Lomba dos Ares Galicia 2022",
+   "handle": "fedellos-do-couto-lomba-dos-ares-galicia-2022",
+   "url": "https://lastbottlewines.com/products/fedellos-do-couto-lomba-dos-ares-galicia-2022",
+   "status": "other",
+   "available": true,
+   "price": 20.0,
+   "retail": 40.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000322",
+   "variant_id": 54569445228828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-16_8e09b2c9-f297-480b-80b6-0ebd63528e4e.jpg?v=1796854082",
+   "published_at": "2026-12-12T02:44:01-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T10:50:55Z"
+  },
+  {
+   "id": 10958674166044,
+   "title": "Domaine Jean-Marc Bernhard Pinot Noir Hinterburg Alsace 2022",
+   "handle": "domaine-jean-marc-bernhard-pinot-noir-hinterburg-alsace-2022",
+   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-pinot-noir-hinterburg-alsace-2022",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 68.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015260",
+   "variant_id": 54475794252060,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DomaineJean-MarcBernhardPinotNoirHinterburgAlsace2022_1015260_LB_BottleShot.jpg?v=1794937782",
+   "published_at": "2026-12-12T02:38:56-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:4",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T10:50:55Z"
+  },
+  {
+   "id": 10979816177948,
+   "title": "Seckinger Chardonnay Linse Ried Pfalz 2021",
+   "handle": "seckinger-chardonnay-linse-ried-pfalz-2021",
+   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-linse-ried-pfalz-2021",
+   "status": "other",
+   "available": true,
+   "price": 17.0,
+   "retail": 55.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000351",
+   "variant_id": 54574849425692,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-37.jpg?v=1796173047",
+   "published_at": "2026-12-12T02:35:22-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T10:50:55Z"
+  },
   {
    "id": 11081712304412,
    "title": "Petrolo Torrione Toscana 2022",
@@ -50,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_d89355ab-2654-4620-9ce2-34fbb9799fc6.jpg?v=1796703195",
    "published_at": "2026-12-12T02:27:02-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T10:32:53Z"
   },
@@ -75,106 +171,9 @@
    "published_at": "2026-12-12T02:20:16-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-12T10:32:53Z"
-  },
-  {
-   "id": 11081714467100,
-   "title": "Masciarelli Rosato Abruzzo 2022",
-   "handle": "masciarelli-rosato-abruzzo-2022",
-   "url": "https://lastbottlewines.com/products/masciarelli-rosato-abruzzo-2022",
-   "status": "other",
-   "available": true,
-   "price": 10.0,
-   "retail": 20.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001075",
-   "variant_id": 54988335087900,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_61fec72e-bead-4cd5-b5c4-829c46674c72.jpg?v=1796699531",
-   "published_at": "2026-12-12T02:17:29-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T10:17:53Z"
-  },
-  {
-   "id": 10941470277916,
-   "title": "Martin Ray Pinot Noir Mardikian Vineyard Sonoma Coast 2023",
-   "handle": "martin-ray-pinot-noir-mardikian-vineyard-sonoma-coast-2023",
-   "url": "https://lastbottlewines.com/products/martin-ray-pinot-noir-mardikian-vineyard-sonoma-coast-2023",
-   "status": "other",
-   "available": true,
-   "price": 32.0,
-   "retail": 75.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012860",
-   "variant_id": 54425090588956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_13.jpg?v=1786939354",
-   "published_at": "2026-12-12T02:12:10-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T10:14:53Z"
-  },
-  {
-   "id": 10660913709340,
-   "title": "Tarlao Sauvignon Giona Aquileia 2023",
-   "handle": "tarlao-sauvignon-giona-aquileia-2023",
-   "url": "https://lastbottlewines.com/products/tarlao-sauvignon-giona-aquileia-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 40.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007651",
-   "variant_id": 53345814774044,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1007651-371867.jpg?v=1769374752",
-   "published_at": "2026-12-12T02:08:40-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-12T10:08:49Z"
-  },
-  {
-   "id": 9658991509788,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series St. Helena Napa Valley 2021",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-st-helena-napa-valley-2021-13181",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-st-helena-napa-valley-2021-13181",
-   "status": "other",
-   "available": true,
-   "price": 45.0,
-   "retail": 105.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000998",
-   "variant_id": 49891428303132,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKB7REQ-8429.jpg?v=1769374262",
-   "published_at": "2026-12-12T02:03:33-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:6"
-   ],
-   "first_seen": "2026-12-12T10:08:49Z"
   },
   {
    "id": 10800251830556,
