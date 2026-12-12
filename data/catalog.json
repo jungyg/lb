@@ -1,12 +1,86 @@
 {
- "updated": "2026-12-12T05:22:53Z",
+ "updated": "2026-12-12T05:25:53Z",
  "offer": {
-  "handle": "brave-maiden-merlot-limited-santa-ynez-valley-2022",
+  "handle": "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10980374806812,
+   "title": "Cedar Knoll Vineyard Cabernet Sauvignon Napa Valley 2022",
+   "handle": "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022",
+   "status": "other",
+   "available": true,
+   "price": 29.0,
+   "retail": 75.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000462",
+   "variant_id": 54576897032476,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CedarKnollVineyardCabernetSauvignonNapaValley2022_2000462_LB_BottleShot.jpg?v=1794961827",
+   "published_at": "2026-12-11T21:24:55-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T05:25:53Z"
+  },
+  {
+   "id": 10978029404444,
+   "title": "Jolie-Laide Red Blend Trousseau Noir/Cabernet Pfeffer/Gamay/Poulsard California 2024",
+   "handle": "jolie-laide-red-blend-trousseau-noir-cabernet-pfeffer-gamay-poulsard-california-2024",
+   "url": "https://lastbottlewines.com/products/jolie-laide-red-blend-trousseau-noir-cabernet-pfeffer-gamay-poulsard-california-2024",
+   "status": "other",
+   "available": true,
+   "price": 16.0,
+   "retail": 40.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000623",
+   "variant_id": 54569445851420,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8_14542ae0-ba29-4885-b0bf-b8f98487e9a5.jpg?v=1796094545",
+   "published_at": "2026-12-11T21:24:45-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T05:25:53Z"
+  },
+  {
+   "id": 10786944155932,
+   "title": "Roberto Voerzio Barbera d'Asti Superiore 2023",
+   "handle": "roberto-voerzio-barbera-dasti-superiore-2023",
+   "url": "https://lastbottlewines.com/products/roberto-voerzio-barbera-dasti-superiore-2023",
+   "status": "other",
+   "available": true,
+   "price": 30.0,
+   "retail": 70.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012259",
+   "variant_id": 53962149298460,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012259_LB_BottleShot.jpg?v=1778021950",
+   "published_at": "2026-12-11T21:24:41-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T05:25:53Z"
+  },
   {
    "id": 11081874571548,
    "title": "Cordant Pinot Noir Hyperbole Central Coast 2023",
@@ -122,8 +196,7 @@
    "published_at": "2026-12-11T21:09:23-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
-    "Marathon"
+    "freeship:4"
    ],
    "first_seen": "2026-12-12T05:22:53Z"
   },
@@ -149,54 +222,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T05:22:53Z"
-  },
-  {
-   "id": 10990657765660,
-   "title": "Mystery Merlot Reserve Yountville Napa Valley 2022",
-   "handle": "mystery-merlot-reserve-yountville-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/mystery-merlot-reserve-yountville-napa-valley-2022",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 350.0,
-   "discount": 75,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000739",
-   "variant_id": 54631955693852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064_1.jpg?v=1790886230",
-   "published_at": "2026-12-11T21:09:10-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-12T05:22:53Z"
-  },
-  {
-   "id": 10784470663452,
-   "title": "San Filippo Brunello di Montalcino Le Lucere 2019 (Magnum 1.5L)",
-   "handle": "san-filippo-brunello-di-montalcino-le-lucere-2019-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/san-filippo-brunello-di-montalcino-le-lucere-2019-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 169.0,
-   "retail": 325.0,
-   "discount": 48,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012475",
-   "variant_id": 53955734470940,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/San_Filippo_Le_Lucere_2019_SKU_LB_BottleShot.jpg?v=1787767311",
-   "published_at": "2026-12-11T21:03:47-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T05:07:54Z"
   },
   {
    "id": 10800252027164,
