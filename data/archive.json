@@ -1,6 +1,30 @@
 {
- "current": "arcudi-cabernet-sauvignon-napa-valley-2022",
+ "current": "brave-maiden-merlot-limited-santa-ynez-valley-2022",
  "offers": [
+  {
+   "ids": [
+    11081874571548
+   ],
+   "handles": [
+    "cordant-pinot-noir-hyperbole-central-coast-2023"
+   ],
+   "first_seen": "2026-12-12T05:22:53Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "title": "Cordant Pinot Noir Hyperbole Central Coast 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-hyperbole-central-coast-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-2_75338d74-b809-45cc-9a0f-a86a1353848b.jpg?v=1797009976",
+   "sku": "2000980",
+   "free_ship": 1,
+   "published_at": "2026-12-11T21:19:22-08:00"
+  },
   {
    "ids": [
     10942603100444
@@ -3129,7 +3153,8 @@
    ],
    "first_seen": "2026-12-01T18:00:30Z",
    "featured": [
-    "2026-12-11T18:12:35Z"
+    "2026-12-11T18:12:35Z",
+    "2026-12-12T05:22:53Z"
    ],
    "statuses": [
     "dailyoffer",
