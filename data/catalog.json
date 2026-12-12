@@ -1,12 +1,85 @@
 {
- "updated": "2026-12-12T15:06:20Z",
+ "updated": "2026-12-12T15:09:18Z",
  "offer": {
-  "handle": "seabold-pinot-noir-eden-rift-vineyard-cienega-valley-2023",
+  "handle": "nellcote-cabernet-sauvignon-500-chevaux-napa-valley-2017-750ml",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10979763683612,
+   "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2017",
+   "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
+   "url": "https://lastbottlewines.com/products/breckenridge-cabernet-sauvignon-st-helena-napa-valley-2017",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 80.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000632",
+   "variant_id": 54574716518684,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-40.jpg?v=1795573050",
+   "published_at": "2026-12-12T07:09:11-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:09:18Z"
+  },
+  {
+   "id": 10796090786076,
+   "title": "Jean-Luc Colombo La Divine Côte-Rôtie 2023",
+   "handle": "jean-luc-colombo-la-divine-cote-rotie-2023",
+   "url": "https://lastbottlewines.com/products/jean-luc-colombo-la-divine-cote-rotie-2023",
+   "status": "other",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Vin DiVino LLC dba Gonzalez Byass USA",
+   "sku": "1013736",
+   "variant_id": 53989720195356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013736_LB_BottleShot.jpg?v=1775580539",
+   "published_at": "2026-12-12T07:09:01-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:09:18Z"
+  },
+  {
+   "id": 11081712238876,
+   "title": "Petrolo Torrione Toscana 2023",
+   "handle": "petrolo-torrione-toscana-2023",
+   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2023",
+   "status": "other",
+   "available": true,
+   "price": 28.0,
+   "retail": 45.0,
+   "discount": 38,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001025",
+   "variant_id": 54988332794140,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-28.jpg?v=1796700409",
+   "published_at": "2026-12-12T07:08:32-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T15:09:18Z"
+  },
   {
    "id": 10824219722012,
    "title": "Nellcôte Cabernet Sauvignon 500 Chevaux Napa Valley 2017",
@@ -126,8 +199,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-12_2.jpg?v=1786930473",
    "published_at": "2026-12-12T06:43:26-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T14:45:15Z"
   },
