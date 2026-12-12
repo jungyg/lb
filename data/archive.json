@@ -1,6 +1,56 @@
 {
- "current": "smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024",
+ "current": "cordant-grenache-wills-hills-vineyard-paso-robles-2021",
  "offers": [
+  {
+   "ids": [
+    11081873424668
+   ],
+   "handles": [
+    "cordant-grenache-wills-hills-vineyard-paso-robles-2021"
+   ],
+   "first_seen": "2026-12-12T00:54:36Z",
+   "featured": [
+    "2026-12-12T02:16:13Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "title": "Cordant Grenache Wills Hills Vineyard Paso Robles 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/cordant-grenache-wills-hills-vineyard-paso-robles-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-01_9deb10a0-a207-45be-88f4-fcb08c3410c7.jpg?v=1796703068",
+   "sku": "2000975",
+   "free_ship": 1,
+   "published_at": "2026-12-11T16:54:22-08:00"
+  },
+  {
+   "ids": [
+    11000487248156
+   ],
+   "handles": [
+    "lamborn-family-zinfandel-trags-vineyard-calistoga-napa-valley-2023"
+   ],
+   "first_seen": "2026-12-12T02:16:13Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 22.0,
+   "retail": 63.0,
+   "discount": 65,
+   "title": "Lamborn Family Zinfandel Trags Vineyard Calistoga Napa Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/lamborn-family-zinfandel-trags-vineyard-calistoga-napa-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6_ae6bf82a-2e5c-4fca-8e3a-509442630860.jpg?v=1796168237",
+   "sku": "2000731",
+   "free_ship": 1,
+   "published_at": "2026-12-11T18:14:29-08:00"
+  },
   {
    "ids": [
     10979819258140
@@ -159,7 +209,7 @@
    "statuses": [
     "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 12.0,
    "retail": 36.0,
    "discount": 67,
@@ -207,7 +257,7 @@
    "statuses": [
     "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 15.0,
    "retail": 42.0,
    "discount": 64,
@@ -281,7 +331,7 @@
    "statuses": [
     "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 49.0,
    "retail": 125.0,
    "discount": 61,
@@ -316,30 +366,6 @@
    "sku": "1011143",
    "free_ship": 1,
    "published_at": "2026-12-11T16:55:45-08:00"
-  },
-  {
-   "ids": [
-    11081873424668
-   ],
-   "handles": [
-    "cordant-grenache-wills-hills-vineyard-paso-robles-2021"
-   ],
-   "first_seen": "2026-12-12T00:54:36Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 19.0,
-   "retail": 60.0,
-   "discount": 68,
-   "title": "Cordant Grenache Wills Hills Vineyard Paso Robles 2021",
-   "vintage": 2021,
-   "url": "https://lastbottlewines.com/products/cordant-grenache-wills-hills-vineyard-paso-robles-2021",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-01_9deb10a0-a207-45be-88f4-fcb08c3410c7.jpg?v=1796703068",
-   "sku": "2000975",
-   "free_ship": 1,
-   "published_at": "2026-12-11T16:54:22-08:00"
   },
   {
    "ids": [

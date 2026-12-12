@@ -1,110 +1,59 @@
 {
- "updated": "2026-12-12T02:13:15Z",
+ "updated": "2026-12-12T02:16:13Z",
  "offer": {
-  "handle": "smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024",
+  "handle": "cordant-grenache-wills-hills-vineyard-paso-robles-2021",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
   {
-   "id": 10979819258140,
-   "title": "Reta Quebrada Chalinga Limari 2021",
-   "handle": "reta-quebrada-chalinga-limari-2021",
-   "url": "https://lastbottlewines.com/products/reta-quebrada-chalinga-limari-2021",
+   "id": 11000487248156,
+   "title": "Lamborn Family Zinfandel Trags Vineyard Calistoga Napa Valley 2023",
+   "handle": "lamborn-family-zinfandel-trags-vineyard-calistoga-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/lamborn-family-zinfandel-trags-vineyard-calistoga-napa-valley-2023",
    "status": "other",
    "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000318",
-   "variant_id": 54574857715996,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_741a8ed5-678b-4c8c-a2e5-ebf4cdfe69c0.jpg?v=1796194040",
-   "published_at": "2026-12-11T18:10:30-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T02:13:15Z"
-  },
-  {
-   "id": 10937320702236,
-   "title": "Benovia Chardonnay Three Sisters Fort Ross-Seaview 2023",
-   "handle": "benovia-chardonnay-three-sisters-fort-ross-seaview-2023",
-   "url": "https://lastbottlewines.com/products/benovia-chardonnay-three-sisters-fort-ross-seaview-2023",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 65.0,
-   "discount": 63,
+   "price": 22.0,
+   "retail": 63.0,
+   "discount": 65,
    "free_ship": 1,
    "vintage": 2023,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000218",
-   "variant_id": 54415112929564,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-4_1_e14616d1-31e5-48f8-9010-a1595e6f1d11.jpg?v=1786662870",
-   "published_at": "2026-12-11T18:02:49-08:00",
+   "sku": "2000731",
+   "variant_id": 54665924215068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6_ae6bf82a-2e5c-4fca-8e3a-509442630860.jpg?v=1796168237",
+   "published_at": "2026-12-11T18:14:29-08:00",
    "tags": [
     "freeship:1",
     "Marathon"
    ],
-   "first_seen": "2026-12-12T02:13:15Z"
+   "first_seen": "2026-12-12T02:16:13Z"
   },
   {
-   "id": 10982367265052,
-   "title": "Famiglia Bruno Barolo 2021",
-   "handle": "famiglia-bruno-barolo-2021",
-   "url": "https://lastbottlewines.com/products/famiglia-bruno-barolo-2021",
+   "id": 11081873424668,
+   "title": "Cordant Grenache Wills Hills Vineyard Paso Robles 2021",
+   "handle": "cordant-grenache-wills-hills-vineyard-paso-robles-2021",
+   "url": "https://lastbottlewines.com/products/cordant-grenache-wills-hills-vineyard-paso-robles-2021",
    "status": "other",
    "available": true,
-   "price": 28.0,
-   "retail": 55.0,
-   "discount": 49,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
    "free_ship": 1,
    "vintage": 2021,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "1015374",
-   "variant_id": 54597686198556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/FamigliaBrunoBarolo2021_1015374_LB_BottleShot.jpg?v=1794861919",
-   "published_at": "2026-12-11T17:57:59-08:00",
+   "sku": "2000975",
+   "variant_id": 54988731285788,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-01_9deb10a0-a207-45be-88f4-fcb08c3410c7.jpg?v=1796703068",
+   "published_at": "2026-12-11T18:14:19-08:00",
    "tags": [
     "freeship:1",
-    "freeship:4",
     "Marathon"
    ],
-   "first_seen": "2026-12-12T02:13:15Z"
-  },
-  {
-   "id": 10887329644828,
-   "title": "Stuhlmuller Vineyards Cabernet Sauvignon Reserve Alexander Valley 2023",
-   "handle": "stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023",
-   "url": "https://lastbottlewines.com/products/stuhlmuller-vineyards-cabernet-sauvignon-reserve-alexander-valley-2023",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 125.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000020",
-   "variant_id": 54268624142620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Stuhlmuller_CSV23_Reserve_Alexander_Valley_2000020_LB_BottleShot.jpg?v=1787590333",
-   "published_at": "2026-12-11T17:56:01-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:3",
-    "last-bottle-credit-awarded",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T02:13:15Z"
+   "first_seen": "2026-12-12T02:16:13Z"
   },
   {
    "id": 10873372410140,
@@ -126,8 +75,7 @@
    "published_at": "2026-12-11T17:53:51-08:00",
    "tags": [
     "freeship:1",
-    "freeship:6",
-    "Marathon"
+    "freeship:6"
    ],
    "first_seen": "2026-12-12T02:13:15Z"
   },
@@ -150,7 +98,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot_4812d6ec-ebad-4395-a1ac-ceae1e937ed3.jpg?v=1796161042",
    "published_at": "2026-12-11T16:59:42-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-12T01:51:57Z"
   },
@@ -173,7 +122,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000018.jpg?v=1788374562",
    "published_at": "2026-12-11T16:57:59-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-12T01:51:57Z"
   },
@@ -224,7 +174,8 @@
     "display:no-seo",
     "freeship:1",
     "freeship:4",
-    "last-bottle-credit-awarded"
+    "last-bottle-credit-awarded",
+    "Marathon"
    ],
    "first_seen": "2026-12-12T00:57:39Z"
   },
