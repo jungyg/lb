@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T13:45:10Z",
+ "updated": "2026-12-12T13:48:10Z",
  "offer": {
-  "handle": "la-massa-asiram-toscana-2019",
+  "handle": "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10941575299356,
+   "title": "Domaine Philippe Livera Les Évocelles Gevrey-Chambertin 2023",
+   "handle": "domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
+   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-les-evocelles-gevrey-chambertin-2023",
+   "status": "other",
+   "available": true,
+   "price": 79.0,
+   "retail": 110.0,
+   "discount": 28,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000442",
+   "variant_id": 54426763264284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-07_88ae00a7-c771-4f98-9555-2bccf6481b20.jpg?v=1796435210",
+   "published_at": "2026-12-12T05:46:31-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T13:48:10Z"
+  },
   {
    "id": 10979816112412,
    "title": "Seckinger Chardonnay Pur Pfalz 2021",
@@ -150,29 +174,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T13:21:03Z"
-  },
-  {
-   "id": 11081712730396,
-   "title": "E. Guigal Blanc Lieu-Dit Saint-Joseph 2021",
-   "handle": "e-guigal-blanc-lieu-dit-saint-joseph-2021",
-   "url": "https://lastbottlewines.com/products/e-guigal-blanc-lieu-dit-saint-joseph-2021",
-   "status": "other",
-   "available": true,
-   "price": 51.0,
-   "retail": 90.0,
-   "discount": 43,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001035",
-   "variant_id": 54988333285660,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-25_46369279-dff6-47a0-89f8-b0a9a9753c1d.jpg?v=1796700288",
-   "published_at": "2026-12-12T05:11:43-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T13:12:07Z"
   },
   {
    "id": 10800251830556,
