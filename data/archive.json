@@ -162,16 +162,28 @@
     "dailyoffer"
    ],
    "marathon": false,
-   "price": 14.0,
+   "price": 13.0,
    "retail": 32.0,
-   "discount": 56,
+   "discount": 59,
    "title": "Furthermore Wines Rosé of Pinot Noir Russian River Valley 2024",
    "vintage": 2024,
    "url": "https://lastbottlewines.com/products/furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-2_1_ad649709-071a-4617-8624-ac2158650b47.jpg?v=1797052515",
    "sku": "2000230",
    "free_ship": 1,
-   "published_at": "2026-12-12T09:05:43-08:00"
+   "published_at": "2026-12-12T09:05:43-08:00",
+   "prices": [
+    {
+     "at": "2026-12-12T17:21:47Z",
+     "price": 14.0,
+     "retail": 32.0
+    },
+    {
+     "at": "2026-12-12T18:21:55Z",
+     "price": 13.0,
+     "retail": 32.0
+    }
+   ]
   },
   {
    "ids": [
