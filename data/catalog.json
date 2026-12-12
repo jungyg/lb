@@ -1,12 +1,110 @@
 {
- "updated": "2026-12-12T16:42:44Z",
+ "updated": "2026-12-12T16:45:39Z",
  "offer": {
-  "handle": "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
+  "handle": "champagne-paul-dethune-brut-grand-cru-nv-10810",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 9658814136604,
+   "title": "The Vice American Paradox Cabernet Sauvignon Napa Valley 2017",
+   "handle": "the-vice-american-paradox-cabernet-sauvignon-napa-valley-2017-10978",
+   "url": "https://lastbottlewines.com/products/the-vice-american-paradox-cabernet-sauvignon-napa-valley-2017-10978",
+   "status": "other",
+   "available": true,
+   "price": 55.0,
+   "retail": 95.0,
+   "discount": 42,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1006206",
+   "variant_id": 49891046162716,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB2QE0PG-656817.jpg?v=1726270123",
+   "published_at": "2026-12-12T08:45:25-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:3",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:45:39Z"
+  },
+  {
+   "id": 10879344574748,
+   "title": "Las Jaras Pinot Noir High Elevation Mendocino 2023",
+   "handle": "las-jaras-pinot-noir-high-elevation-mendocino-2023",
+   "url": "https://lastbottlewines.com/products/las-jaras-pinot-noir-high-elevation-mendocino-2023",
+   "status": "other",
+   "available": true,
+   "price": 42.0,
+   "retail": 53.0,
+   "discount": 21,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012640",
+   "variant_id": 54238881480988,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-64_4a992ff1-001c-40ac-aba9-f617a512543f.jpg?v=1787191534",
+   "published_at": "2026-12-12T08:44:10-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:45:39Z"
+  },
+  {
+   "id": 10660924424476,
+   "title": "Terra Valentine Cabernet Sauvignon Fountain Grove Sonoma County 2017",
+   "handle": "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
+   "url": "https://lastbottlewines.com/products/terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017",
+   "status": "other",
+   "available": true,
+   "price": 35.0,
+   "retail": 95.0,
+   "discount": 63,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011712",
+   "variant_id": 53345828831516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011712-772249.jpg?v=1769374762",
+   "published_at": "2026-12-12T08:43:07-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:45:39Z"
+  },
+  {
+   "id": 10847014617372,
+   "title": "Conn Creek Napa Carneros Reserve Chardonnay 2024",
+   "handle": "conn-creek-napa-carneros-reserve-chardonnay-2024",
+   "url": "https://lastbottlewines.com/products/conn-creek-napa-carneros-reserve-chardonnay-2024",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011235",
+   "variant_id": 54137760710940,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ConnCreek_1011235_LB_BottleShot.jpg?v=1783702931",
+   "published_at": "2026-12-12T08:43:05-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6"
+   ],
+   "first_seen": "2026-12-12T16:45:39Z"
+  },
   {
    "id": 10941470408988,
    "title": "Ca Rome Cerretta Barolo 2018",
@@ -56,30 +154,6 @@
    "first_seen": "2026-12-12T16:39:34Z"
   },
   {
-   "id": 10660909383964,
-   "title": "Domaine Jean Chauvenet Nuits-Saint-Georges Les Vaucrains Premier Cru 2021",
-   "handle": "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
-   "url": "https://lastbottlewines.com/products/domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
-   "status": "other",
-   "available": true,
-   "price": 149.0,
-   "retail": 183.0,
-   "discount": 19,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010173",
-   "variant_id": 53345810448668,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010173-398219.jpg?v=1769374337",
-   "published_at": "2026-12-12T08:34:20-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:39:34Z"
-  },
-  {
    "id": 10744257020188,
    "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
    "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
@@ -102,29 +176,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-12T16:39:34Z"
-  },
-  {
-   "id": 10979763650844,
-   "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2018",
-   "handle": "breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
-   "url": "https://lastbottlewines.com/products/breckenridge-cabernet-sauvignon-st-helena-napa-valley-2018",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 80.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000633",
-   "variant_id": 54574716485916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-35_cb5d6e05-885d-4ee7-99b1-6c564953803c.jpg?v=1795573462",
-   "published_at": "2026-12-12T08:14:21-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T16:15:25Z"
   },
   {
    "id": 10936431477020,
