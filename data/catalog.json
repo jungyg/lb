@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:12:17Z",
+ "updated": "2026-12-12T15:15:25Z",
  "offer": {
   "handle": "petrolo-torrione-toscana-2023",
   "collection": "marathon",
@@ -176,29 +176,6 @@
     "Marathon"
    ],
    "first_seen": "2026-12-12T14:39:11Z"
-  },
-  {
-   "id": 10979820798236,
-   "title": "Grasso Tiziano Barolo Briccolina 2020",
-   "handle": "grasso-tiziano-barolo-briccolina-2020",
-   "url": "https://lastbottlewines.com/products/grasso-tiziano-barolo-briccolina-2020",
-   "status": "other",
-   "available": true,
-   "price": 40.0,
-   "retail": 125.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000390",
-   "variant_id": 54574860599580,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_69dc5f9e-a628-4b7d-b1a1-9d53c687a230.jpg?v=1796093603",
-   "published_at": "2026-12-12T06:33:54-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T14:36:10Z"
   },
   {
    "id": 10800251830556,
