@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-12T14:48:13Z",
+ "updated": "2026-12-12T14:51:16Z",
  "offer": {
-  "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
+  "handle": "michel-schlumberger-chardonnay-la-brume-dry-creek-valley-2021",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10934925099292,
+   "title": "Famiglia Fusi Tenute Fusi Vermentino Toscana 2025",
+   "handle": "famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
+   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-vermentino-toscana-2025",
+   "status": "other",
+   "available": true,
+   "price": 16.0,
+   "retail": 30.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014119",
+   "variant_id": 54410141008156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/FamigliaFusiTenuteFusiVermentinoToscana2025_1014119_LB_BottleShot.jpg?v=1790030998",
+   "published_at": "2026-12-12T06:51:07-08:00",
+   "tags": [
+    "backup",
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T14:51:16Z"
+  },
   {
    "id": 10940401484060,
    "title": "Seabold Pinot Noir Eden Rift Vineyard Cienega Valley 2023",
@@ -122,8 +148,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18_17d4706b-71f9-4467-bc59-aeb97508c8fd.jpg?v=1795828432",
    "published_at": "2026-12-12T06:23:13-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T14:24:08Z"
   },
