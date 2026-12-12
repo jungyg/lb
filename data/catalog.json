@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:52:09Z",
+ "updated": "2026-12-12T20:55:09Z",
  "offer": {
   "handle": "agricola-molino-ausario-barbaresco-2022",
   "collection": "homepage",
@@ -102,29 +102,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-12T20:10:08Z"
-  },
-  {
-   "id": 10978499035420,
-   "title": "Poderi Luigi Einaudi Barolo Terlo Vigna Costa Grimaldi 2015",
-   "handle": "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
-   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2015,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014006",
-   "variant_id": 54571968921884,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PoderiLuigiEinaudiBaroloTerloVignaCostaGrimaldi2015_1014006_LB_BottleShot.jpg?v=1796701573",
-   "published_at": "2026-12-12T11:30:29-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T19:31:05Z"
   },
   {
    "id": 10980516069660,
