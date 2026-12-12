@@ -1,12 +1,111 @@
 {
- "updated": "2026-12-12T03:28:32Z",
+ "updated": "2026-12-12T03:31:26Z",
  "offer": {
-  "handle": "rudius-cabernet-sauvignon-howell-mountain-napa-valley-2023",
+  "handle": "negretti-barolo-2021",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10847014027548,
+   "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
+   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
+   "url": "https://lastbottlewines.com/products/clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
+   "status": "other",
+   "available": true,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014057",
+   "variant_id": 54137760186652,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
+   "published_at": "2026-12-11T19:30:02-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:31:26Z"
+  },
+  {
+   "id": 11005809721628,
+   "title": "Amista Zinfandel Gene's Block Saini Ranch Dry Creek Valley 2023",
+   "handle": "amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
+   "url": "https://lastbottlewines.com/products/amista-zinfandel-gene-s-block-saini-ranch-dry-creek-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 18.0,
+   "retail": 48.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000754",
+   "variant_id": 54681687589148,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-7.jpg?v=1795566223",
+   "published_at": "2026-12-11T19:29:54-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:31:26Z"
+  },
+  {
+   "id": 10950060409116,
+   "title": "Adversity Cellars Red Blend Riley’s Napa Valley 2024",
+   "handle": "adversity-cellars-red-blend-rileys-napa-valley-2024",
+   "url": "https://lastbottlewines.com/products/adversity-cellars-red-blend-rileys-napa-valley-2024",
+   "status": "pdp",
+   "available": true,
+   "price": 99.0,
+   "retail": 225.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000051",
+   "variant_id": 54452850819356,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000051.jpg?v=1787504542",
+   "published_at": "2026-12-11T19:29:41-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-12T03:31:26Z"
+  },
+  {
+   "id": 10962215928092,
+   "title": "Negretti Barolo 2021",
+   "handle": "negretti-barolo-2021",
+   "url": "https://lastbottlewines.com/products/negretti-barolo-2021",
+   "status": "other",
+   "available": true,
+   "price": 32.0,
+   "retail": 60.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014044",
+   "variant_id": 54486490743068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NegrettiBarolo2021_1014044_LB_BottleShot.jpg?v=1790875211",
+   "published_at": "2026-12-11T19:29:28-08:00",
+   "tags": [
+    "collection:HOL26OT",
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T03:31:26Z"
+  },
   {
    "id": 10660926816540,
    "title": "Marchesi Antinori Castello della Sala Cervaro della Sala Umbria 2022",
@@ -26,58 +125,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011111-682955.jpg?v=1769374554",
    "published_at": "2026-12-11T19:27:13-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:28:32Z"
-  },
-  {
-   "id": 10980491723036,
-   "title": "Famille Chaudiere Le Paradou Cinsault Rosé Méditerranée 2024",
-   "handle": "famille-chaudiere-le-paradou-cinsault-rose-mediterranee-2024",
-   "url": "https://lastbottlewines.com/products/famille-chaudiere-le-paradou-cinsault-rose-mediterranee-2024",
-   "status": "other",
-   "available": true,
-   "price": 10.0,
-   "retail": 25.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000045",
-   "variant_id": 54577225007388,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/2000045.jpg?v=1795207361",
-   "published_at": "2026-12-11T19:23:49-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T03:25:29Z"
-  },
-  {
-   "id": 11056749740316,
-   "title": "Solomon Hills Estate Chardonnay Santa Maria Valley 2021",
-   "handle": "solomon-hills-estate-chardonnay-santa-maria-valley-2021",
-   "url": "https://lastbottlewines.com/products/solomon-hills-estate-chardonnay-santa-maria-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001002",
-   "variant_id": 54907821162780,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-13.jpg?v=1796427291",
-   "published_at": "2026-12-11T19:19:42-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T03:25:29Z"
   },
   {
    "id": 10980516266268,
@@ -123,29 +173,6 @@
    "tags": [
     "freeship:1",
     "freeship:4"
-   ],
-   "first_seen": "2026-12-12T03:25:29Z"
-  },
-  {
-   "id": 10980510662940,
-   "title": "Meteor Vineyard Estate Cabernet Sauvignon Family Reserve Coombsville Napa Valley 2016 (Magnum 1.5L)",
-   "handle": "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
-   "status": "other",
-   "available": true,
-   "price": 199.0,
-   "retail": 750.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010865",
-   "variant_id": 54577310499100,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17_7d3f812e-e909-4e5d-a03e-edd01f19700f.jpg?v=1796850005",
-   "published_at": "2026-12-11T19:16:26-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-12T03:25:29Z"
   },
@@ -2292,7 +2319,7 @@
    "handle": "rudius-cabernet-sauvignon-howell-mountain-napa-valley-2023",
    "url": "https://lastbottlewines.com/products/rudius-cabernet-sauvignon-howell-mountain-napa-valley-2023",
    "status": "pastoffer",
-   "available": true,
+   "available": false,
    "price": 39.0,
    "retail": 132.0,
    "discount": 70,
@@ -2308,7 +2335,6 @@
     "freeship:1",
     "freeship:4",
     "last-bottle-credit-awarded",
-    "Marathon",
     "status:pastoffer"
    ],
    "first_seen": null
