@@ -1,12 +1,35 @@
 {
- "updated": "2026-12-12T15:39:15Z",
+ "updated": "2026-12-12T15:42:16Z",
  "offer": {
-  "handle": "paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022",
+  "handle": "domaine-de-la-maison-carree-savagnin-auvernier-neuchatel-2020",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10936431477020,
+   "title": "Eichenstein Sauvignon Blanc Knott South Tyrol 2024",
+   "handle": "eichenstein-sauvignon-blanc-knott-south-tyrol-2024",
+   "url": "https://lastbottlewines.com/products/eichenstein-sauvignon-blanc-knott-south-tyrol-2024",
+   "status": "other",
+   "available": true,
+   "price": 34.0,
+   "retail": 70.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013974",
+   "variant_id": 54412981731612,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013974.jpg?v=1788372236",
+   "published_at": "2026-12-12T07:42:00-08:00",
+   "tags": [
+    "freeship:1"
+   ],
+   "first_seen": "2026-12-12T15:42:16Z"
+  },
   {
    "id": 11005809852700,
    "title": "Amista Chardonnay Morningsong Vineyard Dry Creek Valley 2023",
@@ -80,30 +103,6 @@
    "first_seen": "2026-12-12T15:36:13Z"
   },
   {
-   "id": 11074861924636,
-   "title": "Paul Hobbs Pinot Noir Goldrock Estate West Sonoma Coast Sonoma County 2022",
-   "handle": "paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022",
-   "url": "https://lastbottlewines.com/products/paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022",
-   "status": "other",
-   "available": true,
-   "price": 70.0,
-   "retail": 90.0,
-   "discount": 22,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012230",
-   "variant_id": 54961884758300,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-102-2.jpg?v=1796697615",
-   "published_at": "2026-12-12T07:30:54-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T15:33:13Z"
-  },
-  {
    "id": 10942601724188,
    "title": "Domaine de La Maison Carrée Savagnin Auvernier Neuchâtel 2020",
    "handle": "domaine-de-la-maison-carree-savagnin-auvernier-neuchatel-2020",
@@ -151,29 +150,6 @@
     "freeship:6"
    ],
    "first_seen": "2026-12-12T14:51:16Z"
-  },
-  {
-   "id": 11047020429596,
-   "title": "Grands Joueurs Vignerons Rougiste Red Wine Napa Valley 2021",
-   "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
-   "url": "https://lastbottlewines.com/products/grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021-1",
-   "status": "other",
-   "available": true,
-   "price": 65.0,
-   "retail": 175.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1010750",
-   "variant_id": 54861613302044,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-49_e29d6f54-5667-4ca5-9e54-e44c5fc926f1.jpg?v=1795830934",
-   "published_at": "2026-12-12T07:17:15-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T15:18:19Z"
   },
   {
    "id": 10796090786076,
