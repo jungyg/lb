@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T00:15:27Z",
+ "updated": "2026-12-12T00:21:24Z",
  "offer": {
-  "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020",
+  "handle": "chakana-malbec-ayni-vineyard-paraje-altamira-2020",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11081874243868,
+   "title": "Cordant Red Blend Maniacal Central Coast 2023",
+   "handle": "cordant-red-blend-maniacal-central-coast-2023",
+   "url": "https://lastbottlewines.com/products/cordant-red-blend-maniacal-central-coast-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000964",
+   "variant_id": 54988737315100,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_b900fecb-6499-41e4-86f0-6a26b1a2318e.jpg?v=1796444699",
+   "published_at": "2026-12-11T16:19:28-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T00:15:27Z"
+  },
   {
    "id": 10979819487516,
    "title": "Chakana Malbec Ayni Vineyard Paraje Altamira 2020",
@@ -28,30 +52,6 @@
    "tags": [
     "freeship:1",
     "freeship:6",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T00:15:27Z"
-  },
-  {
-   "id": 11081874243868,
-   "title": "Cordant Red Blend Maniacal Central Coast 2023",
-   "handle": "cordant-red-blend-maniacal-central-coast-2023",
-   "url": "https://lastbottlewines.com/products/cordant-red-blend-maniacal-central-coast-2023",
-   "status": "other",
-   "available": true,
-   "price": 15.0,
-   "retail": 48.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000964",
-   "variant_id": 54988737315100,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_b900fecb-6499-41e4-86f0-6a26b1a2318e.jpg?v=1796444699",
-   "published_at": "2026-12-11T16:14:14-08:00",
-   "tags": [
-    "freeship:1",
     "Marathon"
    ],
    "first_seen": "2026-12-12T00:15:27Z"
@@ -147,30 +147,6 @@
    "published_at": "2026-12-11T15:52:22-08:00",
    "tags": [
     "freeship:1"
-   ],
-   "first_seen": "2026-12-11T23:54:21Z"
-  },
-  {
-   "id": 10660898734364,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2020",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2020",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 125.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "LBCCKU4GFA",
-   "variant_id": 53345794392348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBCCKU4GFA_LB_BottleShot.jpg?v=1779956960",
-   "published_at": "2026-12-11T14:58:41-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
    ],
    "first_seen": "2026-12-11T23:54:21Z"
   },
