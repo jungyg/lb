@@ -1,6 +1,104 @@
 {
- "current": "etude-pinot-noir-north-canyon-santa-maria-2021",
+ "current": "arcudi-cabernet-sauvignon-napa-valley-2022",
  "offers": [
+  {
+   "ids": [
+    10942603100444
+   ],
+   "handles": [
+    "heymann-lowenstein-riesling-beerenauslese-rottgen-mosel-2017-half-bottle-375ml"
+   ],
+   "first_seen": "2026-12-12T05:07:54Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 35.0,
+   "retail": 70.0,
+   "discount": 50,
+   "title": "Heymann-Löwenstein Riesling Beerenauslese Röttgen Mosel 2017 (Half Bottle 375mL)",
+   "vintage": 2017,
+   "url": "https://lastbottlewines.com/products/heymann-lowenstein-riesling-beerenauslese-rottgen-mosel-2017-half-bottle-375ml",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-71.jpg?v=1796198984",
+   "sku": "2000413",
+   "free_ship": 1,
+   "published_at": "2026-12-11T21:06:19-08:00"
+  },
+  {
+   "ids": [
+    10873691734300
+   ],
+   "handles": [
+    "domaine-de-bellene-vieilles-vignes-nuits-saint-georges-2022"
+   ],
+   "first_seen": "2026-12-12T05:07:54Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 49.0,
+   "retail": 115.0,
+   "discount": 57,
+   "title": "Domaine de Bellene Vieilles Vignes Nuits-Saint-Georges 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/domaine-de-bellene-vieilles-vignes-nuits-saint-georges-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-88.jpg?v=1786145194",
+   "sku": "1015359",
+   "free_ship": 1,
+   "published_at": "2026-12-11T21:05:39-08:00"
+  },
+  {
+   "ids": [
+    10776088445212
+   ],
+   "handles": [
+    "chateau-de-corneilla-red-blend-cavalcade-cotes-du-roussillon-villages-les-aspres-2023"
+   ],
+   "first_seen": "2026-12-12T05:07:54Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 22.0,
+   "retail": 50.0,
+   "discount": 56,
+   "title": "Château de Corneilla Red Blend Cavalcade Côtes du Roussillon Villages Les Aspres 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/chateau-de-corneilla-red-blend-cavalcade-cotes-du-roussillon-villages-les-aspres-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012632_LB_BottleShot.jpg?v=1772293873",
+   "sku": "1012632",
+   "free_ship": 1,
+   "published_at": "2026-12-11T21:03:05-08:00"
+  },
+  {
+   "ids": [
+    10660926947612
+   ],
+   "handles": [
+    "arcudi-cabernet-sauvignon-napa-valley-2022"
+   ],
+   "first_seen": "2026-12-11T22:57:03Z",
+   "featured": [
+    "2026-12-12T05:07:54Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 59.0,
+   "retail": 150.0,
+   "discount": 61,
+   "title": "Arcudi Cabernet Sauvignon Napa Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/arcudi-cabernet-sauvignon-napa-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010731-249758.jpg?v=1769374058",
+   "sku": "1010731",
+   "free_ship": 1,
+   "published_at": "2026-12-11T14:32:32-08:00"
+  },
   {
    "ids": [
     10936481218844
@@ -1368,30 +1466,6 @@
    "sku": "1014120",
    "free_ship": 1,
    "published_at": "2026-12-11T14:29:19-08:00"
-  },
-  {
-   "ids": [
-    10660926947612
-   ],
-   "handles": [
-    "arcudi-cabernet-sauvignon-napa-valley-2022"
-   ],
-   "first_seen": "2026-12-11T22:57:03Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": false,
-   "price": 59.0,
-   "retail": 150.0,
-   "discount": 61,
-   "title": "Arcudi Cabernet Sauvignon Napa Valley 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/arcudi-cabernet-sauvignon-napa-valley-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010731-249758.jpg?v=1769374058",
-   "sku": "1010731",
-   "free_ship": 1,
-   "published_at": "2026-12-11T14:32:32-08:00"
   },
   {
    "ids": [
@@ -18067,9 +18141,10 @@
    "first_seen": "2026-10-27T17:45:17Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 169.0,
    "retail": 325.0,
    "discount": 48,
