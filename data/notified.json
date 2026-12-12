@@ -1,6 +1,6 @@
 {
  "bottle": {
-  "handle": "beringer-vineyards-cabernet-sauvignon-knights-valley-2018-magnum-1-5l",
+  "handle": "smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024",
   "sent": {
    "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022": "2026-12-11T16:40:54Z",
    "mullan-road-cabernet-franc-royal-slope-2022": "2026-12-11T15:40:10Z",
@@ -27,13 +27,7 @@
    "crescere-chardonnay-sonoma-coast-2018": "2026-12-11T14:42:32Z",
    "grape-culture-chardonnay-sangiacomo-roberts-road-vineyard-sonoma-coast-2023": "2026-12-11T12:23:13Z",
    "eichenstein-sauvignon-blanc-knott-south-tyrol-2024": "2026-12-11T12:05:09Z",
-   "thomas-fogarty-chardonnay-langley-hill-vineyard-santa-cruz-mountains-2022": "2026-12-11T01:53:21Z",
-   "lasseter-family-winery-voila-sauvignon-blanc-semillon-sonoma-valley-ca-2022": "2026-12-11T01:56:22Z",
    "iris-vineyards-sauvignon-blanc-rogue-valley-2024": "2026-12-11T12:11:15Z",
-   "adroit-aglianico-tres-pinos-creek-vineyard-san-benito-county-2020": "2026-12-11T02:02:23Z",
-   "red-car-chardonnay-mohrhardt-ridge-vineyard-fort-ross-seaview-2022": "2026-12-11T02:05:33Z",
-   "petrolo-trebbiano-boggina-b-toscana-2022": "2026-12-11T02:08:29Z",
-   "negretti-mirau-barolo-2021": "2026-12-11T02:11:31Z",
    "seckinger-weiss-zugellos-pfalz-2021": "2026-12-11T02:14:32Z",
    "domaine-bernard-fleuriet-et-fils-pinot-noir-france-2024": "2026-12-11T02:17:33Z",
    "bold-chardonnay-monterey-2023": "2026-12-11T02:23:33Z",
@@ -265,7 +259,8 @@
    "chateau-chantecler-pauillac-2021": "2026-12-12T00:30:26Z",
    "artesa-cabernet-sauvignon-cask-reserve-napa-valley-2019": "2026-12-12T00:36:28Z",
    "petrolo-cabernet-sauvignon-campo-lusso-val-d-arno-di-sopra-2022": "2026-12-12T00:54:36Z",
-   "skinner-vineyards-native-blanc-california-2022": "2026-12-12T00:57:39Z"
+   "skinner-vineyards-native-blanc-california-2022": "2026-12-12T00:57:39Z",
+   "smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024": "2026-12-12T02:13:15Z"
   }
  },
  "bubbles": {

@@ -1,6 +1,80 @@
 {
- "current": "beringer-vineyards-cabernet-sauvignon-knights-valley-2018-magnum-1-5l",
+ "current": "smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024",
  "offers": [
+  {
+   "ids": [
+    10979819258140
+   ],
+   "handles": [
+    "reta-quebrada-chalinga-limari-2021"
+   ],
+   "first_seen": "2026-12-12T02:13:15Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "title": "Reta Quebrada Chalinga Limari 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/reta-quebrada-chalinga-limari-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_741a8ed5-678b-4c8c-a2e5-ebf4cdfe69c0.jpg?v=1796194040",
+   "sku": "2000318",
+   "free_ship": 1,
+   "published_at": "2026-12-11T18:10:30-08:00"
+  },
+  {
+   "ids": [
+    10937320702236
+   ],
+   "handles": [
+    "benovia-chardonnay-three-sisters-fort-ross-seaview-2023"
+   ],
+   "first_seen": "2026-12-12T02:13:15Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 24.0,
+   "retail": 65.0,
+   "discount": 63,
+   "title": "Benovia Chardonnay Three Sisters Fort Ross-Seaview 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/benovia-chardonnay-three-sisters-fort-ross-seaview-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-4_1_e14616d1-31e5-48f8-9010-a1595e6f1d11.jpg?v=1786662870",
+   "sku": "2000218",
+   "free_ship": 1,
+   "published_at": "2026-12-11T18:02:49-08:00"
+  },
+  {
+   "ids": [
+    10873372410140
+   ],
+   "handles": [
+    "smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024"
+   ],
+   "first_seen": "2026-12-12T02:13:15Z",
+   "featured": [
+    "2026-12-12T02:13:15Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 18.0,
+   "retail": 35.0,
+   "discount": 49,
+   "title": "Smith & Sheth CRU Sauvignon Blanc Wairau Marlborough 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/smith-sheth-cru-sauvignon-blanc-wairau-vineyard-marlborough-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SmithandShethCRU_1013920_LB_BottleShot.jpg?v=1784220748",
+   "sku": "1013920",
+   "free_ship": 1,
+   "published_at": "2026-12-11T17:53:51-08:00"
+  },
   {
    "ids": [
     11105362411804
@@ -15956,9 +16030,10 @@
    "first_seen": "2026-11-18T17:00:25Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 28.0,
    "retail": 55.0,
    "discount": 49,
@@ -16101,9 +16176,10 @@
    "first_seen": "2026-11-12T18:45:17Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
-   "marathon": false,
+   "marathon": true,
    "price": 39.0,
    "retail": 125.0,
    "discount": 69,
