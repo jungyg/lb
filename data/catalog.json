@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T23:31:27Z",
+ "updated": "2026-12-12T23:34:24Z",
  "offer": {
-  "handle": "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
+  "handle": "lamborn-family-cabernet-sauvignon-bianchini-vineyards-atlas-peak-napa-valley-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 9658990657820,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2021",
+   "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000995",
+   "variant_id": 49891426205980,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-24.jpg?v=1786143714",
+   "published_at": "2026-12-12T15:34:16-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T23:34:24Z"
+  },
   {
    "id": 10830747304220,
    "title": "Meteor Vineyard Cabernet Sauvignon Perseid Napa Valley 2020",
@@ -96,30 +120,6 @@
    "variant_id": 54665924313372,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-4_4dffd0a1-71e8-47f0-a1b9-8ae84a13b8ff.jpg?v=1796097216",
    "published_at": "2026-12-12T15:00:28-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T23:01:15Z"
-  },
-  {
-   "id": 11109339070748,
-   "title": "Stag's Leap Wine Cellars Cabernet Sauvignon Armillary Napa Valley 2021",
-   "handle": "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 69.0,
-   "retail": 185.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001114",
-   "variant_id": 55069070754076,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-02_d1f4590f-509b-4152-b2f5-86c5f720a617.jpg?v=1796852126",
-   "published_at": "2026-12-12T15:00:23-08:00",
    "tags": [
     "freeship:1",
     "status:dailyoffer"
