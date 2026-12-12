@@ -1,12 +1,85 @@
 {
- "updated": "2026-12-12T10:59:56Z",
+ "updated": "2026-12-12T11:14:54Z",
  "offer": {
-  "handle": "domaine-jean-marc-bernhard-pinot-noir-hinterburg-alsace-2022",
+  "handle": "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11047185776924,
+   "title": "Champagne Gondé-Rousseaux Chapitre V Blanc de Fût Brut Premier Cru 2017",
+   "handle": "champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
+   "url": "https://lastbottlewines.com/products/champagne-gonde-rousseaux-chapitre-v-blanc-de-fut-brut-premier-cru-2017",
+   "status": "other",
+   "available": true,
+   "price": 94.0,
+   "retail": 140.0,
+   "discount": 33,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007153-001",
+   "variant_id": 54862005240092,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-07.jpg?v=1795664822",
+   "published_at": "2026-12-12T03:12:21-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:14:54Z"
+  },
+  {
+   "id": 10979819487516,
+   "title": "Chakana Malbec Ayni Vineyard Paraje Altamira 2020",
+   "handle": "chakana-malbec-ayni-vineyard-paraje-altamira-2020",
+   "url": "https://lastbottlewines.com/products/chakana-malbec-ayni-vineyard-paraje-altamira-2020",
+   "status": "other",
+   "available": true,
+   "price": 19.0,
+   "retail": 39.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013992",
+   "variant_id": 54574858109212,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChakanaMalbecAyniVineyardParajeAltamira2020_1013992_LB_BottleShot_d1c18348-c89e-45f7-805f-b74e3867ef70.jpg?v=1795031947",
+   "published_at": "2026-12-12T03:09:18-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:14:54Z"
+  },
+  {
+   "id": 10936543215900,
+   "title": "Nottingham Cellars Gamay Noir Highland Ranch Santa Lucia Highlands 2023",
+   "handle": "nottingham-cellars-gamay-noir-highland-ranch-santa-lucia-highlands-2023",
+   "url": "https://lastbottlewines.com/products/nottingham-cellars-gamay-noir-highland-ranch-santa-lucia-highlands-2023",
+   "status": "other",
+   "available": true,
+   "price": 16.0,
+   "retail": 36.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000374",
+   "variant_id": 54413151437084,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-43.jpg?v=1796168856",
+   "published_at": "2026-12-12T03:02:21-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T11:14:54Z"
+  },
   {
    "id": 10934925197596,
    "title": "Famiglia Fusi Tenute Fusi Autore Toscana 2022",
@@ -74,8 +147,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-09.jpg?v=1796427668",
    "published_at": "2026-12-12T02:47:02-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T10:50:55Z"
   },
@@ -98,81 +170,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-16_8e09b2c9-f297-480b-80b6-0ebd63528e4e.jpg?v=1796854082",
    "published_at": "2026-12-12T02:44:01-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T10:50:55Z"
-  },
-  {
-   "id": 10958674166044,
-   "title": "Domaine Jean-Marc Bernhard Pinot Noir Hinterburg Alsace 2022",
-   "handle": "domaine-jean-marc-bernhard-pinot-noir-hinterburg-alsace-2022",
-   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-pinot-noir-hinterburg-alsace-2022",
-   "status": "other",
-   "available": true,
-   "price": 35.0,
-   "retail": 68.0,
-   "discount": 49,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015260",
-   "variant_id": 54475794252060,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DomaineJean-MarcBernhardPinotNoirHinterburgAlsace2022_1015260_LB_BottleShot.jpg?v=1794937782",
-   "published_at": "2026-12-12T02:38:56-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:4",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T10:50:55Z"
-  },
-  {
-   "id": 10979816177948,
-   "title": "Seckinger Chardonnay Linse Ried Pfalz 2021",
-   "handle": "seckinger-chardonnay-linse-ried-pfalz-2021",
-   "url": "https://lastbottlewines.com/products/seckinger-chardonnay-linse-ried-pfalz-2021",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 55.0,
-   "discount": 69,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000351",
-   "variant_id": 54574849425692,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-37.jpg?v=1796173047",
-   "published_at": "2026-12-12T02:35:22-08:00",
-   "tags": [
     "freeship:1"
    ],
    "first_seen": "2026-12-12T10:50:55Z"
-  },
-  {
-   "id": 11081712304412,
-   "title": "Petrolo Torrione Toscana 2022",
-   "handle": "petrolo-torrione-toscana-2022",
-   "url": "https://lastbottlewines.com/products/petrolo-torrione-toscana-2022",
-   "status": "other",
-   "available": true,
-   "price": 28.0,
-   "retail": 45.0,
-   "discount": 38,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001046",
-   "variant_id": 54988332859676,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_9f65a81d-f9f4-4899-a863-ce004a3a8a10.jpg?v=1796700388",
-   "published_at": "2026-12-12T02:29:47-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T10:32:53Z"
   },
   {
    "id": 10800251830556,

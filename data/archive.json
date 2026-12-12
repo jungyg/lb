@@ -1,6 +1,32 @@
 {
- "current": "domaine-jean-marc-bernhard-pinot-noir-hinterburg-alsace-2022",
+ "current": "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l",
  "offers": [
+  {
+   "ids": [
+    11081713058076
+   ],
+   "handles": [
+    "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l"
+   ],
+   "first_seen": "2026-12-11T22:57:03Z",
+   "featured": [
+    "2026-12-12T11:14:54Z"
+   ],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 35.0,
+   "retail": 72.0,
+   "discount": 51,
+   "title": "Château d'Estoublon Rosé Roseblood Coteaux Varois en Provence 2025 (Magnum 1.5L)",
+   "vintage": 2025,
+   "url": "https://lastbottlewines.com/products/chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_5747ae92-1563-45fb-87b5-d6b33b5659c1.jpg?v=1796699312",
+   "sku": "2001030",
+   "free_ship": 1,
+   "published_at": "2026-12-11T14:25:06-08:00"
+  },
   {
    "ids": [
     10958674166044
@@ -1691,30 +1717,6 @@
    "sku": "1013890",
    "free_ship": 1,
    "published_at": "2026-12-11T15:50:32-08:00"
-  },
-  {
-   "ids": [
-    11081713058076
-   ],
-   "handles": [
-    "chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l"
-   ],
-   "first_seen": "2026-12-11T22:57:03Z",
-   "featured": [],
-   "statuses": [
-    "other"
-   ],
-   "marathon": true,
-   "price": 35.0,
-   "retail": 72.0,
-   "discount": 51,
-   "title": "Château d'Estoublon Rosé Roseblood Coteaux Varois en Provence 2025 (Magnum 1.5L)",
-   "vintage": 2025,
-   "url": "https://lastbottlewines.com/products/chateau-d-estoublon-rose-roseblood-coteaux-varois-en-provence-2025-magnum-1-5l",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-04_5747ae92-1563-45fb-87b5-d6b33b5659c1.jpg?v=1796699312",
-   "sku": "2001030",
-   "free_ship": 1,
-   "published_at": "2026-12-11T14:25:06-08:00"
   },
   {
    "ids": [
