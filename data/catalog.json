@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:49:07Z",
+ "updated": "2026-12-12T19:52:12Z",
  "offer": {
   "handle": "roberto-voerzio-nebbiolo-langhe-2023",
   "collection": "homepage",
@@ -152,29 +152,6 @@
    "first_seen": "2026-12-12T19:31:05Z"
   },
   {
-   "id": 11018873176348,
-   "title": "Keller Estate Pinot Noir El Coro Vineyard Petaluma Gap Sonoma County 2023",
-   "handle": "keller-estate-pinot-noir-el-coro-vineyard-petaluma-gap-sonoma-county-2023",
-   "url": "https://lastbottlewines.com/products/keller-estate-pinot-noir-el-coro-vineyard-petaluma-gap-sonoma-county-2023",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 70.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000775",
-   "variant_id": 54740704592156,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08.jpg?v=1796337320",
-   "published_at": "2026-12-12T11:08:33-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T19:10:01Z"
-  },
-  {
    "id": 10980516069660,
    "title": "Prince Hill Vineyards Pinot Noir Dundee Hills Willamette Valley 2024",
    "handle": "prince-hill-vineyards-pinot-noir-dundee-hills-willamette-valley-2024",
@@ -199,29 +176,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-12-07T22:15:18Z"
-  },
-  {
-   "id": 10978025275676,
-   "title": "KHK Cabernet Sauvignon Napa Valley 2024",
-   "handle": "khk-cabernet-sauvignon-napa-valley-2024",
-   "url": "https://lastbottlewines.com/products/khk-cabernet-sauvignon-napa-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 39.0,
-   "retail": 80.0,
-   "discount": 51,
-   "free_ship": 4,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000511",
-   "variant_id": 54569441526044,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/KHK_CSV24_NV_2000511_BottleShot_e983935e-11ba-4f71-8b2a-658e863fa79e.jpg?v=1789752496",
-   "published_at": "2026-12-02T10:04:58-08:00",
-   "tags": [
-    "freeship:4"
-   ],
-   "first_seen": "2026-12-02T18:10:42Z"
   },
   {
    "id": 10979820306716,
