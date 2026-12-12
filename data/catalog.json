@@ -1,12 +1,109 @@
 {
- "updated": "2026-12-12T16:18:26Z",
+ "updated": "2026-12-12T16:39:34Z",
  "offer": {
-  "handle": "poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
+  "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 10941470408988,
+   "title": "Ca Rome Cerretta Barolo 2018",
+   "handle": "ca-rome-cerretta-barolo-2018",
+   "url": "https://lastbottlewines.com/products/ca-rome-cerretta-barolo-2018",
+   "status": "other",
+   "available": true,
+   "price": 48.0,
+   "retail": 100.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010264",
+   "variant_id": 54425090720028,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-094-2.jpg?v=1796697180",
+   "published_at": "2026-12-12T08:36:53-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:39:34Z"
+  },
+  {
+   "id": 9658798342428,
+   "title": "Champagne Paul Dethune Brut Grand Cru NV",
+   "handle": "champagne-paul-dethune-brut-grand-cru-nv-10810",
+   "url": "https://lastbottlewines.com/products/champagne-paul-dethune-brut-grand-cru-nv-10810",
+   "status": "other",
+   "available": true,
+   "price": 48.0,
+   "retail": 70.0,
+   "discount": 31,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1000442",
+   "variant_id": 49891010838812,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LB34RED2-175933.jpg?v=1726269851",
+   "published_at": "2026-12-12T08:35:28-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:39:34Z"
+  },
+  {
+   "id": 10660909383964,
+   "title": "Domaine Jean Chauvenet Nuits-Saint-Georges Les Vaucrains Premier Cru 2021",
+   "handle": "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
+   "url": "https://lastbottlewines.com/products/domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021",
+   "status": "other",
+   "available": true,
+   "price": 149.0,
+   "retail": 183.0,
+   "discount": 19,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010173",
+   "variant_id": 53345810448668,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1010173-398219.jpg?v=1769374337",
+   "published_at": "2026-12-12T08:34:20-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:39:34Z"
+  },
+  {
+   "id": 10744257020188,
+   "title": "Meteor Vineyard Cabernet Sauvignon Special Family Reserve Napa Valley 2010",
+   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
+   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010",
+   "status": "other",
+   "available": true,
+   "price": 109.0,
+   "retail": 370.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2010,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012988",
+   "variant_id": 53796680204572,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-81.jpg?v=1786171909",
+   "published_at": "2026-12-12T08:32:56-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:6",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T16:39:34Z"
+  },
   {
    "id": 10979763650844,
    "title": "Breckenridge Cabernet Sauvignon St Helena Napa Valley 2018",
@@ -26,175 +123,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-35_cb5d6e05-885d-4ee7-99b1-6c564953803c.jpg?v=1795573462",
    "published_at": "2026-12-12T08:14:21-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:15:25Z"
-  },
-  {
-   "id": 11053053083932,
-   "title": "POE Pinot Noir Van der Kamp Vineyard Sonoma Mountain 2022",
-   "handle": "poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
-   "url": "https://lastbottlewines.com/products/poe-pinot-noir-van-der-kamp-vineyard-sonoma-mountain-2022",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000933",
-   "variant_id": 54889900966172,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-20_e2ce37f6-ec46-4517-8520-40d6102b457a.jpg?v=1796791852",
-   "published_at": "2026-12-12T08:14:01-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:15:25Z"
-  },
-  {
-   "id": 10873691930908,
-   "title": "Maison Roche de Bellene Vieilles Vignes Meursault 2022",
-   "handle": "maison-roche-de-bellene-vieilles-vignes-meursault-2022",
-   "url": "https://lastbottlewines.com/products/maison-roche-de-bellene-vieilles-vignes-meursault-2022",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015360",
-   "variant_id": 54216794013980,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-23.jpg?v=1786143591",
-   "published_at": "2026-12-12T08:13:44-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:15:25Z"
-  },
-  {
-   "id": 11105362379036,
-   "title": "North Valley Vineyards Pinot Noir Thoma Vineyard Dundee Hills Willamette Valley 2021",
-   "handle": "north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
-   "url": "https://lastbottlewines.com/products/north-valley-vineyards-pinot-noir-thoma-vineyard-dundee-hills-willamette-valley-2021",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 65.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001082",
-   "variant_id": 55050092085532,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-05_c86d3360-ab42-4714-8f0e-3a0e9b461480.jpg?v=1796702000",
-   "published_at": "2026-12-12T08:13:39-08:00",
-   "tags": [
     "freeship:1"
    ],
    "first_seen": "2026-12-12T16:15:25Z"
-  },
-  {
-   "id": 10847014027548,
-   "title": "Clos Saint-Jean La Combe des Fous Châteauneuf-du-Pape 2023",
-   "handle": "clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
-   "url": "https://lastbottlewines.com/products/clos-saint-jean-la-combe-des-fous-chateauneuf-du-pape-2023",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 150.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014057",
-   "variant_id": 54137760186652,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-Jean_1014057_LB_BottleShot.jpg?v=1783355437",
-   "published_at": "2026-12-12T08:06:52-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T16:09:30Z"
-  },
-  {
-   "id": 11074862350620,
-   "title": "Weingut Frederich Becker Pinot Noir Sankt Paul Grosses Gewachs Pfalz 2018",
-   "handle": "weingut-frederich-becker-pinot-noir-sankt-paul-grosses-gewachs-pfalz-2018",
-   "url": "https://lastbottlewines.com/products/weingut-frederich-becker-pinot-noir-sankt-paul-grosses-gewachs-pfalz-2018",
-   "status": "other",
-   "available": true,
-   "price": 85.0,
-   "retail": 150.0,
-   "discount": 43,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011732",
-   "variant_id": 54961885184284,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-090.jpg?v=1796693513",
-   "published_at": "2026-12-12T08:06:41-08:00",
-   "tags": [
-    "freeship:1",
-    "Marathon"
-   ],
-   "first_seen": "2026-12-12T16:09:30Z"
-  },
-  {
-   "id": 11047185482012,
-   "title": "Champagne Philippe Clerget Cuvée Prestigieuse Brut NV",
-   "handle": "champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
-   "url": "https://lastbottlewines.com/products/champagne-philippe-clerget-cuvee-prestigieuse-brut-nv",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 80.0,
-   "discount": 39,
-   "free_ship": 1,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008789",
-   "variant_id": 54862004945180,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagnePhilippeClergetCuveePrestigieuseBrutNV_1008789_LB_BottleShot-14.jpg?v=1795665402",
-   "published_at": "2026-12-12T07:59:45-08:00",
-   "tags": [
-    "freeship:1",
-    "freeship:2"
-   ],
-   "first_seen": "2026-12-12T16:00:21Z"
-  },
-  {
-   "id": 10940131868956,
-   "title": "Westwood Estate Chardonnay Founder's Reserve Sangiacomo Roberts Road Vineyard Sonoma Coast 2021",
-   "handle": "westwood-estate-chardonnay-founder-s-reserve-sangiacomo-roberts-road-vineyard-sonoma-coast-2021",
-   "url": "https://lastbottlewines.com/products/westwood-estate-chardonnay-founder-s-reserve-sangiacomo-roberts-road-vineyard-sonoma-coast-2021",
-   "status": "other",
-   "available": true,
-   "price": 26.0,
-   "retail": 95.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000174",
-   "variant_id": 54422525280540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Westwood_Chardonnay_Founders_Reserve_Sonoma_Coast_2021_2000174_LB_BottleShot-12.jpg?v=1793298154",
-   "published_at": "2026-12-12T07:59:17-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T16:00:21Z"
   },
   {
    "id": 10936431477020,
@@ -215,7 +146,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013974.jpg?v=1788372236",
    "published_at": "2026-12-12T07:42:21-08:00",
    "tags": [
-    "freeship:1"
+    "freeship:1",
+    "Marathon"
    ],
    "first_seen": "2026-12-12T15:42:16Z"
   },
