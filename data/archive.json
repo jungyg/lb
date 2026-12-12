@@ -1,6 +1,30 @@
 {
- "current": "xanadu-estate-chardonnay-margaret-river-2023",
+ "current": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
  "offers": [
+  {
+   "ids": [
+    11005809852700
+   ],
+   "handles": [
+    "amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023"
+   ],
+   "first_seen": "2026-12-12T14:39:11Z",
+   "featured": [],
+   "statuses": [
+    "other"
+   ],
+   "marathon": true,
+   "price": 15.0,
+   "retail": 42.0,
+   "discount": 64,
+   "title": "Amista Chardonnay Morningsong Vineyard Dry Creek Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6.jpg?v=1795561850",
+   "sku": "2000756",
+   "free_ship": 1,
+   "published_at": "2026-12-12T06:38:05-08:00"
+  },
   {
    "ids": [
     10979820798236
@@ -12601,7 +12625,8 @@
     "2026-12-10T23:16:10Z",
     "2026-12-11T03:48:05Z",
     "2026-12-11T12:35:19Z",
-    "2026-12-11T14:12:09Z"
+    "2026-12-11T14:12:09Z",
+    "2026-12-12T14:39:11Z"
    ],
    "statuses": [
     "other"

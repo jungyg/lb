@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T14:36:10Z",
+ "updated": "2026-12-12T14:39:11Z",
  "offer": {
-  "handle": "xanadu-estate-chardonnay-margaret-river-2023",
+  "handle": "champagne-paul-berthelot-eminence-brut-premier-cru-nv-half-bottle-375ml",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11005809852700,
+   "title": "Amista Chardonnay Morningsong Vineyard Dry Creek Valley 2023",
+   "handle": "amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
+   "url": "https://lastbottlewines.com/products/amista-chardonnay-morningsong-vineyard-dry-creek-valley-2023",
+   "status": "other",
+   "available": true,
+   "price": 15.0,
+   "retail": 42.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000756",
+   "variant_id": 54681687818524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6.jpg?v=1795561850",
+   "published_at": "2026-12-12T06:38:05-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T14:39:11Z"
+  },
   {
    "id": 10979820798236,
    "title": "Grasso Tiziano Barolo Briccolina 2020",
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015644.jpg?v=1788374936",
    "published_at": "2026-12-12T06:13:01-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T14:15:09Z"
   },
@@ -150,27 +173,6 @@
     "freeship:4"
    ],
    "first_seen": "2026-12-12T14:06:09Z"
-  },
-  {
-   "id": 10937320702236,
-   "title": "Benovia Chardonnay Three Sisters Fort Ross-Seaview 2023",
-   "handle": "benovia-chardonnay-three-sisters-fort-ross-seaview-2023",
-   "url": "https://lastbottlewines.com/products/benovia-chardonnay-three-sisters-fort-ross-seaview-2023",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 65.0,
-   "discount": 63,
-   "free_ship": null,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000218",
-   "variant_id": 54415112929564,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-4_1_e14616d1-31e5-48f8-9010-a1595e6f1d11.jpg?v=1786662870",
-   "published_at": "2026-12-12T06:01:54-08:00",
-   "tags": [],
-   "first_seen": "2026-12-12T14:03:12Z"
   },
   {
    "id": 10800251830556,
