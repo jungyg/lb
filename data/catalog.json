@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-12T07:59:45Z",
+ "updated": "2026-12-12T08:02:48Z",
  "offer": {
-  "handle": "champagne-camille-jacquet-rose-brut-nv",
+  "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2025",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11047185449244,
+   "title": "Champagne Vincent Testulat Carte d’Or Blanc de Noirs Brut NV",
+   "handle": "champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
+   "url": "https://lastbottlewines.com/products/champagne-vincent-testulat-carte-dor-blanc-de-noirs-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 39.0,
+   "retail": 50.0,
+   "discount": 22,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1010003",
+   "variant_id": 54862004912412,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChampagneVincentTestulatCartedOrBlancdeNoirsBrutNV_1010003_LB_BottleShot-18.jpg?v=1795665475",
+   "published_at": "2026-12-12T00:00:52-08:00",
+   "tags": [
+    "freeship:1",
+    "freeship:2",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T08:02:48Z"
+  },
   {
    "id": 10979815719196,
    "title": "Seckinger Riesling Vom Löss Pfalz 2021",
@@ -124,8 +149,7 @@
    "published_at": "2026-12-11T23:37:47-08:00",
    "tags": [
     "freeship:1",
-    "freeship:2",
-    "Marathon"
+    "freeship:2"
    ],
    "first_seen": "2026-12-12T07:44:35Z"
   },
