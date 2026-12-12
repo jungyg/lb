@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:44:35Z",
+ "updated": "2026-12-12T07:47:43Z",
  "offer": {
   "handle": "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2017-magnum-1-5l",
   "collection": "marathon",
@@ -197,29 +197,6 @@
    "tags": [
     "freeship:1",
     "freeship:2"
-   ],
-   "first_seen": "2026-12-12T07:44:35Z"
-  },
-  {
-   "id": 10934925164828,
-   "title": "Famiglia Fusi Tenute Fusi Chianti Classico 2023",
-   "handle": "famiglia-fusi-tenute-fusi-chianti-classico-2023",
-   "url": "https://lastbottlewines.com/products/famiglia-fusi-tenute-fusi-chianti-classico-2023",
-   "status": "other",
-   "available": true,
-   "price": 24.0,
-   "retail": 45.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014121",
-   "variant_id": 54410141073692,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-5_9112f6e8-895d-46e6-9e4b-d50f7f2ee81e.jpg?v=1795828558",
-   "published_at": "2026-12-11T23:14:36-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-12T07:44:35Z"
   },
