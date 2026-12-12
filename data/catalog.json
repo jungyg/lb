@@ -1,12 +1,133 @@
 {
- "updated": "2026-12-12T19:28:12Z",
+ "updated": "2026-12-12T19:31:05Z",
  "offer": {
-  "handle": "alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023",
+  "handle": "campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10978499035420,
+   "title": "Poderi Luigi Einaudi Barolo Terlo Vigna Costa Grimaldi 2015",
+   "handle": "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
+   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 49.0,
+   "retail": 100.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014006",
+   "variant_id": 54571968921884,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PoderiLuigiEinaudiBaroloTerloVignaCostaGrimaldi2015_1014006_LB_BottleShot.jpg?v=1796701573",
+   "published_at": "2026-12-12T11:30:29-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T19:31:05Z"
+  },
+  {
+   "id": 10964412760348,
+   "title": "Baglio Di Pianetto Rosso Contrada Santo Spirito Etna 2024",
+   "handle": "baglio-di-pianetto-rosso-contrada-santo-spirito-etna-2024",
+   "url": "https://lastbottlewines.com/products/baglio-di-pianetto-rosso-contrada-santo-spirito-etna-2024",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 27.0,
+   "retail": 55.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014117",
+   "variant_id": 54497570390300,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-9_3_2b562462-86b6-4929-ac48-515d3a515963.jpg?v=1797054640",
+   "published_at": "2026-12-12T11:30:26-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T19:31:05Z"
+  },
+  {
+   "id": 10724872782108,
+   "title": "Cupano Brunello di Montalcino 2020",
+   "handle": "cupano-brunello-di-montalcino-2020",
+   "url": "https://lastbottlewines.com/products/cupano-brunello-di-montalcino-2020",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 109.0,
+   "retail": 170.0,
+   "discount": 36,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011492",
+   "variant_id": 53636674158876,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7754_bdf39421-22a8-4e27-9162-efe2e97108b9.jpg?v=1797054490",
+   "published_at": "2026-12-12T11:30:24-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T19:31:05Z"
+  },
+  {
+   "id": 10786941731100,
+   "title": "Roberto Voerzio Nebbiolo Langhe 2023",
+   "handle": "roberto-voerzio-nebbiolo-langhe-2023",
+   "url": "https://lastbottlewines.com/products/roberto-voerzio-nebbiolo-langhe-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 30.0,
+   "retail": 60.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012258",
+   "variant_id": 53962137633052,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Roberto_Voerzio_1012258_LB_BottleShot.jpg?v=1780676870",
+   "published_at": "2026-12-12T11:30:21-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T19:31:05Z"
+  },
+  {
+   "id": 11026512609564,
+   "title": "Campo alla Comete Torre alla Comete Bolgheri Superiore 2022",
+   "handle": "campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
+   "url": "https://lastbottlewines.com/products/campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 47.0,
+   "retail": 130.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015268",
+   "variant_id": 54775987667228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-5_fce81d73-04c7-4688-baba-3ba53d8b40ca.jpg?v=1796702806",
+   "published_at": "2026-12-12T11:30:00-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T19:31:05Z"
+  },
   {
    "id": 10873692061980,
    "title": "Bevan Cellars Pinot Noir Petaluma Gap 2022",
@@ -108,7 +229,7 @@
    "title": "Alma Rosa Pinot Noir La Encantada Vineyard Sta. Rita Hills 2023",
    "handle": "alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023",
    "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 27.0,
    "retail": 75.0,
@@ -122,33 +243,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-21_00dcdbdb-a28d-4b55-b1da-4ef0a15f4f97.jpg?v=1796780594",
    "published_at": "2026-12-12T10:28:20-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T18:27:57Z"
-  },
-  {
-   "id": 11081874604316,
-   "title": "Cordant Pinot Noir Escolle Vineyard Santa Lucia Highlands 2024",
-   "handle": "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
-   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
-   "status": "other",
-   "available": true,
-   "price": 19.0,
-   "retail": 60.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000979",
-   "variant_id": 54988738527516,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_1.jpg?v=1796343830",
-   "published_at": "2026-12-12T10:22:16-08:00",
-   "tags": [
     "freeship:1"
    ],
-   "first_seen": "2026-12-12T18:24:56Z"
+   "first_seen": "2026-12-12T18:27:57Z"
   },
   {
    "id": 10980516069660,
