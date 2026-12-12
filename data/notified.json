@@ -1,6 +1,6 @@
 {
  "bottle": {
-  "handle": "meteor-vineyard-estate-cabernet-sauvignon-family-reserve-coombsville-napa-valley-2016-magnum-1-5l",
+  "handle": "il-molino-di-grace-chianti-classico-2024",
   "sent": {
    "vigo-cellars-grenache-los-olivos-district-santa-barbara-county-2022": "2026-12-11T16:40:54Z",
    "mullan-road-cabernet-franc-royal-slope-2022": "2026-12-11T15:40:10Z",
@@ -29,7 +29,6 @@
    "byrd-vineyard-cabernet-sauvignon-reserve-mendocino-county-2019": "2026-12-11T15:12:47Z",
    "iris-vineyards-chardonnay-willamette-valley-2021": "2026-12-11T14:00:06Z",
    "shunyi-cellars-pinot-noir-sta-rita-hills-2021": "2026-12-11T13:54:01Z",
-   "romain-vincent-papilloud-petite-arvine-cave-du-vieux-moulin-vetroz-2020": "2026-12-11T13:51:00Z",
    "paul-hobbs-pinot-noir-goldrock-estate-west-sonoma-coast-sonoma-county-2022": "2026-12-11T14:03:07Z",
    "joseph-paget-pouilly-fuisse-2023": "2026-12-11T15:09:46Z",
    "erickson-caradin-cabernet-sauvignon-reserve-diamond-mountain-district-napa-valley-2022": "2026-12-11T15:06:46Z",
@@ -139,7 +138,8 @@
    "san-filippo-brunello-di-montalcino-le-lucere-2020": "2026-12-12T13:30:05Z",
    "e-guigal-blanc-lieu-dit-saint-joseph-2021": "2026-12-12T13:33:06Z",
    "amista-chardonnay-morningsong-vineyard-dry-creek-valley-2022": "2026-12-12T13:39:07Z",
-   "la-massa-asiram-toscana-2019": "2026-12-12T13:42:08Z"
+   "la-massa-asiram-toscana-2019": "2026-12-12T13:42:08Z",
+   "il-molino-di-grace-chianti-classico-2024": "2026-12-12T13:51:10Z"
   }
  },
  "bubbles": {
