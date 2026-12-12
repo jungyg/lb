@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T19:01:01Z",
+ "updated": "2026-12-12T19:10:01Z",
  "offer": {
-  "handle": "gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023",
+  "handle": "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11018873176348,
+   "title": "Keller Estate Pinot Noir El Coro Vineyard Petaluma Gap Sonoma County 2023",
+   "handle": "keller-estate-pinot-noir-el-coro-vineyard-petaluma-gap-sonoma-county-2023",
+   "url": "https://lastbottlewines.com/products/keller-estate-pinot-noir-el-coro-vineyard-petaluma-gap-sonoma-county-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 19.0,
+   "retail": 70.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000775",
+   "variant_id": 54740704592156,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08.jpg?v=1796337320",
+   "published_at": "2026-12-12T11:08:33-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-12T19:10:01Z"
+  },
   {
    "id": 11097509396764,
    "title": "Red Car Pinot Noir Estate Fort Ross-Seaview 2022",
@@ -102,29 +126,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-12T18:24:56Z"
-  },
-  {
-   "id": 10981353685276,
-   "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
-   "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
-   "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
-   "status": "other",
-   "available": true,
-   "price": 23.0,
-   "retail": 65.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000454",
-   "variant_id": 54581422227740,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
-   "published_at": "2026-12-12T09:43:16-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T18:12:52Z"
   },
   {
    "id": 10980516069660,
@@ -510,7 +511,7 @@
    "title": "Gary Farrell Pinot Noir Terra de Promissio Vineyard Petaluma Gap 2023",
    "handle": "gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023",
    "url": "https://lastbottlewines.com/products/gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023",
-   "status": "dailyoffer",
+   "status": "pdp",
    "available": true,
    "price": 29.0,
    "retail": 85.0,
@@ -526,7 +527,6 @@
    "tags": [
     "freeship:1",
     "product:welcome_flow",
-    "status:dailyoffer",
     "status:pdp"
    ],
    "first_seen": null
