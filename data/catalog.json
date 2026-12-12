@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:45:15Z",
+ "updated": "2026-12-12T14:48:13Z",
  "offer": {
   "handle": "famiglia-fusi-torre-prumiano-chianti-classico-riserva-2021",
   "collection": "marathon",
@@ -149,29 +149,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-12T14:18:10Z"
-  },
-  {
-   "id": 10884705583388,
-   "title": "Xanadu Estate Chardonnay Margaret River 2023",
-   "handle": "xanadu-estate-chardonnay-margaret-river-2023",
-   "url": "https://lastbottlewines.com/products/xanadu-estate-chardonnay-margaret-river-2023",
-   "status": "other",
-   "available": true,
-   "price": 18.0,
-   "retail": 38.0,
-   "discount": 53,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015644",
-   "variant_id": 54259354272028,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015644.jpg?v=1788374936",
-   "published_at": "2026-12-12T06:13:01-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-12T14:15:09Z"
   },
   {
    "id": 10800251830556,
