@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-12T10:14:53Z",
+ "updated": "2026-12-12T10:17:53Z",
  "offer": {
-  "handle": "grands-joueurs-vignerons-rougiste-red-wine-napa-valley-2021",
+  "handle": "une-femme-sparkling-the-betty-california-nv",
   "collection": "marathon",
   "special": true,
   "available": true
  },
  "products": [
+  {
+   "id": 11081714467100,
+   "title": "Masciarelli Rosato Abruzzo 2022",
+   "handle": "masciarelli-rosato-abruzzo-2022",
+   "url": "https://lastbottlewines.com/products/masciarelli-rosato-abruzzo-2022",
+   "status": "other",
+   "available": true,
+   "price": 10.0,
+   "retail": 20.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001075",
+   "variant_id": 54988335087900,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_61fec72e-bead-4cd5-b5c4-829c46674c72.jpg?v=1796699531",
+   "published_at": "2026-12-12T02:17:29-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T10:17:53Z"
+  },
   {
    "id": 10941470277916,
    "title": "Martin Ray Pinot Noir Mardikian Vineyard Sonoma Coast 2023",
@@ -126,8 +150,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LBT36XM6P-526243_23c71b88-639e-467d-b591-4b0aa3bd5335.jpg?v=1763797769",
    "published_at": "2026-12-12T01:55:12-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T10:08:49Z"
   },
@@ -152,29 +175,6 @@
    "tags": [
     "freeship:1",
     "freeship:2"
-   ],
-   "first_seen": "2026-12-12T10:08:49Z"
-  },
-  {
-   "id": 10705892966684,
-   "title": "Casisano Brunello di Montalcino 2020",
-   "handle": "casisano-brunello-di-montalcino-2020",
-   "url": "https://lastbottlewines.com/products/casisano-brunello-di-montalcino-2020",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 80.0,
-   "discount": 39,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012902",
-   "variant_id": 53556264075548,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1012902_LB_BottleShot.jpg?v=1787859948",
-   "published_at": "2026-12-12T01:45:57-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-12T10:08:49Z"
   },
