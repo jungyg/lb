@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:05:25Z",
+ "updated": "2026-12-12T07:08:25Z",
  "offer": {
   "handle": "jean-luc-colombo-la-divine-cote-rotie-2023",
   "collection": "marathon",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10979819290908,
+   "title": "Tour Saint Martin Rouge Pommerais Menetou Salon 2022",
+   "handle": "tour-saint-martin-rouge-pommerais-menetou-salon-2022",
+   "url": "https://lastbottlewines.com/products/tour-saint-martin-rouge-pommerais-menetou-salon-2022",
+   "status": "other",
+   "available": true,
+   "price": 25.0,
+   "retail": 50.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000315",
+   "variant_id": 54574857748764,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-69.jpg?v=1795650963",
+   "published_at": "2026-12-11T23:05:25-08:00",
+   "tags": [
+    "freeship:1",
+    "Marathon"
+   ],
+   "first_seen": "2026-12-12T07:08:25Z"
+  },
   {
    "id": 11047185842460,
    "title": "Champagne Carole Haudot Blanc de Blancs Selection Parcellaire La Cul Crut Extra Brut NV",
@@ -171,8 +195,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1015523_LB_GroupShot_1.jpg?v=1779473777",
    "published_at": "2026-12-11T22:02:18-08:00",
    "tags": [
-    "freeship:1",
-    "Marathon"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T07:05:25Z"
   },
