@@ -1,6 +1,56 @@
 {
- "current": "baglio-di-pianetto-rosso-contrada-santo-spirito-etna-2024",
+ "current": "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
  "offers": [
+  {
+   "ids": [
+    10978499035420
+   ],
+   "handles": [
+    "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015"
+   ],
+   "first_seen": "2026-12-12T19:31:05Z",
+   "featured": [
+    "2026-12-12T20:25:05Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 49.0,
+   "retail": 100.0,
+   "discount": 51,
+   "title": "Poderi Luigi Einaudi Barolo Terlo Vigna Costa Grimaldi 2015",
+   "vintage": 2015,
+   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PoderiLuigiEinaudiBaroloTerloVignaCostaGrimaldi2015_1014006_LB_BottleShot.jpg?v=1796701573",
+   "sku": "1014006",
+   "free_ship": 1,
+   "published_at": "2026-12-12T11:30:29-08:00"
+  },
+  {
+   "ids": [
+    10962871157020
+   ],
+   "handles": [
+    "la-fortuna-brunello-di-montalcino-riserva-2019"
+   ],
+   "first_seen": "2026-12-12T20:25:05Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
+   "title": "La Fortuna Brunello di Montalcino Riserva 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-riserva-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_016bf291-5899-45cc-b1e1-cd4ce1d93e5f.jpg?v=1797056027",
+   "sku": "1013760",
+   "free_ship": 1,
+   "published_at": "2026-12-12T12:24:51-08:00"
+  },
   {
    "ids": [
     10979820831004
@@ -37,7 +87,8 @@
     "2026-12-12T20:10:08Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 27.0,
@@ -155,30 +206,6 @@
    "sku": "1015268",
    "free_ship": 1,
    "published_at": "2026-12-12T11:30:00-08:00"
-  },
-  {
-   "ids": [
-    10978499035420
-   ],
-   "handles": [
-    "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015"
-   ],
-   "first_seen": "2026-12-12T19:31:05Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "title": "Poderi Luigi Einaudi Barolo Terlo Vigna Costa Grimaldi 2015",
-   "vintage": 2015,
-   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PoderiLuigiEinaudiBaroloTerloVignaCostaGrimaldi2015_1014006_LB_BottleShot.jpg?v=1796701573",
-   "sku": "1014006",
-   "free_ship": 1,
-   "published_at": "2026-12-12T11:30:29-08:00"
   },
   {
    "ids": [
