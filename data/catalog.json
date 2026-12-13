@@ -1,12 +1,108 @@
 {
- "updated": "2026-12-13T00:49:29Z",
+ "updated": "2026-12-13T00:52:35Z",
  "offer": {
-  "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
+  "handle": "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10941575332124,
+   "title": "Domaine Philippe Livera En Champs Gevrey-Chambertin 2023",
+   "handle": "domaine-philippe-livera-en-champs-gevrey-chambertin-2023",
+   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-en-champs-gevrey-chambertin-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 79.0,
+   "retail": 112.0,
+   "discount": 29,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000443",
+   "variant_id": 54426763297052,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_2_37b60947-4458-4506-afde-7e6918cf8e69.jpg?v=1797105399",
+   "published_at": "2026-12-12T16:51:21-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T00:52:35Z"
+  },
+  {
+   "id": 10824217854236,
+   "title": "Joseph Paget Volnay 2023",
+   "handle": "joseph-paget-volnay-2023",
+   "url": "https://lastbottlewines.com/products/joseph-paget-volnay-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 49.0,
+   "retail": 100.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013986",
+   "variant_id": 54066827985180,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1013986_LB_Bottleshot_1566e4b9-f496-4f18-8bf4-114cd19535f4.jpg?v=1797105098",
+   "published_at": "2026-12-12T16:51:18-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T00:52:35Z"
+  },
+  {
+   "id": 10988667175196,
+   "title": "Château Haut de la Bécade Pauillac 2022",
+   "handle": "chateau-haut-de-la-becade-pauillac-2022",
+   "url": "https://lastbottlewines.com/products/chateau-haut-de-la-becade-pauillac-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 34.0,
+   "retail": 60.0,
+   "discount": 43,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015270",
+   "variant_id": 54623598969116,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChateauHautdelaBecadePauillac2022_1015270_LB_BottleShot.jpg?v=1793910916",
+   "published_at": "2026-12-12T16:51:14-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T00:52:35Z"
+  },
+  {
+   "id": 10941575233820,
+   "title": "Domaine du Couvent Les Feusselottes Chambolle-Musigny Premier Cru 2023",
+   "handle": "domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
+   "url": "https://lastbottlewines.com/products/domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 119.0,
+   "retail": 185.0,
+   "discount": 36,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000439",
+   "variant_id": 54426763198748,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-11_4_29f8c5eb-8083-4b29-92b7-21bb435cf7d4.jpg?v=1797102262",
+   "published_at": "2026-12-12T16:51:11-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T00:52:35Z"
+  },
   {
    "id": 10660913021212,
    "title": "Château Faurie de Souchard Saint-Émilion Grand Cru 2018",
@@ -32,36 +128,11 @@
    "first_seen": "2026-12-13T00:34:28Z"
   },
   {
-   "id": 10776091590940,
-   "title": "Kapcsándy Cabernet Franc Rapszodia Yountville Napa Valley 2022",
-   "handle": "kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 149.0,
-   "retail": 350.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013486",
-   "variant_id": 53936553099548,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7565_5b59f522-6361-496f-9844-eccaea8d6e9e.jpg?v=1797058074",
-   "published_at": "2026-12-12T15:45:41-08:00",
-   "tags": [
-    "display:no-seo",
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T23:46:25Z"
-  },
-  {
    "id": 9658990657820,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
    "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 49.0,
    "retail": 125.0,
@@ -75,58 +146,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-24_3e53744e-64fa-4207-bddf-a79c8c580c59.jpg?v=1797100056",
    "published_at": "2026-12-12T15:34:16-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-12T23:34:24Z"
-  },
-  {
-   "id": 10988653052188,
-   "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
-   "handle": "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 11.0,
-   "retail": 25.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000726",
-   "variant_id": 54623539822876,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15.jpg?v=1795652289",
-   "published_at": "2026-12-12T15:00:35-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T23:01:15Z"
-  },
-  {
-   "id": 11031224090908,
-   "title": "Mi Sueño Cabernet Sauvignon Dos Sueños Vineyard Rutherford Napa Valley 2021",
-   "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 42.0,
-   "retail": 125.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000900",
-   "variant_id": 54803602997532,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_0ffc52b1-339f-4983-8d6d-3ed234ce62ad.jpg?v=1796338119",
-   "published_at": "2026-12-12T15:00:31-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T23:01:15Z"
   },
   {
    "id": 10980516069660,

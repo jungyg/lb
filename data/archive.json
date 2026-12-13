@@ -1,6 +1,54 @@
 {
- "current": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
+ "current": "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
  "offers": [
+  {
+   "ids": [
+    10941575332124
+   ],
+   "handles": [
+    "domaine-philippe-livera-en-champs-gevrey-chambertin-2023"
+   ],
+   "first_seen": "2026-12-13T00:52:35Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 79.0,
+   "retail": 112.0,
+   "discount": 29,
+   "title": "Domaine Philippe Livera En Champs Gevrey-Chambertin 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-en-champs-gevrey-chambertin-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_2_37b60947-4458-4506-afde-7e6918cf8e69.jpg?v=1797105399",
+   "sku": "2000443",
+   "free_ship": 1,
+   "published_at": "2026-12-12T16:51:21-08:00"
+  },
+  {
+   "ids": [
+    10941575233820
+   ],
+   "handles": [
+    "domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023"
+   ],
+   "first_seen": "2026-12-13T00:52:35Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 119.0,
+   "retail": 185.0,
+   "discount": 36,
+   "title": "Domaine du Couvent Les Feusselottes Chambolle-Musigny Premier Cru 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-11_4_29f8c5eb-8083-4b29-92b7-21bb435cf7d4.jpg?v=1797102262",
+   "sku": "2000439",
+   "free_ship": 1,
+   "published_at": "2026-12-12T16:51:11-08:00"
+  },
   {
    "ids": [
     10660913021212
@@ -9,7 +57,9 @@
     "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018"
    ],
    "first_seen": "2026-12-13T00:34:28Z",
-   "featured": [],
+   "featured": [
+    "2026-12-13T00:52:35Z"
+   ],
    "statuses": [
     "dailyoffer"
    ],
@@ -37,7 +87,8 @@
     "2026-12-13T00:34:28Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 49.0,
@@ -10462,7 +10513,8 @@
     "2026-12-11T04:24:28Z"
    ],
    "statuses": [
-    "other"
+    "other",
+    "dailyoffer"
    ],
    "marathon": true,
    "price": 49.0,
