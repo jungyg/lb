@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T17:57:36Z",
+ "updated": "2026-12-13T18:00:35Z",
  "offer": {
-  "handle": "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024",
+  "handle": "delille-cellars-rose-columbia-valley-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11027421266204,
+   "title": "DeLille Cellars Merlot Columbia Valley 2015",
+   "handle": "delille-cellars-merlot-columbia-valley-2015",
+   "url": "https://lastbottlewines.com/products/delille-cellars-merlot-columbia-valley-2015",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000854",
+   "variant_id": 54780097888540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsMerlotColumbiaValley2015_2000854_LB_BottleShot.jpg?v=1796788591",
+   "published_at": "2026-12-13T10:00:25-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T18:00:35Z"
+  },
   {
    "id": 11027421430044,
    "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2019",
@@ -108,7 +132,7 @@
    "title": "DeLille Cellars White Blend Chaleur Blanc Columbia Valley 2024",
    "handle": "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024",
    "url": "https://lastbottlewines.com/products/delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 17.0,
    "retail": 75.0,
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsWhiteBlendChaleurBlancColumbiaValley2024_2000658_LB_BottleShot.jpg?v=1796790130",
    "published_at": "2026-12-13T08:56:07-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T16:57:21Z"
   },

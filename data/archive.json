@@ -1,6 +1,56 @@
 {
- "current": "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024",
+ "current": "delille-cellars-rose-columbia-valley-2022",
  "offers": [
+  {
+   "ids": [
+    11027421266204
+   ],
+   "handles": [
+    "delille-cellars-merlot-columbia-valley-2015"
+   ],
+   "first_seen": "2026-12-13T18:00:35Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "title": "DeLille Cellars Merlot Columbia Valley 2015",
+   "vintage": 2015,
+   "url": "https://lastbottlewines.com/products/delille-cellars-merlot-columbia-valley-2015",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsMerlotColumbiaValley2015_2000854_LB_BottleShot.jpg?v=1796788591",
+   "sku": "2000854",
+   "free_ship": 1,
+   "published_at": "2026-12-13T10:00:25-08:00"
+  },
+  {
+   "ids": [
+    11027420938524
+   ],
+   "handles": [
+    "delille-cellars-rose-columbia-valley-2022"
+   ],
+   "first_seen": "2026-12-13T17:03:22Z",
+   "featured": [
+    "2026-12-13T18:00:35Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 12.0,
+   "retail": 40.0,
+   "discount": 70,
+   "title": "DeLille Cellars Rosé Columbia Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/delille-cellars-rose-columbia-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRoseColumbiaValley2022_2000869_LB_BottleShot.jpg?v=1796789502",
+   "sku": "2000869",
+   "free_ship": 1,
+   "published_at": "2026-12-13T09:00:36-08:00"
+  },
   {
    "ids": [
     11027421430044
@@ -72,30 +122,6 @@
    "sku": "2000856",
    "free_ship": 1,
    "published_at": "2026-12-13T09:00:39-08:00"
-  },
-  {
-   "ids": [
-    11027420938524
-   ],
-   "handles": [
-    "delille-cellars-rose-columbia-valley-2022"
-   ],
-   "first_seen": "2026-12-13T17:03:22Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 12.0,
-   "retail": 40.0,
-   "discount": 70,
-   "title": "DeLille Cellars Rosé Columbia Valley 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/delille-cellars-rose-columbia-valley-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRoseColumbiaValley2022_2000869_LB_BottleShot.jpg?v=1796789502",
-   "sku": "2000869",
-   "free_ship": 1,
-   "published_at": "2026-12-13T09:00:36-08:00"
   },
   {
    "ids": [
