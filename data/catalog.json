@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T01:31:25Z",
+ "updated": "2026-12-13T01:34:26Z",
  "offer": {
-  "handle": "domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
+  "handle": "chateau-haut-de-la-becade-pauillac-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11026524700956,
+   "title": "Château Mont Thabor Châteauneuf du Pape 2022",
+   "handle": "chateau-mont-thabor-chateauneuf-du-pape-2022",
+   "url": "https://lastbottlewines.com/products/chateau-mont-thabor-chateauneuf-du-pape-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 36.0,
+   "retail": 60.0,
+   "discount": 40,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015539",
+   "variant_id": 54776013259036,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_afcbbc28-b49b-42b5-928b-8a2525946a28.jpg?v=1795667506",
+   "published_at": "2026-12-12T17:31:51-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T01:34:26Z"
+  },
   {
    "id": 10982385352988,
    "title": "Chateau la Dominique Saint-Émilion Grand Cru 2016",
@@ -108,7 +132,7 @@
    "title": "Domaine du Couvent Les Feusselottes Chambolle-Musigny Premier Cru 2023",
    "handle": "domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
    "url": "https://lastbottlewines.com/products/domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 119.0,
    "retail": 185.0,
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-11_4_29f8c5eb-8083-4b29-92b7-21bb435cf7d4.jpg?v=1797102262",
    "published_at": "2026-12-12T16:51:11-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T00:52:35Z"
   },
