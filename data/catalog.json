@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:40:40Z",
+ "updated": "2026-12-13T02:43:42Z",
  "offer": {
   "handle": "chateau-mont-thabor-chateauneuf-du-pape-2022",
   "collection": "homepage",
@@ -126,29 +126,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T01:34:26Z"
-  },
-  {
-   "id": 10982385352988,
-   "title": "Chateau la Dominique Saint-Émilion Grand Cru 2016",
-   "handle": "chateau-la-dominique-saint-emilion-grand-cru-2016",
-   "url": "https://lastbottlewines.com/products/chateau-la-dominique-saint-emilion-grand-cru-2016",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013797",
-   "variant_id": 54597751734556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-1_a6ad0ce5-cfd1-4b9f-a176-675ac93c3e7a.jpg?v=1795667229",
-   "published_at": "2026-12-12T17:17:00-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T01:19:29Z"
   },
   {
    "id": 10980516069660,
