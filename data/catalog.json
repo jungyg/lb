@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T11:56:41Z",
+ "updated": "2026-12-13T11:59:35Z",
  "offer": {
-  "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+  "handle": "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11026512609564,
+   "title": "Campo alla Comete Torre alla Comete Bolgheri Superiore 2022",
+   "handle": "campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
+   "url": "https://lastbottlewines.com/products/campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 47.0,
+   "retail": 130.0,
+   "discount": 64,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015268",
+   "variant_id": 54775987667228,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-5_fce81d73-04c7-4688-baba-3ba53d8b40ca.jpg?v=1796702806",
+   "published_at": "2026-12-13T03:58:29-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T11:59:35Z"
+  },
   {
    "id": 10962871157020,
    "title": "La Fortuna Brunello di Montalcino Riserva 2019",
@@ -108,7 +132,7 @@
    "title": "Mi Sueño Cabernet Sauvignon Dos Sueños Vineyard Rutherford Napa Valley 2021",
    "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
    "url": "https://lastbottlewines.com/products/mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 42.0,
    "retail": 125.0,
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_0ffc52b1-339f-4983-8d6d-3ed234ce62ad.jpg?v=1796338119",
    "published_at": "2026-12-13T03:21:54-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T11:23:33Z"
   },
