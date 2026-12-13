@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-13T12:14:34Z",
+ "updated": "2026-12-13T12:17:34Z",
  "offer": {
-  "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+  "handle": "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10724872782108,
+   "title": "Cupano Brunello di Montalcino 2020",
+   "handle": "cupano-brunello-di-montalcino-2020",
+   "url": "https://lastbottlewines.com/products/cupano-brunello-di-montalcino-2020",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 109.0,
+   "retail": 170.0,
+   "discount": 36,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011492",
+   "variant_id": 53636674158876,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7754_bdf39421-22a8-4e27-9162-efe2e97108b9.jpg?v=1797054490",
+   "published_at": "2026-12-13T04:17:31-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T12:17:34Z"
+  },
   {
    "id": 10786941731100,
    "title": "Roberto Voerzio Nebbiolo Langhe 2023",
@@ -108,7 +133,7 @@
    "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
    "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
    "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 23.0,
    "retail": 65.0,
@@ -122,33 +147,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
    "published_at": "2026-12-13T03:32:55-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T11:35:35Z"
-  },
-  {
-   "id": 10988653052188,
-   "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
-   "handle": "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 11.0,
-   "retail": 25.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000726",
-   "variant_id": 54623539822876,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15.jpg?v=1795652289",
-   "published_at": "2026-12-13T03:25:41-08:00",
-   "tags": [
     "freeship:1"
    ],
-   "first_seen": "2026-12-13T11:26:42Z"
+   "first_seen": "2026-12-13T11:35:35Z"
   },
   {
    "id": 10980516069660,
