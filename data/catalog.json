@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:27:11Z",
+ "updated": "2026-12-13T15:30:11Z",
  "offer": {
   "handle": "vivera-etna-bianco-2024",
   "collection": "homepage",
@@ -150,31 +150,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-13T14:51:07Z"
-  },
-  {
-   "id": 10705890902300,
-   "title": "Agricola Molino Ausario Barbaresco 2022",
-   "handle": "agricola-molino-ausario-barbaresco-2022",
-   "url": "https://lastbottlewines.com/products/agricola-molino-ausario-barbaresco-2022",
-   "status": "pdp",
-   "available": true,
-   "price": 35.0,
-   "retail": 70.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1011482",
-   "variant_id": 53556261519644,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011482-668719_70caa3de-8205-41ab-8735-45ff94da22c1.jpg?v=1797055902",
-   "published_at": "2026-12-13T06:43:07-08:00",
-   "tags": [
-    "freeship:1",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-12-13T14:45:04Z"
   },
   {
    "id": 10980516069660,
