@@ -1,12 +1,84 @@
 {
- "updated": "2026-12-13T19:08:00Z",
+ "updated": "2026-12-13T19:11:50Z",
  "offer": {
-  "handle": "delille-cellars-syrah-signature-yakima-valley-2017",
+  "handle": "delille-cellars-red-blend-le-colosse-yakima-valley-2018",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11027421331740,
+   "title": "DeLille Cellars Cabernet Sauvignon Lot 3 Klipsun Vineyard Red Mountain 2017",
+   "handle": "delille-cellars-cabernet-sauvignon-lot-3-klipsun-vineyard-red-mountain-2017",
+   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-lot-3-klipsun-vineyard-red-mountain-2017",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 22.0,
+   "retail": 75.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000851",
+   "variant_id": 54780097954076,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonLot3KlipsunVineyardRedMountain2017_2000851_LB_BottleShot.jpg?v=1796788296",
+   "published_at": "2026-12-13T11:10:07-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T19:11:50Z"
+  },
+  {
+   "id": 11027421200668,
+   "title": "DeLille Cellars Red Blend Doyenne Columbia Valley 2019",
+   "handle": "delille-cellars-red-blend-doyenne-columbia-valley-2019",
+   "url": "https://lastbottlewines.com/products/delille-cellars-red-blend-doyenne-columbia-valley-2019",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000857",
+   "variant_id": 54780097823004,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendDoyenneColumbiaValley2019_2000857_LB_BottleShot.jpg?v=1796788724",
+   "published_at": "2026-12-13T11:09:07-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T19:11:50Z"
+  },
+  {
+   "id": 10989839319324,
+   "title": "DeLille Cellars Syrah Signature Yakima Valley 2022",
+   "handle": "delille-cellars-syrah-signature-yakima-valley-2022",
+   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000656",
+   "variant_id": 54628411343132,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2022_2000656_LB_BottleShot.jpg?v=1795721506",
+   "published_at": "2026-12-13T11:08:16-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T19:11:50Z"
+  },
   {
    "id": 11027421298972,
    "title": "DeLille Cellars Chardonnay Red Willow Vineyard Yakima Valley 2022",
@@ -30,102 +102,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T19:08:00Z"
-  },
-  {
-   "id": 11027421135132,
-   "title": "DeLille Cellars Red Blend Le Colosse Yakima Valley 2018",
-   "handle": "delille-cellars-red-blend-le-colosse-yakima-valley-2018",
-   "url": "https://lastbottlewines.com/products/delille-cellars-red-blend-le-colosse-yakima-valley-2018",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 25.0,
-   "retail": 60.0,
-   "discount": 58,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000860",
-   "variant_id": 54780097757468,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendLeColosseYakimaValley2018_2000860_LB_BottleShot.jpg?v=1796789119",
-   "published_at": "2026-12-13T10:05:30-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T18:06:34Z"
-  },
-  {
-   "id": 11027421036828,
-   "title": "DeLille Cellars Red Blend Red Willow Vineyard Yakima Valley 2017",
-   "handle": "delille-cellars-red-blend-red-willow-vineyard-yakima-valley-2017",
-   "url": "https://lastbottlewines.com/products/delille-cellars-red-blend-red-willow-vineyard-yakima-valley-2017",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 25.0,
-   "retail": 75.0,
-   "discount": 67,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000866",
-   "variant_id": 54780097659164,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendRedWillowVineyardYakimaValley2017_2000866_LB_BottleShot.jpg?v=1796789241",
-   "published_at": "2026-12-13T10:05:01-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T18:06:34Z"
-  },
-  {
-   "id": 11027420971292,
-   "title": "DeLille Cellars Riesling Sagemoor Vineyard Columbia Valley 2021",
-   "handle": "delille-cellars-riesling-sagemoor-vineyard-columbia-valley-2021",
-   "url": "https://lastbottlewines.com/products/delille-cellars-riesling-sagemoor-vineyard-columbia-valley-2021",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 12.0,
-   "retail": 40.0,
-   "discount": 70,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000868",
-   "variant_id": 54780097593628,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRieslingSagemoorVineyardColumbiaValley2021_2000868_LB_BottleShot.jpg?v=1796789459",
-   "published_at": "2026-12-13T10:04:16-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T18:06:34Z"
-  },
-  {
-   "id": 11027420872988,
-   "title": "DeLille Cellars Syrah Signature Yakima Valley 2017",
-   "handle": "delille-cellars-syrah-signature-yakima-valley-2017",
-   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2017",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000873",
-   "variant_id": 54780097495324,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2017_2000873_LB_BottleShot.jpg?v=1796789598",
-   "published_at": "2026-12-13T10:03:28-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T18:03:34Z"
   },
   {
    "id": 10989839221020,

@@ -3,6 +3,78 @@
  "offers": [
   {
    "ids": [
+    11027421331740
+   ],
+   "handles": [
+    "delille-cellars-cabernet-sauvignon-lot-3-klipsun-vineyard-red-mountain-2017"
+   ],
+   "first_seen": "2026-12-13T19:11:50Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 22.0,
+   "retail": 75.0,
+   "discount": 71,
+   "title": "DeLille Cellars Cabernet Sauvignon Lot 3 Klipsun Vineyard Red Mountain 2017",
+   "vintage": 2017,
+   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-lot-3-klipsun-vineyard-red-mountain-2017",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonLot3KlipsunVineyardRedMountain2017_2000851_LB_BottleShot.jpg?v=1796788296",
+   "sku": "2000851",
+   "free_ship": 1,
+   "published_at": "2026-12-13T11:10:07-08:00"
+  },
+  {
+   "ids": [
+    11027421200668
+   ],
+   "handles": [
+    "delille-cellars-red-blend-doyenne-columbia-valley-2019"
+   ],
+   "first_seen": "2026-12-13T19:11:50Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "title": "DeLille Cellars Red Blend Doyenne Columbia Valley 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/delille-cellars-red-blend-doyenne-columbia-valley-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendDoyenneColumbiaValley2019_2000857_LB_BottleShot.jpg?v=1796788724",
+   "sku": "2000857",
+   "free_ship": 1,
+   "published_at": "2026-12-13T11:09:07-08:00"
+  },
+  {
+   "ids": [
+    10989839319324
+   ],
+   "handles": [
+    "delille-cellars-syrah-signature-yakima-valley-2022"
+   ],
+   "first_seen": "2026-12-13T19:11:50Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "title": "DeLille Cellars Syrah Signature Yakima Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2022_2000656_LB_BottleShot.jpg?v=1795721506",
+   "sku": "2000656",
+   "free_ship": 1,
+   "published_at": "2026-12-13T11:08:16-08:00"
+  },
+  {
+   "ids": [
     11027421298972
    ],
    "handles": [
