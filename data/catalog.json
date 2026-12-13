@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:02:02Z",
+ "updated": "2026-12-13T08:05:04Z",
  "offer": {
   "handle": "la-fortuna-brunello-di-montalcino-riserva-2019",
   "collection": "homepage",
@@ -151,29 +151,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T07:22:51Z"
-  },
-  {
-   "id": 10981353685276,
-   "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
-   "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
-   "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
-   "status": "other",
-   "available": true,
-   "price": 23.0,
-   "retail": 65.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000454",
-   "variant_id": 54581422227740,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
-   "published_at": "2026-12-12T23:14:30-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T07:16:51Z"
   },
   {
    "id": 10980516069660,
