@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:22:34Z",
+ "updated": "2026-12-13T02:25:36Z",
  "offer": {
   "handle": "chateau-la-dominique-saint-emilion-grand-cru-2016",
   "collection": "homepage",
@@ -126,29 +126,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T01:19:29Z"
-  },
-  {
-   "id": 10941575332124,
-   "title": "Domaine Philippe Livera En Champs Gevrey-Chambertin 2023",
-   "handle": "domaine-philippe-livera-en-champs-gevrey-chambertin-2023",
-   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-en-champs-gevrey-chambertin-2023",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 112.0,
-   "discount": 29,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000443",
-   "variant_id": 54426763297052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_2_37b60947-4458-4506-afde-7e6918cf8e69.jpg?v=1797105399",
-   "published_at": "2026-12-12T16:51:21-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T00:52:35Z"
   },
   {
    "id": 10980516069660,
