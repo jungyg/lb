@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:40:29Z",
+ "updated": "2026-12-13T01:43:28Z",
  "offer": {
   "handle": "chateau-haut-de-la-becade-pauillac-2022",
   "collection": "homepage",
@@ -124,29 +124,6 @@
    "tags": [
     "freeship:1",
     "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T00:52:35Z"
-  },
-  {
-   "id": 10941575233820,
-   "title": "Domaine du Couvent Les Feusselottes Chambolle-Musigny Premier Cru 2023",
-   "handle": "domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
-   "url": "https://lastbottlewines.com/products/domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
-   "status": "other",
-   "available": true,
-   "price": 119.0,
-   "retail": 185.0,
-   "discount": 36,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000439",
-   "variant_id": 54426763198748,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-11_4_29f8c5eb-8083-4b29-92b7-21bb435cf7d4.jpg?v=1797102262",
-   "published_at": "2026-12-12T16:51:11-08:00",
-   "tags": [
-    "freeship:1"
    ],
    "first_seen": "2026-12-13T00:52:35Z"
   },
