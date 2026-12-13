@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T11:20:35Z",
+ "updated": "2026-12-13T11:23:33Z",
  "offer": {
-  "handle": "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
+  "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2024",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11031224090908,
+   "title": "Mi Sueño Cabernet Sauvignon Dos Sueños Vineyard Rutherford Napa Valley 2021",
+   "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 42.0,
+   "retail": 125.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000900",
+   "variant_id": 54803602997532,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_0ffc52b1-339f-4983-8d6d-3ed234ce62ad.jpg?v=1796338119",
+   "published_at": "2026-12-13T03:21:54-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T11:23:33Z"
+  },
   {
    "id": 11109339070748,
    "title": "Stag's Leap Wine Cellars Cabernet Sauvignon Armillary Napa Valley 2021",
@@ -108,7 +132,7 @@
    "title": "Hiller Grüner Veltliner Reserve Old Vines Niederösterreich 2023",
    "handle": "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
    "url": "https://lastbottlewines.com/products/hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 39.0,
    "retail": 70.0,
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-17_7d745517-8f61-4a76-b378-aa7fe0deaa17.jpg?v=1797056625",
    "published_at": "2026-12-13T02:44:26-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T10:44:28Z"
   },
