@@ -1,5 +1,5 @@
 {
- "current": "chateau-haut-de-la-becade-pauillac-2022",
+ "current": "joseph-paget-volnay-2023",
  "offers": [
   {
    "ids": [
@@ -37,7 +37,8 @@
     "2026-12-13T01:34:26Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 34.0,
@@ -10588,7 +10589,8 @@
    ],
    "first_seen": "2026-12-10T18:39:46Z",
    "featured": [
-    "2026-12-11T04:24:28Z"
+    "2026-12-11T04:24:28Z",
+    "2026-12-13T01:49:34Z"
    ],
    "statuses": [
     "other",

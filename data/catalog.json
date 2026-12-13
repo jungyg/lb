@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T01:46:29Z",
+ "updated": "2026-12-13T01:49:34Z",
  "offer": {
-  "handle": "chateau-haut-de-la-becade-pauillac-2022",
+  "handle": "joseph-paget-volnay-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10936508088604,
+   "title": "Château Rauzan-Gassies Margaux 2016",
+   "handle": "chateau-rauzan-gassies-margaux-2016",
+   "url": "https://lastbottlewines.com/products/chateau-rauzan-gassies-margaux-2016",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 79.0,
+   "retail": 150.0,
+   "discount": 47,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013837",
+   "variant_id": 54413081903388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Chateau_Rauzan-Gassies_Margaux_2016_1013837_LB_BottleShot.jpg?v=1791213027",
+   "published_at": "2026-12-12T17:48:01-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T01:49:34Z"
+  },
   {
    "id": 11026524700956,
    "title": "Château Mont Thabor Châteauneuf du Pape 2022",
@@ -108,7 +132,7 @@
    "title": "Château Haut de la Bécade Pauillac 2022",
    "handle": "chateau-haut-de-la-becade-pauillac-2022",
    "url": "https://lastbottlewines.com/products/chateau-haut-de-la-becade-pauillac-2022",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 34.0,
    "retail": 60.0,
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChateauHautdelaBecadePauillac2022_1015270_LB_BottleShot.jpg?v=1793910916",
    "published_at": "2026-12-12T16:51:14-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T00:52:35Z"
   },
