@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:23:33Z",
+ "updated": "2026-12-13T11:26:42Z",
  "offer": {
   "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2024",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10988653052188,
+   "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
+   "handle": "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 11.0,
+   "retail": 25.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000726",
+   "variant_id": 54623539822876,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15.jpg?v=1795652289",
+   "published_at": "2026-12-13T03:25:41-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T11:26:42Z"
+  },
   {
    "id": 11031224090908,
    "title": "Mi Sueño Cabernet Sauvignon Dos Sueños Vineyard Rutherford Napa Valley 2021",
@@ -104,30 +128,6 @@
    "first_seen": "2026-12-13T10:59:36Z"
   },
   {
-   "id": 10979816046876,
-   "title": "Seckinger Grauburgunder Vom Kalkstein Pfalz 2022",
-   "handle": "seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
-   "url": "https://lastbottlewines.com/products/seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 12.0,
-   "retail": 30.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000355",
-   "variant_id": 54574849294620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_ae70f515-b3c8-4ce8-aeea-d90fca9a1ac7.jpg?v=1796161500",
-   "published_at": "2026-12-13T02:52:06-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T10:53:37Z"
-  },
-  {
    "id": 10982385647900,
    "title": "Hiller Grüner Veltliner Reserve Old Vines Niederösterreich 2023",
    "handle": "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
@@ -149,29 +149,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-13T10:44:28Z"
-  },
-  {
-   "id": 10837256438044,
-   "title": "Domaine Besson Chablis Mont de Milieu Premier Cru 2022",
-   "handle": "domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
-   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
-   "status": "other",
-   "available": true,
-   "price": 32.0,
-   "retail": 65.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Domaine Besson",
-   "sku": "1008992",
-   "variant_id": 54106727088412,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1008992_LB_Bottleshot_2138aab6-e8ce-48e8-ad96-014ba31281ba.jpg?v=1797056422",
-   "published_at": "2026-12-13T02:37:21-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T10:38:30Z"
   },
   {
    "id": 10980516069660,
