@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T11:47:37Z",
+ "updated": "2026-12-13T11:50:38Z",
  "offer": {
-  "handle": "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
+  "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10962871157020,
+   "title": "La Fortuna Brunello di Montalcino Riserva 2019",
+   "handle": "la-fortuna-brunello-di-montalcino-riserva-2019",
+   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-riserva-2019",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013760",
+   "variant_id": 54490396524828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_016bf291-5899-45cc-b1e1-cd4ce1d93e5f.jpg?v=1797056027",
+   "published_at": "2026-12-13T03:48:19-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T11:50:38Z"
+  },
   {
    "id": 11081874604316,
    "title": "Cordant Pinot Noir Escolle Vineyard Santa Lucia Highlands 2024",
@@ -102,30 +126,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T11:23:33Z"
-  },
-  {
-   "id": 11109339070748,
-   "title": "Stag's Leap Wine Cellars Cabernet Sauvignon Armillary Napa Valley 2021",
-   "handle": "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 69.0,
-   "retail": 185.0,
-   "discount": 63,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001114",
-   "variant_id": 55069070754076,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-02_d1f4590f-509b-4152-b2f5-86c5f720a617.jpg?v=1796852126",
-   "published_at": "2026-12-13T03:15:46-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T11:17:35Z"
   },
   {
    "id": 9658990657820,
