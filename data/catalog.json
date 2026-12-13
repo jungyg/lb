@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:55:13Z",
+ "updated": "2026-12-13T23:58:12Z",
  "offer": {
   "handle": "trinite-estate-red-blend-acaibo-sonoma-county-2013",
   "collection": "homepage",
@@ -7,6 +7,79 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10776091590940,
+   "title": "Kapcsándy Cabernet Franc Rapszodia Yountville Napa Valley 2022",
+   "handle": "kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
+   "url": "https://lastbottlewines.com/products/kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 149.0,
+   "retail": 350.0,
+   "discount": 57,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013486",
+   "variant_id": 53936553099548,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_7565_5b59f522-6361-496f-9844-eccaea8d6e9e.jpg?v=1797058074",
+   "published_at": "2026-12-13T15:56:38-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T23:58:12Z"
+  },
+  {
+   "id": 11031224090908,
+   "title": "Mi Sueño Cabernet Sauvignon Dos Sueños Vineyard Rutherford Napa Valley 2021",
+   "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 42.0,
+   "retail": 125.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000900",
+   "variant_id": 54803602997532,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_0ffc52b1-339f-4983-8d6d-3ed234ce62ad.jpg?v=1796338119",
+   "published_at": "2026-12-13T15:55:53-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T23:58:12Z"
+  },
+  {
+   "id": 10660913021212,
+   "title": "Château Faurie de Souchard Saint-Émilion Grand Cru 2018",
+   "handle": "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
+   "url": "https://lastbottlewines.com/products/dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007976",
+   "variant_id": 53345814085916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_bff55125-7dda-4064-aaec-7b9a291403c7.jpg?v=1796704075",
+   "published_at": "2026-12-13T15:55:19-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T23:58:12Z"
+  },
   {
    "id": 11013533958428,
    "title": "Trinité Estate Red Blend Acaibo Sonoma County 2013",
