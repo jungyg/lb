@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:27:06Z",
+ "updated": "2026-12-13T14:30:07Z",
  "offer": {
   "handle": "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
   "collection": "homepage",
@@ -150,29 +150,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-13T13:38:59Z"
-  },
-  {
-   "id": 10988653052188,
-   "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
-   "handle": "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
-   "status": "other",
-   "available": true,
-   "price": 11.0,
-   "retail": 25.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000726",
-   "variant_id": 54623539822876,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15.jpg?v=1795652289",
-   "published_at": "2026-12-13T05:30:18-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T13:32:58Z"
   },
   {
    "id": 10980516069660,
