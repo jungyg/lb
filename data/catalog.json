@@ -1,12 +1,35 @@
 {
- "updated": "2026-12-13T20:25:27Z",
+ "updated": "2026-12-13T20:28:28Z",
  "offer": {
-  "handle": "delille-cellars-syrah-signature-yakima-valley-2018",
+  "handle": "delille-cellars-red-blend-doyenne-columbia-valley-2020",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10989839221020,
+   "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2022",
+   "handle": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022",
+   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 27.0,
+   "retail": 80.0,
+   "discount": 66,
+   "free_ship": null,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000657",
+   "variant_id": 54628411179292,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonFourFlagsRedMountain2022_2000657_LB_BottleShot.jpg?v=1796788174",
+   "published_at": "2026-12-13T12:27:07-08:00",
+   "tags": [
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T20:28:28Z"
+  },
   {
    "id": 11027421397276,
    "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2020",
@@ -97,30 +120,6 @@
    "variant_id": 54780097790236,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendDoyenneColumbiaValley2020_2000858_LB_BottleShot.jpg?v=1796789054",
    "published_at": "2026-12-13T12:17:24-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T20:22:28Z"
-  },
-  {
-   "id": 11027420807452,
-   "title": "DeLille Cellars Syrah Signature Yakima Valley 2018",
-   "handle": "delille-cellars-syrah-signature-yakima-valley-2018",
-   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2018",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000874",
-   "variant_id": 54780097429788,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2018_2000874_LB_BottleShot.jpg?v=1796789664",
-   "published_at": "2026-12-13T12:16:56-08:00",
    "tags": [
     "freeship:1",
     "status:dailyoffer"
