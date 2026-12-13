@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T20:51:29Z",
+ "updated": "2026-12-13T20:57:00Z",
  "offer": {
-  "handle": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020",
+  "handle": "trinite-estate-red-blend-acaibo-sonoma-county-2015",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -101,30 +101,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T20:28:28Z"
-  },
-  {
-   "id": 11027421397276,
-   "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2020",
-   "handle": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020",
-   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 27.0,
-   "retail": 108.0,
-   "discount": 75,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000849",
-   "variant_id": 54780098019612,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonFourFlagsRedMountain2020_2000849_LB_BottleShot.jpg?v=1796788101",
-   "published_at": "2026-12-13T12:23:38-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T20:25:27Z"
   },
   {
    "id": 10980516069660,
