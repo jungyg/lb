@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T05:55:50Z",
+ "updated": "2026-12-13T05:58:50Z",
  "offer": {
-  "handle": "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
+  "handle": "agricola-molino-ausario-barbaresco-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10837256438044,
+   "title": "Domaine Besson Chablis Mont de Milieu Premier Cru 2022",
+   "handle": "domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
+   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 32.0,
+   "retail": 65.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Domaine Besson",
+   "sku": "1008992",
+   "variant_id": 54106727088412,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1008992_LB_Bottleshot_2138aab6-e8ce-48e8-ad96-014ba31281ba.jpg?v=1797056422",
+   "published_at": "2026-12-12T21:57:58-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T05:58:50Z"
+  },
   {
    "id": 10958447935772,
    "title": "Vivera Etna Bianco 2024",
@@ -79,30 +103,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T05:38:00Z"
-  },
-  {
-   "id": 10978499035420,
-   "title": "Poderi Luigi Einaudi Barolo Terlo Vigna Costa Grimaldi 2015",
-   "handle": "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
-   "url": "https://lastbottlewines.com/products/poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2015,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014006",
-   "variant_id": 54571968921884,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/PoderiLuigiEinaudiBaroloTerloVignaCostaGrimaldi2015_1014006_LB_BottleShot.jpg?v=1796701573",
-   "published_at": "2026-12-12T21:22:43-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T05:22:56Z"
   },
   {
    "id": 10964412760348,
@@ -487,7 +487,7 @@
    "title": "Agricola Molino Ausario Barbaresco 2022",
    "handle": "agricola-molino-ausario-barbaresco-2022",
    "url": "https://lastbottlewines.com/products/agricola-molino-ausario-barbaresco-2022",
-   "status": "pdp",
+   "status": "dailyoffer",
    "available": true,
    "price": 35.0,
    "retail": 70.0,
@@ -502,6 +502,7 @@
    "published_at": "2026-08-24T11:57:49-07:00",
    "tags": [
     "freeship:1",
+    "status:dailyoffer",
     "status:pdp",
     "status:pdp_ad"
    ],
