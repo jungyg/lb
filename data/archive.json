@@ -1,6 +1,32 @@
 {
- "current": "chateau-la-dominique-saint-emilion-grand-cru-2016",
+ "current": "chateau-mont-thabor-chateauneuf-du-pape-2022",
  "offers": [
+  {
+   "ids": [
+    11026524700956
+   ],
+   "handles": [
+    "chateau-mont-thabor-chateauneuf-du-pape-2022"
+   ],
+   "first_seen": "2026-12-13T01:34:26Z",
+   "featured": [
+    "2026-12-13T02:34:41Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 36.0,
+   "retail": 60.0,
+   "discount": 40,
+   "title": "Château Mont Thabor Châteauneuf du Pape 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/chateau-mont-thabor-chateauneuf-du-pape-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_afcbbc28-b49b-42b5-928b-8a2525946a28.jpg?v=1795667506",
+   "sku": "1015539",
+   "free_ship": 1,
+   "published_at": "2026-12-12T17:31:51-08:00"
+  },
   {
    "ids": [
     10982385352988
@@ -13,7 +39,8 @@
     "2026-12-13T02:13:33Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 49.0,
@@ -53,30 +80,6 @@
    "sku": "2000443",
    "free_ship": 1,
    "published_at": "2026-12-12T16:51:21-08:00"
-  },
-  {
-   "ids": [
-    11026524700956
-   ],
-   "handles": [
-    "chateau-mont-thabor-chateauneuf-du-pape-2022"
-   ],
-   "first_seen": "2026-12-13T01:34:26Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 36.0,
-   "retail": 60.0,
-   "discount": 40,
-   "title": "Château Mont Thabor Châteauneuf du Pape 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/chateau-mont-thabor-chateauneuf-du-pape-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_afcbbc28-b49b-42b5-928b-8a2525946a28.jpg?v=1795667506",
-   "sku": "1015539",
-   "free_ship": 1,
-   "published_at": "2026-12-12T17:31:51-08:00"
   },
   {
    "ids": [
