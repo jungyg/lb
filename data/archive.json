@@ -1,5 +1,5 @@
 {
- "current": "g-g-lurton-cabernet-sauvignon-sonoma-county-2019",
+ "current": "trinite-estate-red-blend-acaibo-sonoma-county-2013",
  "offers": [
   {
    "ids": [
@@ -9,7 +9,9 @@
     "trinite-estate-red-blend-acaibo-sonoma-county-2013"
    ],
    "first_seen": "2026-12-13T23:10:53Z",
-   "featured": [],
+   "featured": [
+    "2026-12-13T23:43:16Z"
+   ],
    "statuses": [
     "dailyoffer"
    ],

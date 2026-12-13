@@ -1,6 +1,6 @@
 {
  "bottle": {
-  "handle": "g-g-lurton-cabernet-sauvignon-sonoma-county-2019",
+  "handle": "trinite-estate-red-blend-acaibo-sonoma-county-2013",
   "sent": {
    "bevan-cellars-pinot-noir-petaluma-gap-2022": "2026-12-13T03:01:41Z",
    "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024": "2026-12-13T04:10:49Z",
@@ -18,12 +18,9 @@
    "domaine-besson-chablis-mont-de-milieu-premier-cru-2022": "2026-12-13T13:29:58Z",
    "domaine-jean-marc-bernhard-riesling-wineck-schlossberg-grand-cru-alsace-2022": "2026-12-13T06:43:55Z",
    "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023": "2026-12-13T15:39:08Z",
-   "benoit-chauveau-silex-coteaux-du-giennois-blanc-2024": "2026-12-12T22:01:13Z",
-   "alphonse-mellot-edmond-sancerre-2023": "2026-12-12T22:16:14Z",
    "seckinger-grauburgunder-vom-kalkstein-pfalz-2022": "2026-12-13T09:11:19Z",
    "eichenstein-gloria-dei-cuvee-mitterberg-2024": "2026-12-13T15:36:09Z",
    "champagne-sleeper-brut-grand-cru-nv": "2026-12-13T15:21:12Z",
-   "kapcsandy-cabernet-franc-rapszodia-yountville-napa-valley-2022": "2026-12-12T23:01:15Z",
    "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021": "2026-12-13T11:41:37Z",
    "lamborn-family-cabernet-sauvignon-bianchini-vineyards-atlas-peak-napa-valley-2023": "2026-12-13T07:19:52Z",
    "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021": "2026-12-13T15:57:11Z",
@@ -51,7 +48,8 @@
    "delille-cellars-syrah-signature-yakima-valley-2019": "2026-12-13T20:31:26Z",
    "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020": "2026-12-13T20:51:29Z",
    "trinite-estate-red-blend-acaibo-sonoma-county-2015": "2026-12-13T20:57:00Z",
-   "g-g-lurton-cabernet-sauvignon-sonoma-county-2019": "2026-12-13T21:21:08Z"
+   "g-g-lurton-cabernet-sauvignon-sonoma-county-2019": "2026-12-13T21:21:08Z",
+   "trinite-estate-red-blend-acaibo-sonoma-county-2013": "2026-12-13T23:43:16Z"
   }
  },
  "bubbles": {
