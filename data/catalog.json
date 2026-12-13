@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:26:29Z",
+ "updated": "2026-12-13T09:29:26Z",
  "offer": {
   "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
   "collection": "homepage",
@@ -149,29 +149,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-13T08:50:12Z"
-  },
-  {
-   "id": 10979816046876,
-   "title": "Seckinger Grauburgunder Vom Kalkstein Pfalz 2022",
-   "handle": "seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
-   "url": "https://lastbottlewines.com/products/seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
-   "status": "other",
-   "available": true,
-   "price": 12.0,
-   "retail": 30.0,
-   "discount": 60,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000355",
-   "variant_id": 54574849294620,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_ae70f515-b3c8-4ce8-aeea-d90fca9a1ac7.jpg?v=1796161500",
-   "published_at": "2026-12-13T00:43:30-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T08:44:13Z"
   },
   {
    "id": 10980516069660,
