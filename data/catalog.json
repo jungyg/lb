@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:32:42Z",
+ "updated": "2026-12-13T12:35:40Z",
  "offer": {
   "handle": "campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
   "collection": "homepage",
@@ -7,6 +7,32 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10705890902300,
+   "title": "Agricola Molino Ausario Barbaresco 2022",
+   "handle": "agricola-molino-ausario-barbaresco-2022",
+   "url": "https://lastbottlewines.com/products/agricola-molino-ausario-barbaresco-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 35.0,
+   "retail": 70.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011482",
+   "variant_id": 53556261519644,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011482-668719_70caa3de-8205-41ab-8735-45ff94da22c1.jpg?v=1797055902",
+   "published_at": "2026-12-13T04:33:05-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-13T12:35:40Z"
+  },
   {
    "id": 10964412760348,
    "title": "Baglio Di Pianetto Rosso Contrada Santo Spirito Etna 2024",
@@ -109,7 +135,7 @@
    "title": "La Fortuna Brunello di Montalcino Riserva 2019",
    "handle": "la-fortuna-brunello-di-montalcino-riserva-2019",
    "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-riserva-2019",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 89.0,
    "retail": 150.0,
@@ -123,8 +149,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_016bf291-5899-45cc-b1e1-cd4ce1d93e5f.jpg?v=1797056027",
    "published_at": "2026-12-13T03:48:19-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T11:50:38Z"
   },
