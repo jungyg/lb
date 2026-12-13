@@ -1,5 +1,5 @@
 {
- "current": "chateau-rauzan-gassies-margaux-2016",
+ "current": "bevan-cellars-pinot-noir-petaluma-gap-2022",
  "offers": [
   {
    "ids": [
@@ -16,7 +16,8 @@
    ],
    "statuses": [
     "dailyoffer",
-    "pdp"
+    "pdp",
+    "other"
    ],
    "marathon": false,
    "price": 79.0,
@@ -1025,7 +1026,8 @@
    ],
    "first_seen": "2026-12-12T17:21:47Z",
    "featured": [
-    "2026-12-12T18:12:52Z"
+    "2026-12-12T18:12:52Z",
+    "2026-12-13T03:01:41Z"
    ],
    "statuses": [
     "dailyoffer",
