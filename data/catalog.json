@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-13T20:34:26Z",
+ "updated": "2026-12-13T20:37:29Z",
  "offer": {
-  "handle": "delille-cellars-syrah-signature-yakima-valley-2019",
+  "handle": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11013533925660,
+   "title": "G&C Lurton Cabernet Sauvignon Sonoma County 2019",
+   "handle": "g-g-lurton-cabernet-sauvignon-sonoma-county-2019",
+   "url": "https://lastbottlewines.com/products/g-g-lurton-cabernet-sauvignon-sonoma-county-2019",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 14.0,
+   "retail": 45.0,
+   "discount": 69,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000757",
+   "variant_id": 54715788329244,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_25f76a02-5140-46d6-8269-5b8340cd59cb.jpg?v=1796444648",
+   "published_at": "2026-12-13T12:36:40-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T20:37:29Z"
+  },
+  {
+   "id": 11013533991196,
+   "title": "Trinité Estate Red Blend Acaibo Sonoma County 2015",
+   "handle": "trinite-estate-red-blend-acaibo-sonoma-county-2015",
+   "url": "https://lastbottlewines.com/products/trinite-estate-red-blend-acaibo-sonoma-county-2015",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 21.0,
+   "retail": 79.0,
+   "discount": 73,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000761",
+   "variant_id": 54715788394780,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/trinite_15-2.jpg?v=1797192148",
+   "published_at": "2026-12-13T12:34:57-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T20:37:29Z"
+  },
   {
    "id": 10989839188252,
    "title": "DeLille Cellars White Blend Chaleur Blanc Columbia Valley 2024",
@@ -77,54 +125,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T20:25:27Z"
-  },
-  {
-   "id": 11027421102364,
-   "title": "DeLille Cellars Red Blend Le Colosse Yakima Valley 2019",
-   "handle": "delille-cellars-red-blend-le-colosse-yakima-valley-2019",
-   "url": "https://lastbottlewines.com/products/delille-cellars-red-blend-le-colosse-yakima-valley-2019",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 25.0,
-   "retail": 65.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000861",
-   "variant_id": 54780097724700,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendLeColosseYakimaValley2019_2000861_LB_BottleShot.jpg?v=1796789180",
-   "published_at": "2026-12-13T12:20:06-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T20:22:28Z"
-  },
-  {
-   "id": 11027420840220,
-   "title": "DeLille Cellars Syrah Signature Yakima Valley 2019",
-   "handle": "delille-cellars-syrah-signature-yakima-valley-2019",
-   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2019",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000875",
-   "variant_id": 54780097462556,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2019_2000875_LB_BottleShot.jpg?v=1796789719",
-   "published_at": "2026-12-13T12:18:37-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T20:22:28Z"
   },
   {
    "id": 10980516069660,

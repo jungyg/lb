@@ -1,6 +1,54 @@
 {
- "current": "delille-cellars-syrah-signature-yakima-valley-2019",
+ "current": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022",
  "offers": [
+  {
+   "ids": [
+    11013533991196
+   ],
+   "handles": [
+    "trinite-estate-red-blend-acaibo-sonoma-county-2015"
+   ],
+   "first_seen": "2026-12-13T20:37:29Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 21.0,
+   "retail": 79.0,
+   "discount": 73,
+   "title": "Trinité Estate Red Blend Acaibo Sonoma County 2015",
+   "vintage": 2015,
+   "url": "https://lastbottlewines.com/products/trinite-estate-red-blend-acaibo-sonoma-county-2015",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/trinite_15-2.jpg?v=1797192148",
+   "sku": "2000761",
+   "free_ship": 1,
+   "published_at": "2026-12-13T12:34:57-08:00"
+  },
+  {
+   "ids": [
+    11013533925660
+   ],
+   "handles": [
+    "g-g-lurton-cabernet-sauvignon-sonoma-county-2019"
+   ],
+   "first_seen": "2026-12-13T20:37:29Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 14.0,
+   "retail": 45.0,
+   "discount": 69,
+   "title": "G&C Lurton Cabernet Sauvignon Sonoma County 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/g-g-lurton-cabernet-sauvignon-sonoma-county-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_25f76a02-5140-46d6-8269-5b8340cd59cb.jpg?v=1796444648",
+   "sku": "2000757",
+   "free_ship": 1,
+   "published_at": "2026-12-13T12:36:40-08:00"
+  },
   {
    "ids": [
     11027420840220
@@ -408,7 +456,8 @@
    ],
    "first_seen": "2026-12-13T18:03:34Z",
    "featured": [
-    "2026-12-13T18:06:34Z"
+    "2026-12-13T18:06:34Z",
+    "2026-12-13T20:37:29Z"
    ],
    "statuses": [
     "dailyoffer",
