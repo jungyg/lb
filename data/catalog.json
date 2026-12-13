@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T15:24:11Z",
+ "updated": "2026-12-13T15:27:11Z",
  "offer": {
-  "handle": "champagne-sleeper-brut-grand-cru-nv",
+  "handle": "vivera-etna-bianco-2024",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11031224090908,
+   "title": "Mi Sueño Cabernet Sauvignon Dos Sueños Vineyard Rutherford Napa Valley 2021",
+   "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+   "url": "https://lastbottlewines.com/products/mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 42.0,
+   "retail": 125.0,
+   "discount": 66,
+   "free_ship": 1,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000900",
+   "variant_id": 54803602997532,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_0ffc52b1-339f-4983-8d6d-3ed234ce62ad.jpg?v=1796338119",
+   "published_at": "2026-12-13T07:26:43-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T15:27:11Z"
+  },
   {
    "id": 9658990657820,
    "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2021",
@@ -108,7 +132,7 @@
    "title": "Champagne Sleeper Brut Grand Cru NV",
    "handle": "champagne-sleeper-brut-grand-cru-nv",
    "url": "https://lastbottlewines.com/products/champagne-sleeper-brut-grand-cru-nv",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 49.0,
    "retail": 120.0,
@@ -123,8 +147,7 @@
    "published_at": "2026-12-13T06:49:16-08:00",
    "tags": [
     "display:no-seo",
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T14:51:07Z"
   },
