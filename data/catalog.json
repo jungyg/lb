@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:07:44Z",
+ "updated": "2026-12-13T03:10:45Z",
  "offer": {
   "handle": "bevan-cellars-pinot-noir-petaluma-gap-2022",
   "collection": "homepage",
@@ -149,29 +149,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-13T02:52:42Z"
-  },
-  {
-   "id": 10936508088604,
-   "title": "Château Rauzan-Gassies Margaux 2016",
-   "handle": "chateau-rauzan-gassies-margaux-2016",
-   "url": "https://lastbottlewines.com/products/chateau-rauzan-gassies-margaux-2016",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 150.0,
-   "discount": 47,
-   "free_ship": 1,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013837",
-   "variant_id": 54413081903388,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Chateau_Rauzan-Gassies_Margaux_2016_1013837_LB_BottleShot.jpg?v=1791213027",
-   "published_at": "2026-12-12T17:48:01-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T01:49:34Z"
   },
   {
    "id": 10980516069660,
