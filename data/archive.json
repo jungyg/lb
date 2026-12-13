@@ -1,6 +1,32 @@
 {
- "current": "trinite-estate-red-blend-acaibo-sonoma-county-2015",
+ "current": "g-g-lurton-cabernet-sauvignon-sonoma-county-2019",
  "offers": [
+  {
+   "ids": [
+    11013533925660
+   ],
+   "handles": [
+    "g-g-lurton-cabernet-sauvignon-sonoma-county-2019"
+   ],
+   "first_seen": "2026-12-13T20:37:29Z",
+   "featured": [
+    "2026-12-13T21:21:08Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 14.0,
+   "retail": 45.0,
+   "discount": 69,
+   "title": "G&C Lurton Cabernet Sauvignon Sonoma County 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/g-g-lurton-cabernet-sauvignon-sonoma-county-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_25f76a02-5140-46d6-8269-5b8340cd59cb.jpg?v=1796444648",
+   "sku": "2000757",
+   "free_ship": 1,
+   "published_at": "2026-12-13T12:36:40-08:00"
+  },
   {
    "ids": [
     11013533991196
@@ -52,30 +78,6 @@
    "sku": "2000849",
    "free_ship": 1,
    "published_at": "2026-12-13T12:23:38-08:00"
-  },
-  {
-   "ids": [
-    11013533925660
-   ],
-   "handles": [
-    "g-g-lurton-cabernet-sauvignon-sonoma-county-2019"
-   ],
-   "first_seen": "2026-12-13T20:37:29Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 14.0,
-   "retail": 45.0,
-   "discount": 69,
-   "title": "G&C Lurton Cabernet Sauvignon Sonoma County 2019",
-   "vintage": 2019,
-   "url": "https://lastbottlewines.com/products/g-g-lurton-cabernet-sauvignon-sonoma-county-2019",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_25f76a02-5140-46d6-8269-5b8340cd59cb.jpg?v=1796444648",
-   "sku": "2000757",
-   "free_ship": 1,
-   "published_at": "2026-12-13T12:36:40-08:00"
   },
   {
    "ids": [

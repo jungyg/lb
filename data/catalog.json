@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T21:18:07Z",
+ "updated": "2026-12-13T21:21:08Z",
  "offer": {
-  "handle": "trinite-estate-red-blend-acaibo-sonoma-county-2015",
+  "handle": "g-g-lurton-cabernet-sauvignon-sonoma-county-2019",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -25,30 +25,6 @@
    "variant_id": 54715788329244,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-08_25f76a02-5140-46d6-8269-5b8340cd59cb.jpg?v=1796444648",
    "published_at": "2026-12-13T12:36:40-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T20:37:29Z"
-  },
-  {
-   "id": 11013533991196,
-   "title": "Trinité Estate Red Blend Acaibo Sonoma County 2015",
-   "handle": "trinite-estate-red-blend-acaibo-sonoma-county-2015",
-   "url": "https://lastbottlewines.com/products/trinite-estate-red-blend-acaibo-sonoma-county-2015",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 21.0,
-   "retail": 79.0,
-   "discount": 73,
-   "free_ship": 1,
-   "vintage": 2015,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000761",
-   "variant_id": 54715788394780,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/trinite_15-2.jpg?v=1797192148",
-   "published_at": "2026-12-13T12:34:57-08:00",
    "tags": [
     "freeship:1",
     "status:dailyoffer"
