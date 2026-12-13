@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T07:13:49Z",
+ "updated": "2026-12-13T07:16:51Z",
  "offer": {
-  "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
+  "handle": "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2021",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10981353685276,
+   "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
+   "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+   "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 23.0,
+   "retail": 65.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000454",
+   "variant_id": 54581422227740,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
+   "published_at": "2026-12-12T23:14:30-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T07:16:51Z"
+  },
   {
    "id": 10988653052188,
    "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
@@ -108,7 +132,7 @@
    "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
    "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 49.0,
    "retail": 125.0,
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-24_3e53744e-64fa-4207-bddf-a79c8c580c59.jpg?v=1797100056",
    "published_at": "2026-12-12T22:43:01-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T06:43:55Z"
   },
