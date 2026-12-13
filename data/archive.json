@@ -1,6 +1,32 @@
 {
- "current": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022",
+ "current": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020",
  "offers": [
+  {
+   "ids": [
+    11027421397276
+   ],
+   "handles": [
+    "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020"
+   ],
+   "first_seen": "2026-12-13T20:25:27Z",
+   "featured": [
+    "2026-12-13T20:51:29Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 27.0,
+   "retail": 108.0,
+   "discount": 75,
+   "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonFourFlagsRedMountain2020_2000849_LB_BottleShot.jpg?v=1796788101",
+   "sku": "2000849",
+   "free_ship": 1,
+   "published_at": "2026-12-13T12:23:38-08:00"
+  },
   {
    "ids": [
     11013533991196
@@ -100,30 +126,6 @@
    "sku": "2000858",
    "free_ship": 1,
    "published_at": "2026-12-13T12:17:24-08:00"
-  },
-  {
-   "ids": [
-    11027421397276
-   ],
-   "handles": [
-    "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020"
-   ],
-   "first_seen": "2026-12-13T20:25:27Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 27.0,
-   "retail": 108.0,
-   "discount": 75,
-   "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2020",
-   "vintage": 2020,
-   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonFourFlagsRedMountain2020_2000849_LB_BottleShot.jpg?v=1796788101",
-   "sku": "2000849",
-   "free_ship": 1,
-   "published_at": "2026-12-13T12:23:38-08:00"
   },
   {
    "ids": [

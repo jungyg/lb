@@ -1,6 +1,6 @@
 {
  "bottle": {
-  "handle": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022",
+  "handle": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020",
   "sent": {
    "bevan-cellars-pinot-noir-petaluma-gap-2022": "2026-12-13T03:01:41Z",
    "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024": "2026-12-13T04:10:49Z",
@@ -11,7 +11,6 @@
    "cupano-brunello-di-montalcino-2020": "2026-12-13T15:00:16Z",
    "baglio-di-pianetto-rosso-contrada-santo-spirito-etna-2024": "2026-12-13T14:57:08Z",
    "poderi-luigi-einaudi-barolo-terlo-vigna-costa-grimaldi-2015": "2026-12-13T05:52:51Z",
-   "tassi-brunello-di-montalcino-2021": "2026-12-12T20:43:12Z",
    "agricola-molino-ausario-barbaresco-2022": "2026-12-13T15:15:10Z",
    "grasso-tiziano-barolo-briccolina-2019": "2026-12-13T06:07:57Z",
    "la-fortuna-brunello-di-montalcino-riserva-2019": "2026-12-13T14:39:05Z",
@@ -49,7 +48,8 @@
    "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2022": "2026-12-13T20:22:28Z",
    "delille-cellars-syrah-signature-yakima-valley-2018": "2026-12-13T20:25:27Z",
    "delille-cellars-red-blend-doyenne-columbia-valley-2020": "2026-12-13T20:28:28Z",
-   "delille-cellars-syrah-signature-yakima-valley-2019": "2026-12-13T20:31:26Z"
+   "delille-cellars-syrah-signature-yakima-valley-2019": "2026-12-13T20:31:26Z",
+   "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020": "2026-12-13T20:51:29Z"
   }
  },
  "bubbles": {
