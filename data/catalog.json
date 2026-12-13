@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T06:13:57Z",
+ "updated": "2026-12-13T06:16:54Z",
  "offer": {
-  "handle": "grasso-tiziano-barolo-briccolina-2019",
+  "handle": "champagne-sleeper-brut-grand-cru-nv",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10982385647900,
+   "title": "Hiller Grüner Veltliner Reserve Old Vines Niederösterreich 2023",
+   "handle": "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
+   "url": "https://lastbottlewines.com/products/hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 39.0,
+   "retail": 70.0,
+   "discount": 44,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015427",
+   "variant_id": 54597752783132,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-17_7d745517-8f61-4a76-b378-aa7fe0deaa17.jpg?v=1797056625",
+   "published_at": "2026-12-12T22:15:53-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T06:16:54Z"
+  },
   {
    "id": 10958674100508,
    "title": "Domaine Jean-Marc Bernhard Riesling Wineck-Schlossberg Grand Cru Alsace 2022",
@@ -103,30 +127,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T05:46:52Z"
-  },
-  {
-   "id": 10979820831004,
-   "title": "Grasso Tiziano Barolo Briccolina 2019",
-   "handle": "grasso-tiziano-barolo-briccolina-2019",
-   "url": "https://lastbottlewines.com/products/grasso-tiziano-barolo-briccolina-2019",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 40.0,
-   "retail": 125.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000389",
-   "variant_id": 54574860632348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-19.jpg?v=1796093544",
-   "published_at": "2026-12-12T21:36:50-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T05:38:00Z"
   },
   {
    "id": 10980516069660,
