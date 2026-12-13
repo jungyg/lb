@@ -1,12 +1,10 @@
 {
  "bottle": {
-  "handle": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022",
+  "handle": "delille-cellars-syrah-signature-yakima-valley-2017",
   "sent": {
    "bevan-cellars-pinot-noir-petaluma-gap-2022": "2026-12-13T03:01:41Z",
    "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024": "2026-12-13T04:10:49Z",
-   "etude-pinot-noir-grace-benoist-ranch-carneros-napa-valley-2018-magnum-1-5l": "2026-12-12T18:27:57Z",
    "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023": "2026-12-13T14:21:07Z",
-   "gary-farrell-pinot-noir-terra-de-promissio-vineyard-petaluma-gap-2023": "2026-12-12T18:52:03Z",
    "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024": "2026-12-13T16:21:25Z",
    "alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023": "2026-12-12T19:19:03Z",
    "campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022": "2026-12-13T14:36:06Z",
@@ -45,7 +43,8 @@
    "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024": "2026-12-13T17:00:21Z",
    "delille-cellars-rose-columbia-valley-2022": "2026-12-13T18:00:35Z",
    "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2019": "2026-12-13T18:03:34Z",
-   "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022": "2026-12-13T18:06:34Z"
+   "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022": "2026-12-13T18:06:34Z",
+   "delille-cellars-syrah-signature-yakima-valley-2017": "2026-12-13T19:08:00Z"
   }
  },
  "bubbles": {

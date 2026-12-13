@@ -1,6 +1,56 @@
 {
- "current": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022",
+ "current": "delille-cellars-syrah-signature-yakima-valley-2017",
  "offers": [
+  {
+   "ids": [
+    11027421298972
+   ],
+   "handles": [
+    "delille-cellars-chardonnay-red-willow-vineyard-yakima-valley-2022"
+   ],
+   "first_seen": "2026-12-13T19:08:00Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 12.0,
+   "retail": 50.0,
+   "discount": 76,
+   "title": "DeLille Cellars Chardonnay Red Willow Vineyard Yakima Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/delille-cellars-chardonnay-red-willow-vineyard-yakima-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsChardonnayRedWillowVineyardYakimaValley2022_2000853_LB_BottleShot.jpg?v=1796788361",
+   "sku": "2000853",
+   "free_ship": 1,
+   "published_at": "2026-12-13T11:05:01-08:00"
+  },
+  {
+   "ids": [
+    11027420872988
+   ],
+   "handles": [
+    "delille-cellars-syrah-signature-yakima-valley-2017"
+   ],
+   "first_seen": "2026-12-13T18:03:34Z",
+   "featured": [
+    "2026-12-13T19:08:00Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "title": "DeLille Cellars Syrah Signature Yakima Valley 2017",
+   "vintage": 2017,
+   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2017",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2017_2000873_LB_BottleShot.jpg?v=1796789598",
+   "sku": "2000873",
+   "free_ship": 1,
+   "published_at": "2026-12-13T10:03:28-08:00"
+  },
   {
    "ids": [
     11027421135132
@@ -85,7 +135,8 @@
     "2026-12-13T18:06:34Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 27.0,
@@ -148,30 +199,6 @@
    "sku": "2000863",
    "free_ship": 1,
    "published_at": "2026-12-13T10:01:10-08:00"
-  },
-  {
-   "ids": [
-    11027420872988
-   ],
-   "handles": [
-    "delille-cellars-syrah-signature-yakima-valley-2017"
-   ],
-   "first_seen": "2026-12-13T18:03:34Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "title": "DeLille Cellars Syrah Signature Yakima Valley 2017",
-   "vintage": 2017,
-   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2017",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2017_2000873_LB_BottleShot.jpg?v=1796789598",
-   "sku": "2000873",
-   "free_ship": 1,
-   "published_at": "2026-12-13T10:03:28-08:00"
   },
   {
    "ids": [
