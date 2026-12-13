@@ -1,6 +1,32 @@
 {
- "current": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+ "current": "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
  "offers": [
+  {
+   "ids": [
+    10988653052188
+   ],
+   "handles": [
+    "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml"
+   ],
+   "first_seen": "2026-12-12T23:01:15Z",
+   "featured": [
+    "2026-12-13T00:10:25Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 11.0,
+   "retail": 25.0,
+   "discount": 56,
+   "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15.jpg?v=1795652289",
+   "sku": "2000726",
+   "free_ship": 1,
+   "published_at": "2026-12-12T15:00:35-08:00"
+  },
   {
    "ids": [
     11031224090908
@@ -126,30 +152,6 @@
    "sku": "1012920",
    "free_ship": 1,
    "published_at": "2026-12-12T15:24:18-08:00"
-  },
-  {
-   "ids": [
-    10988653052188
-   ],
-   "handles": [
-    "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml"
-   ],
-   "first_seen": "2026-12-12T23:01:15Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 11.0,
-   "retail": 25.0,
-   "discount": 56,
-   "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
-   "vintage": 2019,
-   "url": "https://lastbottlewines.com/products/storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15.jpg?v=1795652289",
-   "sku": "2000726",
-   "free_ship": 1,
-   "published_at": "2026-12-12T15:00:35-08:00"
   },
   {
    "ids": [
