@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:10:45Z",
+ "updated": "2026-12-13T03:13:54Z",
  "offer": {
   "handle": "bevan-cellars-pinot-noir-petaluma-gap-2022",
   "collection": "homepage",
@@ -126,29 +126,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T03:01:41Z"
-  },
-  {
-   "id": 10941575332124,
-   "title": "Domaine Philippe Livera En Champs Gevrey-Chambertin 2023",
-   "handle": "domaine-philippe-livera-en-champs-gevrey-chambertin-2023",
-   "url": "https://lastbottlewines.com/products/domaine-philippe-livera-en-champs-gevrey-chambertin-2023",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 112.0,
-   "discount": 29,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000443",
-   "variant_id": 54426763297052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_2_37b60947-4458-4506-afde-7e6918cf8e69.jpg?v=1797105399",
-   "published_at": "2026-12-12T18:50:50-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T02:52:42Z"
   },
   {
    "id": 10980516069660,
