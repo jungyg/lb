@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T10:41:28Z",
+ "updated": "2026-12-13T10:44:28Z",
  "offer": {
-  "handle": "baglio-di-pianetto-rosso-contrada-santo-spirito-etna-2024",
+  "handle": "agricola-molino-ausario-barbaresco-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10982385647900,
+   "title": "Hiller Grüner Veltliner Reserve Old Vines Niederösterreich 2023",
+   "handle": "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
+   "url": "https://lastbottlewines.com/products/hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 39.0,
+   "retail": 70.0,
+   "discount": 44,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015427",
+   "variant_id": 54597752783132,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-17_7d745517-8f61-4a76-b378-aa7fe0deaa17.jpg?v=1797056625",
+   "published_at": "2026-12-13T02:44:26-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T10:44:28Z"
+  },
   {
    "id": 10837256438044,
    "title": "Domaine Besson Chablis Mont de Milieu Premier Cru 2022",
@@ -111,7 +135,7 @@
    "title": "Baglio Di Pianetto Rosso Contrada Santo Spirito Etna 2024",
    "handle": "baglio-di-pianetto-rosso-contrada-santo-spirito-etna-2024",
    "url": "https://lastbottlewines.com/products/baglio-di-pianetto-rosso-contrada-santo-spirito-etna-2024",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 27.0,
    "retail": 55.0,
@@ -125,8 +149,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-9_3_2b562462-86b6-4929-ac48-515d3a515963.jpg?v=1797054640",
    "published_at": "2026-12-13T02:09:08-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T10:11:27Z"
   },
