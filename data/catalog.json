@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:46:52Z",
+ "updated": "2026-12-13T05:49:50Z",
  "offer": {
   "handle": "baglio-di-pianetto-rosso-contrada-santo-spirito-etna-2024",
   "collection": "homepage",
@@ -127,29 +127,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-13T05:07:50Z"
-  },
-  {
-   "id": 10786941731100,
-   "title": "Roberto Voerzio Nebbiolo Langhe 2023",
-   "handle": "roberto-voerzio-nebbiolo-langhe-2023",
-   "url": "https://lastbottlewines.com/products/roberto-voerzio-nebbiolo-langhe-2023",
-   "status": "other",
-   "available": true,
-   "price": 30.0,
-   "retail": 60.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012258",
-   "variant_id": 53962137633052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Roberto_Voerzio_1012258_LB_BottleShot.jpg?v=1780676870",
-   "published_at": "2026-12-12T20:11:40-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T04:13:50Z"
   },
   {
    "id": 10980516069660,
