@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T04:10:49Z",
+ "updated": "2026-12-13T04:13:50Z",
  "offer": {
-  "handle": "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
+  "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10786941731100,
+   "title": "Roberto Voerzio Nebbiolo Langhe 2023",
+   "handle": "roberto-voerzio-nebbiolo-langhe-2023",
+   "url": "https://lastbottlewines.com/products/roberto-voerzio-nebbiolo-langhe-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 30.0,
+   "retail": 60.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012258",
+   "variant_id": 53962137633052,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Roberto_Voerzio_1012258_LB_BottleShot.jpg?v=1780676870",
+   "published_at": "2026-12-12T20:11:40-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T04:13:50Z"
+  },
   {
    "id": 11026512609564,
    "title": "Campo alla Comete Torre alla Comete Bolgheri Superiore 2022",
@@ -97,30 +121,6 @@
    "variant_id": 54581422227740,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
    "published_at": "2026-12-12T19:02:20-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T03:04:43Z"
-  },
-  {
-   "id": 10938535182620,
-   "title": "Furthermore Wines Rosé of Pinot Noir Russian River Valley 2024",
-   "handle": "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
-   "url": "https://lastbottlewines.com/products/furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 13.0,
-   "retail": 32.0,
-   "discount": 59,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000230",
-   "variant_id": 54418775277852,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-2_1_ad649709-071a-4617-8624-ac2158650b47.jpg?v=1797052515",
-   "published_at": "2026-12-12T19:02:17-08:00",
    "tags": [
     "freeship:1",
     "status:dailyoffer"
