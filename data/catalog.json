@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T06:04:54Z",
+ "updated": "2026-12-13T06:07:57Z",
  "offer": {
-  "handle": "agricola-molino-ausario-barbaresco-2022",
+  "handle": "grasso-tiziano-barolo-briccolina-2019",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10958674100508,
+   "title": "Domaine Jean-Marc Bernhard Riesling Wineck-Schlossberg Grand Cru Alsace 2022",
+   "handle": "domaine-jean-marc-bernhard-riesling-wineck-schlossberg-grand-cru-alsace-2022",
+   "url": "https://lastbottlewines.com/products/domaine-jean-marc-bernhard-riesling-wineck-schlossberg-grand-cru-alsace-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 35.0,
+   "retail": 68.0,
+   "discount": 49,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015257",
+   "variant_id": 54475794186524,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Domaine_Jean-Marc_Bernhard_Riesling_Wineck-Schlossberg_Grand_Cru_2019_LBOZ6G42_BottleShot.jpg?v=1796166022",
+   "published_at": "2026-12-12T22:06:21-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T06:07:57Z"
+  },
   {
    "id": 10837256438044,
    "title": "Domaine Besson Chablis Mont de Milieu Premier Cru 2022",
@@ -464,7 +488,7 @@
    "title": "Agricola Molino Ausario Barbaresco 2022",
    "handle": "agricola-molino-ausario-barbaresco-2022",
    "url": "https://lastbottlewines.com/products/agricola-molino-ausario-barbaresco-2022",
-   "status": "dailyoffer",
+   "status": "pdp",
    "available": true,
    "price": 35.0,
    "retail": 70.0,
@@ -479,7 +503,6 @@
    "published_at": "2026-08-24T11:57:49-07:00",
    "tags": [
     "freeship:1",
-    "status:dailyoffer",
     "status:pdp",
     "status:pdp_ad"
    ],
