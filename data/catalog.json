@@ -1,35 +1,59 @@
 {
- "updated": "2026-12-13T16:15:15Z",
+ "updated": "2026-12-13T16:18:17Z",
  "offer": {
-  "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
+  "handle": "roberto-voerzio-nebbiolo-langhe-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
   {
-   "id": 10979820831004,
-   "title": "Grasso Tiziano Barolo Briccolina 2019",
-   "handle": "grasso-tiziano-barolo-briccolina-2019",
-   "url": "https://lastbottlewines.com/products/grasso-tiziano-barolo-briccolina-2019",
+   "id": 10962871157020,
+   "title": "La Fortuna Brunello di Montalcino Riserva 2019",
+   "handle": "la-fortuna-brunello-di-montalcino-riserva-2019",
+   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-riserva-2019",
    "status": "dailyoffer",
-   "available": false,
-   "price": 40.0,
-   "retail": 125.0,
-   "discount": 68,
+   "available": true,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
    "free_ship": 1,
    "vintage": 2019,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000389",
-   "variant_id": 54574860632348,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-19.jpg?v=1796093544",
-   "published_at": "2026-12-13T08:04:23-08:00",
+   "sku": "1013760",
+   "variant_id": 54490396524828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_016bf291-5899-45cc-b1e1-cd4ce1d93e5f.jpg?v=1797056027",
+   "published_at": "2026-12-13T08:16:40-08:00",
    "tags": [
     "freeship:1",
     "status:dailyoffer"
    ],
-   "first_seen": "2026-12-13T16:06:11Z"
+   "first_seen": "2026-12-13T16:18:17Z"
+  },
+  {
+   "id": 10786941731100,
+   "title": "Roberto Voerzio Nebbiolo Langhe 2023",
+   "handle": "roberto-voerzio-nebbiolo-langhe-2023",
+   "url": "https://lastbottlewines.com/products/roberto-voerzio-nebbiolo-langhe-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 30.0,
+   "retail": 60.0,
+   "discount": 50,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1012258",
+   "variant_id": 53962137633052,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Roberto_Voerzio_1012258_LB_BottleShot.jpg?v=1780676870",
+   "published_at": "2026-12-13T08:15:37-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T16:18:17Z"
   },
   {
    "id": 11081874604316,
