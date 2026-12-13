@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:24:20Z",
+ "updated": "2026-12-13T16:27:21Z",
  "offer": {
   "handle": "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
   "collection": "homepage",
@@ -126,30 +126,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T15:36:09Z"
-  },
-  {
-   "id": 11031224090908,
-   "title": "Mi Sueño Cabernet Sauvignon Dos Sueños Vineyard Rutherford Napa Valley 2021",
-   "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
-   "url": "https://lastbottlewines.com/products/mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 42.0,
-   "retail": 125.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000900",
-   "variant_id": 54803602997532,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-26_0ffc52b1-339f-4983-8d6d-3ed234ce62ad.jpg?v=1796338119",
-   "published_at": "2026-12-13T07:26:43-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T15:27:11Z"
   },
   {
    "id": 10980516069660,
