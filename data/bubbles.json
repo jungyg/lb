@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:30:30Z",
+ "updated": "2026-12-13T17:33:35Z",
  "offer": {
   "handle": "champagne-franck-pascal-fluence-brut-nature-nv-disg-june-2024",
   "collection": "homepage",
@@ -7,6 +7,31 @@
   "available": true
  },
  "products": [
+  {
+   "id": 14932095172977,
+   "title": "Champagne Paul Launois Blanc de Blancs Composition #7 Extra Brut Grand Cru NV",
+   "handle": "champagne-paul-launois-blanc-de-blancs-composition-7-extra-brut-grand-cru-nv",
+   "url": "https://lastbubbles.com/products/champagne-paul-launois-blanc-de-blancs-composition-7-extra-brut-grand-cru-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 69.0,
+   "retail": 95.0,
+   "discount": 27,
+   "free_ship": 3,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1008651",
+   "variant_id": 52099051159921,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/PaulLaunois_1008651_BottleShot.jpg?v=1741648716",
+   "published_at": "2026-12-13T09:31:26-08:00",
+   "tags": [
+    "freeship:3",
+    "last-bottle-credit-awarded",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T17:33:35Z"
+  },
   {
    "id": 14945363263857,
    "title": "Champagne Franck Pascal Fluence Brut Nature NV",
