@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T15:39:08Z",
+ "updated": "2026-12-13T15:42:12Z",
  "offer": {
-  "handle": "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
+  "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2024",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -108,7 +108,7 @@
    "title": "Hiller Grüner Veltliner Reserve Old Vines Niederösterreich 2023",
    "handle": "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
    "url": "https://lastbottlewines.com/products/hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 39.0,
    "retail": 70.0,
@@ -122,8 +122,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-17_7d745517-8f61-4a76-b378-aa7fe0deaa17.jpg?v=1797056625",
    "published_at": "2026-12-13T07:03:24-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T15:06:14Z"
   },
