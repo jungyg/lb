@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T11:11:34Z",
+ "updated": "2026-12-13T11:14:33Z",
  "offer": {
-  "handle": "domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
+  "handle": "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -108,7 +108,7 @@
    "title": "Domaine Besson Chablis Mont de Milieu Premier Cru 2022",
    "handle": "domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
    "url": "https://lastbottlewines.com/products/domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 32.0,
    "retail": 65.0,
@@ -122,8 +122,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1008992_LB_Bottleshot_2138aab6-e8ce-48e8-ad96-014ba31281ba.jpg?v=1797056422",
    "published_at": "2026-12-13T02:37:21-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T10:38:30Z"
   },
