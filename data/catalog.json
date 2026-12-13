@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:41:35Z",
+ "updated": "2026-12-13T09:44:29Z",
  "offer": {
   "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
   "collection": "homepage",
@@ -149,29 +149,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-13T09:05:17Z"
-  },
-  {
-   "id": 9658990657820,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2021",
-   "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
-   "status": "other",
-   "available": true,
-   "price": 49.0,
-   "retail": 125.0,
-   "discount": 61,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1000995",
-   "variant_id": 49891426205980,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-24_3e53744e-64fa-4207-bddf-a79c8c580c59.jpg?v=1797100056",
-   "published_at": "2026-12-13T00:56:40-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T08:59:15Z"
   },
   {
    "id": 10980516069660,
