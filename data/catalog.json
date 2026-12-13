@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:09:33Z",
+ "updated": "2026-12-13T18:12:41Z",
  "offer": {
   "handle": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022",
   "collection": "homepage",
@@ -125,29 +125,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T18:03:34Z"
-  },
-  {
-   "id": 10989839188252,
-   "title": "DeLille Cellars White Blend Chaleur Blanc Columbia Valley 2024",
-   "handle": "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024",
-   "url": "https://lastbottlewines.com/products/delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024",
-   "status": "other",
-   "available": true,
-   "price": 17.0,
-   "retail": 40.0,
-   "discount": 57,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000658",
-   "variant_id": 54628411146524,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsWhiteBlendChaleurBlancColumbiaValley2024_2000658_LB_BottleShot.jpg?v=1796790130",
-   "published_at": "2026-12-13T08:56:07-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T16:57:21Z"
   },
   {
    "id": 10980516069660,
