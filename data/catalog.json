@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T15:54:14Z",
+ "updated": "2026-12-13T15:57:11Z",
  "offer": {
-  "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
+  "handle": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10962871157020,
+   "title": "La Fortuna Brunello di Montalcino Riserva 2019",
+   "handle": "la-fortuna-brunello-di-montalcino-riserva-2019",
+   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-riserva-2019",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013760",
+   "variant_id": 54490396524828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_016bf291-5899-45cc-b1e1-cd4ce1d93e5f.jpg?v=1797056027",
+   "published_at": "2026-12-13T07:56:50-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T15:57:11Z"
+  },
   {
    "id": 11081874604316,
    "title": "Cordant Pinot Noir Escolle Vineyard Santa Lucia Highlands 2024",
@@ -108,7 +132,7 @@
    "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2021",
    "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
    "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 49.0,
    "retail": 125.0,
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-24_3e53744e-64fa-4207-bddf-a79c8c580c59.jpg?v=1797100056",
    "published_at": "2026-12-13T07:19:37-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T15:21:12Z"
   },
