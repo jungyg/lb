@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T16:57:21Z",
+ "updated": "2026-12-13T17:00:21Z",
  "offer": {
-  "handle": "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
+  "handle": "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -30,126 +30,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T16:57:21Z"
-  },
-  {
-   "id": 10962871157020,
-   "title": "La Fortuna Brunello di Montalcino Riserva 2019",
-   "handle": "la-fortuna-brunello-di-montalcino-riserva-2019",
-   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-riserva-2019",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 89.0,
-   "retail": 150.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013760",
-   "variant_id": 54490396524828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_016bf291-5899-45cc-b1e1-cd4ce1d93e5f.jpg?v=1797056027",
-   "published_at": "2026-12-13T08:16:40-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T16:18:17Z"
-  },
-  {
-   "id": 10786941731100,
-   "title": "Roberto Voerzio Nebbiolo Langhe 2023",
-   "handle": "roberto-voerzio-nebbiolo-langhe-2023",
-   "url": "https://lastbottlewines.com/products/roberto-voerzio-nebbiolo-langhe-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 30.0,
-   "retail": 60.0,
-   "discount": 50,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1012258",
-   "variant_id": 53962137633052,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Roberto_Voerzio_1012258_LB_BottleShot.jpg?v=1780676870",
-   "published_at": "2026-12-13T08:15:37-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T16:18:17Z"
-  },
-  {
-   "id": 11081874604316,
-   "title": "Cordant Pinot Noir Escolle Vineyard Santa Lucia Highlands 2024",
-   "handle": "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
-   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 19.0,
-   "retail": 60.0,
-   "discount": 68,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000979",
-   "variant_id": 54988738527516,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_1.jpg?v=1796343830",
-   "published_at": "2026-12-13T07:49:24-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T15:51:09Z"
-  },
-  {
-   "id": 10981353685276,
-   "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
-   "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
-   "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 23.0,
-   "retail": 65.0,
-   "discount": 65,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000454",
-   "variant_id": 54581422227740,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
-   "published_at": "2026-12-13T07:42:22-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T15:45:14Z"
-  },
-  {
-   "id": 10988653052188,
-   "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
-   "handle": "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
-   "url": "https://lastbottlewines.com/products/storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 11.0,
-   "retail": 25.0,
-   "discount": 56,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000726",
-   "variant_id": 54623539822876,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15.jpg?v=1795652289",
-   "published_at": "2026-12-13T07:35:04-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T15:36:09Z"
   },
   {
    "id": 10980516069660,

@@ -1,13 +1,7 @@
 {
  "bottle": {
-  "handle": "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
+  "handle": "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024",
   "sent": {
-   "meteor-vineyard-cabernet-sauvignon-special-family-reserve-napa-valley-2010": "2026-12-12T16:39:34Z",
-   "domaine-jean-chauvenet-nuits-saint-georges-les-vaucrains-premier-cru-2021": "2026-12-12T16:42:44Z",
-   "champagne-paul-dethune-brut-grand-cru-nv-10810": "2026-12-12T16:45:39Z",
-   "conn-creek-cabernet-sauvignon-ava-series-atlas-peak-napa-valley-2020-13167": "2026-12-12T16:48:41Z",
-   "ca-rome-cerretta-barolo-2018": "2026-12-12T16:54:41Z",
-   "terra-valentine-cabernet-sauvignon-fountain-grove-sonoma-county-2017": "2026-12-12T16:57:42Z",
    "eichenstein-sauvignon-blanc-knott-south-tyrol-2024": "2026-12-12T17:00:43Z",
    "bien-nacido-estate-pinot-noir-santa-maria-valley-2022": "2026-12-12T17:21:47Z",
    "bevan-cellars-pinot-noir-petaluma-gap-2022": "2026-12-13T03:01:41Z",
@@ -49,7 +43,8 @@
    "domaine-philippe-livera-en-champs-gevrey-chambertin-2023": "2026-12-13T02:01:33Z",
    "chateau-la-dominique-saint-emilion-grand-cru-2016": "2026-12-13T02:13:33Z",
    "chateau-mont-thabor-chateauneuf-du-pape-2022": "2026-12-13T02:34:41Z",
-   "chateau-rauzan-gassies-margaux-2016": "2026-12-13T02:52:42Z"
+   "chateau-rauzan-gassies-margaux-2016": "2026-12-13T02:52:42Z",
+   "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024": "2026-12-13T17:00:21Z"
   }
  },
  "bubbles": {
