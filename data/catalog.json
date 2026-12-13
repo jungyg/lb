@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T10:50:33Z",
+ "updated": "2026-12-13T10:53:37Z",
  "offer": {
-  "handle": "agricola-molino-ausario-barbaresco-2022",
+  "handle": "champagne-sleeper-brut-grand-cru-nv",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10979816046876,
+   "title": "Seckinger Grauburgunder Vom Kalkstein Pfalz 2022",
+   "handle": "seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
+   "url": "https://lastbottlewines.com/products/seckinger-grauburgunder-vom-kalkstein-pfalz-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 12.0,
+   "retail": 30.0,
+   "discount": 60,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000355",
+   "variant_id": 54574849294620,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-16_ae70f515-b3c8-4ce8-aeea-d90fca9a1ac7.jpg?v=1796161500",
+   "published_at": "2026-12-13T02:52:06-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T10:53:37Z"
+  },
   {
    "id": 10982385647900,
    "title": "Hiller Grüner Veltliner Reserve Old Vines Niederösterreich 2023",
@@ -109,7 +133,7 @@
    "title": "Agricola Molino Ausario Barbaresco 2022",
    "handle": "agricola-molino-ausario-barbaresco-2022",
    "url": "https://lastbottlewines.com/products/agricola-molino-ausario-barbaresco-2022",
-   "status": "dailyoffer",
+   "status": "pdp",
    "available": true,
    "price": 35.0,
    "retail": 70.0,
@@ -124,7 +148,6 @@
    "published_at": "2026-12-13T02:15:53-08:00",
    "tags": [
     "freeship:1",
-    "status:dailyoffer",
     "status:pdp",
     "status:pdp_ad"
    ],
