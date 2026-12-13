@@ -1,6 +1,104 @@
 {
- "current": "delille-cellars-rose-columbia-valley-2022",
+ "current": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2019",
  "offers": [
+  {
+   "ids": [
+    11027421430044
+   ],
+   "handles": [
+    "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2019"
+   ],
+   "first_seen": "2026-12-13T17:03:22Z",
+   "featured": [
+    "2026-12-13T18:03:34Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 25.0,
+   "retail": 108.0,
+   "discount": 77,
+   "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonFourFlagsRedMountain2019_2000848_LB_BottleShot.jpg?v=1796787909",
+   "sku": "2000848",
+   "free_ship": 1,
+   "published_at": "2026-12-13T09:00:45-08:00"
+  },
+  {
+   "ids": [
+    11027421069596
+   ],
+   "handles": [
+    "delille-cellars-red-blend-minuit-columbia-valley-2017"
+   ],
+   "first_seen": "2026-12-13T18:03:34Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 26.0,
+   "retail": 65.0,
+   "discount": 60,
+   "title": "DeLille Cellars Red Blend Minuit Yakima Valley 2017",
+   "vintage": 2017,
+   "url": "https://lastbottlewines.com/products/delille-cellars-red-blend-minuit-columbia-valley-2017",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendMinuitYakimaValley2017_2000863_LB_BottleShot.jpg?v=1796786887",
+   "sku": "2000863",
+   "free_ship": 1,
+   "published_at": "2026-12-13T10:01:10-08:00"
+  },
+  {
+   "ids": [
+    11027420872988
+   ],
+   "handles": [
+    "delille-cellars-syrah-signature-yakima-valley-2017"
+   ],
+   "first_seen": "2026-12-13T18:03:34Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "title": "DeLille Cellars Syrah Signature Yakima Valley 2017",
+   "vintage": 2017,
+   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2017",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2017_2000873_LB_BottleShot.jpg?v=1796789598",
+   "sku": "2000873",
+   "free_ship": 1,
+   "published_at": "2026-12-13T10:03:28-08:00"
+  },
+  {
+   "ids": [
+    10989839221020
+   ],
+   "handles": [
+    "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022"
+   ],
+   "first_seen": "2026-12-13T18:03:34Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 27.0,
+   "retail": 80.0,
+   "discount": 66,
+   "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonFourFlagsRedMountain2022_2000657_LB_BottleShot.jpg?v=1796788174",
+   "sku": "2000657",
+   "free_ship": null,
+   "published_at": "2026-12-13T10:02:27-08:00"
+  },
   {
    "ids": [
     11027421266204
@@ -50,30 +148,6 @@
    "sku": "2000869",
    "free_ship": 1,
    "published_at": "2026-12-13T09:00:36-08:00"
-  },
-  {
-   "ids": [
-    11027421430044
-   ],
-   "handles": [
-    "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2019"
-   ],
-   "first_seen": "2026-12-13T17:03:22Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 25.0,
-   "retail": 108.0,
-   "discount": 77,
-   "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2019",
-   "vintage": 2019,
-   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2019",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonFourFlagsRedMountain2019_2000848_LB_BottleShot.jpg?v=1796787909",
-   "sku": "2000848",
-   "free_ship": 1,
-   "published_at": "2026-12-13T09:00:45-08:00"
   },
   {
    "ids": [
