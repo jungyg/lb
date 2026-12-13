@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:05:17Z",
+ "updated": "2026-12-13T09:08:23Z",
  "offer": {
   "handle": "hiller-gruner-veltliner-reserve-old-vines-niederosterreich-2023",
   "collection": "homepage",
@@ -149,29 +149,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-13T08:29:10Z"
-  },
-  {
-   "id": 10958447935772,
-   "title": "Vivera Etna Bianco 2024",
-   "handle": "vivera-etna-bianco-2024",
-   "url": "https://lastbottlewines.com/products/vivera-etna-bianco-2024",
-   "status": "other",
-   "available": true,
-   "price": 22.0,
-   "retail": 45.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013544",
-   "variant_id": 54475204362524,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14.jpg?v=1795650027",
-   "published_at": "2026-12-13T00:22:21-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T08:23:12Z"
   },
   {
    "id": 10980516069660,
