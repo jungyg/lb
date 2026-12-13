@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T01:16:31Z",
+ "updated": "2026-12-13T01:19:29Z",
  "offer": {
-  "handle": "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
+  "handle": "domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10982385352988,
+   "title": "Chateau la Dominique Saint-Émilion Grand Cru 2016",
+   "handle": "chateau-la-dominique-saint-emilion-grand-cru-2016",
+   "url": "https://lastbottlewines.com/products/chateau-la-dominique-saint-emilion-grand-cru-2016",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 49.0,
+   "retail": 100.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013797",
+   "variant_id": 54597751734556,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-1_a6ad0ce5-cfd1-4b9f-a176-675ac93c3e7a.jpg?v=1795667229",
+   "published_at": "2026-12-12T17:17:00-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T01:19:29Z"
+  },
   {
    "id": 10941575332124,
    "title": "Domaine Philippe Livera En Champs Gevrey-Chambertin 2023",
@@ -108,7 +132,7 @@
    "title": "Château Faurie de Souchard Saint-Émilion Grand Cru 2018",
    "handle": "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
    "url": "https://lastbottlewines.com/products/dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 29.0,
    "retail": 60.0,
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_bff55125-7dda-4064-aaec-7b9a291403c7.jpg?v=1796704075",
    "published_at": "2026-12-12T16:33:01-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T00:34:28Z"
   },
