@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:41:38Z",
+ "updated": "2026-12-13T12:44:38Z",
  "offer": {
   "handle": "roberto-voerzio-nebbiolo-langhe-2023",
   "collection": "homepage",
@@ -153,29 +153,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-13T11:59:35Z"
-  },
-  {
-   "id": 10962871157020,
-   "title": "La Fortuna Brunello di Montalcino Riserva 2019",
-   "handle": "la-fortuna-brunello-di-montalcino-riserva-2019",
-   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-riserva-2019",
-   "status": "other",
-   "available": true,
-   "price": 89.0,
-   "retail": 150.0,
-   "discount": 41,
-   "free_ship": 1,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013760",
-   "variant_id": 54490396524828,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_016bf291-5899-45cc-b1e1-cd4ce1d93e5f.jpg?v=1797056027",
-   "published_at": "2026-12-13T03:48:19-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T11:50:38Z"
   },
   {
    "id": 10980516069660,
