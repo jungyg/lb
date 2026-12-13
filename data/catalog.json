@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T20:22:28Z",
+ "updated": "2026-12-13T20:25:27Z",
  "offer": {
-  "handle": "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2022",
+  "handle": "delille-cellars-syrah-signature-yakima-valley-2018",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11027421397276,
+   "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2020",
+   "handle": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020",
+   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2020",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 27.0,
+   "retail": 108.0,
+   "discount": 75,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000849",
+   "variant_id": 54780098019612,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonFourFlagsRedMountain2020_2000849_LB_BottleShot.jpg?v=1796788101",
+   "published_at": "2026-12-13T12:23:38-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T20:25:27Z"
+  },
   {
    "id": 11027421102364,
    "title": "DeLille Cellars Red Blend Le Colosse Yakima Valley 2019",
@@ -102,29 +126,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T20:22:28Z"
-  },
-  {
-   "id": 11027420774684,
-   "title": "DeLille Cellars White Blend Chaleur Blanc Columbia Valley 2022",
-   "handle": "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2022",
-   "url": "https://lastbottlewines.com/products/delille-cellars-white-blend-chaleur-blanc-columbia-valley-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 17.0,
-   "retail": 40.0,
-   "discount": 57,
-   "free_ship": null,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000876",
-   "variant_id": 54780097397020,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsWhiteBlendChaleurBlancColumbiaValley2022_2000876_LB_BottleShot.jpg?v=1796789832",
-   "published_at": "2026-12-13T12:14:57-08:00",
-   "tags": [
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T20:15:59Z"
   },
   {
    "id": 10980516069660,
