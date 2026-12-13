@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:42:12Z",
+ "updated": "2026-12-13T15:45:14Z",
  "offer": {
   "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2024",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10981353685276,
+   "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
+   "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+   "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 23.0,
+   "retail": 65.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000454",
+   "variant_id": 54581422227740,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
+   "published_at": "2026-12-13T07:42:22-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T15:45:14Z"
+  },
   {
    "id": 10988653052188,
    "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
