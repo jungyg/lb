@@ -288,7 +288,8 @@
     "2026-12-13T07:31:55Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 42.0,
