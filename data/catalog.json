@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:35:28Z",
+ "updated": "2026-12-13T10:38:30Z",
  "offer": {
   "handle": "baglio-di-pianetto-rosso-contrada-santo-spirito-etna-2024",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10837256438044,
+   "title": "Domaine Besson Chablis Mont de Milieu Premier Cru 2022",
+   "handle": "domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
+   "url": "https://lastbottlewines.com/products/domaine-besson-chablis-mont-de-milieu-premier-cru-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 32.0,
+   "retail": 65.0,
+   "discount": 51,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Domaine Besson",
+   "sku": "1008992",
+   "variant_id": 54106727088412,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1008992_LB_Bottleshot_2138aab6-e8ce-48e8-ad96-014ba31281ba.jpg?v=1797056422",
+   "published_at": "2026-12-13T02:37:21-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T10:38:30Z"
+  },
   {
    "id": 10958447935772,
    "title": "Vivera Etna Bianco 2024",
@@ -111,7 +135,7 @@
    "title": "Cupano Brunello di Montalcino 2020",
    "handle": "cupano-brunello-di-montalcino-2020",
    "url": "https://lastbottlewines.com/products/cupano-brunello-di-montalcino-2020",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 109.0,
    "retail": 170.0,
@@ -126,8 +150,7 @@
    "published_at": "2026-12-13T02:02:08-08:00",
    "tags": [
     "display:no-seo",
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T10:02:33Z"
   },
