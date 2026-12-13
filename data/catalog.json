@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-13T12:38:46Z",
+ "updated": "2026-12-13T12:41:38Z",
  "offer": {
-  "handle": "campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
+  "handle": "roberto-voerzio-nebbiolo-langhe-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10762702717212,
+   "title": "Champagne Sleeper Brut Grand Cru NV",
+   "handle": "champagne-sleeper-brut-grand-cru-nv",
+   "url": "https://lastbottlewines.com/products/champagne-sleeper-brut-grand-cru-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 49.0,
+   "retail": 120.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1011249",
+   "variant_id": 53903250260252,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1011249_LB_BottleShot.jpg?v=1771085618",
+   "published_at": "2026-12-13T04:40:06-08:00",
+   "tags": [
+    "display:no-seo",
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T12:41:38Z"
+  },
   {
    "id": 10705890902300,
    "title": "Agricola Molino Ausario Barbaresco 2022",
@@ -111,7 +136,7 @@
    "title": "Campo alla Comete Torre alla Comete Bolgheri Superiore 2022",
    "handle": "campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
    "url": "https://lastbottlewines.com/products/campo-alla-comete-torre-alla-comete-bolgheri-superiore-2022",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 47.0,
    "retail": 130.0,
@@ -125,8 +150,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-5_fce81d73-04c7-4688-baba-3ba53d8b40ca.jpg?v=1796702806",
    "published_at": "2026-12-13T03:58:29-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T11:59:35Z"
   },
