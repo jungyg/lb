@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T20:28:28Z",
+ "updated": "2026-12-13T20:31:26Z",
  "offer": {
-  "handle": "delille-cellars-red-blend-doyenne-columbia-valley-2020",
+  "handle": "delille-cellars-syrah-signature-yakima-valley-2019",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -96,30 +96,6 @@
    "variant_id": 54780097462556,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2019_2000875_LB_BottleShot.jpg?v=1796789719",
    "published_at": "2026-12-13T12:18:37-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T20:22:28Z"
-  },
-  {
-   "id": 11027421167900,
-   "title": "DeLille Cellars Red Blend Doyenne Columbia Valley 2020",
-   "handle": "delille-cellars-red-blend-doyenne-columbia-valley-2020",
-   "url": "https://lastbottlewines.com/products/delille-cellars-red-blend-doyenne-columbia-valley-2020",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000858",
-   "variant_id": 54780097790236,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendDoyenneColumbiaValley2020_2000858_LB_BottleShot.jpg?v=1796789054",
-   "published_at": "2026-12-13T12:17:24-08:00",
    "tags": [
     "freeship:1",
     "status:dailyoffer"

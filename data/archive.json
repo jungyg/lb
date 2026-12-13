@@ -1,6 +1,32 @@
 {
- "current": "delille-cellars-red-blend-doyenne-columbia-valley-2020",
+ "current": "delille-cellars-syrah-signature-yakima-valley-2019",
  "offers": [
+  {
+   "ids": [
+    11027420840220
+   ],
+   "handles": [
+    "delille-cellars-syrah-signature-yakima-valley-2019"
+   ],
+   "first_seen": "2026-12-13T20:22:28Z",
+   "featured": [
+    "2026-12-13T20:31:26Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "title": "DeLille Cellars Syrah Signature Yakima Valley 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2019_2000875_LB_BottleShot.jpg?v=1796789719",
+   "sku": "2000875",
+   "free_ship": 1,
+   "published_at": "2026-12-13T12:18:37-08:00"
+  },
   {
    "ids": [
     11027421167900
@@ -100,30 +126,6 @@
    "sku": "2000861",
    "free_ship": 1,
    "published_at": "2026-12-13T12:20:06-08:00"
-  },
-  {
-   "ids": [
-    11027420840220
-   ],
-   "handles": [
-    "delille-cellars-syrah-signature-yakima-valley-2019"
-   ],
-   "first_seen": "2026-12-13T20:22:28Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "title": "DeLille Cellars Syrah Signature Yakima Valley 2019",
-   "vintage": 2019,
-   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2019",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2019_2000875_LB_BottleShot.jpg?v=1796789719",
-   "sku": "2000875",
-   "free_ship": 1,
-   "published_at": "2026-12-13T12:18:37-08:00"
   },
   {
    "ids": [
