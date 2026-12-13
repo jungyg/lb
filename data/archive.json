@@ -1,5 +1,5 @@
 {
- "current": "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
+ "current": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
  "offers": [
   {
    "ids": [
@@ -261,7 +261,8 @@
     "2026-12-13T07:37:56Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 11.0,
@@ -967,7 +968,8 @@
     "2026-12-12T18:42:59Z",
     "2026-12-13T04:13:50Z",
     "2026-12-13T04:22:46Z",
-    "2026-12-13T04:34:54Z"
+    "2026-12-13T04:34:54Z",
+    "2026-12-13T07:47:00Z"
    ],
    "statuses": [
     "dailyoffer",
