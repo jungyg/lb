@@ -1,6 +1,56 @@
 {
- "current": "meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2020",
+ "current": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
  "offers": [
+  {
+   "ids": [
+    10660913021212
+   ],
+   "handles": [
+    "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018"
+   ],
+   "first_seen": "2026-12-13T00:34:28Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "title": "Château Faurie de Souchard Saint-Émilion Grand Cru 2018",
+   "vintage": 2018,
+   "url": "https://lastbottlewines.com/products/dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_bff55125-7dda-4064-aaec-7b9a291403c7.jpg?v=1796704075",
+   "sku": "1007976",
+   "free_ship": 1,
+   "published_at": "2026-12-12T16:33:01-08:00"
+  },
+  {
+   "ids": [
+    9658990657820
+   ],
+   "handles": [
+    "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178"
+   ],
+   "first_seen": "2026-12-12T23:34:24Z",
+   "featured": [
+    "2026-12-13T00:34:28Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-24.jpg?v=1786143714",
+   "sku": "1000995",
+   "free_ship": 1,
+   "published_at": "2026-12-12T15:34:16-08:00"
+  },
   {
    "ids": [
     10830747304220
@@ -105,30 +155,6 @@
    "sku": "2000732",
    "free_ship": 1,
    "published_at": "2026-12-12T15:00:28-08:00"
-  },
-  {
-   "ids": [
-    9658990657820
-   ],
-   "handles": [
-    "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178"
-   ],
-   "first_seen": "2026-12-12T23:34:24Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 49.0,
-   "retail": 125.0,
-   "discount": 61,
-   "title": "Conn Creek Cabernet Sauvignon AVA Series Rutherford Napa Valley 2021",
-   "vintage": 2021,
-   "url": "https://lastbottlewines.com/products/conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-24.jpg?v=1786143714",
-   "sku": "1000995",
-   "free_ship": 1,
-   "published_at": "2026-12-12T15:34:16-08:00"
   },
   {
    "ids": [

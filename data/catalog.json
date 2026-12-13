@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T00:31:27Z",
+ "updated": "2026-12-13T00:34:28Z",
  "offer": {
-  "handle": "meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2020",
+  "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10660913021212,
+   "title": "Château Faurie de Souchard Saint-Émilion Grand Cru 2018",
+   "handle": "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
+   "url": "https://lastbottlewines.com/products/dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007976",
+   "variant_id": 53345814085916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_bff55125-7dda-4064-aaec-7b9a291403c7.jpg?v=1796704075",
+   "published_at": "2026-12-12T16:33:01-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T00:34:28Z"
+  },
   {
    "id": 10776091590940,
    "title": "Kapcsándy Cabernet Franc Rapszodia Yountville Napa Valley 2022",
@@ -55,30 +79,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-12T23:34:24Z"
-  },
-  {
-   "id": 10830747304220,
-   "title": "Meteor Vineyard Cabernet Sauvignon Perseid Napa Valley 2020",
-   "handle": "meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2020",
-   "url": "https://lastbottlewines.com/products/meteor-vineyard-cabernet-sauvignon-perseid-napa-valley-2020",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 39.0,
-   "retail": 150.0,
-   "discount": 74,
-   "free_ship": 1,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Merchant 23",
-   "sku": "1012920",
-   "variant_id": 54084823613724,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IMG_8610_fe559ddf-9b89-44de-b964-22fde3344e2f.jpg?v=1797099361",
-   "published_at": "2026-12-12T15:24:18-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T23:25:23Z"
   },
   {
    "id": 10988653052188,
