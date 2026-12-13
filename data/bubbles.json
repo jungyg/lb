@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T20:10:01Z",
+ "updated": "2026-12-13T20:15:59Z",
  "offer": {
-  "handle": "champagne-paul-launois-blanc-de-blancs-composition-7-extra-brut-grand-cru-nv",
+  "handle": "champagne-franck-pascal-fluence-brut-nature-nv-disg-june-2024",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -13,7 +13,7 @@
    "handle": "champagne-paul-launois-blanc-de-blancs-composition-7-extra-brut-grand-cru-nv",
    "url": "https://lastbubbles.com/products/champagne-paul-launois-blanc-de-blancs-composition-7-extra-brut-grand-cru-nv",
    "status": "dailyoffer",
-   "available": true,
+   "available": false,
    "price": 69.0,
    "retail": 95.0,
    "discount": 27,

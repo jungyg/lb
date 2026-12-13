@@ -1,6 +1,56 @@
 {
- "current": "delille-cellars-syrah-signature-yakima-valley-2022",
+ "current": "delille-cellars-red-blend-doyenne-columbia-valley-2019",
  "offers": [
+  {
+   "ids": [
+    11027421200668
+   ],
+   "handles": [
+    "delille-cellars-red-blend-doyenne-columbia-valley-2019"
+   ],
+   "first_seen": "2026-12-13T19:11:50Z",
+   "featured": [
+    "2026-12-13T20:15:59Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "title": "DeLille Cellars Red Blend Doyenne Columbia Valley 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/delille-cellars-red-blend-doyenne-columbia-valley-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendDoyenneColumbiaValley2019_2000857_LB_BottleShot.jpg?v=1796788724",
+   "sku": "2000857",
+   "free_ship": 1,
+   "published_at": "2026-12-13T11:09:07-08:00"
+  },
+  {
+   "ids": [
+    11027420774684
+   ],
+   "handles": [
+    "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2022"
+   ],
+   "first_seen": "2026-12-13T20:15:59Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 17.0,
+   "retail": 40.0,
+   "discount": 57,
+   "title": "DeLille Cellars White Blend Chaleur Blanc Columbia Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/delille-cellars-white-blend-chaleur-blanc-columbia-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsWhiteBlendChaleurBlancColumbiaValley2022_2000876_LB_BottleShot.jpg?v=1796789832",
+   "sku": "2000876",
+   "free_ship": null,
+   "published_at": "2026-12-13T12:14:57-08:00"
+  },
   {
    "ids": [
     11027421004060
@@ -98,30 +148,6 @@
    "sku": "2000851",
    "free_ship": 1,
    "published_at": "2026-12-13T11:10:07-08:00"
-  },
-  {
-   "ids": [
-    11027421200668
-   ],
-   "handles": [
-    "delille-cellars-red-blend-doyenne-columbia-valley-2019"
-   ],
-   "first_seen": "2026-12-13T19:11:50Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 19.0,
-   "retail": 50.0,
-   "discount": 62,
-   "title": "DeLille Cellars Red Blend Doyenne Columbia Valley 2019",
-   "vintage": 2019,
-   "url": "https://lastbottlewines.com/products/delille-cellars-red-blend-doyenne-columbia-valley-2019",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendDoyenneColumbiaValley2019_2000857_LB_BottleShot.jpg?v=1796788724",
-   "sku": "2000857",
-   "free_ship": 1,
-   "published_at": "2026-12-13T11:09:07-08:00"
   },
   {
    "ids": [

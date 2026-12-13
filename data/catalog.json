@@ -1,12 +1,35 @@
 {
- "updated": "2026-12-13T20:10:01Z",
+ "updated": "2026-12-13T20:15:59Z",
  "offer": {
-  "handle": "delille-cellars-syrah-signature-yakima-valley-2022",
+  "handle": "delille-cellars-red-blend-doyenne-columbia-valley-2019",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11027420774684,
+   "title": "DeLille Cellars White Blend Chaleur Blanc Columbia Valley 2022",
+   "handle": "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2022",
+   "url": "https://lastbottlewines.com/products/delille-cellars-white-blend-chaleur-blanc-columbia-valley-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 17.0,
+   "retail": 40.0,
+   "discount": 57,
+   "free_ship": null,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000876",
+   "variant_id": 54780097397020,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsWhiteBlendChaleurBlancColumbiaValley2022_2000876_LB_BottleShot.jpg?v=1796789832",
+   "published_at": "2026-12-13T12:14:57-08:00",
+   "tags": [
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T20:15:59Z"
+  },
   {
    "id": 11027420905756,
    "title": "DeLille Cellars Syrah Red Willow Vineyard Yakima Valley 2020",
@@ -97,30 +120,6 @@
    "variant_id": 54780097823004,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendDoyenneColumbiaValley2019_2000857_LB_BottleShot.jpg?v=1796788724",
    "published_at": "2026-12-13T11:09:07-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T19:11:50Z"
-  },
-  {
-   "id": 10989839319324,
-   "title": "DeLille Cellars Syrah Signature Yakima Valley 2022",
-   "handle": "delille-cellars-syrah-signature-yakima-valley-2022",
-   "url": "https://lastbottlewines.com/products/delille-cellars-syrah-signature-yakima-valley-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 22.0,
-   "retail": 65.0,
-   "discount": 66,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000656",
-   "variant_id": 54628411343132,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsSyrahSignatureYakimaValley2022_2000656_LB_BottleShot.jpg?v=1795721506",
-   "published_at": "2026-12-13T11:08:16-08:00",
    "tags": [
     "freeship:1",
     "status:dailyoffer"
