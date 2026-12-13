@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T09:23:23Z",
+ "updated": "2026-12-13T09:26:29Z",
  "offer": {
-  "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2024",
+  "handle": "conn-creek-cabernet-sauvignon-ava-series-rutherford-napa-valley-2021-13178",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10988653052188,
+   "title": "Storybook Mountain Zinfandel Mayacamas Range Napa Valley 2019 (Half Bottle 375mL)",
+   "handle": "storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
+   "url": "https://lastbottlewines.com/products/storybook-mountain-zinfandel-mayacamas-range-napa-valley-2019-half-bottle-375ml",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 11.0,
+   "retail": 25.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000726",
+   "variant_id": 54623539822876,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-15.jpg?v=1795652289",
+   "published_at": "2026-12-13T01:24:55-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T09:26:29Z"
+  },
   {
    "id": 11031224090908,
    "title": "Mi Sueño Cabernet Sauvignon Dos Sueños Vineyard Rutherford Napa Valley 2021",
@@ -108,7 +132,7 @@
    "title": "Eichenstein Gloria Dei Cuvée Mitterberg 2024",
    "handle": "eichenstein-gloria-dei-cuvee-mitterberg-2024",
    "url": "https://lastbottlewines.com/products/eichenstein-gloria-dei-cuvee-mitterberg-2024",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 29.0,
    "retail": 60.0,
@@ -122,8 +146,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/newSKU_Eichenstein_GloriaDei2_7de1b864-48b8-4374-ae23-8053c8763b5c.jpg?v=1797057781",
    "published_at": "2026-12-13T00:49:36-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T08:50:12Z"
   },
