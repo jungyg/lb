@@ -1,5 +1,5 @@
 {
- "current": "lamborn-family-cabernet-sauvignon-bianchini-vineyards-atlas-peak-napa-valley-2023",
+ "current": "mi-sueno-cabernet-sauvignon-dos-suenos-vineyard-rutherford-napa-valley-2021",
  "offers": [
   {
    "ids": [
@@ -283,7 +283,8 @@
    ],
    "first_seen": "2026-12-12T23:01:15Z",
    "featured": [
-    "2026-12-12T23:46:25Z"
+    "2026-12-12T23:46:25Z",
+    "2026-12-13T07:31:55Z"
    ],
    "statuses": [
     "dailyoffer"
@@ -313,7 +314,8 @@
     "2026-12-13T07:19:52Z"
    ],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "other"
    ],
    "marathon": false,
    "price": 38.0,
