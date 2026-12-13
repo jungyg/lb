@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-13T01:58:31Z",
+ "updated": "2026-12-13T02:01:33Z",
  "offer": {
-  "handle": "joseph-paget-volnay-2023",
+  "handle": "domaine-philippe-livera-en-champs-gevrey-chambertin-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10660913021212,
+   "title": "Château Faurie de Souchard Saint-Émilion Grand Cru 2018",
+   "handle": "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
+   "url": "https://lastbottlewines.com/products/dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1007976",
+   "variant_id": 53345814085916,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_bff55125-7dda-4064-aaec-7b9a291403c7.jpg?v=1796704075",
+   "published_at": "2026-12-12T17:59:21-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T02:01:33Z"
+  },
   {
    "id": 10936508088604,
    "title": "Château Rauzan-Gassies Margaux 2016",
@@ -97,30 +121,6 @@
    "variant_id": 54426763297052,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_2_37b60947-4458-4506-afde-7e6918cf8e69.jpg?v=1797105399",
    "published_at": "2026-12-12T16:51:21-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T00:52:35Z"
-  },
-  {
-   "id": 10824217854236,
-   "title": "Joseph Paget Volnay 2023",
-   "handle": "joseph-paget-volnay-2023",
-   "url": "https://lastbottlewines.com/products/joseph-paget-volnay-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 49.0,
-   "retail": 100.0,
-   "discount": 51,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013986",
-   "variant_id": 54066827985180,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon_1013986_LB_Bottleshot_1566e4b9-f496-4f18-8bf4-114cd19535f4.jpg?v=1797105098",
-   "published_at": "2026-12-12T16:51:18-08:00",
    "tags": [
     "freeship:1",
     "status:dailyoffer"
