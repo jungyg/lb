@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:00:21Z",
+ "updated": "2026-12-13T17:03:22Z",
  "offer": {
   "handle": "delille-cellars-white-blend-chaleur-blanc-columbia-valley-2024",
   "collection": "homepage",
@@ -7,6 +7,102 @@
   "available": true
  },
  "products": [
+  {
+   "id": 11027421430044,
+   "title": "DeLille Cellars Cabernet Sauvignon Four Flags Red Mountain 2019",
+   "handle": "delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2019",
+   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-four-flags-red-mountain-2019",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 25.0,
+   "retail": 108.0,
+   "discount": 77,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000848",
+   "variant_id": 54780098052380,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonFourFlagsRedMountain2019_2000848_LB_BottleShot.jpg?v=1796787909",
+   "published_at": "2026-12-13T09:00:45-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T17:03:22Z"
+  },
+  {
+   "id": 11027421364508,
+   "title": "DeLille Cellars Cabernet Sauvignon Klipsun Vineyard Red Mountain 2020",
+   "handle": "delille-cellars-cabernet-sauvignon-klipsun-vineyard-red-mountain-2020",
+   "url": "https://lastbottlewines.com/products/delille-cellars-cabernet-sauvignon-klipsun-vineyard-red-mountain-2020",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 25.0,
+   "retail": 85.0,
+   "discount": 71,
+   "free_ship": 1,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000850",
+   "variant_id": 54780097986844,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsCabernetSauvignonKlipsunVineyardRedMountain2020_2000850_LB_BottleShot.jpg?v=1796788220",
+   "published_at": "2026-12-13T09:00:42-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T17:03:22Z"
+  },
+  {
+   "id": 11027421233436,
+   "title": "DeLille Cellars Red Blend Doyenne Columbia Valley 2018",
+   "handle": "delille-cellars-red-blend-doyenne-columbia-valley-2018",
+   "url": "https://lastbottlewines.com/products/delille-cellars-red-blend-doyenne-columbia-valley-2018",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 19.0,
+   "retail": 50.0,
+   "discount": 62,
+   "free_ship": 1,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000856",
+   "variant_id": 54780097855772,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRedBlendDoyenneColumbiaValley2018_2000856_LB_BottleShot_6b65003d-8024-4129-a12d-c4f1611a2147.jpg?v=1796788946",
+   "published_at": "2026-12-13T09:00:39-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T17:03:22Z"
+  },
+  {
+   "id": 11027420938524,
+   "title": "DeLille Cellars Rosé Columbia Valley 2022",
+   "handle": "delille-cellars-rose-columbia-valley-2022",
+   "url": "https://lastbottlewines.com/products/delille-cellars-rose-columbia-valley-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 12.0,
+   "retail": 40.0,
+   "discount": 70,
+   "free_ship": 1,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000869",
+   "variant_id": 54780097560860,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DeLilleCellarsRoseColumbiaValley2022_2000869_LB_BottleShot.jpg?v=1796789502",
+   "published_at": "2026-12-13T09:00:36-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T17:03:22Z"
+  },
   {
    "id": 10989839188252,
    "title": "DeLille Cellars White Blend Chaleur Blanc Columbia Valley 2024",
