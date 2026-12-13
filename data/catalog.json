@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:01:41Z",
+ "updated": "2026-12-13T03:04:43Z",
  "offer": {
   "handle": "bevan-cellars-pinot-noir-petaluma-gap-2022",
   "collection": "homepage",
@@ -7,6 +7,102 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10962871157020,
+   "title": "La Fortuna Brunello di Montalcino Riserva 2019",
+   "handle": "la-fortuna-brunello-di-montalcino-riserva-2019",
+   "url": "https://lastbottlewines.com/products/la-fortuna-brunello-di-montalcino-riserva-2019",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
+   "free_ship": 1,
+   "vintage": 2019,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013760",
+   "variant_id": 54490396524828,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_Marathon-37_016bf291-5899-45cc-b1e1-cd4ce1d93e5f.jpg?v=1797056027",
+   "published_at": "2026-12-12T19:02:29-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T03:04:43Z"
+  },
+  {
+   "id": 11081874604316,
+   "title": "Cordant Pinot Noir Escolle Vineyard Santa Lucia Highlands 2024",
+   "handle": "cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
+   "url": "https://lastbottlewines.com/products/cordant-pinot-noir-escolle-vineyard-santa-lucia-highlands-2024",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 19.0,
+   "retail": 60.0,
+   "discount": 68,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000979",
+   "variant_id": 54988738527516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10_1.jpg?v=1796343830",
+   "published_at": "2026-12-12T19:02:26-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T03:04:43Z"
+  },
+  {
+   "id": 10981353685276,
+   "title": "Widow’s Peak Pinot Noir Petaluma Gap Sonoma County 2023",
+   "handle": "widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+   "url": "https://lastbottlewines.com/products/widows-peak-pinot-noir-petaluma-gap-sonoma-county-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 23.0,
+   "retail": 65.0,
+   "discount": 65,
+   "free_ship": 1,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000454",
+   "variant_id": 54581422227740,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-17.jpg?v=1795649448",
+   "published_at": "2026-12-12T19:02:20-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T03:04:43Z"
+  },
+  {
+   "id": 10938535182620,
+   "title": "Furthermore Wines Rosé of Pinot Noir Russian River Valley 2024",
+   "handle": "furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
+   "url": "https://lastbottlewines.com/products/furthermore-wines-rose-of-pinot-noir-russian-river-valley-2024",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 13.0,
+   "retail": 32.0,
+   "discount": 59,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000230",
+   "variant_id": 54418775277852,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-2_1_ad649709-071a-4617-8624-ac2158650b47.jpg?v=1797052515",
+   "published_at": "2026-12-12T19:02:17-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-13T03:04:43Z"
+  },
   {
    "id": 10873692061980,
    "title": "Bevan Cellars Pinot Noir Petaluma Gap 2022",
@@ -36,7 +132,7 @@
    "title": "Domaine Philippe Livera En Champs Gevrey-Chambertin 2023",
    "handle": "domaine-philippe-livera-en-champs-gevrey-chambertin-2023",
    "url": "https://lastbottlewines.com/products/domaine-philippe-livera-en-champs-gevrey-chambertin-2023",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 79.0,
    "retail": 112.0,
@@ -50,82 +146,9 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-19_2_37b60947-4458-4506-afde-7e6918cf8e69.jpg?v=1797105399",
    "published_at": "2026-12-12T18:50:50-08:00",
    "tags": [
-    "freeship:1",
-    "status:dailyoffer"
+    "freeship:1"
    ],
    "first_seen": "2026-12-13T02:52:42Z"
-  },
-  {
-   "id": 10988667175196,
-   "title": "Château Haut de la Bécade Pauillac 2022",
-   "handle": "chateau-haut-de-la-becade-pauillac-2022",
-   "url": "https://lastbottlewines.com/products/chateau-haut-de-la-becade-pauillac-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 34.0,
-   "retail": 60.0,
-   "discount": 43,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015270",
-   "variant_id": 54623598969116,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChateauHautdelaBecadePauillac2022_1015270_LB_BottleShot.jpg?v=1793910916",
-   "published_at": "2026-12-12T18:32:51-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T02:34:41Z"
-  },
-  {
-   "id": 10941575233820,
-   "title": "Domaine du Couvent Les Feusselottes Chambolle-Musigny Premier Cru 2023",
-   "handle": "domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
-   "url": "https://lastbottlewines.com/products/domaine-du-couvent-les-feusselottes-chambolle-musigny-premier-cru-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 119.0,
-   "retail": 185.0,
-   "discount": 36,
-   "free_ship": 1,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000439",
-   "variant_id": 54426763198748,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Marathon-11_4_29f8c5eb-8083-4b29-92b7-21bb435cf7d4.jpg?v=1797102262",
-   "published_at": "2026-12-12T18:13:14-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T02:13:33Z"
-  },
-  {
-   "id": 10660913021212,
-   "title": "Château Faurie de Souchard Saint-Émilion Grand Cru 2018",
-   "handle": "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
-   "url": "https://lastbottlewines.com/products/dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 29.0,
-   "retail": 60.0,
-   "discount": 52,
-   "free_ship": 1,
-   "vintage": 2018,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1007976",
-   "variant_id": 53345814085916,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_bff55125-7dda-4064-aaec-7b9a291403c7.jpg?v=1796704075",
-   "published_at": "2026-12-12T17:59:21-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-13T02:01:33Z"
   },
   {
    "id": 10936508088604,
@@ -149,29 +172,6 @@
     "freeship:1"
    ],
    "first_seen": "2026-12-13T01:49:34Z"
-  },
-  {
-   "id": 11026524700956,
-   "title": "Château Mont Thabor Châteauneuf du Pape 2022",
-   "handle": "chateau-mont-thabor-chateauneuf-du-pape-2022",
-   "url": "https://lastbottlewines.com/products/chateau-mont-thabor-chateauneuf-du-pape-2022",
-   "status": "other",
-   "available": true,
-   "price": 36.0,
-   "retail": 60.0,
-   "discount": 40,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015539",
-   "variant_id": 54776013259036,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-3_afcbbc28-b49b-42b5-928b-8a2525946a28.jpg?v=1795667506",
-   "published_at": "2026-12-12T17:31:51-08:00",
-   "tags": [
-    "freeship:1"
-   ],
-   "first_seen": "2026-12-13T01:34:26Z"
   },
   {
    "id": 10980516069660,
