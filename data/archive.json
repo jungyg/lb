@@ -1,5 +1,5 @@
 {
- "current": "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
+ "current": "prince-hill-vineyards-chardonnay-willamette-valley-2023",
  "offers": [
   {
    "ids": [
@@ -9,7 +9,9 @@
     "prince-hill-vineyards-chardonnay-willamette-valley-2023"
    ],
    "first_seen": "2026-12-14T17:57:30Z",
-   "featured": [],
+   "featured": [
+    "2026-12-14T18:00:30Z"
+   ],
    "statuses": [
     "dailyoffer"
    ],
