@@ -3,6 +3,30 @@
  "offers": [
   {
    "ids": [
+    10980516233500
+   ],
+   "handles": [
+    "prince-hill-vineyards-chardonnay-willamette-valley-2023"
+   ],
+   "first_seen": "2026-12-14T17:57:30Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 22.0,
+   "retail": 75.0,
+   "discount": 71,
+   "title": "Prince Hill Vineyards Chardonnay Willamette Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/prince-hill-vineyards-chardonnay-willamette-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Prince_Hill_Vineyards_Chardonnay_Willamette_Valley_2023_2000692_LB_BottleShot.jpg?v=1796962527",
+   "sku": "2000692",
+   "free_ship": 4,
+   "published_at": "2026-12-14T09:56:04-08:00"
+  },
+  {
+   "ids": [
     11013533958428
    ],
    "handles": [
