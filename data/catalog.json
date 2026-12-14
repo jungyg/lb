@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:45:20Z",
+ "updated": "2026-12-14T17:48:20Z",
  "offer": {
   "handle": "dessault-chateau-faurie-de-souchard-saint-emilion-grand-cru-classe-2018",
   "collection": "homepage",
@@ -7,6 +7,31 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10983838941468,
+   "title": "Domaine Lumineux Pinot Noir Cuvée Dundee Hills 2022",
+   "handle": "domaine-lumineux-pinot-noir-cuvee-domaine-lumineux-vineyard-dundee-hills-willamette-valley-2022",
+   "url": "https://lastbottlewines.com/products/domaine-lumineux-pinot-noir-cuvee-domaine-lumineux-vineyard-dundee-hills-willamette-valley-2022",
+   "status": "pdp",
+   "available": true,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "free_ship": 4,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000715",
+   "variant_id": 54603189027100,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DomaineLumineuxPinotNoirCuveeDundeeHillsWillametteValley2022_2000715_LB_BottleShot.jpg?v=1795724495",
+   "published_at": "2026-12-14T09:46:54-08:00",
+   "tags": [
+    "freeship:4",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-14T17:48:20Z"
+  },
   {
    "id": 10776091590940,
    "title": "Kapcsándy Cabernet Franc Rapszodia Yountville Napa Valley 2022",
