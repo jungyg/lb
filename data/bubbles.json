@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:24:10Z",
+ "updated": "2026-12-14T17:27:08Z",
  "offer": {
   "handle": "champagne-franck-pascal-fluence-brut-nature-nv-disg-june-2024",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 15335901823345,
+   "title": "Champagne Gardet Brut Réserve Premier Cru NV (Magnum 1.5L)",
+   "handle": "champagne-gardet-brut-reserve-premier-cru-nv-magnum-1-5l-new-disgorgement",
+   "url": "https://lastbubbles.com/products/champagne-gardet-brut-reserve-premier-cru-nv-magnum-1-5l-new-disgorgement",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 99.0,
+   "retail": 150.0,
+   "discount": 34,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1000233-001",
+   "variant_id": 62708816478577,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Last-Bubbles-Gardet-Brut-Reserve-Premier-Cru-NV-_Magnum_-product-image-68-large.jpg?v=1717559194",
+   "published_at": "2026-12-14T09:26:28-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-14T17:27:08Z"
+  },
   {
    "id": 14932095172977,
    "title": "Champagne Paul Launois Blanc de Blancs Composition #7 Extra Brut Grand Cru NV",
