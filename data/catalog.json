@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:09:32Z",
+ "updated": "2026-12-14T18:12:35Z",
  "offer": {
   "handle": "prince-hill-vineyards-chardonnay-willamette-valley-2023",
   "collection": "homepage",
@@ -13,7 +13,7 @@
    "handle": "opus-one-proprietary-blend-napa-valley-2018",
    "url": "https://lastbottlewines.com/products/opus-one-proprietary-blend-napa-valley-2018",
    "status": "pdp",
-   "available": true,
+   "available": false,
    "price": 329.0,
    "retail": 500.0,
    "discount": 34,
