@@ -3,6 +3,30 @@
  "offers": [
   {
    "ids": [
+    11077862523164
+   ],
+   "handles": [
+    "opus-one-proprietary-blend-napa-valley-2018"
+   ],
+   "first_seen": "2026-12-14T18:03:31Z",
+   "featured": [],
+   "statuses": [
+    "pdp"
+   ],
+   "marathon": false,
+   "price": 329.0,
+   "retail": 500.0,
+   "discount": 34,
+   "title": "Opus One Proprietary Blend Napa Valley 2018",
+   "vintage": 2018,
+   "url": "https://lastbottlewines.com/products/opus-one-proprietary-blend-napa-valley-2018",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/OpusOneProprietaryBlendNapaValley2018_1005005_LB_BottleShot.jpg?v=1796962890",
+   "sku": "1005005",
+   "free_ship": 1,
+   "published_at": "2026-12-14T10:02:25-08:00"
+  },
+  {
+   "ids": [
     10980516233500
    ],
    "handles": [
