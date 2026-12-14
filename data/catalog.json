@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:14:45Z",
+ "updated": "2026-12-14T22:17:48Z",
  "offer": {
   "handle": "prince-hill-vineyards-chardonnay-willamette-valley-2023",
   "collection": "homepage",
@@ -7,6 +7,32 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10957439074588,
+   "title": "Cool-Pack Marathon",
+   "handle": "cool-pack-marathon",
+   "url": "https://lastbottlewines.com/products/cool-pack-marathon",
+   "status": "upsell",
+   "available": true,
+   "price": 10.0,
+   "retail": null,
+   "discount": null,
+   "free_ship": null,
+   "vintage": null,
+   "is_wine": false,
+   "vendor": "Last Bottle Wines",
+   "sku": "ICEPACK",
+   "variant_id": 54471241695516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/IcepackProductImage.png?v=1768431431",
+   "published_at": "2026-12-14T14:17:13-08:00",
+   "tags": [
+    "freeship:skip",
+    "klaviyo_reviews_exclude",
+    "limit-upsell:1",
+    "status:upsell"
+   ],
+   "first_seen": "2026-12-14T22:17:48Z"
+  },
   {
    "id": 10763757420828,
    "title": "Palazzo Rivolo Brunello di Montalcino 2020",
