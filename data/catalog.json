@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:00:24Z",
+ "updated": "2026-12-15T18:15:15Z",
  "offer": {
   "handle": "mystery-cabernet-sauvignon-napa-valley-2022-3-pack-horizontal",
   "collection": "homepage",
@@ -7,6 +7,106 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10981330354460,
+   "title": "Broccardo Barolo Paiagallo Riserva 2020",
+   "handle": "broccardo-barolo-paiagallo-riserva-2020",
+   "url": "https://lastbottlewines.com/products/broccardo-barolo-paiagallo-riserva-2020",
+   "status": "pdp",
+   "available": true,
+   "price": 49.0,
+   "retail": 125.0,
+   "discount": 61,
+   "free_ship": 3,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015265",
+   "variant_id": 54581337194780,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6_d0ada101-107e-4a52-8049-7713a5ef04d4.jpg?v=1795661208",
+   "published_at": "2026-12-15T10:07:55-08:00",
+   "tags": [
+    "collection:HOL26OT",
+    "freeship:3",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-15T18:15:15Z"
+  },
+  {
+   "id": 10911768772892,
+   "title": "Chateau Lynsolence Saint-Émilion Grand Cru 2017",
+   "handle": "chateau-lynsolence-saint-emilion-grand-cru-2017",
+   "url": "https://lastbottlewines.com/products/chateau-lynsolence-saint-emilion-grand-cru-2017",
+   "status": "pdp",
+   "available": true,
+   "price": 36.0,
+   "retail": 75.0,
+   "discount": 52,
+   "free_ship": 3,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013687",
+   "variant_id": 54343236124956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013687.jpg?v=1788374135",
+   "published_at": "2026-12-15T10:07:02-08:00",
+   "tags": [
+    "collection:HOL26OT",
+    "freeship:3",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-15T18:15:15Z"
+  },
+  {
+   "id": 10612575535388,
+   "title": "Collide Cabernet Sauvignon Alexander Valley 2022",
+   "handle": "collide-cabernet-sauvignon-alexander-valley-2022",
+   "url": "https://lastbottlewines.com/products/collide-cabernet-sauvignon-alexander-valley-2022",
+   "status": "pdp",
+   "available": true,
+   "price": 25.0,
+   "retail": 80.0,
+   "discount": 69,
+   "free_ship": 3,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1006927",
+   "variant_id": 53006027555100,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1006927-335521.jpg?v=1758318703",
+   "published_at": "2026-12-15T10:05:40-08:00",
+   "tags": [
+    "collection:HOL26OT",
+    "freeship:3",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-15T18:15:15Z"
+  },
+  {
+   "id": 11109338972444,
+   "title": "Stag's Leap Wine Cellars Cabernet Sauvignon Armillary Napa Valley 2020",
+   "handle": "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2020",
+   "url": "https://lastbottlewines.com/products/stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2020",
+   "status": "pdp",
+   "available": true,
+   "price": 69.0,
+   "retail": 185.0,
+   "discount": 63,
+   "free_ship": 3,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001113",
+   "variant_id": 55069070655772,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-01_c30d0810-039a-4b88-90d9-abf1498d230c.jpg?v=1796846070",
+   "published_at": "2026-12-15T10:04:49-08:00",
+   "tags": [
+    "collection:HOL26OT",
+    "freeship:3",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-15T18:15:15Z"
+  },
   {
    "id": 11027369918748,
    "title": "Mystery Cabernet Sauvignon \"CAD\" Napa Valley 2022",
