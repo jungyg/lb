@@ -3,6 +3,54 @@
  "offers": [
   {
    "ids": [
+    11081874276636
+   ],
+   "handles": [
+    "cordant-red-blend-maniacal-central-coast-2022"
+   ],
+   "first_seen": "2026-12-15T19:45:17Z",
+   "featured": [],
+   "statuses": [
+    "pdp"
+   ],
+   "marathon": false,
+   "price": 15.0,
+   "retail": 48.0,
+   "discount": 69,
+   "title": "Cordant Red Blend Maniacal Central Coast 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/cordant-red-blend-maniacal-central-coast-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-11_bbc57f47-0b5e-45d1-9080-2347f99af367.jpg?v=1796444742",
+   "sku": "2000963",
+   "free_ship": 3,
+   "published_at": "2026-12-15T11:33:01-08:00"
+  },
+  {
+   "ids": [
+    10979819159836
+   ],
+   "handles": [
+    "granite-project-pais-granito-itata-valley-2022"
+   ],
+   "first_seen": "2026-12-15T19:45:17Z",
+   "featured": [],
+   "statuses": [
+    "pdp"
+   ],
+   "marathon": false,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "title": "Granite Project Pais Granito Itata Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-2_5b8a4c1a-4422-4522-8e5f-cebf52f3b6ab.jpg?v=1796087722",
+   "sku": "2000317",
+   "free_ship": 3,
+   "published_at": "2026-12-15T11:35:39-08:00"
+  },
+  {
+   "ids": [
     10981353816348
    ],
    "handles": [
@@ -19294,7 +19342,8 @@
    "first_seen": "2026-11-28T18:00:29Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "pdp"
    ],
    "marathon": false,
    "price": 24.0,
@@ -21884,7 +21933,8 @@
    "featured": [],
    "statuses": [
     "dailyoffer",
-    "other"
+    "other",
+    "pdp"
    ],
    "marathon": false,
    "price": 19.0,
@@ -21980,7 +22030,8 @@
    "first_seen": "2026-10-10T17:00:20Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "pdp"
    ],
    "marathon": false,
    "price": 15.0,
