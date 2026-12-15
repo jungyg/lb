@@ -3,6 +3,30 @@
  "offers": [
   {
    "ids": [
+    10981353816348
+   ],
+   "handles": [
+    "brave-maiden-syrah-limited-santa-ynez-valley-2022"
+   ],
+   "first_seen": "2026-12-15T19:30:21Z",
+   "featured": [],
+   "statuses": [
+    "pdp"
+   ],
+   "marathon": false,
+   "price": 25.0,
+   "retail": 75.0,
+   "discount": 67,
+   "title": "Brave & Maiden Syrah Limited Santa Ynez Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/brave-maiden-syrah-limited-santa-ynez-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18.jpg?v=1795572854",
+   "sku": "2000191",
+   "free_ship": 3,
+   "published_at": "2026-12-15T11:28:10-08:00"
+  },
+  {
+   "ids": [
     11027369918748
    ],
    "handles": [
@@ -19148,7 +19172,8 @@
    "first_seen": "2026-11-30T18:00:24Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "pdp"
    ],
    "marathon": false,
    "price": 19.0,

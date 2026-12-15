@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:15:22Z",
+ "updated": "2026-12-15T19:30:21Z",
  "offer": {
   "handle": "mystery-cabernet-sauvignon-cad-napa-valley-2022",
   "collection": "homepage",
@@ -7,6 +7,56 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10981353816348,
+   "title": "Brave & Maiden Syrah Limited Santa Ynez Valley 2022",
+   "handle": "brave-maiden-syrah-limited-santa-ynez-valley-2022",
+   "url": "https://lastbottlewines.com/products/brave-maiden-syrah-limited-santa-ynez-valley-2022",
+   "status": "pdp",
+   "available": true,
+   "price": 25.0,
+   "retail": 75.0,
+   "discount": 67,
+   "free_ship": 3,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000191",
+   "variant_id": 54581422620956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-18.jpg?v=1795572854",
+   "published_at": "2026-12-15T11:28:10-08:00",
+   "tags": [
+    "collection:HOL26OT",
+    "freeship:3",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-15T19:30:21Z"
+  },
+  {
+   "id": 11072738459932,
+   "title": "Innisfree Cabernet Sauvignon Napa Valley 2023",
+   "handle": "innisfree-cabernet-sauvignon-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/innisfree-cabernet-sauvignon-napa-valley-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 19.0,
+   "retail": 45.0,
+   "discount": 58,
+   "free_ship": 6,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001020",
+   "variant_id": 54955347247388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/InnisfreeCabernetSauvignonNapaValley2023_2001020_LB_BottleShot.jpg?v=1795813425",
+   "published_at": "2026-12-15T11:16:12-08:00",
+   "tags": [
+    "collection:HOL26OT",
+    "freeship:6",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-15T19:30:21Z"
+  },
   {
    "id": 11027386302748,
    "title": "Mystery Red Blend Vertical Pack Spring Mountain District Napa Valley 2009, 2010, 2011 (3 pack)",
@@ -605,6 +655,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChateauMeyreRougeHaut-Medoc2022_1013690_LB_BottleShot.jpg?v=1791909791",
    "published_at": "2026-10-14T22:59:58-07:00",
    "tags": [
+    "collection:HOL26OT",
     "freeship:6",
     "product:welcome_flow",
     "status:pdp",
