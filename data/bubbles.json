@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:30:25Z",
+ "updated": "2026-12-15T18:45:16Z",
  "offer": {
   "handle": "champagne-m-marcoult-macrets-extra-brut-barbonne-fayel-nv",
   "collection": "homepage",
@@ -579,7 +579,7 @@
    "handle": "tenuta-carretta-blanc-de-blanc-airali-alta-langa-extra-brut-2021",
    "url": "https://lastbubbles.com/products/tenuta-carretta-blanc-de-blanc-airali-alta-langa-extra-brut-2021",
    "status": "upsell",
-   "available": true,
+   "available": false,
    "price": 32.0,
    "retail": 50.0,
    "discount": 36,

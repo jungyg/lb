@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-15T18:30:25Z",
+ "updated": "2026-12-15T18:45:16Z",
  "offer": {
-  "handle": "mystery-cabernet-sauvignon-napa-valley-2022-3-pack-horizontal",
+  "handle": "mystery-cabernet-sauvignon-oakville-napa-valley-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10958487421212,
+   "title": "Hyland Estates Pinot Noir Coury Clone McMinnville 2022",
+   "handle": "hyland-estates-pinot-noir-coury-clone-mcminnville-2022",
+   "url": "https://lastbottlewines.com/products/hyland-estates-pinot-noir-coury-clone-mcminnville-2022",
+   "status": "pdp",
+   "available": true,
+   "price": 22.0,
+   "retail": 64.0,
+   "discount": 66,
+   "free_ship": 6,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015631",
+   "variant_id": 54475251745052,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/HylandEstates_PNR22_CouryClone_McMinnville_1015631_LB_BottleShot-16.jpg?v=1789752125",
+   "published_at": "2026-12-15T10:32:41-08:00",
+   "tags": [
+    "backup",
+    "collection:HOL26OT",
+    "freeship:6",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-15T18:45:16Z"
+  },
   {
    "id": 10981330354460,
    "title": "Broccardo Barolo Paiagallo Riserva 2020",
@@ -151,30 +177,6 @@
    "published_at": "2026-12-15T10:00:17-08:00",
    "tags": [
     "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-15T18:00:24Z"
-  },
-  {
-   "id": 11123263799580,
-   "title": "Mystery Cabernet Sauvignon Napa Valley 2022 (3-Pack Horizontal)",
-   "handle": "mystery-cabernet-sauvignon-napa-valley-2022-3-pack-horizontal",
-   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-napa-valley-2022-3-pack-horizontal",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 299.0,
-   "retail": 825.0,
-   "discount": 64,
-   "free_ship": 1,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001107",
-   "variant_id": 55138895462684,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Mystery_3-Pack_Bordeaux.jpg?v=1797302094",
-   "published_at": "2026-12-15T09:56:04-08:00",
-   "tags": [
-    "freeship:1",
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-15T18:00:24Z"
