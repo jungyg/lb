@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:45:17Z",
+ "updated": "2026-12-15T20:00:24Z",
  "offer": {
   "handle": "champagne-m-marcoult-macrets-extra-brut-barbonne-fayel-nv",
   "collection": "homepage",
@@ -984,7 +984,7 @@
    "handle": "champagne-j-m-seleque-solessence-rose-extra-brut-nv",
    "url": "https://lastbubbles.com/products/champagne-j-m-seleque-solessence-rose-extra-brut-nv",
    "status": "dailyoffer",
-   "available": false,
+   "available": true,
    "price": 69.0,
    "retail": 100.0,
    "discount": 31,
