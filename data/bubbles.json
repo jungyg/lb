@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:15:16Z",
+ "updated": "2026-12-15T21:30:20Z",
  "offer": {
   "handle": "champagne-m-marcoult-macrets-extra-brut-barbonne-fayel-nv",
   "collection": "homepage",
@@ -625,7 +625,7 @@
    "handle": "champagne-paul-dethune-princesse-des-thunes-prestige-extra-brut-grand-cru-nv",
    "url": "https://lastbubbles.com/products/champagne-paul-dethune-princesse-des-thunes-prestige-extra-brut-grand-cru-nv",
    "status": "upsell",
-   "available": true,
+   "available": false,
    "price": 78.0,
    "retail": 115.0,
    "discount": 32,
