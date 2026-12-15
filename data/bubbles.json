@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-15T17:30:21Z",
+ "updated": "2026-12-15T17:45:25Z",
  "offer": {
-  "handle": "champagne-fluteau-coeur-de-cuvee-extra-brut-nv-magnum-1-5l-nd",
+  "handle": "champagne-m-marcoult-macrets-extra-brut-barbonne-fayel-nv",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 15581223453041,
+   "title": "Champagne M. Marcoult Macrets Extra Brut Barbonne-Fayel NV",
+   "handle": "champagne-m-marcoult-macrets-extra-brut-barbonne-fayel-nv",
+   "url": "https://lastbubbles.com/products/champagne-m-marcoult-macrets-extra-brut-barbonne-fayel-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 64.0,
+   "retail": 120.0,
+   "discount": 47,
+   "free_ship": 3,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1013450",
+   "variant_id": 63680418873713,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Champagne_M_Marcoult_Macrets_Extra_Brut_Barbonne-Fayel_NV_1013450_BottleShot.jpg?v=1797355764",
+   "published_at": "2026-12-15T09:32:15-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-15T17:45:25Z"
+  },
   {
    "id": 15501117784433,
    "title": "Champagne Fluteau Coeur de Cuvée Extra Brut NV (Magnum 1.5L)",
