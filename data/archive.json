@@ -1,6 +1,56 @@
 {
- "current": "prince-hill-vineyards-chardonnay-willamette-valley-2023",
+ "current": "mystery-cabernet-sauvignon-napa-valley-2022-3-pack-horizontal",
  "offers": [
+  {
+   "ids": [
+    11123505201436
+   ],
+   "handles": [
+    "mystery-cabernet-sauvignon-oakville-napa-valley-2022"
+   ],
+   "first_seen": "2026-12-15T18:00:24Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 109.0,
+   "retail": 275.0,
+   "discount": 60,
+   "title": "Mystery Cabernet Sauvignon Oakville Napa Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-oakville-napa-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_1_64d0fe7b-c032-4fb9-8cd5-7676f340a8f9.jpg?v=1796200449",
+   "sku": "2001108",
+   "free_ship": 2,
+   "published_at": "2026-12-15T10:00:17-08:00"
+  },
+  {
+   "ids": [
+    11123263799580
+   ],
+   "handles": [
+    "mystery-cabernet-sauvignon-napa-valley-2022-3-pack-horizontal"
+   ],
+   "first_seen": "2026-12-15T18:00:24Z",
+   "featured": [
+    "2026-12-15T18:00:24Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 299.0,
+   "retail": 825.0,
+   "discount": 64,
+   "title": "Mystery Cabernet Sauvignon Napa Valley 2022 (3-Pack Horizontal)",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-napa-valley-2022-3-pack-horizontal",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Mystery_3-Pack_Bordeaux.jpg?v=1797302094",
+   "sku": "2001107",
+   "free_ship": 1,
+   "published_at": "2026-12-15T09:56:04-08:00"
+  },
   {
    "ids": [
     11077862523164
