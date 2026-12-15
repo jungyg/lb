@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T19:00:25Z",
+ "updated": "2026-12-15T19:15:22Z",
  "offer": {
-  "handle": "mystery-cabernet-sauvignon-oakville-napa-valley-2022",
+  "handle": "mystery-cabernet-sauvignon-cad-napa-valley-2022",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -175,30 +175,6 @@
    "variant_id": 54779814084892,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064_1.jpg?v=1790886230",
    "published_at": "2026-12-15T10:00:22-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-15T18:00:24Z"
-  },
-  {
-   "id": 11123505201436,
-   "title": "Mystery Cabernet Sauvignon Oakville Napa Valley 2022",
-   "handle": "mystery-cabernet-sauvignon-oakville-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-oakville-napa-valley-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 109.0,
-   "retail": 275.0,
-   "discount": 60,
-   "free_ship": 2,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001108",
-   "variant_id": 55141990695196,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_1_64d0fe7b-c032-4fb9-8cd5-7676f340a8f9.jpg?v=1796200449",
-   "published_at": "2026-12-15T10:00:17-08:00",
    "tags": [
     "freeship:2",
     "status:dailyoffer"

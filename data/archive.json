@@ -1,6 +1,32 @@
 {
- "current": "mystery-cabernet-sauvignon-oakville-napa-valley-2022",
+ "current": "mystery-cabernet-sauvignon-cad-napa-valley-2022",
  "offers": [
+  {
+   "ids": [
+    11027369918748
+   ],
+   "handles": [
+    "mystery-cabernet-sauvignon-cad-napa-valley-2022"
+   ],
+   "first_seen": "2026-11-14T18:00:24Z",
+   "featured": [
+    "2026-12-15T19:15:22Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 39.0,
+   "retail": 95.0,
+   "discount": 59,
+   "title": "Mystery Cabernet Sauvignon \"CAD\" Napa Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-cad-napa-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064_1.jpg?v=1790886230",
+   "sku": "2000887",
+   "free_ship": 2,
+   "published_at": "2026-11-14T09:56:03-08:00"
+  },
   {
    "ids": [
     11123505201436
@@ -19617,30 +19643,6 @@
    "sku": "1015269",
    "free_ship": 6,
    "published_at": "2026-11-15T09:56:04-08:00"
-  },
-  {
-   "ids": [
-    11027369918748
-   ],
-   "handles": [
-    "mystery-cabernet-sauvignon-cad-napa-valley-2022"
-   ],
-   "first_seen": "2026-11-14T18:00:24Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 39.0,
-   "retail": 95.0,
-   "discount": 59,
-   "title": "Mystery Cabernet Sauvignon \"CAD\" Napa Valley 2022",
-   "vintage": 2022,
-   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-cad-napa-valley-2022",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064_1.jpg?v=1790886230",
-   "sku": "2000887",
-   "free_ship": 2,
-   "published_at": "2026-11-14T09:56:03-08:00"
   },
   {
    "ids": [
