@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T20:30:23Z",
+ "updated": "2026-12-15T20:45:15Z",
  "offer": {
-  "handle": "mystery-cabernet-sauvignon-cad-napa-valley-2022",
+  "handle": "mystery-red-blend-vertical-pack-spring-mountain-district-napa-valley-2009-2010-2011-3-pack",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -382,30 +382,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-12-15T18:15:15Z"
-  },
-  {
-   "id": 11027369918748,
-   "title": "Mystery Cabernet Sauvignon \"CAD\" Napa Valley 2022",
-   "handle": "mystery-cabernet-sauvignon-cad-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-cad-napa-valley-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 39.0,
-   "retail": 95.0,
-   "discount": 59,
-   "free_ship": 2,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000887",
-   "variant_id": 54779814084892,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064_1.jpg?v=1790886230",
-   "published_at": "2026-12-15T10:00:22-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-15T18:00:24Z"
   },
   {
    "id": 10957439074588,
