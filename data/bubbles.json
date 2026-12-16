@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-16T17:30:18Z",
+ "updated": "2026-12-16T17:45:21Z",
  "offer": {
-  "handle": "champagne-m-marcoult-macrets-extra-brut-barbonne-fayel-nv",
+  "handle": "champagne-bonnet-gilmert-la-precieuse-d-ambroise-solera-extra-brut-grand-cru-blanc-de-blancs-nv",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 15461615403377,
+   "title": "Champagne Bonnet-Gilmert La Précieuse d’Ambroise Solera Extra-Brut Grand Cru Blanc de Blancs NV",
+   "handle": "champagne-bonnet-gilmert-la-precieuse-d-ambroise-solera-extra-brut-grand-cru-blanc-de-blancs-nv",
+   "url": "https://lastbubbles.com/products/champagne-bonnet-gilmert-la-precieuse-d-ambroise-solera-extra-brut-grand-cru-blanc-de-blancs-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 89.0,
+   "retail": 150.0,
+   "discount": 41,
+   "free_ship": 2,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1008998",
+   "variant_id": 63257098617201,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Champagne_Bonnet-Gilmert_La_Precieuse_d_Ambroise_Solera_Extra-Brut_Grand_Cru_BDB_NV_1008998_BottleShot.jpg?v=1797353079",
+   "published_at": "2026-12-16T09:30:59-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-16T17:45:21Z"
+  },
   {
    "id": 15581223453041,
    "title": "Champagne M. Marcoult Macrets Extra Brut Barbonne-Fayel NV",
@@ -32,30 +56,6 @@
    "first_seen": "2026-12-15T17:45:25Z"
   },
   {
-   "id": 15501117784433,
-   "title": "Champagne Fluteau Coeur de Cuvée Extra Brut NV (Magnum 1.5L)",
-   "handle": "champagne-fluteau-coeur-de-cuvee-extra-brut-nv-magnum-1-5l-nd",
-   "url": "https://lastbubbles.com/products/champagne-fluteau-coeur-de-cuvee-extra-brut-nv-magnum-1-5l-nd",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 89.0,
-   "retail": 150.0,
-   "discount": 41,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1007212-001",
-   "variant_id": 63414963536241,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Fluteau_1007212_BottleShot.jpg?v=1728310575",
-   "published_at": "2026-12-14T13:04:07-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-14T21:05:14Z"
-  },
-  {
    "id": 14932095172977,
    "title": "Champagne Paul Launois Blanc de Blancs Composition #7 Extra Brut Grand Cru NV",
    "handle": "champagne-paul-launois-blanc-de-blancs-composition-7-extra-brut-grand-cru-nv",
@@ -79,30 +79,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-13T17:33:35Z"
-  },
-  {
-   "id": 14945363263857,
-   "title": "Champagne Franck Pascal Fluence Brut Nature NV",
-   "handle": "champagne-franck-pascal-fluence-brut-nature-nv-disg-june-2024",
-   "url": "https://lastbubbles.com/products/champagne-franck-pascal-fluence-brut-nature-nv-disg-june-2024",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 55.0,
-   "retail": 80.0,
-   "discount": 31,
-   "free_ship": 3,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1008768-001",
-   "variant_id": 52129152303473,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/FranckPascal_BRT_1008768-001_BottleShot_1e0f499d-e406-4781-9487-fab1d729fd32.jpg?v=1773688198",
-   "published_at": "2026-12-12T09:16:39-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-12T17:21:47Z"
   },
   {
    "id": 15944130527601,
@@ -695,7 +671,7 @@
    "title": "Champagne Philippe Glavier Blanc de Blancs La Grâce d'Alphaël Brut Nature Grand Cru NV",
    "handle": "champagne-philippe-glavier-blanc-de-blancs-la-grace-dalphael-brut-nature-grand-cru-nv-nd",
    "url": "https://lastbubbles.com/products/champagne-philippe-glavier-blanc-de-blancs-la-grace-dalphael-brut-nature-grand-cru-nv-nd",
-   "status": "dailyoffer",
+   "status": "pdp",
    "available": true,
    "price": 54.0,
    "retail": 80.0,
@@ -711,7 +687,6 @@
    "tags": [
     "freeship:4",
     "shop-collection",
-    "status:dailyoffer",
     "status:pdp"
    ],
    "first_seen": "2026-11-16T19:30:24Z"
@@ -977,31 +952,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-10-19T17:00:23Z"
-  },
-  {
-   "id": 15204897227121,
-   "title": "Champagne J M Seleque Solessence Rosé Extra Brut NV",
-   "handle": "champagne-j-m-seleque-solessence-rose-extra-brut-nv",
-   "url": "https://lastbubbles.com/products/champagne-j-m-seleque-solessence-rose-extra-brut-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 69.0,
-   "retail": 100.0,
-   "discount": 31,
-   "free_ship": 3,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1008785",
-   "variant_id": 55681456800113,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/1008785_BUB_BottleShot.jpg?v=1771334768",
-   "published_at": "2026-10-10T09:07:14-07:00",
-   "tags": [
-    "freeship:3",
-    "last-bottle-credit-awarded",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-10-10T16:15:17Z"
   },
   {
    "id": 15975665500529,
