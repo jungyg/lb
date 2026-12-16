@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:30:25Z",
+ "updated": "2026-12-16T23:45:15Z",
  "offer": {
   "handle": "champagne-bonnet-gilmert-la-precieuse-d-ambroise-solera-extra-brut-grand-cru-blanc-de-blancs-nv",
   "collection": "homepage",
@@ -509,7 +509,7 @@
    "handle": "hiller-rose-blanc-de-noirs-reserve-brut-2022",
    "url": "https://lastbubbles.com/products/hiller-rose-blanc-de-noirs-reserve-brut-2022",
    "status": "upsell",
-   "available": true,
+   "available": false,
    "price": 36.0,
    "retail": 60.0,
    "discount": 40,
