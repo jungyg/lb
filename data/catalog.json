@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:30:34Z",
+ "updated": "2026-12-16T19:45:17Z",
  "offer": {
   "handle": "chateau-gracia-saint-emilion-grand-cru-2021",
   "collection": "homepage",
@@ -760,12 +760,12 @@
    "title": "Cornerstone Cellars Cabernet Sauvignon Benchlands Napa Valley 2022",
    "handle": "cornerstone-cellars-cabernet-sauvignon-benchlands-rutherford-napa-valley-2022",
    "url": "https://lastbottlewines.com/products/cornerstone-cellars-cabernet-sauvignon-benchlands-rutherford-napa-valley-2022",
-   "status": "pdp",
+   "status": "dailyoffer",
    "available": true,
    "price": 30.0,
    "retail": 95.0,
    "discount": 68,
-   "free_ship": 2,
+   "free_ship": 3,
    "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -775,8 +775,9 @@
    "published_at": "2026-10-22T11:20:49-07:00",
    "tags": [
     "collection:pour",
-    "freeship:2",
+    "freeship:3",
     "product:welcome_flow",
+    "status:dailyoffer",
     "status:pdp",
     "status:pdp_ad"
    ],
