@@ -1,6 +1,56 @@
 {
- "current": "mystery-red-blend-vertical-pack-spring-mountain-district-napa-valley-2009-2010-2011-3-pack",
+ "current": "chateau-gracia-saint-emilion-grand-cru-2021",
  "offers": [
+  {
+   "ids": [
+    10934917857564
+   ],
+   "handles": [
+    "chateau-gracia-saint-emilion-grand-cru-2021"
+   ],
+   "first_seen": "2026-12-16T18:00:31Z",
+   "featured": [
+    "2026-12-16T18:00:31Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 79.0,
+   "retail": 129.0,
+   "discount": 39,
+   "title": "Château Gracia Saint-Émilion Grand Cru 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/chateau-gracia-saint-emilion-grand-cru-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-06_64be8036-792e-4e29-8506-bf89a39f733b.jpg?v=1796699434",
+   "sku": "1013727",
+   "free_ship": 2,
+   "published_at": "2026-12-16T09:56:04-08:00"
+  },
+  {
+   "ids": [
+    10798292435228
+   ],
+   "handles": [
+    "iris-vineyards-malbec-rogue-valley-2023"
+   ],
+   "first_seen": "2026-12-16T18:00:31Z",
+   "featured": [],
+   "statuses": [
+    "pdp"
+   ],
+   "marathon": false,
+   "price": 13.0,
+   "retail": 30.0,
+   "discount": 57,
+   "title": "Iris Vineyards Malbec Rogue Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/iris-vineyards-malbec-rogue-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Iris_Vineyards_Malbec_Rogue_Valley_2023_1012848_LB_BottleShot.jpg?v=1786509005",
+   "sku": "1012848",
+   "free_ship": 6,
+   "published_at": "2026-12-16T09:49:09-08:00"
+  },
   {
    "ids": [
     11027386302748
