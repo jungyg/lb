@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-17T17:15:15Z",
+ "updated": "2026-12-17T17:30:21Z",
  "offer": {
-  "handle": "champagne-bonnet-gilmert-la-precieuse-d-ambroise-solera-extra-brut-grand-cru-blanc-de-blancs-nv",
+  "handle": "leonardslee-blanc-de-blancs-sussex-2020",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 16085539488113,
+   "title": "Leonardslee Blanc de Blancs Sussex 2020",
+   "handle": "leonardslee-blanc-de-blancs-sussex-2020",
+   "url": "https://lastbubbles.com/products/leonardslee-blanc-de-blancs-sussex-2020",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 64.0,
+   "retail": 100.0,
+   "discount": 36,
+   "free_ship": 3,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1014149",
+   "variant_id": 67851328913777,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Leonardslee_Blanc_de_Blancs_Sussex_2020_1014149_BUB_BottleShot.jpg?v=1797364482",
+   "published_at": "2026-12-17T09:20:20-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-17T17:30:21Z"
+  },
   {
    "id": 15461615403377,
    "title": "Champagne Bonnet-Gilmert La Précieuse d’Ambroise Solera Extra-Brut Grand Cru Blanc de Blancs NV",
@@ -30,30 +54,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-16T17:45:21Z"
-  },
-  {
-   "id": 15581223453041,
-   "title": "Champagne M. Marcoult Macrets Extra Brut Barbonne-Fayel NV",
-   "handle": "champagne-m-marcoult-macrets-extra-brut-barbonne-fayel-nv",
-   "url": "https://lastbubbles.com/products/champagne-m-marcoult-macrets-extra-brut-barbonne-fayel-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 64.0,
-   "retail": 120.0,
-   "discount": 47,
-   "free_ship": 3,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1013450",
-   "variant_id": 63680418873713,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Champagne_M_Marcoult_Macrets_Extra_Brut_Barbonne-Fayel_NV_1013450_BottleShot.jpg?v=1797355764",
-   "published_at": "2026-12-15T09:32:15-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-15T17:45:25Z"
   },
   {
    "id": 14932095172977,
