@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:00:34Z",
+ "updated": "2026-12-17T23:15:25Z",
  "offer": {
   "handle": "on-q-cabernet-sauvignon-tempo-sonoma-county-2023",
   "collection": "homepage",
@@ -386,7 +386,7 @@
    "handle": "hyland-estates-pinot-noir-coury-clone-mcminnville-2022",
    "url": "https://lastbottlewines.com/products/hyland-estates-pinot-noir-coury-clone-mcminnville-2022",
    "status": "pdp",
-   "available": true,
+   "available": false,
    "price": 22.0,
    "retail": 64.0,
    "discount": 66,
