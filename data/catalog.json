@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-17T17:45:21Z",
+ "updated": "2026-12-17T18:00:23Z",
  "offer": {
-  "handle": "cornerstone-cellars-cabernet-sauvignon-benchlands-rutherford-napa-valley-2022",
+  "handle": "on-q-cabernet-sauvignon-tempo-sonoma-county-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10979874832668,
+   "title": "Dylan’s Ghost Cabernet Sauvignon Hell Hollow Napa Valley 2023",
+   "handle": "dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 35.0,
+   "retail": 125.0,
+   "discount": 72,
+   "free_ship": 3,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000680",
+   "variant_id": 54575064416540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DylansGhostCabernetSauvignonHellHollowNapaValley2023_2000680_LB_BottleShot.jpg?v=1795815530",
+   "published_at": "2026-12-17T10:00:21-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-17T18:00:23Z"
+  },
+  {
+   "id": 10979874930972,
+   "title": "On Q Cabernet Sauvignon Tempo Sonoma County 2023",
+   "handle": "on-q-cabernet-sauvignon-tempo-sonoma-county-2023",
+   "url": "https://lastbottlewines.com/products/on-q-cabernet-sauvignon-tempo-sonoma-county-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 29.0,
+   "retail": 92.0,
+   "discount": 68,
+   "free_ship": 3,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000678",
+   "variant_id": 54575064711452,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/OnQCabernetSauvignonTempoSonomaCounty2023_2000678_LB_BottleShot.jpg?v=1796169096",
+   "published_at": "2026-12-17T09:56:07-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-17T18:00:23Z"
+  },
   {
    "id": 11027386302748,
    "title": "Mystery Red Blend Vertical Pack Spring Mountain District Napa Valley 2009, 2010, 2011 (3 pack)",
@@ -31,54 +79,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-12-17T14:45:22Z"
-  },
-  {
-   "id": 10934917824796,
-   "title": "Château Gracia Saint-Émilion Grand Cru 2019",
-   "handle": "chateau-gracia-saint-emilion-grand-cru-2019",
-   "url": "https://lastbottlewines.com/products/chateau-gracia-saint-emilion-grand-cru-2019",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 79.0,
-   "retail": 129.0,
-   "discount": 39,
-   "free_ship": 2,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013726",
-   "variant_id": 54410116792604,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ChateauGraciaSaint-EmilionGrandCru2019_1013726_LB_BottleShot.jpg?v=1789152324",
-   "published_at": "2026-12-16T10:00:13-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-16T18:00:31Z"
-  },
-  {
-   "id": 10934917857564,
-   "title": "Château Gracia Saint-Émilion Grand Cru 2021",
-   "handle": "chateau-gracia-saint-emilion-grand-cru-2021",
-   "url": "https://lastbottlewines.com/products/chateau-gracia-saint-emilion-grand-cru-2021",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 79.0,
-   "retail": 129.0,
-   "discount": 39,
-   "free_ship": 2,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013727",
-   "variant_id": 54410116825372,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-06_64be8036-792e-4e29-8506-bf89a39f733b.jpg?v=1796699434",
-   "published_at": "2026-12-16T09:56:04-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-16T18:00:31Z"
   },
   {
    "id": 10798292435228,
@@ -779,34 +779,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-11-02T04:30:19Z"
-  },
-  {
-   "id": 11018952802588,
-   "title": "Cornerstone Cellars Cabernet Sauvignon Benchlands Napa Valley 2022",
-   "handle": "cornerstone-cellars-cabernet-sauvignon-benchlands-rutherford-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/cornerstone-cellars-cabernet-sauvignon-benchlands-rutherford-napa-valley-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 30.0,
-   "retail": 95.0,
-   "discount": 68,
-   "free_ship": 3,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1008214",
-   "variant_id": 54740877115676,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/CornerstoneCellarsCabernetSauvignonBenchlandsNapaValley2022_1008214_LB_BottleShot.jpg?v=1792530022",
-   "published_at": "2026-10-22T11:20:49-07:00",
-   "tags": [
-    "collection:pour",
-    "freeship:3",
-    "product:welcome_flow",
-    "status:dailyoffer",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-10-22T18:30:20Z"
   },
   {
    "id": 10897459446044,
