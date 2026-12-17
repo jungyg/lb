@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:30:19Z",
+ "updated": "2026-12-17T21:45:16Z",
  "offer": {
   "handle": "leonardslee-blanc-de-blancs-sussex-2020",
   "collection": "homepage",
@@ -7,6 +7,101 @@
   "available": true
  },
  "products": [
+  {
+   "id": 14945363362161,
+   "title": "Champagne Christophe Dechannes Nos Deux Vallons Les Riceys Brut Nature NV",
+   "handle": "champagne-christophe-dechannes-nos-deux-vallons-les-riceys-brut-nature-nv",
+   "url": "https://lastbubbles.com/products/champagne-christophe-dechannes-nos-deux-vallons-les-riceys-brut-nature-nv",
+   "status": "upsell",
+   "available": true,
+   "price": 54.0,
+   "retail": 90.0,
+   "discount": 40,
+   "free_ship": null,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1007524",
+   "variant_id": 52129152434545,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ChristopheDechannes_1007524_BottleShot_1.jpg?v=1747328373",
+   "published_at": "2026-12-17T13:40:44-08:00",
+   "tags": [
+    "status:upsell"
+   ],
+   "first_seen": "2026-12-17T21:45:16Z"
+  },
+  {
+   "id": 15204897390961,
+   "title": "Champagne Moet Brut Rosé Grand Vintage 2016",
+   "handle": "champagne-moet-brut-rose-grand-vintage-2016",
+   "url": "https://lastbubbles.com/products/champagne-moet-brut-rose-grand-vintage-2016",
+   "status": "pdp",
+   "available": true,
+   "price": 109.0,
+   "retail": 149.0,
+   "discount": 27,
+   "free_ship": 2,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1008925",
+   "variant_id": 55681456996721,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/MoetBrutRoseGrandVintage2016_1008925_BottleShot.jpg?v=1764612077",
+   "published_at": "2026-12-17T13:38:15-08:00",
+   "tags": [
+    "freeship:2",
+    "status:draftorder",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-17T21:45:16Z"
+  },
+  {
+   "id": 14887259406705,
+   "title": "Champagne Testulat Cuvée Prestige Brut Premier Cru NV",
+   "handle": "champagne-testulat-cuvee-prestige-brut-premier-cru-nv",
+   "url": "https://lastbubbles.com/products/champagne-testulat-cuvee-prestige-brut-premier-cru-nv",
+   "status": "upsell",
+   "available": true,
+   "price": 44.0,
+   "retail": 65.0,
+   "discount": 32,
+   "free_ship": null,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1007141",
+   "variant_id": 52012155765105,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Testulat_1007141_BottleShot.jpg?v=1736373175",
+   "published_at": "2026-12-17T13:34:09-08:00",
+   "tags": [
+    "status:upsell"
+   ],
+   "first_seen": "2026-12-17T21:45:16Z"
+  },
+  {
+   "id": 14625852621169,
+   "title": "Tenuta Carretta Airali Alta Langa Metodo Classico Pas Dosé 2020",
+   "handle": "tenuta-carretta-airali-alta-langa-metodo-classico-pas-dose-2020",
+   "url": "https://lastbubbles.com/products/tenuta-carretta-airali-alta-langa-metodo-classico-pas-dose-2020",
+   "status": "upsell",
+   "available": true,
+   "price": 27.0,
+   "retail": 50.0,
+   "discount": 46,
+   "free_ship": null,
+   "vintage": 2020,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1007137",
+   "variant_id": 51643017003377,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/TenutaCarretta_1007137_BottleShot.jpg?v=1730410753",
+   "published_at": "2026-12-17T13:32:16-08:00",
+   "tags": [
+    "status:upsell"
+   ],
+   "first_seen": "2026-12-17T21:45:16Z"
+  },
   {
    "id": 14930812305777,
    "title": "Champagne Gondé-Rousseaux Chapitre I TS 17 Extra Brut Premier Cru NV",
@@ -575,7 +670,7 @@
    "title": "Champagne Laherte Frères Pinot Meunier Extra Brut Les Vignes d'Autrefois 2019",
    "handle": "champagne-laherte-freres-pinot-meunier-extra-brut-les-vignes-dautrefois-2019",
    "url": "https://lastbubbles.com/products/champagne-laherte-freres-pinot-meunier-extra-brut-les-vignes-dautrefois-2019",
-   "status": "upsell",
+   "status": "other",
    "available": false,
    "price": 89.0,
    "retail": 135.0,
@@ -588,56 +683,8 @@
    "variant_id": 63209319072113,
    "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/1013497_BUB_BottleShot.jpg?v=1774973627",
    "published_at": "2026-11-20T11:30:47-08:00",
-   "tags": [
-    "status:upsell"
-   ],
+   "tags": [],
    "first_seen": "2026-11-20T19:45:18Z"
-  },
-  {
-   "id": 14932095140209,
-   "title": "Tenuta Carretta Blanc de Blanc Airali Alta Langa Extra Brut 2021",
-   "handle": "tenuta-carretta-blanc-de-blanc-airali-alta-langa-extra-brut-2021",
-   "url": "https://lastbubbles.com/products/tenuta-carretta-blanc-de-blanc-airali-alta-langa-extra-brut-2021",
-   "status": "upsell",
-   "available": false,
-   "price": 32.0,
-   "retail": 50.0,
-   "discount": 36,
-   "free_ship": null,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1007139",
-   "variant_id": 52099051127153,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/TenutaCarretta_1007139_BottleShot.jpg?v=1742327697",
-   "published_at": "2026-11-20T11:29:32-08:00",
-   "tags": [
-    "status:upsell"
-   ],
-   "first_seen": "2026-11-20T19:30:23Z"
-  },
-  {
-   "id": 15335901888881,
-   "title": "Champagne Gardet Brut Zero Dosage NV",
-   "handle": "champagne-gardet-brut-zero-dosage-nv-new-disgorgement",
-   "url": "https://lastbubbles.com/products/champagne-gardet-brut-zero-dosage-nv-new-disgorgement",
-   "status": "upsell",
-   "available": true,
-   "price": 49.0,
-   "retail": 80.0,
-   "discount": 39,
-   "free_ship": null,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1000235-001",
-   "variant_id": 62708816576881,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/1000235-001_BUB_BottleShot.jpg?v=1777135185",
-   "published_at": "2026-11-20T11:28:36-08:00",
-   "tags": [
-    "status:upsell"
-   ],
-   "first_seen": "2026-11-20T19:30:23Z"
   },
   {
    "id": 9564297331003,
@@ -665,7 +712,7 @@
    "title": "Champagne Christophe Dechannes Rosé Brut Les Riceys NV",
    "handle": "champagne-christophe-dechannes-rose-brut-les-riceys-nv",
    "url": "https://lastbubbles.com/products/champagne-christophe-dechannes-rose-brut-les-riceys-nv",
-   "status": "upsell",
+   "status": "other",
    "available": false,
    "price": 49.0,
    "retail": 80.0,
@@ -678,9 +725,7 @@
    "variant_id": 63378448449905,
    "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ChristopheDechannesRose_1012884_BUB_BottleShot.jpg?v=1787767810",
    "published_at": "2026-11-20T11:26:19-08:00",
-   "tags": [
-    "status:upsell"
-   ],
+   "tags": [],
    "first_seen": "2026-11-20T19:30:23Z"
   },
   {
