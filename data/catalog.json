@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:30:22Z",
+ "updated": "2026-12-17T14:45:22Z",
  "offer": {
   "handle": "cornerstone-cellars-cabernet-sauvignon-benchlands-rutherford-napa-valley-2022",
   "collection": "homepage",
@@ -7,6 +7,31 @@
   "available": true
  },
  "products": [
+  {
+   "id": 11027386302748,
+   "title": "Mystery Red Blend Vertical Pack Spring Mountain District Napa Valley 2009, 2010, 2011 (3 pack)",
+   "handle": "mystery-red-blend-vertical-pack-spring-mountain-district-napa-valley-2009-2010-2011-3-pack",
+   "url": "https://lastbottlewines.com/products/mystery-red-blend-vertical-pack-spring-mountain-district-napa-valley-2009-2010-2011-3-pack",
+   "status": "pdp",
+   "available": true,
+   "price": 109.0,
+   "retail": 555.0,
+   "discount": 80,
+   "free_ship": 1,
+   "vintage": 2011,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000892",
+   "variant_id": 54779944239388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Mystery3-Pack_2026.jpg?v=1795648306",
+   "published_at": "2026-12-17T06:34:23-08:00",
+   "tags": [
+    "freeship:1",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-17T14:45:22Z"
+  },
   {
    "id": 10934917824796,
    "title": "Château Gracia Saint-Émilion Grand Cru 2019",
