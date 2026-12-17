@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:15:21Z",
+ "updated": "2026-12-17T21:30:19Z",
  "offer": {
   "handle": "leonardslee-blanc-de-blancs-sussex-2020",
   "collection": "homepage",
@@ -7,6 +7,52 @@
   "available": true
  },
  "products": [
+  {
+   "id": 14930812305777,
+   "title": "Champagne Gondé-Rousseaux Chapitre I TS 17 Extra Brut Premier Cru NV",
+   "handle": "champagne-gonde-rousseaux-chapitre-i-ts-17-extra-brut-premier-cru-nv",
+   "url": "https://lastbubbles.com/products/champagne-gonde-rousseaux-chapitre-i-ts-17-extra-brut-premier-cru-nv",
+   "status": "upsell",
+   "available": true,
+   "price": 59.0,
+   "retail": 99.0,
+   "discount": 40,
+   "free_ship": null,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1007152",
+   "variant_id": 52095776686449,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Gonde-Rousseaux_Chapitre_TS_17_Extra_Brut_Premier_Cru_NV_1007152_BottleShot.jpg?v=1750707892",
+   "published_at": "2026-12-17T13:29:51-08:00",
+   "tags": [
+    "status:upsell"
+   ],
+   "first_seen": "2026-12-17T21:30:19Z"
+  },
+  {
+   "id": 15335899103601,
+   "title": "Hiller Grüner Veltliner Methode Traditional Reserve Brut 2022",
+   "handle": "hiller-gruner-veltliner-methode-traditional-reserve-brut-2022",
+   "url": "https://lastbubbles.com/products/hiller-gruner-veltliner-methode-traditional-reserve-brut-2022",
+   "status": "upsell",
+   "available": true,
+   "price": 29.0,
+   "retail": 60.0,
+   "discount": 52,
+   "free_ship": null,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1010004",
+   "variant_id": 62708805042545,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Hiller_1007112_BottleShot_1.jpg?v=1768955621",
+   "published_at": "2026-12-17T13:27:38-08:00",
+   "tags": [
+    "status:upsell"
+   ],
+   "first_seen": "2026-12-17T21:30:19Z"
+  },
   {
    "id": 16085539488113,
    "title": "Leonardslee Blanc de Blancs Sussex 2020",
@@ -508,7 +554,7 @@
    "title": "Hiller Rosé Blanc de Noirs Reserve Brut 2022",
    "handle": "hiller-rose-blanc-de-noirs-reserve-brut-2022",
    "url": "https://lastbubbles.com/products/hiller-rose-blanc-de-noirs-reserve-brut-2022",
-   "status": "upsell",
+   "status": "other",
    "available": false,
    "price": 36.0,
    "retail": 60.0,
@@ -521,9 +567,7 @@
    "variant_id": 62708816544113,
    "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Hiller_1010005_BUB_BottleShot.jpg?v=1781540616",
    "published_at": "2026-11-20T11:31:51-08:00",
-   "tags": [
-    "status:upsell"
-   ],
+   "tags": [],
    "first_seen": "2026-11-20T19:45:18Z"
   },
   {
@@ -600,22 +644,20 @@
    "title": "Champagne Paul Déthune Princesse des Thunes Prestige Extra Brut Grand Cru NV",
    "handle": "champagne-paul-dethune-princesse-des-thunes-prestige-extra-brut-grand-cru-nv",
    "url": "https://lastbubbles.com/products/champagne-paul-dethune-princesse-des-thunes-prestige-extra-brut-grand-cru-nv",
-   "status": "upsell",
+   "status": "other",
    "available": false,
    "price": 78.0,
    "retail": 115.0,
    "discount": 32,
    "free_ship": null,
    "vintage": null,
-   "is_wine": false,
+   "is_wine": true,
    "vendor": "Last Bubbles",
    "sku": "1000434",
    "variant_id": 48908069699899,
    "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/PaulDethune_1000445_BottleShot.jpg?v=1724172563",
    "published_at": "2026-11-20T11:27:59-08:00",
-   "tags": [
-    "status:upsell"
-   ],
+   "tags": [],
    "first_seen": "2026-11-20T19:30:23Z"
   },
   {
