@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:45:16Z",
+ "updated": "2026-12-17T22:00:26Z",
  "offer": {
   "handle": "leonardslee-blanc-de-blancs-sussex-2020",
   "collection": "homepage",
@@ -7,6 +7,32 @@
   "available": true
  },
  "products": [
+  {
+   "id": 9564293005627,
+   "title": "Champagne Paul Déthune Brut Ambonnay Grand Cru NV",
+   "handle": "champagne-paul-dethune-brut-grand-cru-nv",
+   "url": "https://lastbubbles.com/products/champagne-paul-dethune-brut-grand-cru-nv",
+   "status": "pdp",
+   "available": true,
+   "price": 54.0,
+   "retail": 80.0,
+   "discount": 32,
+   "free_ship": 3,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1000442",
+   "variant_id": 48908063605051,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/PaulDethune_1000442_BottleShot.jpg?v=1729518045",
+   "published_at": "2026-12-17T13:48:25-08:00",
+   "tags": [
+    "freeship:3",
+    "status:draftorder",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-17T22:00:26Z"
+  },
   {
    "id": 14945363362161,
    "title": "Champagne Christophe Dechannes Nos Deux Vallons Les Riceys Brut Nature NV",
