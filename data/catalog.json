@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:45:37Z",
+ "updated": "2026-12-18T19:00:24Z",
  "offer": {
   "handle": "convene-pinot-noir-sonoma-coast-sonoma-county-2022",
   "collection": "homepage",
@@ -7,6 +7,31 @@
   "available": true
  },
  "products": [
+  {
+   "id": 11007707578652,
+   "title": "Alma Rosa Pinot Noir La Encantada Vineyard Sta. Rita Hills 2023",
+   "handle": "alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023",
+   "url": "https://lastbottlewines.com/products/alma-rosa-pinot-noir-la-encantada-vineyard-sta-rita-hills-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 27.0,
+   "retail": 75.0,
+   "discount": 64,
+   "free_ship": 3,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000787",
+   "variant_id": 54688828653852,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-21_00dcdbdb-a28d-4b55-b1da-4ef0a15f4f97.jpg?v=1796780594",
+   "published_at": "2026-12-18T10:51:13-08:00",
+   "tags": [
+    "collection:HOL26OT",
+    "freeship:3",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-18T19:00:24Z"
+  },
   {
    "id": 10978489041180,
    "title": "William Knuttel Pinot Noir Rued Mt Olivet Vineyard Russian River Valley 2021",

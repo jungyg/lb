@@ -2123,7 +2123,8 @@
    ],
    "statuses": [
     "dailyoffer",
-    "other"
+    "other",
+    "pdp"
    ],
    "marathon": false,
    "price": 27.0,
