@@ -1,6 +1,32 @@
 {
- "current": "convene-pinot-noir-sonoma-coast-sonoma-county-2022",
+ "current": "william-knuttel-pinot-noir-rued-mt-olivet-vineyard-russian-river-valley-2021",
  "offers": [
+  {
+   "ids": [
+    10978489041180
+   ],
+   "handles": [
+    "william-knuttel-pinot-noir-rued-mt-olivet-vineyard-russian-river-valley-2021"
+   ],
+   "first_seen": "2026-12-18T18:00:43Z",
+   "featured": [
+    "2026-12-18T22:30:45Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 24.0,
+   "retail": 48.0,
+   "discount": 50,
+   "title": "William Knuttel Pinot Noir Rued Mt Olivet Vineyard Russian River Valley 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/william-knuttel-pinot-noir-rued-mt-olivet-vineyard-russian-river-valley-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10.jpg?v=1795649218",
+   "sku": "2000613",
+   "free_ship": 4,
+   "published_at": "2026-12-18T10:00:25-08:00"
+  },
   {
    "ids": [
     11107756310812
@@ -26,30 +52,6 @@
    "sku": "2001123",
    "free_ship": 4,
    "published_at": "2026-12-18T09:56:05-08:00"
-  },
-  {
-   "ids": [
-    10978489041180
-   ],
-   "handles": [
-    "william-knuttel-pinot-noir-rued-mt-olivet-vineyard-russian-river-valley-2021"
-   ],
-   "first_seen": "2026-12-18T18:00:43Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 24.0,
-   "retail": 48.0,
-   "discount": 50,
-   "title": "William Knuttel Pinot Noir Rued Mt Olivet Vineyard Russian River Valley 2021",
-   "vintage": 2021,
-   "url": "https://lastbottlewines.com/products/william-knuttel-pinot-noir-rued-mt-olivet-vineyard-russian-river-valley-2021",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10.jpg?v=1795649218",
-   "sku": "2000613",
-   "free_ship": 4,
-   "published_at": "2026-12-18T10:00:25-08:00"
   },
   {
    "ids": [
