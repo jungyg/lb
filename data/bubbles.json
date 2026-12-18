@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:00:26Z",
+ "updated": "2026-12-18T17:15:20Z",
  "offer": {
   "handle": "leonardslee-blanc-de-blancs-sussex-2020",
   "collection": "homepage",
@@ -624,7 +624,7 @@
    "handle": "hiller-rose-blanc-de-noirs-reserve-brut-2022",
    "url": "https://lastbubbles.com/products/hiller-rose-blanc-de-noirs-reserve-brut-2022",
    "status": "other",
-   "available": false,
+   "available": true,
    "price": 36.0,
    "retail": 60.0,
    "discount": 40,
