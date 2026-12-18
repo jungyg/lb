@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:30:24Z",
+ "updated": "2026-12-18T18:45:37Z",
  "offer": {
   "handle": "convene-pinot-noir-sonoma-coast-sonoma-county-2022",
   "collection": "homepage",
@@ -114,7 +114,7 @@
    "handle": "prince-hill-vineyards-pinot-noir-dundee-hills-willamette-valley-2022",
    "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-dundee-hills-willamette-valley-2022",
    "status": "pdp",
-   "available": false,
+   "available": true,
    "price": 22.0,
    "retail": 75.0,
    "discount": 71,
