@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T17:30:37Z",
+ "updated": "2026-12-18T17:45:20Z",
  "offer": {
-  "handle": "leonardslee-blanc-de-blancs-sussex-2020",
+  "handle": "no-love-lost-sparkling-riesling-seeing-stars-sonoma-county-2025",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -169,30 +169,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-17T17:30:21Z"
-  },
-  {
-   "id": 15461615403377,
-   "title": "Champagne Bonnet-Gilmert La Précieuse d’Ambroise Solera Extra-Brut Grand Cru Blanc de Blancs NV",
-   "handle": "champagne-bonnet-gilmert-la-precieuse-d-ambroise-solera-extra-brut-grand-cru-blanc-de-blancs-nv",
-   "url": "https://lastbubbles.com/products/champagne-bonnet-gilmert-la-precieuse-d-ambroise-solera-extra-brut-grand-cru-blanc-de-blancs-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 89.0,
-   "retail": 150.0,
-   "discount": 41,
-   "free_ship": 2,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1008998",
-   "variant_id": 63257098617201,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Champagne_Bonnet-Gilmert_La_Precieuse_d_Ambroise_Solera_Extra-Brut_Grand_Cru_BDB_NV_1008998_BottleShot.jpg?v=1797353079",
-   "published_at": "2026-12-16T09:30:59-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-16T17:45:21Z"
   },
   {
    "id": 14932095172977,
