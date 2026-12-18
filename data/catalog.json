@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-18T17:45:20Z",
+ "updated": "2026-12-18T18:00:43Z",
  "offer": {
-  "handle": "on-q-cabernet-sauvignon-tempo-sonoma-county-2023",
+  "handle": "convene-pinot-noir-sonoma-coast-sonoma-county-2022",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10978489041180,
+   "title": "William Knuttel Pinot Noir Rued Mt Olivet Vineyard Russian River Valley 2021",
+   "handle": "william-knuttel-pinot-noir-rued-mt-olivet-vineyard-russian-river-valley-2021",
+   "url": "https://lastbottlewines.com/products/william-knuttel-pinot-noir-rued-mt-olivet-vineyard-russian-river-valley-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 24.0,
+   "retail": 48.0,
+   "discount": 50,
+   "free_ship": 4,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000613",
+   "variant_id": 54571930878236,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10.jpg?v=1795649218",
+   "published_at": "2026-12-18T10:00:25-08:00",
+   "tags": [
+    "freeship:4",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-18T18:00:43Z"
+  },
+  {
+   "id": 11107756310812,
+   "title": "Convene Pinot Noir Sonoma Coast Sonoma County 2022",
+   "handle": "convene-pinot-noir-sonoma-coast-sonoma-county-2022",
+   "url": "https://lastbottlewines.com/products/convene-pinot-noir-sonoma-coast-sonoma-county-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 27.0,
+   "retail": 58.0,
+   "discount": 53,
+   "free_ship": 4,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001123",
+   "variant_id": 55059760283932,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-2_3a11eac9-c093-4055-a4a9-3efecf512684.jpg?v=1797559055",
+   "published_at": "2026-12-18T09:56:05-08:00",
+   "tags": [
+    "freeship:4",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-18T18:00:43Z"
+  },
   {
    "id": 10868975436060,
    "title": "Beringer Vineyards Cabernet Sauvignon Rhine House Cuvée Napa Valley 2023",
@@ -86,54 +134,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-12-17T22:15:22Z"
-  },
-  {
-   "id": 10979874832668,
-   "title": "Dylan’s Ghost Cabernet Sauvignon Hell Hollow Napa Valley 2023",
-   "handle": "dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 35.0,
-   "retail": 125.0,
-   "discount": 72,
-   "free_ship": 3,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000680",
-   "variant_id": 54575064416540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DylansGhostCabernetSauvignonHellHollowNapaValley2023_2000680_LB_BottleShot.jpg?v=1795815530",
-   "published_at": "2026-12-17T10:00:21-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-17T18:00:23Z"
-  },
-  {
-   "id": 10979874930972,
-   "title": "On Q Cabernet Sauvignon Tempo Sonoma County 2023",
-   "handle": "on-q-cabernet-sauvignon-tempo-sonoma-county-2023",
-   "url": "https://lastbottlewines.com/products/on-q-cabernet-sauvignon-tempo-sonoma-county-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 29.0,
-   "retail": 92.0,
-   "discount": 68,
-   "free_ship": 3,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000678",
-   "variant_id": 54575064711452,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/OnQCabernetSauvignonTempoSonomaCounty2023_2000678_LB_BottleShot.jpg?v=1796169096",
-   "published_at": "2026-12-17T09:56:07-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-17T18:00:23Z"
   },
   {
    "id": 11027386302748,
