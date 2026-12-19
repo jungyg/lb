@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:45:19Z",
+ "updated": "2026-12-19T18:00:26Z",
  "offer": {
   "handle": "champagne-pehu-simonet-blanc-de-blancs-fins-lieux-ndeg5-le-mesnil-sur-oger-extra-brut-grand-cru-2016",
   "collection": "homepage",
@@ -169,30 +169,6 @@
     "status:upsell"
    ],
    "first_seen": "2026-12-17T21:30:19Z"
-  },
-  {
-   "id": 16085539488113,
-   "title": "Leonardslee Blanc de Blancs Sussex 2020",
-   "handle": "leonardslee-blanc-de-blancs-sussex-2020",
-   "url": "https://lastbubbles.com/products/leonardslee-blanc-de-blancs-sussex-2020",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 64.0,
-   "retail": 100.0,
-   "discount": 36,
-   "free_ship": 3,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1014149",
-   "variant_id": 67851328913777,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Leonardslee_Blanc_de_Blancs_Sussex_2020_1014149_BUB_BottleShot.jpg?v=1797364482",
-   "published_at": "2026-12-17T09:20:20-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-17T17:30:21Z"
   },
   {
    "id": 14932095172977,

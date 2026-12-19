@@ -1,12 +1,84 @@
 {
- "updated": "2026-12-19T17:45:19Z",
+ "updated": "2026-12-19T18:00:26Z",
  "offer": {
-  "handle": "william-knuttel-pinot-noir-rued-mt-olivet-vineyard-russian-river-valley-2021",
+  "handle": "irae-wines-cabernet-sauvignon-napa-valley-2024",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10979874832668,
+   "title": "Dylan’s Ghost Cabernet Sauvignon Hell Hollow Napa Valley 2023",
+   "handle": "dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 35.0,
+   "retail": 125.0,
+   "discount": 72,
+   "free_ship": 3,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000680",
+   "variant_id": 54575064416540,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DylansGhostCabernetSauvignonHellHollowNapaValley2023_2000680_LB_BottleShot.jpg?v=1795815530",
+   "published_at": "2026-12-19T10:00:14-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-19T18:00:26Z"
+  },
+  {
+   "id": 10958676590876,
+   "title": "Irae Wines Cabernet Sauvignon Napa Valley 2024",
+   "handle": "irae-wines-cabernet-sauvignon-napa-valley-2024",
+   "url": "https://lastbottlewines.com/products/irae-wines-cabernet-sauvignon-napa-valley-2024",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 39.0,
+   "retail": 149.0,
+   "discount": 74,
+   "free_ship": 3,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000189",
+   "variant_id": 54475799003420,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-1_1.jpg?v=1797613618",
+   "published_at": "2026-12-19T09:56:04-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-19T18:00:26Z"
+  },
+  {
+   "id": 10979816702236,
+   "title": "La Luke Chardonnay Carneros Sonoma County 2022",
+   "handle": "la-luke-chardonnay-carneros-sonoma-county-2022",
+   "url": "https://lastbottlewines.com/products/la-luke-chardonnay-carneros-sonoma-county-2022",
+   "status": "pdp",
+   "available": true,
+   "price": 19.0,
+   "retail": 65.0,
+   "discount": 71,
+   "free_ship": 6,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000616",
+   "variant_id": 54574850638108,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LaLukeChardonnayCarnerosSonomaCounty2022_2000616_LB_BottleShot.jpg?v=1795159629",
+   "published_at": "2026-12-19T09:48:13-08:00",
+   "tags": [
+    "freeship:6",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-19T18:00:26Z"
+  },
   {
    "id": 11007707578652,
    "title": "Alma Rosa Pinot Noir La Encantada Vineyard Sta. Rita Hills 2023",
@@ -31,30 +103,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-12-18T19:00:24Z"
-  },
-  {
-   "id": 10978489041180,
-   "title": "William Knuttel Pinot Noir Rued Mt Olivet Vineyard Russian River Valley 2021",
-   "handle": "william-knuttel-pinot-noir-rued-mt-olivet-vineyard-russian-river-valley-2021",
-   "url": "https://lastbottlewines.com/products/william-knuttel-pinot-noir-rued-mt-olivet-vineyard-russian-river-valley-2021",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 24.0,
-   "retail": 48.0,
-   "discount": 50,
-   "free_ship": 4,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000613",
-   "variant_id": 54571930878236,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-10.jpg?v=1795649218",
-   "published_at": "2026-12-18T10:00:25-08:00",
-   "tags": [
-    "freeship:4",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-18T18:00:43Z"
   },
   {
    "id": 10868975436060,
