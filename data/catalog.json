@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T20:15:18Z",
+ "updated": "2026-12-19T20:30:25Z",
  "offer": {
-  "handle": "irae-wines-cabernet-sauvignon-napa-valley-2024",
+  "handle": "dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -25,30 +25,6 @@
    "variant_id": 54575064416540,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DylansGhostCabernetSauvignonHellHollowNapaValley2023_2000680_LB_BottleShot.jpg?v=1795815530",
    "published_at": "2026-12-19T10:00:14-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-19T18:00:26Z"
-  },
-  {
-   "id": 10958676590876,
-   "title": "Irae Wines Cabernet Sauvignon Napa Valley 2024",
-   "handle": "irae-wines-cabernet-sauvignon-napa-valley-2024",
-   "url": "https://lastbottlewines.com/products/irae-wines-cabernet-sauvignon-napa-valley-2024",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 39.0,
-   "retail": 149.0,
-   "discount": 74,
-   "free_ship": 3,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000189",
-   "variant_id": 54475799003420,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-1_1.jpg?v=1797613618",
-   "published_at": "2026-12-19T09:56:04-08:00",
    "tags": [
     "freeship:3",
     "status:dailyoffer"
@@ -163,7 +139,7 @@
    "handle": "prince-hill-vineyards-pinot-noir-dundee-hills-willamette-valley-2022",
    "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-dundee-hills-willamette-valley-2022",
    "status": "pdp",
-   "available": true,
+   "available": false,
    "price": 22.0,
    "retail": 75.0,
    "discount": 71,
