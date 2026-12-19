@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-19T17:30:23Z",
+ "updated": "2026-12-19T17:45:19Z",
  "offer": {
-  "handle": "no-love-lost-sparkling-riesling-seeing-stars-sonoma-county-2025",
+  "handle": "champagne-pehu-simonet-blanc-de-blancs-fins-lieux-ndeg5-le-mesnil-sur-oger-extra-brut-grand-cru-2016",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 14887025312113,
+   "title": "Champagne Pehu-Simonet Blanc de Blancs Fins Lieux n°5 Le Mesnil-sur-Oger Extra Brut Grand Cru 2016",
+   "handle": "champagne-pehu-simonet-blanc-de-blancs-fins-lieux-ndeg5-le-mesnil-sur-oger-extra-brut-grand-cru-2016",
+   "url": "https://lastbubbles.com/products/champagne-pehu-simonet-blanc-de-blancs-fins-lieux-ndeg5-le-mesnil-sur-oger-extra-brut-grand-cru-2016",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 84.0,
+   "retail": 105.0,
+   "discount": 20,
+   "free_ship": 2,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1007117",
+   "variant_id": 52011809210737,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Pehu-Simonet_BDB_Fins_Lieux_n5_Le_Mesnil-sur-Oger_Extra_Brut_Grand_Cru_2016_1007117_BottleShot_1.jpg?v=1763351337",
+   "published_at": "2026-12-19T09:42:20-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-19T17:45:19Z"
+  },
   {
    "id": 15523470573937,
    "title": "No Love Lost Sparkling Riesling Seeing Stars Sonoma County 2025",
