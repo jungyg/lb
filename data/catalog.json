@@ -1,35 +1,60 @@
 {
- "updated": "2026-12-20T17:45:22Z",
+ "updated": "2026-12-20T18:00:28Z",
  "offer": {
-  "handle": "dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
+  "handle": "marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
   {
-   "id": 10979874832668,
-   "title": "Dylan’s Ghost Cabernet Sauvignon Hell Hollow Napa Valley 2023",
-   "handle": "dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
+   "id": 10828336267548,
+   "title": "Montetondo Luigi Vino Rosso Italia 2025",
+   "handle": "montetondo-luigi-vino-rosso-italia-2023",
+   "url": "https://lastbottlewines.com/products/montetondo-luigi-vino-rosso-italia-2023",
    "status": "dailyoffer",
    "available": true,
-   "price": 35.0,
-   "retail": 125.0,
-   "discount": 72,
+   "price": 13.0,
+   "retail": 25.0,
+   "discount": 48,
+   "free_ship": 6,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Montetondo",
+   "sku": "1013376",
+   "variant_id": 54078041850140,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MontetondoLuigi_1013376_LB_BottleShot_2.jpg?v=1782507901",
+   "published_at": "2026-12-20T10:00:13-08:00",
+   "tags": [
+    "backup",
+    "freeship:6",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-20T18:00:28Z"
+  },
+  {
+   "id": 11111728677148,
+   "title": "Marchesi Antinori Pian delle Vigne Brunello di Montalcino 2021",
+   "handle": "marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
+   "url": "https://lastbottlewines.com/products/marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 57.0,
+   "retail": 100.0,
+   "discount": 43,
    "free_ship": 3,
-   "vintage": 2023,
+   "vintage": 2021,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
-   "sku": "2000680",
-   "variant_id": 54575064416540,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/DylansGhostCabernetSauvignonHellHollowNapaValley2023_2000680_LB_BottleShot.jpg?v=1795815530",
-   "published_at": "2026-12-19T10:00:14-08:00",
+   "sku": "2001284",
+   "variant_id": 55083769200924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-4_485c4c27-11d7-4928-8be3-8b96bb2bb593.jpg?v=1796849902",
+   "published_at": "2026-12-20T09:56:04-08:00",
    "tags": [
     "freeship:3",
     "status:dailyoffer"
    ],
-   "first_seen": "2026-12-19T18:00:26Z"
+   "first_seen": "2026-12-20T18:00:28Z"
   },
   {
    "id": 10979816702236,

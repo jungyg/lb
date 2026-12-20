@@ -1,6 +1,32 @@
 {
- "current": "dylans-ghost-cabernet-sauvignon-hell-hollow-napa-valley-2023",
+ "current": "marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
  "offers": [
+  {
+   "ids": [
+    11111728677148
+   ],
+   "handles": [
+    "marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021"
+   ],
+   "first_seen": "2026-12-20T18:00:28Z",
+   "featured": [
+    "2026-12-20T18:00:28Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 57.0,
+   "retail": 100.0,
+   "discount": 43,
+   "title": "Marchesi Antinori Pian delle Vigne Brunello di Montalcino 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-4_485c4c27-11d7-4928-8be3-8b96bb2bb593.jpg?v=1796849902",
+   "sku": "2001284",
+   "free_ship": 3,
+   "published_at": "2026-12-20T09:56:04-08:00"
+  },
   {
    "ids": [
     10979874832668
