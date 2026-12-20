@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:30:24Z",
+ "updated": "2026-12-20T17:45:22Z",
  "offer": {
   "handle": "champagne-christophe-dechannes-cuvee-speciale-brut-les-riceys-nv",
   "collection": "homepage",
@@ -54,30 +54,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-19T17:45:19Z"
-  },
-  {
-   "id": 15523470573937,
-   "title": "No Love Lost Sparkling Riesling Seeing Stars Sonoma County 2025",
-   "handle": "no-love-lost-sparkling-riesling-seeing-stars-sonoma-county-2025",
-   "url": "https://lastbubbles.com/products/no-love-lost-sparkling-riesling-seeing-stars-sonoma-county-2025",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 24.0,
-   "retail": 60.0,
-   "discount": 60,
-   "free_ship": 6,
-   "vintage": 2025,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1014156",
-   "variant_id": 63504760308081,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/NoLoveLost_1014156_BUB_BottleShot.jpg?v=1781714068",
-   "published_at": "2026-12-18T09:29:55-08:00",
-   "tags": [
-    "freeship:6",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-18T17:30:37Z"
   },
   {
    "id": 14945363362161,
