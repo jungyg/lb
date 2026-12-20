@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:45:38Z",
+ "updated": "2026-12-20T18:47:40Z",
  "offer": {
   "handle": "marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
   "collection": "homepage",
@@ -55,30 +55,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-20T18:00:28Z"
-  },
-  {
-   "id": 10979816702236,
-   "title": "La Luke Chardonnay Carneros Sonoma County 2022",
-   "handle": "la-luke-chardonnay-carneros-sonoma-county-2022",
-   "url": "https://lastbottlewines.com/products/la-luke-chardonnay-carneros-sonoma-county-2022",
-   "status": "pdp",
-   "available": true,
-   "price": 19.0,
-   "retail": 65.0,
-   "discount": 71,
-   "free_ship": 6,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000616",
-   "variant_id": 54574850638108,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/LaLukeChardonnayCarnerosSonomaCounty2022_2000616_LB_BottleShot.jpg?v=1795159629",
-   "published_at": "2026-12-19T09:48:13-08:00",
-   "tags": [
-    "freeship:6",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-19T18:00:26Z"
   },
   {
    "id": 11007707578652,
