@@ -1,12 +1,37 @@
 {
- "updated": "2026-12-21T02:45:20Z",
+ "updated": "2026-12-21T03:00:27Z",
  "offer": {
-  "handle": "montetondo-luigi-vino-rosso-italia-2023",
+  "handle": "marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11111728677148,
+   "title": "Marchesi Antinori Pian delle Vigne Brunello di Montalcino 2021",
+   "handle": "marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
+   "url": "https://lastbottlewines.com/products/marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 57.0,
+   "retail": 100.0,
+   "discount": 43,
+   "free_ship": 3,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001284",
+   "variant_id": 55083769200924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-4_485c4c27-11d7-4928-8be3-8b96bb2bb593.jpg?v=1796849902",
+   "published_at": "2026-12-20T18:50:04-08:00",
+   "tags": [
+    "freeship:3",
+    "last-bottle-credit-awarded",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-21T03:00:27Z"
+  },
   {
    "id": 10828336267548,
    "title": "Montetondo Luigi Vino Rosso Italia 2025",
