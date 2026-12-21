@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-21T17:30:25Z",
+ "updated": "2026-12-21T17:45:21Z",
  "offer": {
-  "handle": "champagne-christophe-dechannes-cuvee-speciale-brut-les-riceys-nv",
+  "handle": "rhys-vineyards-perpetual-reserve-california-nv",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 15565543047537,
+   "title": "Rhys Vineyards Perpetual Réserve California NV",
+   "handle": "rhys-vineyards-perpetual-reserve-california-nv",
+   "url": "https://lastbubbles.com/products/rhys-vineyards-perpetual-reserve-california-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 59.0,
+   "retail": 80.0,
+   "discount": 26,
+   "free_ship": 3,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1000527-001",
+   "variant_id": 63627730714993,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Rhys_1000527-001_BUB_BottleShot.jpg?v=1785169386",
+   "published_at": "2026-12-21T09:42:58-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-21T17:45:21Z"
+  },
   {
    "id": 14935918510449,
    "title": "Champagne Marteaux Guillaume Blanc de Blancs Le Météque Extra Brut NV",
