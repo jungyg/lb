@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:15:32Z",
+ "updated": "2026-12-21T05:30:30Z",
  "offer": {
   "handle": "champagne-christophe-dechannes-cuvee-speciale-brut-les-riceys-nv",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 15565542949233,
+   "title": "Champagne Louis Roederer 'Collection 245' Brut NV",
+   "handle": "champagne-louis-roederer-collection-245-brut-nv",
+   "url": "https://lastbubbles.com/products/champagne-louis-roederer-collection-245-brut-nv",
+   "status": "other",
+   "available": true,
+   "price": 69.0,
+   "retail": 95.0,
+   "discount": 27,
+   "free_ship": 3,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1008735",
+   "variant_id": 63627730616689,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/SKU_BUB_BottleShot-4.jpg?v=1779817618",
+   "published_at": "2026-12-20T21:16:59-08:00",
+   "tags": [
+    "freeship:3",
+    "status:draftorder"
+   ],
+   "first_seen": "2026-12-21T05:30:30Z"
+  },
   {
    "id": 15491207627121,
    "title": "Champagne Christophe Dechannes Cuvée Spéciale Brut Les Riceys NV",
