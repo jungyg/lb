@@ -3,6 +3,30 @@
  "offers": [
   {
    "ids": [
+    10936551244060
+   ],
+   "handles": [
+    "grape-culture-cabernet-sauvignon-high-tide-napa-valley-2023"
+   ],
+   "first_seen": "2026-12-21T23:15:19Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 29.0,
+   "retail": 90.0,
+   "discount": 68,
+   "title": "Grape Culture Cabernet Sauvignon High Tide Napa Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-high-tide-napa-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GrapeCultureCabernetSauvignonHighTideNapaValley2023_2000040_LB_BottleShot.jpg?v=1797890693",
+   "sku": "2000040",
+   "free_ship": 3,
+   "published_at": "2026-12-21T15:03:41-08:00"
+  },
+  {
+   "ids": [
     10980406821148
    ],
    "handles": [

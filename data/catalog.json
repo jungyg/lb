@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:00:29Z",
+ "updated": "2026-12-21T23:15:19Z",
  "offer": {
   "handle": "crescere-red-blend-alexander-valley-2021",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10936551244060,
+   "title": "Grape Culture Cabernet Sauvignon High Tide Napa Valley 2023",
+   "handle": "grape-culture-cabernet-sauvignon-high-tide-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/grape-culture-cabernet-sauvignon-high-tide-napa-valley-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 29.0,
+   "retail": 90.0,
+   "discount": 68,
+   "free_ship": 3,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000040",
+   "variant_id": 54413160448284,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/GrapeCultureCabernetSauvignonHighTideNapaValley2023_2000040_LB_BottleShot.jpg?v=1797890693",
+   "published_at": "2026-12-21T15:03:41-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-21T23:15:19Z"
+  },
   {
    "id": 10980406821148,
    "title": "Crescere Red Blend Alexander Valley 2021",
