@@ -1,6 +1,33 @@
 {
- "current": "marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
+ "current": "montetondo-luigi-vino-rosso-italia-2023",
  "offers": [
+  {
+   "ids": [
+    10828336267548
+   ],
+   "handles": [
+    "montetondo-luigi-vino-rosso-italia-2023"
+   ],
+   "first_seen": "2026-09-14T16:56:06Z",
+   "featured": [
+    "2026-12-21T02:30:22Z"
+   ],
+   "statuses": [
+    "pdp",
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 13.0,
+   "retail": 25.0,
+   "discount": 48,
+   "title": "Montetondo Luigi Vino Rosso Italia 2025",
+   "vintage": 2025,
+   "url": "https://lastbottlewines.com/products/montetondo-luigi-vino-rosso-italia-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MontetondoLuigi_1013376_LB_BottleShot_2.jpg?v=1782507901",
+   "sku": "1013376",
+   "free_ship": 6,
+   "published_at": "2026-09-14T09:51:47-07:00"
+  },
   {
    "ids": [
     11111728677148
@@ -24000,31 +24027,6 @@
    "sku": "1013798",
    "free_ship": 6,
    "published_at": "2026-09-14T10:00:28-07:00"
-  },
-  {
-   "ids": [
-    10828336267548
-   ],
-   "handles": [
-    "montetondo-luigi-vino-rosso-italia-2023"
-   ],
-   "first_seen": "2026-09-14T16:56:06Z",
-   "featured": [],
-   "statuses": [
-    "pdp",
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 13.0,
-   "retail": 25.0,
-   "discount": 48,
-   "title": "Montetondo Luigi Vino Rosso Italia 2025",
-   "vintage": 2025,
-   "url": "https://lastbottlewines.com/products/montetondo-luigi-vino-rosso-italia-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MontetondoLuigi_1013376_LB_BottleShot_2.jpg?v=1782507901",
-   "sku": "1013376",
-   "free_ship": 6,
-   "published_at": "2026-09-14T09:51:47-07:00"
   },
   {
    "ids": [
