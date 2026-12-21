@@ -1,6 +1,33 @@
 {
- "current": "crescere-red-blend-alexander-valley-2019",
+ "current": "crescere-red-blend-alexander-valley-2021",
  "offers": [
+  {
+   "ids": [
+    10980406821148
+   ],
+   "handles": [
+    "crescere-red-blend-alexander-valley-2021"
+   ],
+   "first_seen": "2026-12-10T16:30:26Z",
+   "featured": [
+    "2026-12-21T18:45:19Z"
+   ],
+   "statuses": [
+    "other",
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 35.0,
+   "retail": 150.0,
+   "discount": 77,
+   "title": "Crescere Red Blend Alexander Valley 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/crescere-red-blend-alexander-valley-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Crescere_Red_Blend_Alexander_Valley_2021_2000583_LB_BottleShot.jpg?v=1797363431",
+   "sku": "2000583",
+   "free_ship": 3,
+   "published_at": "2026-12-10T08:28:16-08:00"
+  },
   {
    "ids": [
     10980406722844
@@ -18957,31 +18984,6 @@
    "sku": "1013379",
    "free_ship": null,
    "published_at": "2026-12-10T08:28:58-08:00"
-  },
-  {
-   "ids": [
-    10980406821148
-   ],
-   "handles": [
-    "crescere-red-blend-alexander-valley-2021"
-   ],
-   "first_seen": "2026-12-10T16:30:26Z",
-   "featured": [],
-   "statuses": [
-    "other",
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 35.0,
-   "retail": 150.0,
-   "discount": 77,
-   "title": "Crescere Red Blend Alexander Valley 2021",
-   "vintage": 2021,
-   "url": "https://lastbottlewines.com/products/crescere-red-blend-alexander-valley-2021",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Crescere_Red_Blend_Alexander_Valley_2021_2000583_LB_BottleShot.jpg?v=1797363431",
-   "sku": "2000583",
-   "free_ship": 3,
-   "published_at": "2026-12-10T08:28:16-08:00"
   },
   {
    "ids": [

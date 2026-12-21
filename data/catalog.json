@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T18:30:36Z",
+ "updated": "2026-12-21T18:45:19Z",
  "offer": {
-  "handle": "crescere-red-blend-alexander-valley-2019",
+  "handle": "crescere-red-blend-alexander-valley-2021",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -52,30 +52,6 @@
    "tags": [
     "freeship:1",
     "status:pdp"
-   ],
-   "first_seen": "2026-12-21T18:00:25Z"
-  },
-  {
-   "id": 10980406722844,
-   "title": "Crescere Red Blend Alexander Valley 2019",
-   "handle": "crescere-red-blend-alexander-valley-2019",
-   "url": "https://lastbottlewines.com/products/crescere-red-blend-alexander-valley-2019",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 35.0,
-   "retail": 150.0,
-   "discount": 77,
-   "free_ship": 3,
-   "vintage": 2019,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000582",
-   "variant_id": 54576957587740,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Crescere_Proprietary_Red_Blend_Alexander_Valley_2018_SKU_LB_BottleShot.jpg?v=1797638681",
-   "published_at": "2026-12-21T09:56:04-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
    ],
    "first_seen": "2026-12-21T18:00:25Z"
   },
