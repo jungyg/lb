@@ -1,6 +1,56 @@
 {
- "current": "marchesi-antinori-pian-delle-vigne-brunello-di-montalcino-2021",
+ "current": "crescere-red-blend-alexander-valley-2019",
  "offers": [
+  {
+   "ids": [
+    10980406722844
+   ],
+   "handles": [
+    "crescere-red-blend-alexander-valley-2019"
+   ],
+   "first_seen": "2026-12-21T18:00:25Z",
+   "featured": [
+    "2026-12-21T18:00:25Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 35.0,
+   "retail": 150.0,
+   "discount": 77,
+   "title": "Crescere Red Blend Alexander Valley 2019",
+   "vintage": 2019,
+   "url": "https://lastbottlewines.com/products/crescere-red-blend-alexander-valley-2019",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Crescere_Proprietary_Red_Blend_Alexander_Valley_2018_SKU_LB_BottleShot.jpg?v=1797638681",
+   "sku": "2000582",
+   "free_ship": 3,
+   "published_at": "2026-12-21T09:56:04-08:00"
+  },
+  {
+   "ids": [
+    10910947246364
+   ],
+   "handles": [
+    "casanova-di-neri-brunello-di-montalcino-giovanni-neri-2021"
+   ],
+   "first_seen": "2026-12-21T18:00:25Z",
+   "featured": [],
+   "statuses": [
+    "pdp"
+   ],
+   "marathon": false,
+   "price": 229.0,
+   "retail": 400.0,
+   "discount": 43,
+   "title": "Casanova di Neri Brunello di Montalcino Giovanni Neri 2021",
+   "vintage": 2021,
+   "url": "https://lastbottlewines.com/products/casanova-di-neri-brunello-di-montalcino-giovanni-neri-2021",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013616.jpg?v=1788373357",
+   "sku": "1013616",
+   "free_ship": 1,
+   "published_at": "2026-12-21T09:56:43-08:00"
+  },
   {
    "ids": [
     10828336267548
@@ -18918,7 +18968,8 @@
    "first_seen": "2026-12-10T16:30:26Z",
    "featured": [],
    "statuses": [
-    "other"
+    "other",
+    "dailyoffer"
    ],
    "marathon": false,
    "price": 35.0,
@@ -18927,9 +18978,9 @@
    "title": "Crescere Red Blend Alexander Valley 2021",
    "vintage": 2021,
    "url": "https://lastbottlewines.com/products/crescere-red-blend-alexander-valley-2021",
-   "image": null,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Crescere_Red_Blend_Alexander_Valley_2021_2000583_LB_BottleShot.jpg?v=1797363431",
    "sku": "2000583",
-   "free_ship": null,
+   "free_ship": 3,
    "published_at": "2026-12-10T08:28:16-08:00"
   },
   {
