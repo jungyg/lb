@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:45:21Z",
+ "updated": "2026-12-22T01:00:32Z",
  "offer": {
   "handle": "rhys-vineyards-perpetual-reserve-california-nv",
   "collection": "homepage",
@@ -30,52 +30,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-21T17:45:21Z"
-  },
-  {
-   "id": 15876252533105,
-   "title": "Champagne Maxime Blin Le Présent Extra Brut Trigny NV",
-   "handle": "champagne-maxime-blin-le-present-extra-brut-trigny-nv",
-   "url": "https://lastbubbles.com/products/champagne-maxime-blin-le-present-extra-brut-trigny-nv",
-   "status": "other",
-   "available": true,
-   "price": 59.0,
-   "retail": 100.0,
-   "discount": 41,
-   "free_ship": 3,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1013396",
-   "variant_id": 64111701229937,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ChampagneMaximeBlinLePresentExtraBrutTrignyNV_1013396_BUB_BottleShot.jpg?v=1796150467",
-   "published_at": "2026-12-20T22:01:53-08:00",
-   "tags": [
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-21T06:15:22Z"
-  },
-  {
-   "id": 15876252664177,
-   "title": "Champagne Maxime Blin Ailes de Psyché Blanc de Noirs Extra Brut Trigny 2012",
-   "handle": "champagne-maxime-blin-ailes-de-psyche-blanc-de-noirs-extra-brut-trigny-2012",
-   "url": "https://lastbubbles.com/products/champagne-maxime-blin-ailes-de-psyche-blanc-de-noirs-extra-brut-trigny-2012",
-   "status": "other",
-   "available": true,
-   "price": 79.0,
-   "retail": 120.0,
-   "discount": 34,
-   "free_ship": null,
-   "vintage": 2012,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1013398",
-   "variant_id": 64111701459313,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/FizzFest-78.jpg?v=1789189222",
-   "published_at": "2026-12-20T22:01:38-08:00",
-   "tags": [
-    "status:draftorder"
-   ],
-   "first_seen": "2026-12-21T06:15:22Z"
   },
   {
    "id": 15581223453041,
