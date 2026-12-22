@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T17:45:19Z",
+ "updated": "2026-12-22T18:00:29Z",
  "offer": {
-  "handle": "rhys-vineyards-perpetual-reserve-california-nv",
+  "handle": "cave-de-chautagne-cremant-de-savoie-brut-nv-1",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -238,54 +238,6 @@
     "status:draftorder"
    ],
    "first_seen": "2026-12-21T05:30:30Z"
-  },
-  {
-   "id": 15491207627121,
-   "title": "Champagne Christophe Dechannes Cuvée Spéciale Brut Les Riceys NV",
-   "handle": "champagne-christophe-dechannes-cuvee-speciale-brut-les-riceys-nv",
-   "url": "https://lastbubbles.com/products/champagne-christophe-dechannes-cuvee-speciale-brut-les-riceys-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 49.0,
-   "retail": 70.0,
-   "discount": 30,
-   "free_ship": 3,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1012883",
-   "variant_id": 63378448712049,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ChristopheDechannes_1012883_BUB_BottleShot.jpg?v=1782922816",
-   "published_at": "2026-12-20T09:29:25-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-20T17:30:24Z"
-  },
-  {
-   "id": 14887025312113,
-   "title": "Champagne Pehu-Simonet Blanc de Blancs Fins Lieux n°5 Le Mesnil-sur-Oger Extra Brut Grand Cru 2016",
-   "handle": "champagne-pehu-simonet-blanc-de-blancs-fins-lieux-ndeg5-le-mesnil-sur-oger-extra-brut-grand-cru-2016",
-   "url": "https://lastbubbles.com/products/champagne-pehu-simonet-blanc-de-blancs-fins-lieux-ndeg5-le-mesnil-sur-oger-extra-brut-grand-cru-2016",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 84.0,
-   "retail": 105.0,
-   "discount": 20,
-   "free_ship": 2,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1007117",
-   "variant_id": 52011809210737,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Pehu-Simonet_BDB_Fins_Lieux_n5_Le_Mesnil-sur-Oger_Extra_Brut_Grand_Cru_2016_1007117_BottleShot_1.jpg?v=1763351337",
-   "published_at": "2026-12-19T09:42:20-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-19T17:45:19Z"
   },
   {
    "id": 14945363362161,
