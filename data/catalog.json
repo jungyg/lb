@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:30:24Z",
+ "updated": "2026-12-22T17:45:19Z",
  "offer": {
   "handle": "crescere-red-blend-alexander-valley-2021",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 11001836634396,
+   "title": "Thomas Fogarty Chardonnay Santa Cruz Mountains 2023",
+   "handle": "thomas-fogarty-chardonnay-santa-cruz-mountains-2023",
+   "url": "https://lastbottlewines.com/products/thomas-fogarty-chardonnay-santa-cruz-mountains-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 21.0,
+   "retail": 52.0,
+   "discount": 60,
+   "free_ship": 6,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000737",
+   "variant_id": 54669896614172,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ThomasFogartyChardonnaySantaCruzMountains2023_2000737_LB_BottleShot.jpg?v=1792624891",
+   "published_at": "2026-12-22T09:41:23-08:00",
+   "tags": [
+    "freeship:6",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-22T17:45:19Z"
+  },
   {
    "id": 11018829201692,
    "title": "Convene Chardonnay Russian River Valley 2023",

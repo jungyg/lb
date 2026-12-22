@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:30:24Z",
+ "updated": "2026-12-22T17:45:19Z",
  "offer": {
   "handle": "rhys-vineyards-perpetual-reserve-california-nv",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 16085574844785,
+   "title": "Cave De Chautagne Crémant De Savoie Brut NV",
+   "handle": "cave-de-chautagne-cremant-de-savoie-brut-nv-1",
+   "url": "https://lastbubbles.com/products/cave-de-chautagne-cremant-de-savoie-brut-nv-1",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 19.0,
+   "retail": 36.0,
+   "discount": 47,
+   "free_ship": 6,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1000091-001",
+   "variant_id": 67851433148785,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/CaveDeChautagneCremantDeSavoieBrutNV_1000091-001_BUB_BottleShot_1354514c-a3b4-4de3-87ba-e1f0dddabb41.jpg?v=1797898730",
+   "published_at": "2026-12-22T09:44:42-08:00",
+   "tags": [
+    "freeship:6",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-22T17:45:19Z"
+  },
   {
    "id": 15565543047537,
    "title": "Rhys Vineyards Perpetual Réserve California NV",
