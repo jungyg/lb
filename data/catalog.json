@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:30:24Z",
+ "updated": "2026-12-22T21:45:19Z",
  "offer": {
   "handle": "domaine-de-montille-bourgogne-blanc-le-clos-du-chateau-2022",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 11072738459932,
+   "title": "Innisfree Cabernet Sauvignon Napa Valley 2023",
+   "handle": "innisfree-cabernet-sauvignon-napa-valley-2023",
+   "url": "https://lastbottlewines.com/products/innisfree-cabernet-sauvignon-napa-valley-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 19.0,
+   "retail": 45.0,
+   "discount": 58,
+   "free_ship": 6,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001020",
+   "variant_id": 54955347247388,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/InnisfreeCabernetSauvignonNapaValley2023_2001020_LB_BottleShot.jpg?v=1795813425",
+   "published_at": "2026-12-22T13:42:53-08:00",
+   "tags": [
+    "freeship:6",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-22T21:45:19Z"
+  },
   {
    "id": 11063334240540,
    "title": "Maison Idiart Blanc Les Montaigus Bourgogne 2024",
