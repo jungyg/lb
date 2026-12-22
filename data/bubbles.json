@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:30:25Z",
+ "updated": "2026-12-22T00:45:21Z",
  "offer": {
   "handle": "rhys-vineyards-perpetual-reserve-california-nv",
   "collection": "homepage",
@@ -30,50 +30,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-21T17:45:21Z"
-  },
-  {
-   "id": 14935918510449,
-   "title": "Champagne Marteaux Guillaume Blanc de Blancs Le Météque Extra Brut NV",
-   "handle": "champagne-marteaux-guillaume-infusion-rose-brut-nv-disg-january-2024",
-   "url": "https://lastbubbles.com/products/champagne-marteaux-guillaume-infusion-rose-brut-nv-disg-january-2024",
-   "status": "other",
-   "available": true,
-   "price": 60.0,
-   "retail": 95.0,
-   "discount": 37,
-   "free_ship": 3,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1000385-001",
-   "variant_id": 52107303125361,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Last-Bubbles-Champagne-Marteaux-Guillaume-Blanc-de-Blancs-Le-Mtque-Extra-Brut-NV-product-image-700-large.jpg?v=1717804591",
-   "published_at": "2026-12-20T22:09:03-08:00",
-   "tags": [
-    "freeship:3"
-   ],
-   "first_seen": "2026-12-21T06:15:22Z"
-  },
-  {
-   "id": 14935918641521,
-   "title": "Champagne Marteaux Guillaume Esprit Terroir Brut Nature NV",
-   "handle": "champagne-marteaux-guillaume-esprit-terroir-brut-nature-nv-disg-march-2024",
-   "url": "https://lastbubbles.com/products/champagne-marteaux-guillaume-esprit-terroir-brut-nature-nv-disg-march-2024",
-   "status": "other",
-   "available": true,
-   "price": 74.0,
-   "retail": 120.0,
-   "discount": 38,
-   "free_ship": null,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1000386-001",
-   "variant_id": 52107303256433,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/MarteauxGuillaume_1000386_BottleShot_1.jpg?v=1744651971",
-   "published_at": "2026-12-20T22:08:13-08:00",
-   "tags": [],
-   "first_seen": "2026-12-21T06:15:22Z"
   },
   {
    "id": 15876252533105,
