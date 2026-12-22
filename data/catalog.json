@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:15:21Z",
+ "updated": "2026-12-22T21:30:24Z",
  "offer": {
   "handle": "domaine-de-montille-bourgogne-blanc-le-clos-du-chateau-2022",
   "collection": "homepage",
@@ -7,102 +7,6 @@
   "available": true
  },
  "products": [
-  {
-   "id": 10847014256924,
-   "title": "Clos Saint-Jean Vieilles Vignes Châteauneuf-du-Pape 2023",
-   "handle": "clos-saint-jean-vieilles-vignes-chateauneuf-du-pape-2023",
-   "url": "https://lastbottlewines.com/products/clos-saint-jean-vieilles-vignes-chateauneuf-du-pape-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 49.0,
-   "retail": 80.0,
-   "discount": 39,
-   "free_ship": 3,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014062",
-   "variant_id": 54137760416028,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ClosSaint-JeanVieillesVignes_1014062_LB_BottleShot_1.jpg?v=1784310308",
-   "published_at": "2026-12-22T13:02:57-08:00",
-   "tags": [
-    "freeship:3",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-22T21:15:21Z"
-  },
-  {
-   "id": 10981330354460,
-   "title": "Broccardo Barolo Paiagallo Riserva 2020",
-   "handle": "broccardo-barolo-paiagallo-riserva-2020",
-   "url": "https://lastbottlewines.com/products/broccardo-barolo-paiagallo-riserva-2020",
-   "status": "pdp",
-   "available": true,
-   "price": 49.0,
-   "retail": 125.0,
-   "discount": 61,
-   "free_ship": 3,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1015265",
-   "variant_id": 54581337194780,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-6_d0ada101-107e-4a52-8049-7713a5ef04d4.jpg?v=1795661208",
-   "published_at": "2026-12-22T13:00:05-08:00",
-   "tags": [
-    "freeship:3",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-22T21:15:21Z"
-  },
-  {
-   "id": 10911768772892,
-   "title": "Chateau Lynsolence Saint-Émilion Grand Cru 2017",
-   "handle": "chateau-lynsolence-saint-emilion-grand-cru-2017",
-   "url": "https://lastbottlewines.com/products/chateau-lynsolence-saint-emilion-grand-cru-2017",
-   "status": "pdp",
-   "available": true,
-   "price": 36.0,
-   "retail": 75.0,
-   "discount": 52,
-   "free_ship": 3,
-   "vintage": 2017,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013687",
-   "variant_id": 54343236124956,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013687.jpg?v=1788374135",
-   "published_at": "2026-12-22T12:59:41-08:00",
-   "tags": [
-    "freeship:3",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-22T21:00:28Z"
-  },
-  {
-   "id": 10962215928092,
-   "title": "Negretti Barolo 2021",
-   "handle": "negretti-barolo-2021",
-   "url": "https://lastbottlewines.com/products/negretti-barolo-2021",
-   "status": "pdp",
-   "available": true,
-   "price": 32.0,
-   "retail": 60.0,
-   "discount": 47,
-   "free_ship": 3,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1014044",
-   "variant_id": 54486490743068,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NegrettiBarolo2021_1014044_LB_BottleShot.jpg?v=1790875211",
-   "published_at": "2026-12-22T12:57:10-08:00",
-   "tags": [
-    "freeship:3",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-22T21:00:28Z"
-  },
   {
    "id": 11063334240540,
    "title": "Maison Idiart Blanc Les Montaigus Bourgogne 2024",
@@ -529,30 +433,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-12-07T22:15:18Z"
-  },
-  {
-   "id": 10979820306716,
-   "title": "Bouchaine Chardonnay Estate Carneros Napa Valley 2022",
-   "handle": "bouchaine-chardonnay-estate-carneros-napa-valley-2022",
-   "url": "https://lastbottlewines.com/products/bouchaine-chardonnay-estate-carneros-napa-valley-2022",
-   "status": "pdp",
-   "available": true,
-   "price": 17.0,
-   "retail": 45.0,
-   "discount": 62,
-   "free_ship": 4,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000510",
-   "variant_id": 54574859976988,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/BouchaineChardonnayEstateCarnerosNapaValley2022_2000510_LB_BottleShot.jpg?v=1795032967",
-   "published_at": "2026-11-21T09:56:05-08:00",
-   "tags": [
-    "freeship:4",
-    "status:pdp"
-   ],
-   "first_seen": "2026-11-21T18:00:25Z"
   },
   {
    "id": 10950060278044,
