@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:45:19Z",
+ "updated": "2026-12-22T22:00:25Z",
  "offer": {
   "handle": "cave-de-chautagne-cremant-de-savoie-brut-nv-1",
   "collection": "homepage",
@@ -7,6 +7,27 @@
   "available": true
  },
  "products": [
+  {
+   "id": 15876252467569,
+   "title": "Champagne Pascal Walczak Rose de Vignes Brut Les Riceys NV",
+   "handle": "champagne-pascal-walczak-rose-de-vignes-brut-les-riceys-nv",
+   "url": "https://lastbubbles.com/products/champagne-pascal-walczak-rose-de-vignes-brut-les-riceys-nv",
+   "status": "other",
+   "available": true,
+   "price": 44.0,
+   "retail": 80.0,
+   "discount": 45,
+   "free_ship": null,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1013460",
+   "variant_id": 64111701164401,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/FizzFest-76.jpg?v=1789189075",
+   "published_at": "2026-12-22T13:51:25-08:00",
+   "tags": [],
+   "first_seen": "2026-12-22T22:00:25Z"
+  },
   {
    "id": 16085574844785,
    "title": "Cave De Chautagne Crémant De Savoie Brut NV",
