@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:48:18Z",
+ "updated": "2026-12-22T21:00:28Z",
  "offer": {
   "handle": "domaine-de-montille-bourgogne-blanc-le-clos-du-chateau-2022",
   "collection": "homepage",
@@ -7,6 +7,54 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10911768772892,
+   "title": "Chateau Lynsolence Saint-Émilion Grand Cru 2017",
+   "handle": "chateau-lynsolence-saint-emilion-grand-cru-2017",
+   "url": "https://lastbottlewines.com/products/chateau-lynsolence-saint-emilion-grand-cru-2017",
+   "status": "pdp",
+   "available": true,
+   "price": 36.0,
+   "retail": 75.0,
+   "discount": 52,
+   "free_ship": 3,
+   "vintage": 2017,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1013687",
+   "variant_id": 54343236124956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013687.jpg?v=1788374135",
+   "published_at": "2026-12-22T12:59:41-08:00",
+   "tags": [
+    "freeship:3",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-22T21:00:28Z"
+  },
+  {
+   "id": 10962215928092,
+   "title": "Negretti Barolo 2021",
+   "handle": "negretti-barolo-2021",
+   "url": "https://lastbottlewines.com/products/negretti-barolo-2021",
+   "status": "pdp",
+   "available": true,
+   "price": 32.0,
+   "retail": 60.0,
+   "discount": 47,
+   "free_ship": 3,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014044",
+   "variant_id": 54486490743068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NegrettiBarolo2021_1014044_LB_BottleShot.jpg?v=1790875211",
+   "published_at": "2026-12-22T12:57:10-08:00",
+   "tags": [
+    "freeship:3",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-22T21:00:28Z"
+  },
   {
    "id": 11063334240540,
    "title": "Maison Idiart Blanc Les Montaigus Bourgogne 2024",
