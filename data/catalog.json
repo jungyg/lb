@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:45:21Z",
+ "updated": "2026-12-22T20:00:31Z",
  "offer": {
   "handle": "domaine-de-montille-bourgogne-blanc-le-clos-du-chateau-2022",
   "collection": "homepage",
@@ -7,31 +7,6 @@
   "available": true
  },
  "products": [
-  {
-   "id": 10988728090908,
-   "title": "Mullan Road Cabernet Sauvignon Royal Slope 2022",
-   "handle": "mullan-road-cabernet-sauvignon-royal-slope-2022",
-   "url": "https://lastbottlewines.com/products/mullan-road-cabernet-sauvignon-royal-slope-2022",
-   "status": "pdp",
-   "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 4,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000629",
-   "variant_id": 54623748391196,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MullanRoadCabernetSauvignonRoyalSlope2022_2000629_LB_BottleShot.jpg?v=1793919127",
-   "published_at": "2026-12-22T11:41:28-08:00",
-   "tags": [
-    "freeship:4",
-    "status:pdp",
-    "status:pdp_ad"
-   ],
-   "first_seen": "2026-12-22T19:45:21Z"
-  },
   {
    "id": 11063334240540,
    "title": "Maison Idiart Blanc Les Montaigus Bourgogne 2024",
@@ -127,30 +102,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-12-22T00:15:21Z"
-  },
-  {
-   "id": 10910947246364,
-   "title": "Casanova di Neri Brunello di Montalcino Giovanni Neri 2021",
-   "handle": "casanova-di-neri-brunello-di-montalcino-giovanni-neri-2021",
-   "url": "https://lastbottlewines.com/products/casanova-di-neri-brunello-di-montalcino-giovanni-neri-2021",
-   "status": "pdp",
-   "available": true,
-   "price": 229.0,
-   "retail": 400.0,
-   "discount": 43,
-   "free_ship": 1,
-   "vintage": 2021,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013616",
-   "variant_id": 54340748083484,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/1013616.jpg?v=1788373357",
-   "published_at": "2026-12-21T09:56:43-08:00",
-   "tags": [
-    "freeship:1",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-21T18:00:25Z"
   },
   {
    "id": 10868975436060,
