@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:00:30Z",
+ "updated": "2026-12-22T00:15:21Z",
  "offer": {
   "handle": "crescere-red-blend-alexander-valley-2021",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 11018829201692,
+   "title": "Convene Chardonnay Russian River Valley 2023",
+   "handle": "convene-chardonnay-russian-river-valley-2023",
+   "url": "https://lastbottlewines.com/products/convene-chardonnay-russian-river-valley-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 24.0,
+   "retail": 48.0,
+   "discount": 50,
+   "free_ship": 4,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000814",
+   "variant_id": 54740572700956,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/ConveneChardonnayRussianRiverValley2023_2000814_LB_BottleShot.jpg?v=1795566023",
+   "published_at": "2026-12-21T16:03:08-08:00",
+   "tags": [
+    "freeship:4",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-22T00:15:21Z"
+  },
   {
    "id": 10936551244060,
    "title": "Grape Culture Cabernet Sauvignon High Tide Napa Valley 2023",
