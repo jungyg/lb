@@ -3291,7 +3291,8 @@
    "first_seen": "2026-12-12T11:54:03Z",
    "featured": [],
    "statuses": [
-    "other"
+    "other",
+    "pdp"
    ],
    "marathon": true,
    "price": 319.0,
@@ -16404,7 +16405,8 @@
     "2026-12-11T03:11:41Z"
    ],
    "statuses": [
-    "other"
+    "other",
+    "pdp"
    ],
    "marathon": true,
    "price": 400.0,
@@ -16650,7 +16652,8 @@
    "first_seen": "2026-12-10T21:30:12Z",
    "featured": [],
    "statuses": [
-    "other"
+    "other",
+    "pdp"
    ],
    "marathon": true,
    "price": 390.0,
