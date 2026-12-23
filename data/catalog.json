@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T01:45:28Z",
+ "updated": "2026-12-23T02:00:41Z",
  "offer": {
-  "handle": "domaine-de-montille-bourgogne-blanc-le-clos-du-chateau-2022",
+  "handle": "maison-idiart-blanc-les-montaigus-bourgogne-2024",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -99,30 +99,6 @@
    "published_at": "2026-12-22T10:00:23-08:00",
    "tags": [
     "freeship:6",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-22T18:00:29Z"
-  },
-  {
-   "id": 10980529832220,
-   "title": "Domaine de Montille Bourgogne Blanc Le Clos du Chateau 2022",
-   "handle": "domaine-de-montille-bourgogne-blanc-le-clos-du-chateau-2022",
-   "url": "https://lastbottlewines.com/products/domaine-de-montille-bourgogne-blanc-le-clos-du-chateau-2022",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 36.0,
-   "retail": 80.0,
-   "discount": 55,
-   "free_ship": 3,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013379",
-   "variant_id": 54577428136220,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-4_b077a3b5-910b-4199-8b0d-80f6dd6ce264.jpg?v=1795723415",
-   "published_at": "2026-12-22T09:56:05-08:00",
-   "tags": [
-    "freeship:3",
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-22T18:00:29Z"
