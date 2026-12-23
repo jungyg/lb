@@ -1,6 +1,32 @@
 {
- "current": "maison-idiart-blanc-les-montaigus-bourgogne-2024",
+ "current": "versant-cabernet-sauvignon-altiori-napa-valley-2024",
  "offers": [
+  {
+   "ids": [
+    11083689099548
+   ],
+   "handles": [
+    "versant-cabernet-sauvignon-altiori-napa-valley-2024"
+   ],
+   "first_seen": "2026-12-23T18:00:41Z",
+   "featured": [
+    "2026-12-23T18:00:41Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 79.0,
+   "retail": 250.0,
+   "discount": 68,
+   "title": "Versant Cabernet Sauvignon Altiora Napa Valley 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/versant-cabernet-sauvignon-altiori-napa-valley-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-14_2df62d4d-e488-4df6-ab1b-dde48875f834.jpg?v=1796702494",
+   "sku": "2001089",
+   "free_ship": 2,
+   "published_at": "2026-12-23T09:56:04-08:00"
+  },
   {
    "ids": [
     11063334240540
