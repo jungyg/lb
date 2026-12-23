@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:45:19Z",
+ "updated": "2026-12-23T01:00:26Z",
  "offer": {
   "handle": "domaine-de-montille-bourgogne-blanc-le-clos-du-chateau-2022",
   "collection": "homepage",
@@ -7,6 +7,54 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10979819159836,
+   "title": "Granite Project Pais Granito Itata Valley 2022",
+   "handle": "granite-project-pais-granito-itata-valley-2022",
+   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2022",
+   "status": "pdp",
+   "available": true,
+   "price": 15.0,
+   "retail": 45.0,
+   "discount": 67,
+   "free_ship": 3,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000317",
+   "variant_id": 54574857584924,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-2_5b8a4c1a-4422-4522-8e5f-cebf52f3b6ab.jpg?v=1796087722",
+   "published_at": "2026-12-22T16:52:38-08:00",
+   "tags": [
+    "freeship:3",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-23T01:00:26Z"
+  },
+  {
+   "id": 10962215928092,
+   "title": "Negretti Barolo 2021",
+   "handle": "negretti-barolo-2021",
+   "url": "https://lastbottlewines.com/products/negretti-barolo-2021",
+   "status": "pdp",
+   "available": true,
+   "price": 32.0,
+   "retail": 60.0,
+   "discount": 47,
+   "free_ship": 3,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1014044",
+   "variant_id": 54486490743068,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/NegrettiBarolo2021_1014044_LB_BottleShot.jpg?v=1790875211",
+   "published_at": "2026-12-22T16:51:50-08:00",
+   "tags": [
+    "freeship:3",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-23T01:00:26Z"
+  },
   {
    "id": 11072738459932,
    "title": "Innisfree Cabernet Sauvignon Napa Valley 2023",
