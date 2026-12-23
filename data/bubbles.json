@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-23T17:30:45Z",
+ "updated": "2026-12-23T17:45:22Z",
  "offer": {
-  "handle": "cave-de-chautagne-cremant-de-savoie-brut-nv-1",
+  "handle": "champagne-antoine-derigny-millesime-brut-2016",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 15386232652145,
+   "title": "Champagne Antoine Derigny Millesime Brut 2016",
+   "handle": "champagne-antoine-derigny-millesime-brut-2016",
+   "url": "https://lastbubbles.com/products/champagne-antoine-derigny-millesime-brut-2016",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 59.0,
+   "retail": 120.0,
+   "discount": 51,
+   "free_ship": 3,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1010021",
+   "variant_id": 62906506281329,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/AntoineDerigny_1010021_BUB_BottleShot.jpg?v=1784909443",
+   "published_at": "2026-12-23T09:40:45-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-23T17:45:22Z"
+  },
   {
    "id": 15876252467569,
    "title": "Champagne Pascal Walczak Rose de Vignes Brut Les Riceys NV",
