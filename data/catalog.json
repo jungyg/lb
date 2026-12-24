@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T18:00:30Z",
+ "updated": "2026-12-24T18:15:20Z",
  "offer": {
-  "handle": "scott-paul-pinot-noir-eola-springs-vineyard-eola-amity-hills-2024",
+  "handle": "mi-sueno-pinot-noir-russian-river-valley-2022",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -37,7 +37,7 @@
    "title": "Scott Paul Pinot Noir Eola Springs Vineyard Eola Amity Hills 2024",
    "handle": "scott-paul-pinot-noir-eola-springs-vineyard-eola-amity-hills-2024",
    "url": "https://lastbottlewines.com/products/scott-paul-pinot-noir-eola-springs-vineyard-eola-amity-hills-2024",
-   "status": "dailyoffer",
+   "status": "other",
    "available": true,
    "price": 24.0,
    "retail": 60.0,
@@ -51,8 +51,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-02_6614da27-be4f-4e1a-b857-b631076a98e3.jpg?v=1797962950",
    "published_at": "2026-12-24T09:56:04-08:00",
    "tags": [
-    "freeship:3",
-    "status:dailyoffer"
+    "freeship:3"
    ],
    "first_seen": "2026-12-24T18:00:30Z"
   },
