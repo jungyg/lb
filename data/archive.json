@@ -1,6 +1,56 @@
 {
- "current": "versant-cabernet-sauvignon-altiori-napa-valley-2024",
+ "current": "scott-paul-pinot-noir-eola-springs-vineyard-eola-amity-hills-2024",
  "offers": [
+  {
+   "ids": [
+    11123069747484
+   ],
+   "handles": [
+    "scott-paul-pinot-noir-eola-springs-vineyard-eola-amity-hills-2024"
+   ],
+   "first_seen": "2026-12-24T18:00:30Z",
+   "featured": [
+    "2026-12-24T18:00:30Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 24.0,
+   "retail": 60.0,
+   "discount": 60,
+   "title": "Scott Paul Pinot Noir Eola Springs Vineyard Eola Amity Hills 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/scott-paul-pinot-noir-eola-springs-vineyard-eola-amity-hills-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-02_6614da27-be4f-4e1a-b857-b631076a98e3.jpg?v=1797962950",
+   "sku": "1012042",
+   "free_ship": 3,
+   "published_at": "2026-12-24T09:56:04-08:00"
+  },
+  {
+   "ids": [
+    11031224156444
+   ],
+   "handles": [
+    "mi-sueno-pinot-noir-russian-river-valley-2022"
+   ],
+   "first_seen": "2026-12-24T18:00:30Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 22.0,
+   "retail": 65.0,
+   "discount": 66,
+   "title": "Mi Sueño Pinot Noir Russian River Valley 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/mi-sueno-pinot-noir-russian-river-valley-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-27_75f3404e-7d19-4b5b-96fe-547ddb014d7b.jpg?v=1796415894",
+   "sku": "2000899",
+   "free_ship": 6,
+   "published_at": "2026-12-24T10:00:17-08:00"
+  },
   {
    "ids": [
     11083689099548
