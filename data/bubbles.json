@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T17:45:18Z",
+ "updated": "2026-12-25T18:00:29Z",
  "offer": {
-  "handle": "champagne-vincent-testulat-les-rennes-de-pierry-extra-brut-nv",
+  "handle": "champagne-ulysse-collin-blanc-de-blancs-les-pierrieres-extra-brut-nv-2017-base",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -56,30 +56,6 @@
    "first_seen": "2026-12-24T17:00:25Z"
   },
   {
-   "id": 15386232652145,
-   "title": "Champagne Antoine Derigny Millesime Brut 2016",
-   "handle": "champagne-antoine-derigny-millesime-brut-2016",
-   "url": "https://lastbubbles.com/products/champagne-antoine-derigny-millesime-brut-2016",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 59.0,
-   "retail": 120.0,
-   "discount": 51,
-   "free_ship": 3,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1010021",
-   "variant_id": 62906506281329,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/AntoineDerigny_1010021_BUB_BottleShot.jpg?v=1784909443",
-   "published_at": "2026-12-23T09:40:45-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-23T17:45:22Z"
-  },
-  {
    "id": 15876252467569,
    "title": "Champagne Pascal Walczak Rose de Vignes Brut Les Riceys NV",
    "handle": "champagne-pascal-walczak-rose-de-vignes-brut-les-riceys-nv",
@@ -99,54 +75,6 @@
    "published_at": "2026-12-22T13:51:25-08:00",
    "tags": [],
    "first_seen": "2026-12-22T22:00:25Z"
-  },
-  {
-   "id": 16085574844785,
-   "title": "Cave De Chautagne Crémant De Savoie Brut NV",
-   "handle": "cave-de-chautagne-cremant-de-savoie-brut-nv-1",
-   "url": "https://lastbubbles.com/products/cave-de-chautagne-cremant-de-savoie-brut-nv-1",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 19.0,
-   "retail": 36.0,
-   "discount": 47,
-   "free_ship": 6,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1000091-001",
-   "variant_id": 67851433148785,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/CaveDeChautagneCremantDeSavoieBrutNV_1000091-001_BUB_BottleShot_1354514c-a3b4-4de3-87ba-e1f0dddabb41.jpg?v=1797898730",
-   "published_at": "2026-12-22T09:44:42-08:00",
-   "tags": [
-    "freeship:6",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-22T17:45:19Z"
-  },
-  {
-   "id": 15565543047537,
-   "title": "Rhys Vineyards Perpetual Réserve California NV",
-   "handle": "rhys-vineyards-perpetual-reserve-california-nv",
-   "url": "https://lastbubbles.com/products/rhys-vineyards-perpetual-reserve-california-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 59.0,
-   "retail": 80.0,
-   "discount": 26,
-   "free_ship": 3,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1000527-001",
-   "variant_id": 63627730714993,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Rhys_1000527-001_BUB_BottleShot.jpg?v=1785169386",
-   "published_at": "2026-12-21T09:42:58-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-21T17:45:21Z"
   },
   {
    "id": 15581223453041,

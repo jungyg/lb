@@ -1,18 +1,16 @@
 {
  "bottle": {
-  "handle": "scott-paul-pinot-noir-eola-springs-vineyard-eola-amity-hills-2024",
+  "handle": "chateau-cantelys-rouge-pessac-leognan-2020",
   "sent": {
-   "versant-cabernet-sauvignon-altiori-napa-valley-2024": "2026-12-23T22:45:21Z",
-   "cedar-knoll-vineyard-cabernet-sauvignon-napa-valley-2022": "2026-12-23T22:30:23Z",
    "scott-paul-pinot-noir-eola-springs-vineyard-eola-amity-hills-2024": "2026-12-24T18:00:30Z",
-   "mi-sueno-pinot-noir-russian-river-valley-2022": "2026-12-24T18:15:20Z"
+   "mi-sueno-pinot-noir-russian-river-valley-2022": "2026-12-24T18:15:20Z",
+   "chateau-cantelys-rouge-pessac-leognan-2020": "2026-12-25T18:00:29Z"
   }
  },
  "bubbles": {
-  "handle": "champagne-vincent-testulat-les-rennes-de-pierry-extra-brut-nv",
+  "handle": "champagne-ulysse-collin-blanc-de-blancs-les-pierrieres-extra-brut-nv-2017-base",
   "sent": {
-   "champagne-antoine-derigny-millesime-brut-2016": "2026-12-23T17:45:22Z",
-   "champagne-vincent-testulat-les-rennes-de-pierry-extra-brut-nv": "2026-12-24T17:45:20Z"
+   "champagne-ulysse-collin-blanc-de-blancs-les-pierrieres-extra-brut-nv-2017-base": "2026-12-25T18:00:29Z"
   }
  }
 }

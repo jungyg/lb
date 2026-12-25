@@ -1,6 +1,56 @@
 {
- "current": "scott-paul-pinot-noir-eola-springs-vineyard-eola-amity-hills-2024",
+ "current": "chateau-cantelys-rouge-pessac-leognan-2020",
  "offers": [
+  {
+   "ids": [
+    11020345770268
+   ],
+   "handles": [
+    "chateau-faurie-de-souchard-saint-emilion-grand-cru-2016"
+   ],
+   "first_seen": "2026-12-25T18:00:29Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 25.0,
+   "retail": 60.0,
+   "discount": 58,
+   "title": "Château Faurie de Souchard Saint-Émilion Grand Cru 2016",
+   "vintage": 2016,
+   "url": "https://lastbottlewines.com/products/chateau-faurie-de-souchard-saint-emilion-grand-cru-2016",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-2_f263ff17-6a06-4516-a49e-78ce6ad05fc6.jpg?v=1796704024",
+   "sku": "1002564",
+   "free_ship": 6,
+   "published_at": "2026-12-25T10:00:15-08:00"
+  },
+  {
+   "ids": [
+    10956457050396
+   ],
+   "handles": [
+    "chateau-cantelys-rouge-pessac-leognan-2020"
+   ],
+   "first_seen": "2026-12-25T18:00:29Z",
+   "featured": [
+    "2026-12-25T18:00:29Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 28.0,
+   "retail": 50.0,
+   "discount": 44,
+   "title": "Chateau Cantelys Rouge Pessac-Léognan 2020",
+   "vintage": 2020,
+   "url": "https://lastbottlewines.com/products/chateau-cantelys-rouge-pessac-leognan-2020",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-03_ed5f1378-1c3b-49bf-b36d-e4396bf0ce87.jpg?v=1797963052",
+   "sku": "1013831",
+   "free_ship": 4,
+   "published_at": "2026-12-25T09:56:04-08:00"
+  },
   {
    "ids": [
     11031224156444
