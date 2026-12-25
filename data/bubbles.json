@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:15:24Z",
+ "updated": "2026-12-25T18:30:29Z",
  "offer": {
   "handle": "champagne-ulysse-collin-blanc-de-blancs-les-pierrieres-extra-brut-nv-2017-base",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 15570297913713,
+   "title": "Champagne Leclerc-Briant Château d'Avize Blanc de Blancs Brut Zero Grand Cru 2013",
+   "handle": "champagne-leclerc-briant-chateau-davize-blanc-de-blancs-brut-zero-grand-cru-2013",
+   "url": "https://lastbubbles.com/products/champagne-leclerc-briant-chateau-davize-blanc-de-blancs-brut-zero-grand-cru-2013",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 174.0,
+   "retail": 225.0,
+   "discount": 23,
+   "free_ship": 1,
+   "vintage": 2013,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1015554",
+   "variant_id": 63645176627569,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ChampagneLeclerc-BriantChateaudAvizeBlancdeBlancsBrutZeroGrandCru2013_1015554_BUB_BottleShot.jpg?v=1795544465",
+   "published_at": "2026-12-25T10:26:02-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-25T18:30:29Z"
+  },
   {
    "id": 9564316238139,
    "title": "Champagne Ulysse Collin Blanc de Blancs Les Pierrieres Extra Brut NV (2017 Base)",
