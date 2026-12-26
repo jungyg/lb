@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T20:45:21Z",
+ "updated": "2026-12-26T21:00:25Z",
  "offer": {
-  "handle": "ginglinger-fix-cremant-dalsace-extra-brut-2023",
+  "handle": "champagne-leclerc-briant-chateau-davize-blanc-de-blancs-brut-zero-grand-cru-2013",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -13,7 +13,7 @@
    "handle": "ginglinger-fix-cremant-dalsace-extra-brut-2023",
    "url": "https://lastbubbles.com/products/ginglinger-fix-cremant-dalsace-extra-brut-2023",
    "status": "dailyoffer",
-   "available": true,
+   "available": false,
    "price": 22.0,
    "retail": 30.0,
    "discount": 27,
@@ -27,6 +27,7 @@
    "published_at": "2026-12-26T09:46:23-08:00",
    "tags": [
     "freeship:6",
+    "last-bottle-credit-awarded",
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-26T18:00:26Z"
