@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:00:26Z",
+ "updated": "2026-12-26T18:15:20Z",
  "offer": {
   "handle": "mystery-red-blend-napa-valley-2024",
   "collection": "homepage",
@@ -54,54 +54,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-12-26T17:45:21Z"
-  },
-  {
-   "id": 11020345770268,
-   "title": "Château Faurie de Souchard Saint-Émilion Grand Cru 2016",
-   "handle": "chateau-faurie-de-souchard-saint-emilion-grand-cru-2016",
-   "url": "https://lastbottlewines.com/products/chateau-faurie-de-souchard-saint-emilion-grand-cru-2016",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 25.0,
-   "retail": 60.0,
-   "discount": 58,
-   "free_ship": 6,
-   "vintage": 2016,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1002564",
-   "variant_id": 54748432072988,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-2_f263ff17-6a06-4516-a49e-78ce6ad05fc6.jpg?v=1796704024",
-   "published_at": "2026-12-25T10:00:15-08:00",
-   "tags": [
-    "freeship:6",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-25T18:00:29Z"
-  },
-  {
-   "id": 10956457050396,
-   "title": "Chateau Cantelys Rouge Pessac-Léognan 2020",
-   "handle": "chateau-cantelys-rouge-pessac-leognan-2020",
-   "url": "https://lastbottlewines.com/products/chateau-cantelys-rouge-pessac-leognan-2020",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 28.0,
-   "retail": 50.0,
-   "discount": 44,
-   "free_ship": 4,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013831",
-   "variant_id": 54468800479516,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-03_ed5f1378-1c3b-49bf-b36d-e4396bf0ce87.jpg?v=1797963052",
-   "published_at": "2026-12-25T09:56:04-08:00",
-   "tags": [
-    "freeship:4",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-25T18:00:29Z"
   },
   {
    "id": 10979819159836,
