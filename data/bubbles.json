@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-26T17:45:21Z",
+ "updated": "2026-12-26T18:00:26Z",
  "offer": {
-  "handle": "champagne-leclerc-briant-chateau-davize-blanc-de-blancs-brut-zero-grand-cru-2013",
+  "handle": "ginglinger-fix-cremant-dalsace-extra-brut-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 15386232750449,
+   "title": "Ginglinger-Fix Crémant d'Alsace Extra Brut 2023",
+   "handle": "ginglinger-fix-cremant-dalsace-extra-brut-2023",
+   "url": "https://lastbubbles.com/products/ginglinger-fix-cremant-dalsace-extra-brut-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 22.0,
+   "retail": 30.0,
+   "discount": 27,
+   "free_ship": 6,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1010192",
+   "variant_id": 62906506346865,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Ginglinger-FixCremantdAlsaceExtraBrut2023_SKU_1010192_BottleShot.jpg?v=1788538718",
+   "published_at": "2026-12-26T09:46:23-08:00",
+   "tags": [
+    "freeship:6",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-26T18:00:26Z"
+  },
   {
    "id": 15570297913713,
    "title": "Champagne Leclerc-Briant Château d'Avize Blanc de Blancs Brut Zero Grand Cru 2013",
@@ -55,30 +79,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-25T17:45:18Z"
-  },
-  {
-   "id": 15381248999793,
-   "title": "Champagne Vincent Testulat Les Rennes de Pierry Extra Brut NV",
-   "handle": "champagne-vincent-testulat-les-rennes-de-pierry-extra-brut-nv",
-   "url": "https://lastbubbles.com/products/champagne-vincent-testulat-les-rennes-de-pierry-extra-brut-nv",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 64.0,
-   "retail": 100.0,
-   "discount": 36,
-   "free_ship": 3,
-   "vintage": null,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1010001",
-   "variant_id": 62889625583985,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/1010001_BUB_BottleShot.jpg?v=1778024204",
-   "published_at": "2026-12-24T08:57:21-08:00",
-   "tags": [
-    "freeship:3",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-24T17:00:25Z"
   },
   {
    "id": 15876252467569,

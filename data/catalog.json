@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-26T17:45:21Z",
+ "updated": "2026-12-26T18:00:26Z",
  "offer": {
-  "handle": "chateau-cantelys-rouge-pessac-leognan-2020",
+  "handle": "mystery-red-blend-napa-valley-2024",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11136709132572,
+   "title": "Mystery Red Blend Napa Valley 2024",
+   "handle": "mystery-red-blend-napa-valley-2024",
+   "url": "https://lastbottlewines.com/products/mystery-red-blend-napa-valley-2024",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 99.0,
+   "retail": 225.0,
+   "discount": 56,
+   "free_ship": 1,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2001350",
+   "variant_id": 55224490033436,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Mystery_Bordeaux.jpg?v=1798070114",
+   "published_at": "2026-12-26T09:56:04-08:00",
+   "tags": [
+    "freeship:1",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-26T18:00:26Z"
+  },
   {
    "id": 10983115915548,
    "title": "Bodkin Red Blend the Hill and the Vale North Coast 2023",
