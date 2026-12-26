@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:30:22Z",
+ "updated": "2026-12-26T17:45:21Z",
  "offer": {
   "handle": "chateau-cantelys-rouge-pessac-leognan-2020",
   "collection": "homepage",
@@ -7,6 +7,30 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10983115915548,
+   "title": "Bodkin Red Blend the Hill and the Vale North Coast 2023",
+   "handle": "bodkin-red-blend-the-hill-and-the-vale-north-coast-2023",
+   "url": "https://lastbottlewines.com/products/bodkin-red-blend-the-hill-and-the-vale-north-coast-2023",
+   "status": "pdp",
+   "available": true,
+   "price": 14.0,
+   "retail": 36.0,
+   "discount": 61,
+   "free_ship": 6,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000707",
+   "variant_id": 54600477245724,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/BodkinRedBlendtheHillandtheValeNorthCoast2023_2000707_LB_BottleShot.jpg?v=1795121535",
+   "published_at": "2026-12-26T09:41:06-08:00",
+   "tags": [
+    "freeship:6",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-26T17:45:21Z"
+  },
   {
    "id": 11020345770268,
    "title": "Château Faurie de Souchard Saint-Émilion Grand Cru 2016",

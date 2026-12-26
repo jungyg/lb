@@ -3,6 +3,30 @@
  "offers": [
   {
    "ids": [
+    10983115915548
+   ],
+   "handles": [
+    "bodkin-red-blend-the-hill-and-the-vale-north-coast-2023"
+   ],
+   "first_seen": "2026-12-26T17:45:21Z",
+   "featured": [],
+   "statuses": [
+    "pdp"
+   ],
+   "marathon": false,
+   "price": 14.0,
+   "retail": 36.0,
+   "discount": 61,
+   "title": "Bodkin Red Blend the Hill and the Vale North Coast 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/bodkin-red-blend-the-hill-and-the-vale-north-coast-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/BodkinRedBlendtheHillandtheValeNorthCoast2023_2000707_LB_BottleShot.jpg?v=1795121535",
+   "sku": "2000707",
+   "free_ship": 6,
+   "published_at": "2026-12-26T09:41:06-08:00"
+  },
+  {
+   "ids": [
     11020345770268
    ],
    "handles": [
