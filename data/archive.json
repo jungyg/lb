@@ -3,6 +3,30 @@
  "offers": [
   {
    "ids": [
+    10981330321692
+   ],
+   "handles": [
+    "broccardo-barolo-ravera-2022"
+   ],
+   "first_seen": "2026-12-27T18:15:19Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 40.0,
+   "retail": 80.0,
+   "discount": 50,
+   "title": "Broccardo Barolo Ravera 2022",
+   "vintage": 2022,
+   "url": "https://lastbottlewines.com/products/broccardo-barolo-ravera-2022",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8_bac9b321-0010-4040-bf8f-998945512f95.jpg?v=1795661352",
+   "sku": "1015264",
+   "free_ship": 3,
+   "published_at": "2026-12-27T10:00:15-08:00"
+  },
+  {
+   "ids": [
     10980501782812
    ],
    "handles": [
@@ -22289,7 +22313,8 @@
    "first_seen": "2026-10-15T19:30:21Z",
    "featured": [],
    "statuses": [
-    "dailyoffer"
+    "dailyoffer",
+    "pdp"
    ],
    "marathon": false,
    "price": 17.0,

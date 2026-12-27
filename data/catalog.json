@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:00:28Z",
+ "updated": "2026-12-27T18:15:19Z",
  "offer": {
   "handle": "sleeper-barolo-2020",
   "collection": "homepage",
@@ -7,6 +7,54 @@
   "available": true
  },
  "products": [
+  {
+   "id": 10873372377372,
+   "title": "Solar Ash Sauvignon Blanc Knights Valley 2025",
+   "handle": "solar-ash-sauvignon-blanc-knights-valley-2025",
+   "url": "https://lastbottlewines.com/products/solar-ash-sauvignon-blanc-knights-valley-2025",
+   "status": "pdp",
+   "available": true,
+   "price": 17.0,
+   "retail": 40.0,
+   "discount": 57,
+   "free_ship": 4,
+   "vintage": 2025,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015608",
+   "variant_id": 54216133378332,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Solar_Ash_1015608_LB_BottleShot.jpg?v=1786291954",
+   "published_at": "2026-12-27T10:02:42-08:00",
+   "tags": [
+    "freeship:4",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-27T18:15:19Z"
+  },
+  {
+   "id": 10981330321692,
+   "title": "Broccardo Barolo Ravera 2022",
+   "handle": "broccardo-barolo-ravera-2022",
+   "url": "https://lastbottlewines.com/products/broccardo-barolo-ravera-2022",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 40.0,
+   "retail": 80.0,
+   "discount": 50,
+   "free_ship": 3,
+   "vintage": 2022,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "1015264",
+   "variant_id": 54581337162012,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-8_bac9b321-0010-4040-bf8f-998945512f95.jpg?v=1795661352",
+   "published_at": "2026-12-27T10:00:15-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-27T18:15:19Z"
+  },
   {
    "id": 10980501782812,
    "title": "Sleeper Barolo 2020",
