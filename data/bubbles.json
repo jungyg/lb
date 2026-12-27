@@ -1,12 +1,38 @@
 {
- "updated": "2026-12-27T17:30:21Z",
+ "updated": "2026-12-27T17:45:37Z",
  "offer": {
-  "handle": "champagne-leclerc-briant-chateau-davize-blanc-de-blancs-brut-zero-grand-cru-2013",
+  "handle": "champagne-fluteau-echo-rose-extra-brut-nv-nd",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 15501117751665,
+   "title": "Champagne Fluteau Echo Rosé Extra Brut NV",
+   "handle": "champagne-fluteau-echo-rose-extra-brut-nv-nd",
+   "url": "https://lastbubbles.com/products/champagne-fluteau-echo-rose-extra-brut-nv-nd",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 42.0,
+   "retail": 80.0,
+   "discount": 48,
+   "free_ship": 4,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1007213-001",
+   "variant_id": 63414963503473,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Fluteau_1007213_BottleShot.jpg?v=1729694777",
+   "published_at": "2026-12-27T09:31:15-08:00",
+   "tags": [
+    "freeship:4",
+    "shop-collection",
+    "status:dailyoffer",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-27T17:45:37Z"
+  },
   {
    "id": 15386232750449,
    "title": "Ginglinger-Fix Crémant d'Alsace Extra Brut 2023",
