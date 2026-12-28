@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:45:20Z",
+ "updated": "2026-12-28T16:00:31Z",
  "offer": {
   "handle": "sleeper-barolo-2020",
   "collection": "homepage",
@@ -7,30 +7,6 @@
   "available": true
  },
  "products": [
-  {
-   "id": 11109338972444,
-   "title": "Stag's Leap Wine Cellars Cabernet Sauvignon Armillary Napa Valley 2020",
-   "handle": "stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2020",
-   "url": "https://lastbottlewines.com/products/stag-s-leap-wine-cellars-cabernet-sauvignon-armillary-napa-valley-2020",
-   "status": "pdp",
-   "available": true,
-   "price": 69.0,
-   "retail": 185.0,
-   "discount": 63,
-   "free_ship": 3,
-   "vintage": 2020,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001113",
-   "variant_id": 55069070655772,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-01_c30d0810-039a-4b88-90d9-abf1498d230c.jpg?v=1796846070",
-   "published_at": "2026-12-28T07:41:01-08:00",
-   "tags": [
-    "freeship:3",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-28T15:45:20Z"
-  },
   {
    "id": 10873372377372,
    "title": "Solar Ash Sauvignon Blanc Knights Valley 2025",
