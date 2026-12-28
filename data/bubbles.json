@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-28T17:45:37Z",
+ "updated": "2026-12-28T18:00:32Z",
  "offer": {
-  "handle": "champagne-fluteau-echo-rose-extra-brut-nv-nd",
+  "handle": "champagne-paul-berthelot-blanc-de-noirs-extra-brut-premier-cru-nv-nd",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 15363492675953,
+   "title": "Champagne Paul Berthelot Blanc de Noirs Extra Brut Premier Cru NV",
+   "handle": "champagne-paul-berthelot-blanc-de-noirs-extra-brut-premier-cru-nv-nd",
+   "url": "https://lastbubbles.com/products/champagne-paul-berthelot-blanc-de-noirs-extra-brut-premier-cru-nv-nd",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 59.0,
+   "retail": 100.0,
+   "discount": 41,
+   "free_ship": 3,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1007126-001",
+   "variant_id": 62817189953905,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Paul_Berthelot_1007126-001_BUB_BottleShot.jpg?v=1784049312",
+   "published_at": "2026-12-28T09:46:39-08:00",
+   "tags": [
+    "freeship:3",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-28T18:00:32Z"
+  },
   {
    "id": 15501117751665,
    "title": "Champagne Fluteau Echo Rosé Extra Brut NV",
