@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:00:59Z",
+ "updated": "2026-12-29T16:15:22Z",
  "offer": {
   "handle": "champagne-paul-berthelot-blanc-de-noirs-extra-brut-premier-cru-nv-nd",
   "collection": "homepage",
@@ -36,7 +36,7 @@
    "title": "Champagne Fluteau Echo Rosé Extra Brut NV",
    "handle": "champagne-fluteau-echo-rose-extra-brut-nv-nd",
    "url": "https://lastbubbles.com/products/champagne-fluteau-echo-rose-extra-brut-nv-nd",
-   "status": "dailyoffer",
+   "status": "pdp",
    "available": true,
    "price": 42.0,
    "retail": 80.0,
@@ -52,7 +52,6 @@
    "tags": [
     "freeship:4",
     "shop-collection",
-    "status:dailyoffer",
     "status:pdp"
    ],
    "first_seen": "2026-12-27T17:45:37Z"
