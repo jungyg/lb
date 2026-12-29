@@ -19423,16 +19423,28 @@
     "dailyoffer"
    ],
    "marathon": false,
-   "price": 69.0,
+   "price": 65.0,
    "retail": 225.0,
-   "discount": 69,
+   "discount": 71,
    "title": "Jack Winery Cabernet Sauvignon Howell Mountain Napa Valley 2023",
    "vintage": 2023,
    "url": "https://lastbottlewines.com/products/jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/JackWineryCabernetSauvignonHowellMountainNapaValley2023_2000681_LB_BottleShot.jpg?v=1796094488",
    "sku": "2000681",
    "free_ship": 3,
-   "published_at": "2026-12-08T10:00:20-08:00"
+   "published_at": "2026-12-08T10:00:20-08:00",
+   "prices": [
+    {
+     "at": "2026-12-08T18:00:26Z",
+     "price": 69.0,
+     "retail": 225.0
+    },
+    {
+     "at": "2026-12-29T18:45:22Z",
+     "price": 65.0,
+     "retail": 225.0
+    }
+   ]
   },
   {
    "ids": [
