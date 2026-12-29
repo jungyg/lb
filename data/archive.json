@@ -12291,7 +12291,8 @@
    ],
    "statuses": [
     "dailyoffer",
-    "other"
+    "other",
+    "pdp"
    ],
    "marathon": true,
    "price": 39.0,
