@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:15:23Z",
+ "updated": "2026-12-29T04:30:42Z",
  "offer": {
   "handle": "stuhlmuller-vineyards-pinot-noir-russian-river-valley-2024",
   "collection": "homepage",
@@ -258,7 +258,7 @@
    "handle": "prince-hill-vineyards-pinot-noir-dundee-hills-willamette-valley-2022",
    "url": "https://lastbottlewines.com/products/prince-hill-vineyards-pinot-noir-dundee-hills-willamette-valley-2022",
    "status": "pdp",
-   "available": true,
+   "available": false,
    "price": 22.0,
    "retail": 75.0,
    "discount": 71,
