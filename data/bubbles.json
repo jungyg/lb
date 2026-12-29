@@ -1,12 +1,36 @@
 {
- "updated": "2026-12-29T17:15:21Z",
+ "updated": "2026-12-29T17:30:22Z",
  "offer": {
-  "handle": "champagne-paul-berthelot-blanc-de-noirs-extra-brut-premier-cru-nv-nd",
+  "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 14996330316145,
+   "title": "Champagne LeClerc Briant Blanc de Blancs Extra Brut 2018",
+   "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
+   "url": "https://lastbubbles.com/products/champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 99.0,
+   "retail": 150.0,
+   "discount": 34,
+   "free_ship": 2,
+   "vintage": 2018,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1008011",
+   "variant_id": 55173377884529,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/LeClerc_Briant_BDB18_BottleShot.jpg?v=1747244138",
+   "published_at": "2026-12-29T09:22:13-08:00",
+   "tags": [
+    "freeship:2",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-29T17:30:22Z"
+  },
   {
    "id": 15363492675953,
    "title": "Champagne Paul Berthelot Blanc de Noirs Extra Brut Premier Cru NV",
@@ -80,30 +104,6 @@
     "status:dailyoffer"
    ],
    "first_seen": "2026-12-26T18:00:26Z"
-  },
-  {
-   "id": 15570297913713,
-   "title": "Champagne Leclerc-Briant Château d'Avize Blanc de Blancs Brut Zero Grand Cru 2013",
-   "handle": "champagne-leclerc-briant-chateau-davize-blanc-de-blancs-brut-zero-grand-cru-2013",
-   "url": "https://lastbubbles.com/products/champagne-leclerc-briant-chateau-davize-blanc-de-blancs-brut-zero-grand-cru-2013",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 174.0,
-   "retail": 225.0,
-   "discount": 23,
-   "free_ship": 1,
-   "vintage": 2013,
-   "is_wine": true,
-   "vendor": "Last Bubbles",
-   "sku": "1015554",
-   "variant_id": 63645176627569,
-   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/ChampagneLeclerc-BriantChateaudAvizeBlancdeBlancsBrutZeroGrandCru2013_1015554_BUB_BottleShot.jpg?v=1795544465",
-   "published_at": "2026-12-25T10:26:02-08:00",
-   "tags": [
-    "freeship:1",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-25T18:30:29Z"
   },
   {
    "id": 9564316238139,
