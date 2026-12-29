@@ -5,8 +5,10 @@ Run by hand when a critic publishes a new chart (roughly once a year); the page 
 JSON. Needs `pdftotext` from poppler-utils (apt install poppler-utils / brew install poppler).
 
     python scripts/vintages.py
+    python scripts/vintages.py WE=~/Downloads/chart.pdf   # read a critic's chart from a local file
 
-Each source is a public, printable PDF chart on the 100-point scale. For each region below, a
+Each source is a public, printable PDF chart on the 100-point scale. Wine Spectator's website is
+updated between printed cards, so WS_ONLINE below holds its newer scores, copied by hand. For each region below, a
 critic's score is the mean of the rows listed for it (a range such as 92-95 counts as its
 midpoint), and the region's score is the mean over the critics that rated that year. Charts are
 laid out differently every year, so check the printed table after updating a URL.
@@ -31,11 +33,42 @@ OLDEST_YEAR = 1990  # the chart runs from the newest widely rated vintage back t
 SOURCES = {
     "WA": {"name": "Wine Advocate", "edition": "Vintage Chart 1970–2023 (Oct 2024)",
            "url": "https://robert-parker-the-wine-advocate.s3.us-west-2.amazonaws.com/assets/media/vintagechart/VintageChart_print.pdf"},
-    "WS": {"name": "Wine Spectator", "edition": "2026 Vintage Chart (Jan 2026)",
+    "WS": {"name": "Wine Spectator", "edition": "2026 Vintage Chart (Jan 2026), with website scores to Dec 2026",
+           "page": "https://www.winespectator.com/vintage-charts",  # what the site links to
            "url": "https://s3.amazonaws.com/assets.mshanken.com/wso/bolt/media/vintagecardweb_011226.pdf"},
     # Wine Enthusiast's own PDF link sits behind a bot wall; this is a copy of the same file.
     "WE": {"name": "Wine Enthusiast", "edition": "Vintage Chart 2025 (Feb 2025)",
            "url": "https://files-scs.pstatic.net/2025/02/13/skHzex59zH/2025_Vintage-Chart_V4.pdf"},
+}
+
+# Scores on winespectator.com/vintage-charts that the printed card lacks or has since revised, read
+# 2026-12-29. Same row labels as the card; these win over it. Drop the ones a newer card covers.
+WS_ONLINE = {
+    "FRANCE • Bordeaux / Médoc, Pessac-Léognan": {2023: "90"},
+    "FRANCE • Bordeaux / Pomerol, St.-Emilion": {2023: "90"},
+    "FRANCE • Burgundy / Côte de Nuits": {2023: "96"},
+    "FRANCE • Burgundy / Côte de Beaune": {2023: "94"},
+    "FRANCE • Burgundy / White": {2024: "92–95", 2023: "93"},
+    "FRANCE • Rhône / Northern": {2023: "93"},
+    "FRANCE • Rhône / Southern": {2023: "94"},
+    "CALIFORNIA • Cabernet / Napa": {2024: "93–96", 2023: "95"},
+    # The website has one Pinot Noir chart for California; its other years match the card's Sonoma row.
+    "CALIFORNIA • Pinot Noir / Sonoma": {2024: "92", 2023: "97"},
+    "OREGON • Pinot Noir": {2024: "92–95", 2023: "95"},
+    "WASHINGTON • Cabernet, Syrah & Merlot": {2024: "90–93", 2023: "93", 2022: "93"},
+    "ITALY • Piedmont / Barolo": {2021: "99"},
+    "ITALY • Tuscany / Brunello di Montalcino": {2021: "99"},
+    "ITALY • Tuscany / Chianti": {2023: "92"},
+    "ITALY • Tuscany / Bolgheri & Maremma": {2023: "93"},
+    "SPAIN • Rioja": {2023: "88–91", 2022: "92"},
+    "SPAIN • Ribera del Duero": {2023: "90–93", 2022: "94"},
+    "AUSTRALIA • Barossa & McLaren Vale Shiraz": {2025: "88–91", 2024: "90"},
+    "GERMANY • Riesling": {2024: "94", 2023: "96"},
+    "AUSTRIA • White": {2020: "92", 2019: "95"},
+    "NEW ZEALAND • Pinot Noir": {2025: "91", 2020: "93", 2019: "93"},
+    "ARGENTINA • Red": {2023: "92"},
+    "CHILE • Red": {2022: "95"},
+    "SOUTH AFRICA": {2024: "88", 2023: "93", 2022: "90", 2021: "92", 2020: "93", 2019: "89"},  # not on the card
 }
 
 # (country, region, {critic: [row labels as printed on that critic's chart]})
@@ -114,7 +147,7 @@ REGIONS = [
     ("Chile", "Chile", {
         "WA": ["CHILE"], "WS": ["CHILE • Red"], "WE": ["Maipo / Reds", "Colchagua / Reds"]}),
     ("South Africa", "South Africa", {
-        "WA": ["SOUTH AFRICA"], "WE": ["South Africa / Reds"]}),
+        "WA": ["SOUTH AFRICA"], "WS": ["SOUTH AFRICA"], "WE": ["South Africa / Reds"]}),
 ]
 
 WORD = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>')
@@ -310,9 +343,9 @@ def build(charts: dict[str, dict[str, dict[int, str]]]) -> dict:
                     years.setdefault(year, {})[org] = round(sum(scores) / len(scores), 1)
         regions.append({"country": country, "region": name, "years": years})
 
-    # Show every vintage from the newest one that most regions have a score for back to OLDEST_YEAR.
+    # Show every vintage from the newest one that a third of regions have a score for back to OLDEST_YEAR.
     coverage = Counter(y for r in regions for y in r["years"])
-    last = max(y for y, n in coverage.items() if n >= len(regions) / 2)
+    last = max(y for y, n in coverage.items() if n >= len(regions) / 3)
     shown = list(range(last, OLDEST_YEAR - 1, -1))
 
     countries: list[dict] = []
@@ -329,7 +362,8 @@ def build(charts: dict[str, dict[str, dict[int, str]]]) -> dict:
     return {
         "built": date.today().isoformat(),
         "years": shown,
-        "sources": [{"code": k, **v} for k, v in SOURCES.items()],
+        "sources": [{"code": k, "name": v["name"], "edition": v["edition"], "url": v.get("page", v["url"])}
+                    for k, v in SOURCES.items()],
         "countries": countries,
     }
 
@@ -347,15 +381,21 @@ def print_table(data: dict) -> None:
 
 
 def main() -> int:
+    local = dict(arg.split("=", 1) for arg in sys.argv[1:])
     with tempfile.TemporaryDirectory() as tmp:
         charts = {}
         for org, src in SOURCES.items():
-            pdf = Path(tmp) / f"{org}.pdf"
-            req = urllib.request.Request(src["url"], headers={"User-Agent": "Mozilla/5.0 (lb-catalog vintage chart)"})
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                pdf.write_bytes(resp.read())
+            if org in local:
+                pdf = Path(local[org]).expanduser()
+            else:
+                pdf = Path(tmp) / f"{org}.pdf"
+                req = urllib.request.Request(src["url"], headers={"User-Agent": "Mozilla/5.0 (lb-catalog vintage chart)"})
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    pdf.write_bytes(resp.read())
             charts[org] = PARSERS[org](pdf)
             print(f"{src['name']}: {len(charts[org])} rows")
+    for label, scores in WS_ONLINE.items():
+        charts["WS"].setdefault(label, {}).update(scores)
     data = build(charts)
     OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     print_table(data)

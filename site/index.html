@@ -645,6 +645,8 @@ function renderVintages(v) {
   document.addEventListener("pointerdown", (e) => { if (!e.target.closest(".vint td[data-region]")) hide(); });
   addEventListener("scroll", hide, { passive: true, capture: true });
 
+  const newest = new Set(v.countries.flatMap((c) => c.regions.flatMap((r) => Object.keys(r.scores[v.years[0]]?.by ?? {}))));
+  const onlyCritic = newest.size === 1 && [...newest][0];
   const sources = v.sources.flatMap((s, i) => [i ? ", " : "", el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.name)]);
   // Newer/Older buttons page through the years and name the ones in view; trackpads and
   // shift+wheel scroll the table directly.
@@ -680,7 +682,8 @@ function renderVintages(v) {
       ", with a range counted as its midpoint. Wine Spectator’s current chart covers only recent vintages and ",
       "Wine Enthusiast’s starts in 1997, so older cells average fewer critics, and before 1997 they are Wine Advocate’s alone. ",
       "Hover or tap a score for each critic’s number. ",
-      "A dot means no critic has rated that vintage yet."));
+      onlyCritic && `${v.years[0]} has only ${names[onlyCritic]}’s scores so far, some of them preliminary. `,
+      "A dot means there’s no score yet."));
   const panel = $("#vintages");
   panel.open = matchMedia("(min-width: 1180px)").matches;
   panel.hidden = false;
