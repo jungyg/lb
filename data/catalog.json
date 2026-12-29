@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:00:26Z",
+ "updated": "2026-12-29T23:15:20Z",
  "offer": {
   "handle": "jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
   "collection": "homepage",
@@ -42,7 +42,7 @@
    "price": 15.0,
    "retail": 45.0,
    "discount": 67,
-   "free_ship": 4,
+   "free_ship": 6,
    "vintage": 2022,
    "is_wine": true,
    "vendor": "Last Bottle Wines",
@@ -51,7 +51,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MullanRoadCabernetSauvignonRoyalSlope2022_2000629_LB_BottleShot.jpg?v=1793919127",
    "published_at": "2026-12-29T11:47:02-08:00",
    "tags": [
-    "freeship:4",
+    "freeship:6",
     "status:pdp",
     "status:pdp_ad"
    ],
