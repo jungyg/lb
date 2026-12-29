@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T19:00:26Z",
+ "updated": "2026-12-29T19:15:23Z",
  "offer": {
-  "handle": "beau-vigne-cabernet-sauvignon-estates-napa-valley-2023",
+  "handle": "jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -50,30 +50,6 @@
    "variant_id": 54575060451612,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/JackWineryCabernetSauvignonHowellMountainNapaValley2023_2000681_LB_BottleShot.jpg?v=1796094488",
    "published_at": "2026-12-29T10:00:24-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-29T18:00:28Z"
-  },
-  {
-   "id": 11118431404316,
-   "title": "Beau Vigne Cabernet Sauvignon Estates Napa Valley 2023",
-   "handle": "beau-vigne-cabernet-sauvignon-estates-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-estates-napa-valley-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 49.0,
-   "retail": 175.0,
-   "discount": 72,
-   "free_ship": 2,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2001272",
-   "variant_id": 55113426862364,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Beau_Vigne_Cabernet_Sauvignon_The_Estates_Napa_Valley_2023_2001272_LB_BottleShot.jpg?v=1798149734",
-   "published_at": "2026-12-29T09:56:04-08:00",
    "tags": [
     "freeship:2",
     "status:dailyoffer"

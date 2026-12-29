@@ -1,6 +1,44 @@
 {
- "current": "beau-vigne-cabernet-sauvignon-estates-napa-valley-2023",
+ "current": "jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
  "offers": [
+  {
+   "ids": [
+    10979874799900
+   ],
+   "handles": [
+    "jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023"
+   ],
+   "first_seen": "2026-12-08T18:00:26Z",
+   "featured": [
+    "2026-12-29T19:15:23Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 65.0,
+   "retail": 225.0,
+   "discount": 71,
+   "title": "Jack Winery Cabernet Sauvignon Howell Mountain Napa Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/JackWineryCabernetSauvignonHowellMountainNapaValley2023_2000681_LB_BottleShot.jpg?v=1796094488",
+   "sku": "2000681",
+   "free_ship": 3,
+   "published_at": "2026-12-08T10:00:20-08:00",
+   "prices": [
+    {
+     "at": "2026-12-08T18:00:26Z",
+     "price": 69.0,
+     "retail": 225.0
+    },
+    {
+     "at": "2026-12-29T18:45:22Z",
+     "price": 65.0,
+     "retail": 225.0
+    }
+   ]
+  },
   {
    "ids": [
     11118431404316
@@ -19409,42 +19447,6 @@
    "sku": "2000745",
    "free_ship": 3,
    "published_at": "2026-12-08T09:56:05-08:00"
-  },
-  {
-   "ids": [
-    10979874799900
-   ],
-   "handles": [
-    "jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023"
-   ],
-   "first_seen": "2026-12-08T18:00:26Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer"
-   ],
-   "marathon": false,
-   "price": 65.0,
-   "retail": 225.0,
-   "discount": 71,
-   "title": "Jack Winery Cabernet Sauvignon Howell Mountain Napa Valley 2023",
-   "vintage": 2023,
-   "url": "https://lastbottlewines.com/products/jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/JackWineryCabernetSauvignonHowellMountainNapaValley2023_2000681_LB_BottleShot.jpg?v=1796094488",
-   "sku": "2000681",
-   "free_ship": 3,
-   "published_at": "2026-12-08T10:00:20-08:00",
-   "prices": [
-    {
-     "at": "2026-12-08T18:00:26Z",
-     "price": 69.0,
-     "retail": 225.0
-    },
-    {
-     "at": "2026-12-29T18:45:22Z",
-     "price": 65.0,
-     "retail": 225.0
-    }
-   ]
   },
   {
    "ids": [
