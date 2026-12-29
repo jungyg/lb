@@ -1,6 +1,32 @@
 {
- "current": "stuhlmuller-vineyards-pinot-noir-russian-river-valley-2024",
+ "current": "beau-vigne-cabernet-sauvignon-estates-napa-valley-2023",
  "offers": [
+  {
+   "ids": [
+    11118431404316
+   ],
+   "handles": [
+    "beau-vigne-cabernet-sauvignon-estates-napa-valley-2023"
+   ],
+   "first_seen": "2026-12-29T18:00:28Z",
+   "featured": [
+    "2026-12-29T18:00:28Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 49.0,
+   "retail": 175.0,
+   "discount": 72,
+   "title": "Beau Vigne Cabernet Sauvignon Estates Napa Valley 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/beau-vigne-cabernet-sauvignon-estates-napa-valley-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Beau_Vigne_Cabernet_Sauvignon_The_Estates_Napa_Valley_2023_2001272_LB_BottleShot.jpg?v=1798149734",
+   "sku": "2001272",
+   "free_ship": 2,
+   "published_at": "2026-12-29T09:56:04-08:00"
+  },
   {
    "ids": [
     11054373044508
