@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:45:20Z",
+ "updated": "2026-12-30T21:00:28Z",
  "offer": {
   "handle": "pinot-3-ways-6-pack",
   "collection": "homepage",
@@ -7,6 +7,29 @@
   "available": true
  },
  "products": [
+  {
+   "id": 15581223649649,
+   "title": "Perelada Gran Claustro Brut Nature Gran Reserva Cava 2021",
+   "handle": "perelada-gran-claustro-brut-nature-gran-reserva-cava-2021",
+   "url": "https://lastbubbles.com/products/perelada-gran-claustro-brut-nature-gran-reserva-cava-2021",
+   "status": "other",
+   "available": true,
+   "price": 24.0,
+   "retail": 35.0,
+   "discount": 31,
+   "free_ship": 6,
+   "vintage": 2021,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1013406",
+   "variant_id": 63680419004785,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/PereladaGranClaustroBrutNatureGranReservaCava2021_1013406_BUB_BottleShot.jpg?v=1796427772",
+   "published_at": "2026-12-30T12:56:31-08:00",
+   "tags": [
+    "freeship:6"
+   ],
+   "first_seen": "2026-12-30T21:00:28Z"
+  },
   {
    "id": 15581223682417,
    "title": "Perelada Centenaria Brut Reserva Cava 2023",
