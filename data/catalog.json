@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-30T17:45:20Z",
+ "updated": "2026-12-30T18:00:26Z",
  "offer": {
-  "handle": "jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
+  "handle": "brick-mortar-chardonnay-sonoma-coast-2023",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 11004110897436,
+   "title": "Brick & Mortar Chardonnay Sonoma Coast 2024",
+   "handle": "brick-mortar-chardonnay-sonoma-coast-2024",
+   "url": "https://lastbottlewines.com/products/brick-mortar-chardonnay-sonoma-coast-2024",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 15.0,
+   "retail": 30.0,
+   "discount": 50,
+   "free_ship": 4,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000744",
+   "variant_id": 54674504286492,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49.jpg?v=1795204074",
+   "published_at": "2026-12-30T10:00:16-08:00",
+   "tags": [
+    "freeship:4",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-30T18:00:26Z"
+  },
+  {
+   "id": 10978424389916,
+   "title": "Brick & Mortar Chardonnay Sonoma Coast 2023",
+   "handle": "brick-mortar-chardonnay-sonoma-coast-2023",
+   "url": "https://lastbottlewines.com/products/brick-mortar-chardonnay-sonoma-coast-2023",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 15.0,
+   "retail": 34.0,
+   "discount": 56,
+   "free_ship": 4,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000598",
+   "variant_id": 54571202183452,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-87.jpg?v=1795573610",
+   "published_at": "2026-12-30T09:56:04-08:00",
+   "tags": [
+    "freeship:4",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-30T18:00:26Z"
+  },
   {
    "id": 10830746485020,
    "title": "Mystery Red Blend Spring Mountain District Napa Valley 2014",
@@ -56,30 +104,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-12-29T20:00:27Z"
-  },
-  {
-   "id": 10979874799900,
-   "title": "Jack Winery Cabernet Sauvignon Howell Mountain Napa Valley 2023",
-   "handle": "jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
-   "url": "https://lastbottlewines.com/products/jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 65.0,
-   "retail": 225.0,
-   "discount": 71,
-   "free_ship": 2,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000681",
-   "variant_id": 54575060451612,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/JackWineryCabernetSauvignonHowellMountainNapaValley2023_2000681_LB_BottleShot.jpg?v=1796094488",
-   "published_at": "2026-12-29T10:00:24-08:00",
-   "tags": [
-    "freeship:2",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-29T18:00:28Z"
   },
   {
    "id": 11054373044508,

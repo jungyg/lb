@@ -1,6 +1,56 @@
 {
- "current": "jack-winery-cabernet-sauvignon-howell-mountain-napa-valley-2023",
+ "current": "brick-mortar-chardonnay-sonoma-coast-2023",
  "offers": [
+  {
+   "ids": [
+    11004110897436
+   ],
+   "handles": [
+    "brick-mortar-chardonnay-sonoma-coast-2024"
+   ],
+   "first_seen": "2026-12-30T18:00:26Z",
+   "featured": [],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 15.0,
+   "retail": 30.0,
+   "discount": 50,
+   "title": "Brick & Mortar Chardonnay Sonoma Coast 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/brick-mortar-chardonnay-sonoma-coast-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49.jpg?v=1795204074",
+   "sku": "2000744",
+   "free_ship": 4,
+   "published_at": "2026-12-30T10:00:16-08:00"
+  },
+  {
+   "ids": [
+    10978424389916
+   ],
+   "handles": [
+    "brick-mortar-chardonnay-sonoma-coast-2023"
+   ],
+   "first_seen": "2026-12-30T18:00:26Z",
+   "featured": [
+    "2026-12-30T18:00:26Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 15.0,
+   "retail": 34.0,
+   "discount": 56,
+   "title": "Brick & Mortar Chardonnay Sonoma Coast 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/brick-mortar-chardonnay-sonoma-coast-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-87.jpg?v=1795573610",
+   "sku": "2000598",
+   "free_ship": 4,
+   "published_at": "2026-12-30T09:56:04-08:00"
+  },
   {
    "ids": [
     10979874799900
