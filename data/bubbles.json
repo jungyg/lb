@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:30:22Z",
+ "updated": "2026-12-30T05:45:21Z",
  "offer": {
   "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
   "collection": "homepage",
@@ -7,6 +7,58 @@
   "available": true
  },
  "products": [
+  {
+   "id": 9564293005627,
+   "title": "Champagne Paul Déthune Brut Ambonnay Grand Cru NV",
+   "handle": "champagne-paul-dethune-brut-grand-cru-nv",
+   "url": "https://lastbubbles.com/products/champagne-paul-dethune-brut-grand-cru-nv",
+   "status": "pdp",
+   "available": true,
+   "price": 54.0,
+   "retail": 80.0,
+   "discount": 32,
+   "free_ship": 3,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1000442",
+   "variant_id": 48908063605051,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/PaulDethune_1000442_BottleShot.jpg?v=1729518045",
+   "published_at": "2026-12-29T21:42:31-08:00",
+   "tags": [
+    "freeship:3",
+    "status:draftorder",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-30T05:45:21Z"
+  },
+  {
+   "id": 15204897390961,
+   "title": "Champagne Moet Brut Rosé Grand Vintage 2016",
+   "handle": "champagne-moet-brut-rose-grand-vintage-2016",
+   "url": "https://lastbubbles.com/products/champagne-moet-brut-rose-grand-vintage-2016",
+   "status": "pdp",
+   "available": true,
+   "price": 109.0,
+   "retail": 149.0,
+   "discount": 27,
+   "free_ship": 2,
+   "vintage": 2016,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1008925",
+   "variant_id": 55681456996721,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/MoetBrutRoseGrandVintage2016_1008925_BottleShot.jpg?v=1764612077",
+   "published_at": "2026-12-29T21:42:14-08:00",
+   "tags": [
+    "freeship:2",
+    "status:draftorder",
+    "status:pdp",
+    "status:pdp_ad"
+   ],
+   "first_seen": "2026-12-30T05:45:21Z"
+  },
   {
    "id": 15251852722545,
    "title": "Champagne Jérôme Blin Meuniers Sur Sable Brut Nature NV",
