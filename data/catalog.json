@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:30:23Z",
+ "updated": "2026-12-30T19:45:19Z",
  "offer": {
   "handle": "brick-mortar-chardonnay-sonoma-coast-2023",
   "collection": "homepage",
@@ -2229,7 +2229,7 @@
    "handle": "mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2013",
    "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2013",
    "status": "pdp",
-   "available": true,
+   "available": false,
    "price": 39.0,
    "retail": 180.0,
    "discount": 78,
