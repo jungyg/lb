@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:45:19Z",
+ "updated": "2026-12-30T20:00:29Z",
  "offer": {
   "handle": "brick-mortar-chardonnay-sonoma-coast-2023",
   "collection": "homepage",
@@ -2220,34 +2220,6 @@
    "tags": [
     "freeship:3",
     "status:pastoffer"
-   ],
-   "first_seen": null
-  },
-  {
-   "id": 10755435757852,
-   "title": "Mystery Red Blend Spring Mountain District Napa Valley 2013",
-   "handle": "mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2013",
-   "url": "https://lastbottlewines.com/products/mystery-cabernet-sauvignon-spring-mountain-district-napa-valley-2013",
-   "status": "pdp",
-   "available": false,
-   "price": 39.0,
-   "retail": 180.0,
-   "discount": 78,
-   "free_ship": 1,
-   "vintage": 2013,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "1013595",
-   "variant_id": 53875333234972,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/unnamed_11.jpg?v=1770398070",
-   "published_at": "2026-02-06T09:16:53-08:00",
-   "tags": [
-    "collection:growth",
-    "collection:swirl",
-    "freeship:1",
-    "product:welcome_flow",
-    "status:pdp",
-    "status:pdp_ad"
    ],
    "first_seen": null
   },
