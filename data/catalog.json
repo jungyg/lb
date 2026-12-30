@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:15:19Z",
+ "updated": "2026-12-30T21:30:33Z",
  "offer": {
   "handle": "brick-mortar-chardonnay-sonoma-coast-2024",
   "collection": "homepage",
@@ -74,6 +74,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064.jpg?v=1781283637",
    "published_at": "2026-12-29T11:51:09-08:00",
    "tags": [
+    "collection:swirl",
     "freeship:1",
     "status:pdp",
     "status:pdp_ad"
