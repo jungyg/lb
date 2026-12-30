@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:30:24Z",
+ "updated": "2026-12-30T20:45:20Z",
  "offer": {
   "handle": "pinot-3-ways-6-pack",
   "collection": "homepage",
@@ -7,6 +7,29 @@
   "available": true
  },
  "products": [
+  {
+   "id": 15581223682417,
+   "title": "Perelada Centenaria Brut Reserva Cava 2023",
+   "handle": "perelada-centaria-brut-reserva-cava-2023",
+   "url": "https://lastbubbles.com/products/perelada-centaria-brut-reserva-cava-2023",
+   "status": "other",
+   "available": true,
+   "price": 16.0,
+   "retail": 25.0,
+   "discount": 36,
+   "free_ship": null,
+   "vintage": 2023,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "1012770",
+   "variant_id": 63680419070321,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/PereladaCentariaBrutReservaCava2023_1012770_BUB_BottleShot.jpg?v=1786034631",
+   "published_at": "2026-12-30T12:43:31-08:00",
+   "tags": [
+    "status:draftorder"
+   ],
+   "first_seen": "2026-12-30T20:45:20Z"
+  },
   {
    "id": 16033308967281,
    "title": "Les Riceys Pinot 3 Ways (6-pack)",

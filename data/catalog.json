@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T20:30:24Z",
+ "updated": "2026-12-30T20:45:20Z",
  "offer": {
-  "handle": "brick-mortar-chardonnay-sonoma-coast-2023",
+  "handle": "brick-mortar-chardonnay-sonoma-coast-2024",
   "collection": "homepage",
   "special": false,
   "available": true
@@ -49,30 +49,6 @@
    "variant_id": 54674504286492,
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49.jpg?v=1795204074",
    "published_at": "2026-12-30T10:00:16-08:00",
-   "tags": [
-    "freeship:4",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-30T18:00:26Z"
-  },
-  {
-   "id": 10978424389916,
-   "title": "Brick & Mortar Chardonnay Sonoma Coast 2023",
-   "handle": "brick-mortar-chardonnay-sonoma-coast-2023",
-   "url": "https://lastbottlewines.com/products/brick-mortar-chardonnay-sonoma-coast-2023",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 15.0,
-   "retail": 34.0,
-   "discount": 56,
-   "free_ship": 4,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000598",
-   "variant_id": 54571202183452,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-87.jpg?v=1795573610",
-   "published_at": "2026-12-30T09:56:04-08:00",
    "tags": [
     "freeship:4",
     "status:dailyoffer"

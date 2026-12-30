@@ -1,5 +1,5 @@
 {
- "current": "brick-mortar-chardonnay-sonoma-coast-2023",
+ "current": "brick-mortar-chardonnay-sonoma-coast-2024",
  "offers": [
   {
    "ids": [
@@ -9,7 +9,9 @@
     "brick-mortar-chardonnay-sonoma-coast-2024"
    ],
    "first_seen": "2026-12-30T18:00:26Z",
-   "featured": [],
+   "featured": [
+    "2026-12-30T20:45:20Z"
+   ],
    "statuses": [
     "dailyoffer"
    ],
