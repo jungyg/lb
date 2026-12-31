@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:15:22Z",
+ "updated": "2026-12-31T02:30:23Z",
  "offer": {
   "handle": "brick-mortar-chardonnay-sonoma-coast-2024",
   "collection": "homepage",
@@ -13,7 +13,7 @@
    "handle": "hyland-estates-pinot-noir-coury-clone-mcminnville-2022",
    "url": "https://lastbottlewines.com/products/hyland-estates-pinot-noir-coury-clone-mcminnville-2022",
    "status": "pdp",
-   "available": true,
+   "available": false,
    "price": 22.0,
    "retail": 64.0,
    "discount": 66,
