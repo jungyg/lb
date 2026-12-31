@@ -3,7 +3,12 @@ name: Update catalog
 on:
   schedule:
     - cron: "7,37 * * * *"   # backstop only: GitHub often skips or delays scheduled runs
-  workflow_dispatch:           # "Run workflow" button in the Actions tab; also how each run queues the next
+  workflow_dispatch:           # "Run workflow" button, outside schedulers, and how Marathon runs queue the next
+    inputs:
+      force:
+        description: Update now, even if the data is less than an hour old
+        type: boolean
+        default: false
   push:
     branches: [main]           # redeploy when you edit the page
 
@@ -13,12 +18,11 @@ permissions:
   id-token: write
   actions: write               # each run dispatches the next one
 
-# Until CHAIN_UNTIL, every run queues the next one CHAIN_EVERY seconds after it started.
-# After that, updates fall back to whatever else triggers this workflow.
-# To stop early: disable the workflow in the Actions tab, or move CHAIN_UNTIL into the past.
+# Triggers arrive every 15 minutes or so, but scripts/pace.py lets one through only about once an
+# hour. During a Marathon it lets them all through, and each run also queues the next one
+# CHAIN_EVERY seconds after it started. To stop early: disable the workflow in the Actions tab.
 env:
   CHAIN_EVERY: 180
-  CHAIN_UNTIL: "2026-12-15T05:00:00Z"
 
 # GitHub keeps at most one queued run per group and cancels the older one, so extra triggers
 # (pushes, the cron, outside dispatches) merge into the chain instead of starting a second one.
@@ -27,13 +31,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  pace:
+    runs-on: ubuntu-latest
+    outputs:
+      due: ${{ steps.pace.outputs.due }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main              # a run that waited in the queue should see the newest data
+      - id: pace
+        name: Check whether an update is due
+        run: python3 scripts/pace.py | tee -a "$GITHUB_OUTPUT"
+
   update:
+    needs: pace
+    if: ${{ github.event_name == 'push' || inputs.force || needs.pace.outputs.due == 'true' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     outputs:
       started: ${{ steps.start.outputs.at }}
+      fetched: ${{ steps.fetch.outcome }}
+      marathon: ${{ steps.pace.outputs.marathon }}
     steps:
       - id: start
         name: Note the start time
@@ -46,13 +66,18 @@ jobs:
           python-version: "3.12"
 
       # If a store can't be read, fetch.py writes the site files from the last committed data and
-      # exits 1; the page still deploys, and the last step marks the run failed.
+      # exits 1; the page still deploys. The stores sometimes block GitHub's servers for a while, so
+      # the last step marks the run failed only once the saved data is hours old.
       - id: fetch
         name: Fetch products
         run: python scripts/fetch.py
         continue-on-error: true
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}   # optional; posts each new offer to Discord
+
+      - id: pace
+        name: Check for a Marathon and stale data
+        run: python scripts/pace.py | tee -a "$GITHUB_OUTPUT"
 
       - name: Check the site data exists
         run: ls -l site/products.json site/bubbles.json site/arxiv/offers.json
@@ -91,17 +116,18 @@ jobs:
         uses: actions/deploy-pages@v4
 
       - name: Report a failed fetch
-        if: steps.fetch.outcome == 'failure'
+        if: steps.fetch.outcome == 'failure' && steps.pace.outputs.stale == 'true'
         run: |
-          echo "::error::A store couldn't be read, so the last saved data was deployed. See the Fetch products step."
+          echo "::error::A store couldn't be read for hours, so the last saved data was deployed. See the Fetch products step."
           exit 1
 
   # A separate job without the github-pages environment, so each Pages deployment is marked
   # finished as soon as it's live instead of staying open through the wait below.
-  # Runs even if the update failed, so one bad fetch doesn't end the chain.
+  # Only during a Marathon. A failed fetch ends the chain, so a store that is blocking us isn't
+  # asked again until the next outside trigger, which restarts it.
   next:
     needs: update
-    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && needs.update.outputs.marathon == 'true' && needs.update.outputs.fetched == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - name: Queue the next run
@@ -109,10 +135,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RUN_START: ${{ needs.update.outputs.started }}
         run: |
-          if [ "$(date -u +%s)" -ge "$(date -u -d "$CHAIN_UNTIL" +%s)" ]; then
-            echo "Past $CHAIN_UNTIL; not queueing another run."
-            exit 0
-          fi
           # About 10 s pass between a dispatch and the next run's first step.
           wait=$(( CHAIN_EVERY - 10 - ($(date +%s) - ${RUN_START:-0}) ))
           if [ "$wait" -gt 0 ]; then sleep "$wait"; fi
