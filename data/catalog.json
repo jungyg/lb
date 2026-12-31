@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:30:34Z",
+ "updated": "2026-12-31T22:31:05Z",
  "offer": {
   "handle": "d-angelo-aglianico-del-vulture-2024",
   "collection": "homepage",
@@ -379,30 +379,6 @@
     "status:pdp_ad"
    ],
    "first_seen": "2026-12-17T14:45:22Z"
-  },
-  {
-   "id": 10798292435228,
-   "title": "Iris Vineyards Malbec Rogue Valley 2023",
-   "handle": "iris-vineyards-malbec-rogue-valley-2023",
-   "url": "https://lastbottlewines.com/products/iris-vineyards-malbec-rogue-valley-2023",
-   "status": "pdp",
-   "available": true,
-   "price": 13.0,
-   "retail": 30.0,
-   "discount": 57,
-   "free_ship": 6,
-   "vintage": 2023,
-   "is_wine": true,
-   "vendor": "WineBid",
-   "sku": "1012848",
-   "variant_id": 53994497179932,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Iris_Vineyards_Malbec_Rogue_Valley_2023_1012848_LB_BottleShot.jpg?v=1786509005",
-   "published_at": "2026-12-16T09:49:09-08:00",
-   "tags": [
-    "freeship:6",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-16T18:00:31Z"
   },
   {
    "id": 10942721229084,
