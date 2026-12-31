@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:15:19Z",
+ "updated": "2026-12-31T15:30:21Z",
  "offer": {
   "handle": "brick-mortar-chardonnay-sonoma-coast-2024",
   "collection": "homepage",
@@ -86,7 +86,7 @@
    "handle": "mystery-red-blend-spring-mountain-district-napa-valley-2014",
    "url": "https://lastbottlewines.com/products/mystery-red-blend-spring-mountain-district-napa-valley-2014",
    "status": "pdp",
-   "available": true,
+   "available": false,
    "price": 39.0,
    "retail": 160.0,
    "discount": 76,
