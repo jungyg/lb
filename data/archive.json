@@ -1,6 +1,32 @@
 {
- "current": "brick-mortar-chardonnay-sonoma-coast-2024",
+ "current": "d-angelo-aglianico-del-vulture-2024",
  "offers": [
+  {
+   "ids": [
+    11013323489564
+   ],
+   "handles": [
+    "d-angelo-aglianico-del-vulture-2024"
+   ],
+   "first_seen": "2026-12-31T20:30:34Z",
+   "featured": [
+    "2026-12-31T20:30:34Z"
+   ],
+   "statuses": [
+    "dailyoffer"
+   ],
+   "marathon": false,
+   "price": 15.0,
+   "retail": 30.0,
+   "discount": 50,
+   "title": "D'Angelo Aglianico del Vulture 2024",
+   "vintage": 2024,
+   "url": "https://lastbottlewines.com/products/d-angelo-aglianico-del-vulture-2024",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-07_c25847db-dc69-4cdc-9e10-3289d8eff225.jpg?v=1796427817",
+   "sku": "2000240",
+   "free_ship": 6,
+   "published_at": "2026-12-31T09:46:06-08:00"
+  },
   {
    "ids": [
     11004110897436
@@ -16685,15 +16711,27 @@
    ],
    "marathon": true,
    "price": 449.0,
-   "retail": 570.0,
-   "discount": 21,
+   "retail": 700.0,
+   "discount": 36,
    "title": "Champagne Egly-Ouriet Brut Grand Cru 2015",
    "vintage": 2015,
    "url": "https://lastbottlewines.com/products/champagne-egly-ouriet-brut-grand-cru-2015",
    "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Champagne_Egly-Ouriet_Brut_Grand_Cru_2015_2000445_LB_BottleShot.jpg?v=1791909049",
    "sku": "2000445",
    "free_ship": 1,
-   "published_at": "2026-10-19T09:58:37-07:00"
+   "published_at": "2026-10-19T09:58:37-07:00",
+   "prices": [
+    {
+     "at": "2026-10-19T17:00:23Z",
+     "price": 449.0,
+     "retail": 570.0
+    },
+    {
+     "at": "2026-12-31T20:30:34Z",
+     "price": 449.0,
+     "retail": 700.0
+    }
+   ]
   },
   {
    "ids": [

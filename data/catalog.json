@@ -1,12 +1,61 @@
 {
- "updated": "2026-12-31T16:00:31Z",
+ "updated": "2026-12-31T20:30:34Z",
  "offer": {
-  "handle": "brick-mortar-chardonnay-sonoma-coast-2024",
+  "handle": "d-angelo-aglianico-del-vulture-2024",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 10941575266588,
+   "title": "Champagne Egly-Ouriet Brut Grand Cru 2015",
+   "handle": "champagne-egly-ouriet-brut-grand-cru-2015",
+   "url": "https://lastbottlewines.com/products/champagne-egly-ouriet-brut-grand-cru-2015",
+   "status": "pdp",
+   "available": true,
+   "price": 449.0,
+   "retail": 700.0,
+   "discount": 36,
+   "free_ship": 1,
+   "vintage": 2015,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000445",
+   "variant_id": 54426763231516,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Champagne_Egly-Ouriet_Brut_Grand_Cru_2015_2000445_LB_BottleShot.jpg?v=1791909049",
+   "published_at": "2026-12-31T09:59:19-08:00",
+   "tags": [
+    "freeship:1",
+    "pdp",
+    "status:pdp"
+   ],
+   "first_seen": "2026-12-31T20:30:34Z"
+  },
+  {
+   "id": 11013323489564,
+   "title": "D'Angelo Aglianico del Vulture 2024",
+   "handle": "d-angelo-aglianico-del-vulture-2024",
+   "url": "https://lastbottlewines.com/products/d-angelo-aglianico-del-vulture-2024",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 15.0,
+   "retail": 30.0,
+   "discount": 50,
+   "free_ship": 6,
+   "vintage": 2024,
+   "is_wine": true,
+   "vendor": "Last Bottle Wines",
+   "sku": "2000240",
+   "variant_id": 54715466285340,
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-07_c25847db-dc69-4cdc-9e10-3289d8eff225.jpg?v=1796427817",
+   "published_at": "2026-12-31T09:46:06-08:00",
+   "tags": [
+    "freeship:6",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2026-12-31T20:30:34Z"
+  },
   {
    "id": 10958487421212,
    "title": "Hyland Estates Pinot Noir Coury Clone McMinnville 2022",
@@ -57,30 +106,6 @@
    "first_seen": "2026-12-30T18:15:22Z"
   },
   {
-   "id": 11004110897436,
-   "title": "Brick & Mortar Chardonnay Sonoma Coast 2024",
-   "handle": "brick-mortar-chardonnay-sonoma-coast-2024",
-   "url": "https://lastbottlewines.com/products/brick-mortar-chardonnay-sonoma-coast-2024",
-   "status": "dailyoffer",
-   "available": true,
-   "price": 15.0,
-   "retail": 30.0,
-   "discount": 50,
-   "free_ship": 4,
-   "vintage": 2024,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000744",
-   "variant_id": 54674504286492,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-49.jpg?v=1795204074",
-   "published_at": "2026-12-30T10:00:16-08:00",
-   "tags": [
-    "freeship:4",
-    "status:dailyoffer"
-   ],
-   "first_seen": "2026-12-30T18:00:26Z"
-  },
-  {
    "id": 10830746485020,
    "title": "Mystery Red Blend Spring Mountain District Napa Valley 2014",
    "handle": "mystery-red-blend-spring-mountain-district-napa-valley-2014",
@@ -96,7 +121,7 @@
    "vendor": "Last Bottle Wines",
    "sku": "1015440",
    "variant_id": 54084822794524,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/MysteryBottle_cb985ff3-9c13-4f9b-9bb4-faabbbdc2064.jpg?v=1781283637",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Mystery_Bordeaux.jpg?v=1798070114",
    "published_at": "2026-12-29T11:51:09-08:00",
    "tags": [
     "collection:swirl",
