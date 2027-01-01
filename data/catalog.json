@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:30:46Z",
+ "updated": "2027-01-01T01:30:45Z",
  "offer": {
   "handle": "d-angelo-aglianico-del-vulture-2024",
   "collection": "homepage",
@@ -179,30 +179,6 @@
     "status:pdp"
    ],
    "first_seen": "2026-12-28T18:00:32Z"
-  },
-  {
-   "id": 10979819159836,
-   "title": "Granite Project Pais Granito Itata Valley 2022",
-   "handle": "granite-project-pais-granito-itata-valley-2022",
-   "url": "https://lastbottlewines.com/products/granite-project-pais-granito-itata-valley-2022",
-   "status": "pdp",
-   "available": true,
-   "price": 15.0,
-   "retail": 45.0,
-   "discount": 67,
-   "free_ship": 3,
-   "vintage": 2022,
-   "is_wine": true,
-   "vendor": "Last Bottle Wines",
-   "sku": "2000317",
-   "variant_id": 54574857584924,
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/SKU_LB_BottleShot-2_5b8a4c1a-4422-4522-8e5f-cebf52f3b6ab.jpg?v=1796087722",
-   "published_at": "2026-12-22T16:52:38-08:00",
-   "tags": [
-    "freeship:3",
-    "status:pdp"
-   ],
-   "first_seen": "2026-12-23T01:00:26Z"
   },
   {
    "id": 10962215928092,
