@@ -1,15 +1,16 @@
 {
  "bottle": {
-  "handle": "d-angelo-aglianico-del-vulture-2024",
+  "handle": "chateau-rol-valentin-saint-emilion-grand-cru-2023",
   "sent": {
-   "brick-mortar-chardonnay-sonoma-coast-2024": "2026-12-30T20:45:20Z",
-   "d-angelo-aglianico-del-vulture-2024": "2026-12-31T20:30:34Z"
+   "d-angelo-aglianico-del-vulture-2024": "2026-12-31T20:30:34Z",
+   "chateau-rol-valentin-saint-emilion-grand-cru-2023": "2027-01-01T19:30:41Z"
   }
  },
  "bubbles": {
-  "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
+  "handle": "enkidu-sparkling-rose-brut-sonoma-county-nv",
   "sent": {
-   "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018": "2026-12-31T20:30:34Z"
+   "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018": "2026-12-31T20:30:34Z",
+   "enkidu-sparkling-rose-brut-sonoma-county-nv": "2027-01-01T19:30:41Z"
   }
  }
 }

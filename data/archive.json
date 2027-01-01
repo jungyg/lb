@@ -1,6 +1,33 @@
 {
- "current": "d-angelo-aglianico-del-vulture-2024",
+ "current": "chateau-rol-valentin-saint-emilion-grand-cru-2023",
  "offers": [
+  {
+   "ids": [
+    10873372475676
+   ],
+   "handles": [
+    "chateau-rol-valentin-saint-emilion-grand-cru-2023"
+   ],
+   "first_seen": "2026-09-13T17:00:22Z",
+   "featured": [
+    "2027-01-01T19:30:41Z"
+   ],
+   "statuses": [
+    "dailyoffer",
+    "other"
+   ],
+   "marathon": false,
+   "price": 30.0,
+   "retail": 60.0,
+   "discount": 50,
+   "title": "Château Rol Valentin Saint-Émilion Grand Cru 2023",
+   "vintage": 2023,
+   "url": "https://lastbottlewines.com/products/chateau-rol-valentin-saint-emilion-grand-cru-2023",
+   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Chateau_Rol_Valentin_Saint-Emilion_Grand_Cru_2023_1013592_LB_BottleShot-4.jpg?v=1787589713",
+   "sku": "1013592",
+   "free_ship": 6,
+   "published_at": "2026-09-13T10:00:10-07:00"
+  },
   {
    "ids": [
     11013323489564
@@ -24615,31 +24642,6 @@
    "sku": "1012994",
    "free_ship": 6,
    "published_at": "2026-09-14T09:56:06-07:00"
-  },
-  {
-   "ids": [
-    10873372475676
-   ],
-   "handles": [
-    "chateau-rol-valentin-saint-emilion-grand-cru-2023"
-   ],
-   "first_seen": "2026-09-13T17:00:22Z",
-   "featured": [],
-   "statuses": [
-    "dailyoffer",
-    "other"
-   ],
-   "marathon": false,
-   "price": 30.0,
-   "retail": 60.0,
-   "discount": 50,
-   "title": "Château Rol Valentin Saint-Émilion Grand Cru 2023",
-   "vintage": 2023,
-   "url": "https://lastbottlewines.com/products/chateau-rol-valentin-saint-emilion-grand-cru-2023",
-   "image": "https://cdn.shopify.com/s/files/1/0763/5091/4844/files/Chateau_Rol_Valentin_Saint-Emilion_Grand_Cru_2023_1013592_LB_BottleShot-4.jpg?v=1787589713",
-   "sku": "1013592",
-   "free_ship": 6,
-   "published_at": "2026-09-13T10:00:10-07:00"
   },
   {
    "ids": [

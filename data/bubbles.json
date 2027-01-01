@@ -1,12 +1,36 @@
 {
- "updated": "2027-01-01T15:31:01Z",
+ "updated": "2027-01-01T19:30:41Z",
  "offer": {
-  "handle": "champagne-leclerc-briant-blanc-de-blancs-extra-brut-2018",
+  "handle": "enkidu-sparkling-rose-brut-sonoma-county-nv",
   "collection": "homepage",
   "special": false,
   "available": true
  },
  "products": [
+  {
+   "id": 15969255489905,
+   "title": "Enkidu Sparkling Rosé Brut Sonoma County NV",
+   "handle": "enkidu-sparkling-rose-brut-sonoma-county-nv",
+   "url": "https://lastbubbles.com/products/enkidu-sparkling-rose-brut-sonoma-county-nv",
+   "status": "dailyoffer",
+   "available": true,
+   "price": 18.0,
+   "retail": 45.0,
+   "discount": 60,
+   "free_ship": 6,
+   "vintage": null,
+   "is_wine": true,
+   "vendor": "Last Bubbles",
+   "sku": "2000264",
+   "variant_id": 64407716200817,
+   "image": "https://cdn.shopify.com/s/files/1/0796/1211/7307/files/Enkidu_Sparkling_Rose_Brut_Sonoma_County_NV_2000264_BUB_BottleShot.jpg?v=1798656658",
+   "published_at": "2027-01-01T09:30:58-08:00",
+   "tags": [
+    "freeship:6",
+    "status:dailyoffer"
+   ],
+   "first_seen": "2027-01-01T19:30:41Z"
+  },
   {
    "id": 15439515812209,
    "title": "Champagne Louis Roederer Cristal Vinothèque Edition Brut 2004",
